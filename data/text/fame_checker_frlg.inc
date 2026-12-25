@@ -1,40 +1,27 @@
-gFameCheckerFlavorText_ProfOak0::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+gFameCheckerFlavorText_ProfOak0:: @ 0x81AD106
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LABORATÓRIO Pokémon do OAK$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}OAK Pokémon RESEARCH LAB$"
-
-gFameCheckerFlavorText_ProfOak1::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+gFameCheckerFlavorText_ProfOak1:: @ 0x81AD145
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fazer um guia completo sobre\n"
 	.string "todos os Pokémon do mundo…\p"
 	.string "Esse era o meu sonho!$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}To make a complete guide on all\n"
-	.string "the Pokémon in the world…\p"
-	.string "That was my dream!$"
-
-gFameCheckerFlavorText_ProfOak2::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+gFameCheckerFlavorText_ProfOak2:: @ 0x81AD1BB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. OAK pode não parecer grande coisa,\n"
 	.string "mas ele é a autoridade em Pokémon.\p"
 	.string "Muitos TREINADORES Pokémon o têm\n"
 	.string "em alta consideração.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PROF. OAK may not look like much,\n"
-	.string "but he's the authority on Pokémon.\p"
-	.string "Many Pokémon TRAINERS hold him in\n"
-	.string "high regard.$"
-
-gFameCheckerFlavorText_ProfOak3::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
+gFameCheckerFlavorText_ProfOak3:: @ 0x81AD258
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos\n"
 	.string "DAISY e {RIVAL}.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PROF. OAK reportedly lives with his\n"
-	.string "grandchildren, DAISY and {RIVAL}.$"
-
-gFameCheckerFlavorText_ProfOak4::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
+gFameCheckerFlavorText_ProfOak4:: @ 0x81AD2B9
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o OAK está muito\n"
 	.string "interessado em você, criança.\p"
 	.string "Aquele velhote já foi forte e\n"
@@ -42,86 +29,48 @@ gFameCheckerFlavorText_ProfOak4::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Famíl
 	.string "Mas isso foi há décadas.\n"
 	.string "Ele é só a sombra do que foi.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I hear OAK's taken a lot of\n"
-	.string "interest in you, child.\p"
-	.string "That old duff was once tough and\n"
-	.string "handsome.\p"
-	.string "But that was decades ago.\n"
-	.string "He's a shadow of his former self.$"
-
-gFameCheckerFlavorText_ProfOak5::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+gFameCheckerFlavorText_ProfOak5:: @ 0x81AD377
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Em breve, o PROF. OAK terá\n"
 	.string "o próprio programa de rádio.\p"
 	.string "O programa se chamará PROF.\n"
 	.string "OAK'S SEMINÁRIO Pokémon.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PROF. OAK is going to have his own\n"
-	.string "radio show soon.\p"
-	.string "The program will be called PROF.\n"
-	.string "OAK'S Pokémon SEMINAR.$"
-
-gFameCheckerFlavorText_Daisy0::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+gFameCheckerFlavorText_Daisy0:: @ 0x81AD40C
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Se você mostrar seus Pokémon à DAISY,\n"
 	.string "ela sabe o quanto eles gostam de você.\p"
 	.string "Às vezes, ela até cuida da\n"
 	.string "aparência de um Pokémon para você.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}If you show DAISY your Pokémon,\n"
-	.string "she can tell how much it likes you.\p"
-	.string "Occasionally, she will even groom\n"
-	.string "a Pokémon for you.$"
-
-gFameCheckerFlavorText_Daisy1::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+gFameCheckerFlavorText_Daisy1:: @ 0x81AD4AE
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mas a pessoa mais querida pelos\n"
 	.string "Pokémon é a DAISY, acho.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}But the person who is most liked by\n"
-	.string "Pokémon is DAISY, I think.$"
-
-gFameCheckerFlavorText_Daisy2::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+gFameCheckerFlavorText_Daisy2:: @ 0x81AD516
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ela cuidava dos Pokémon com carinho…\n"
 	.string "Ela era um anjinho.\p"
 	.string "O nome daquela menininha…\n"
 	.string "Acho que era DAISY.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}She was gently grooming Pokémon…\n"
-	.string "She was a little angel.\p"
-	.string "That little girl's name…\n"
-	.string "I think it was DAISY.$"
-
-gFameCheckerFlavorText_Daisy3::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
+gFameCheckerFlavorText_Daisy3:: @ 0x81AD5A7
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos\n"
 	.string "DAISY e {RIVAL}.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PROF. OAK reportedly lives with his\n"
-	.string "grandchildren, DAISY and {RIVAL}.$"
-
-gFameCheckerFlavorText_Daisy4::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+gFameCheckerFlavorText_Daisy4:: @ 0x81AD608
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Garota de PALLET TOWN, a DAISY\n"
 	.string "adora CHÁ todos os dias.\p"
 	.string "Ela visita a LOJA DE DEPARTAMENTOS\n"
 	.string "CELADON para comprar chá.$"
 
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A girl from PALLET TOWN, DAISY,\n"
-	.string "she enjoys TEA every day.\p"
-	.string "She visits the CELADON DEPT. STORE\n"
-	.string "to buy some TEA.$"
-
-gFameCheckerFlavorText_Daisy5::	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
+gFameCheckerFlavorText_Daisy5:: @ 0x81AD69F
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A grande campeã do CONTEST Pokémon\n"
 	.string "da Primavera é DAISY OAK, de\l"
-	.string "PALLET TOWN!$"
-
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Spring Pokémon CONTEST's\n"
-	.string "Grand Champion is DAISY OAK of\l"
 	.string "PALLET TOWN!$"
 
 gFameCheckerFlavorText_Brock0:: @ 0x81AD705
