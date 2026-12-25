@@ -60,105 +60,105 @@ CableClub_Text_OkayToSaveProgress::
 	.string "linking. Is it okay to save?$"
 
 CableClub_Text_PleaseEnter:
-	.string "Please enter.$"
+	.string "Por favor, entre.$"
 
 CableClub_Text_DirectYouToYourRoom:
-	.string "I'll direct you to your room now.$"
+	.string "Vou levá-lo à sua sala agora.$"
 
 Text_SomeoneIsNotReadyToLink:
-	.string "Someone is not ready to link.\p"
-	.string "Please come back after everyone\n"
-	.string "has made preparations.$"
+	.string "Alguém não está pronto para conectar.\p"
+	.string "Volte depois que todos\n"
+	.string "tiverem se preparado.$"
 
 Text_LinkErrorPleaseReset:
-	.string "Sorry, we have a link error…\n"
-	.string "Please reset and try again.$"
+	.string "Desculpe, ocorreu um erro de conexão…\n"
+	.string "Reinicie e tente novamente.$"
 
 Text_PlayersMadeDifferentSelections:
-	.string "The link partners appear to have\n"
-	.string "made different selections.$"
+	.string "Parece que os parceiros de conexão\n"
+	.string "fizeram escolhas diferentes.$"
 
 CableClub_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+	.string "Volte sempre.$"
 
 CableClub_Text_IncorrectNumberOfParticipants:
-	.string "The number of participants is\n"
-	.string "incorrect.$"
+	.string "O número de participantes está\n"
+	.string "incorreto.$"
 
 CableClub_Text_CantSingleBattleWithXPlayers:
-	.string "The SINGLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "O modo BATALHA SIMPLES não pode ser\n"
+	.string "jogado por {STR_VAR_1} jogadores.$"
 
 CableClub_Text_CantDoubleBattleWithXPlayers:
-	.string "The DOUBLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "O modo BATALHA DUPLA não pode ser\n"
+	.string "jogado por {STR_VAR_1} jogadores.$"
 
 CableClub_Text_NeedFourPlayers:
-	.string "There must be four players to play\n"
-	.string "this Battle Mode.$"
+	.string "São necessários quatro jogadores para\n"
+	.string "jogar este modo de batalha.$"
 
 CableClub_Text_PleaseConfirmNumberAndRestart:
-	.string "Please confirm the number of\n"
-	.string "players and start again.$"
+	.string "Confirme o número de\n"
+	.string "jogadores e comece de novo.$"
 
 Text_TerminateLinkConfirmation:
-	.string "The link will be terminated if you\n"
-	.string "leave the room. Is that okay?$"
+	.string "A conexão será encerrada se você\n"
+	.string "sair da sala. Tudo bem?$"
 
 Text_TerminateLinkPleaseWait:
-	.string "Terminating link…\n"
-	.string "You will be escorted out of\l"
-	.string "the room. Please wait.$"
+	.string "Encerrando a conexão…\n"
+	.string "Você será levado para fora da\l"
+	.string "sala. Aguarde, por favor.$"
 
 CableClub_Text_TooBusyToNotice:
-	.string "This TRAINER is too busy to\n"
-	.string "notice…$"
+	.string "Este TREINADOR está ocupado\n"
+	.string "demais para notar…$"
 
 CableClub_Text_GotToLookAtTrainerCard:
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!$"
+	.string "Pontuação! Pude ver o CARTÃO DE\n"
+	.string "TREINADOR de {STR_VAR_1}!$"
 
 CableClub_Text_GotToLookAtColoredTrainerCard:
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!\p"
-	.string "It's a {STR_VAR_2} card!$"
+	.string "Pontuação! Pude ver o CARTÃO DE\n"
+	.string "TREINADOR de {STR_VAR_1}!\p"
+	.string "É um cartão {STR_VAR_2}!$"
 
 BattleColosseum_2P_Text_TakePlaceStartBattle:
-	.string "Please take your place and start\n"
-	.string "your battle.$"
+	.string "Por favor, tome seu lugar e\n"
+	.string "comece a batalha.$"
 
 TradeCenter_Text_TakeSeatStartTrade:
-	.string "Please take your seat and start\n"
-	.string "your trade.$"
+	.string "Por favor, sente-se e comece\n"
+	.string "a troca.$"
 
 RecordCorner_Text_ThanksForComing:
-	.string "Thanks for coming.$"
+	.string "Obrigado por vir.$"
 
 CableClub_Text_TrainerCardDataOverwritten:
-	.string "The TRAINER CARD data will\n"
-	.string "be overwritten.$"
+	.string "Os dados do CARTÃO DE TREINADOR\n"
+	.string "serão sobrescritos.$"
 
 CableClub_Text_HopeToSeeYouAgain:
-	.string "I hope to see you again!$"
+	.string "Espero vê-lo de novo!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion:
-	.string "I'm awfully sorry.\p"
-	.string "We're not set up to conduct trades\n"
-	.string "with TRAINERS far away in another\l"
-	.string "region yet…$"
+	.string "Sinto muito mesmo.\p"
+	.string "Ainda não estamos preparados para fazer\n"
+	.string "trocas com TREINADORES de longe, em\l"
+	.string "outra região…$"
 
 CableClub_Text_OtherTrainerNotReady:
-	.string "The other TRAINER is not ready.$"
+	.string "O outro TREINADOR não está pronto.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken:
-	.string "You have at least one Pokémon\n"
-	.string "that can't be taken.$"
+	.string "Você tem ao menos um Pokémon\n"
+	.string "que não pode ser levado.$"
 
 RecordCorner_Text_TakeSeatAndWait:
-	.string "Please take your seat and wait.$"
+	.string "Por favor, sente-se e aguarde.$"
 
 RecordCorner_Text_PlayerSentOverOneX:
-	.string "{STR_VAR_1} sent over one\n"
+	.string "{STR_VAR_1} enviou um(a)\n"
 	.string "{STR_VAR_2}.$"
 
 CableClub_Text_CantMixWithJapaneseGame:
