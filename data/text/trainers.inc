@@ -3766,64 +3766,64 @@ Route124_Text_DeclanDefeat:
 	.string "Azul como o céu…$"
 
 Route124_Text_DeclanPostBattle:
-	.string "I should chat up lady SWIMMERS\n"
-	.string "and invite them on a long swim.$"
+	.string "Devia puxar conversa com as nadadoras\n"
+	.string "e convidá-las para um longo nado.$"
 
 Route124_Text_IsabellaIntro:
-	.string "I'm not going to lose to some\n"
-	.string "surfer Trainer.$"
+	.string "Não vou perder para um\n"
+	.string "Treinador surfista.$"
 
 Route124_Text_IsabellaDefeat:
-	.string "I've only got sweat in my eyes!\n"
-	.string "I am not crying!$"
+	.string "Foi só suor nos meus olhos!\n"
+	.string "Eu não estou chorando!$"
 
 Route124_Text_IsabellaPostBattle:
-	.string "You can find pretty colored shards\n"
-	.string "of things around here.$"
+	.string "Dá para encontrar cacos coloridos\n"
+	.string "de coisas por aqui.$"
 
 Route125_Text_NolenIntro:
-	.string "I heard you approaching, so I hung\n"
-	.string "around for you!$"
+	.string "Ouvi você chegando, então fiquei\n"
+	.string "esperando por você!$"
 
 Route125_Text_NolenDefeat:
-	.string "I surrender!$"
+	.string "Eu me rendo!$"
 
 Route125_Text_NolenPostBattle:
-	.string "Sound travels faster in water than\n"
-	.string "it does through air.$"
+	.string "O som viaja mais rápido na água\n"
+	.string "do que pelo ar.$"
 
 Route125_Text_StanIntro:
-	.string "Hey, there!\n"
-	.string "Check out my sweet Pokémon!$"
+	.string "Ei, aí!\n"
+	.string "Olhe meus lindos Pokémon!$"
 
 Route125_Text_StanDefeat:
-	.string "I floundered…$"
+	.string "Me atrapalhei…$"
 
 Route125_Text_StanPostBattle:
-	.string "I was blown away by HORSEA's charm,\n"
-	.string "so I started swimming, too.$"
+	.string "Fiquei encantado com o charme do HORSEA,\n"
+	.string "então comecei a nadar também.$"
 
 Route125_Text_TanyaIntro:
-	.string "I'm tired of swimming.\n"
-	.string "Are you up for a battle with me?$"
+	.string "Estou cansada de nadar.\n"
+	.string "Quer batalhar comigo?$"
 
 Route125_Text_TanyaDefeat:
-	.string "You're too much!$"
+	.string "Você é demais!$"
 
 Route125_Text_TanyaPostBattle:
-	.string "Whew…\n"
-	.string "Which way is it to MOSSDEEP CITY?$"
+	.string "Uf…\n"
+	.string "Para que lado fica a MOSSDEEP CITY?$"
 
 Route125_Text_SharonIntro:
-	.string "How would you like to take on the\n"
-	.string "WATER-type Pokémon I raised?$"
+	.string "Que tal enfrentar os Pokémon\n"
+	.string "do tipo ÁGUA que eu criei?$"
 
 Route125_Text_SharonDefeat:
-	.string "Lost it…$"
+	.string "Perdi…$"
 
 Route125_Text_SharonPostBattle:
-	.string "Your power… You're the real deal.\n"
-	.string "I'm amazed!$"
+	.string "Seu poder… Você é de verdade.\n"
+	.string "Estou impressionada!$"
 
 Route125_Text_ErnestIntro:
 	.string "Ahoy! I'm a buff, tough SAILOR!\n"
