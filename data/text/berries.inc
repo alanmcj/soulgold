@@ -1,76 +1,76 @@
 PetalburgCity_Gym_Text_GiveEnigmaBerry:
-	.string "DAD: Hi, {PLAYER}!\p"
-	.string "I just received a very rare Berry.\n"
-	.string "I'd like you to have it.$"
+	.string "PAPAI: Oi, {PLAYER}!\p"
+	.string "Acabei de receber uma BAYA muito rara.\n"
+	.string "Gostaria que ficasse com ela.$"
 
 Route104_Text_PlantBerriesInSoilTakeThis:
-	.string "If you see Berries growing in loamy\n"
-	.string "soil, feel free to take them.\p"
-	.string "But make sure you plant a Berry in the\n"
-	.string "same spot. That's common courtesy.\p"
-	.string "Here, I'll share this with you.$"
+	.string "Se vir BAYAS crescendo em solo\n"
+	.string "fértil, pode pegá-las à vontade.\p"
+	.string "Mas certifique-se de plantar uma BAYA no\n"
+	.string "mesmo lugar. É cortesia comum.\p"
+	.string "Aqui, vou dividir isto com você.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
-	.string "The way you look, you must be a\n"
-	.string "Trainer, no?\p"
-	.string "TrainerS often make Pokémon hold\n"
-	.string "Berries.\p"
-	.string "It's up to you whether to grow Berries\n"
-	.string "or use them.$"
+	.string "Pelo seu jeito, você deve ser um\n"
+	.string "TREINADOR, não é?\p"
+	.string "TREINADORES costumam fazer os Pokémon\n"
+	.string "segurarem BAYAS.\p"
+	.string "Cabe a você se quer cultivar BAYAS\n"
+	.string "ou usá-las.$"
 
 Route111_Text_WateredPlantsEveryDayTakeBerry:
-	.string "I watered the plants every day.\n"
-	.string "They grew lots of flowers.\p"
-	.string "And they gave me lots of Berries, too.\p"
-	.string "Here you go!\n"
-	.string "You can have it!$"
+	.string "Eu reguei as plantas todos os dias.\n"
+	.string "Elas cresceram cheias de flores.\p"
+	.string "E também me deram muitas BAYAS.\p"
+	.string "Aqui está!\n"
+	.string "Pode ficar com ela!$"
 
 Route111_Text_GoingToTryToMakeDifferentColorBerries:
-	.string "I'm going to try really hard and make\n"
-	.string "Berries in different colors.\p"
-	.string "I hope you try hard, too!$"
+	.string "Vou me esforçar muito para criar\n"
+	.string "BAYAS de cores diferentes.\p"
+	.string "Espero que você também se esforce!$"
 
 Route111_Text_WhatColorBerriesToLookForToday:
-	.string "I wonder what color Berries I'll look\n"
-	.string "for today?$"
+	.string "Será que hoje vou encontrar\n"
+	.string "BAYAS de que cor?$"
 
 Route114_Text_LoveUsingBerryCrushShareBerry:
-	.string "I love using the Berry Crush machine,\n"
-	.string "so I'm collecting Berries.\p"
-	.string "I'll share one with you, if you'd like.$"
+	.string "Adoro usar a máquina BERRY CRUSH,\n"
+	.string "por isso estou colhendo BAYAS.\p"
+	.string "Posso dividir uma com você, se quiser.$"
 
 Route114_Text_TryBerryCrushWithFriends:
-	.string "You should try the Berry Crush\n"
-	.string "machine with your friends.$"
+	.string "Você deveria experimentar a máquina\n"
+	.string "BERRY CRUSH com seus amigos.$"
 
 Route114_Text_FunToThinkAboutBerries:
-	.string "Which Berry should be planted?\n"
-	.string "Should you use or hoard Berries?\p"
-	.string "It's fun to think about.$"
+	.string "Qual BAYA deve ser plantada?\n"
+	.string "Devemos usar ou guardar as BAYAS?\p"
+	.string "É divertido pensar nisso.$"
 
 Route120_Text_BerriesExpressionOfLoveIsntIt:
-	.string "Berries grow by soaking up sunlight.\p"
-	.string "We help the Berries grow by watering\n"
-	.string "them regularly.\p"
-	.string "It's an expression of love, isn't it?$"
+	.string "As BAYAS crescem absorvendo a luz do sol.\p"
+	.string "Ajudamos as BAYAS a crescer regando-as\n"
+	.string "com regularidade.\p"
+	.string "É uma expressão de amor, não é?$"
 
 Route120_Text_YesYouUnderstand:
-	.string "Yes, yes.\n"
-	.string "You understand what I mean.\p"
-	.string "You should take this.$"
+	.string "Sim, sim.\n"
+	.string "Você entende o que quero dizer.\p"
+	.string "Você deveria ficar com isto.$"
 
 Route120_Text_MakeYourOwnImpressions:
-	.string "Oh… But it is important to make your\n"
-	.string "own impressions, I guess…\p"
-	.string "You can have this.$"
+	.string "Oh… Mas é importante formar\n"
+	.string "as suas próprias impressões, acho…\p"
+	.string "Pode ficar com isto.$"
 
 Route120_Text_BerryIsRareRaiseItWithCare:
-	.string "I think that Berry is rare.\n"
-	.string "I hope you raise it with loving care.$"
+	.string "Acho que essa BAYA é rara.\n"
+	.string "Espero que você a crie com muito carinho.$"
 
 Route120_Text_IllGetMoreBerriesFromBerryMaster:
-	.string "I'll get more Berries from\n"
-	.string "the Berry MASTER.$"
+	.string "Vou pegar mais BAYAS com o\n"
+	.string "BERRY MASTER.$"
 
 LilycoveCity_Text_BerrySuitsYou:
 	.string "When it gets right down to it…\p"
