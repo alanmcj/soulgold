@@ -1,61 +1,61 @@
 Route102_Text_CalvinIntro:
-	.string "If you have Pokémon with you, then\n"
-	.string "you're an official Pokémon Trainer!\l"
-	.string "You can't say no to my challenge!$"
+	.string "Se você tem Pokémon com você, então\n"
+	.string "você é um TRAINER Pokémon oficial!\l"
+	.string "Você não pode recusar meu desafio!$"
 
 Route102_Text_CalvinDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "I should have trained mine more…$"
+	.string "Arrgh, eu perdi…\n"
+	.string "Devia ter treinado mais os meus…$"
 
 Route102_Text_CalvinPostBattle:
-	.string "Listen, you. If you're strong,\n"
-	.string "you should have told me before!$"
+	.string "Escute, você. Se é forte,\n"
+	.string "devia ter me dito antes!$"
 
 Route102_Text_CalvinRegister:
-	.string "I've been working hard at this since\n"
-	.string "I saw you before.\p"
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Venho me esforçando muito desde que\n"
+	.string "vi você pela primeira vez.\p"
+	.string "Eu gostaria de batalhar de novo, então pode\n"
+	.string "me cadastrar no seu POKéNAV?$"
 
 Route102_Text_CalvinRegisterShort:
-	.string "I'd like to battle you again, so can\n"
-	.string "you register me in your POKéNAV?$"
+	.string "Eu gostaria de batalhar de novo, então pode\n"
+	.string "me cadastrar no seu POKéNAV?$"
 
 Route102_Text_CalvinRematchIntro:
-	.string "Ever since I lost to you, I desperately\n"
-	.string "trained my Pokémon.\l"
-	.string "You can't say no to my challenge!$"
+	.string "Desde que perdi para você, treinei\n"
+	.string "meus Pokémon desesperadamente.\l"
+	.string "Você não pode recusar meu desafio!$"
 
 Route102_Text_CalvinRematchDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "Is my training method not right?$"
+	.string "Arrgh, eu perdi…\n"
+	.string "Meu método de treino não está certo?$"
 
 Route102_Text_CalvinRematchPostBattle:
-	.string "If you're going to get stronger,\n"
-	.string "I'll get stronger, too.$"
+	.string "Se você vai ficar mais forte,\n"
+	.string "eu também vou ficar.$"
 
 Route102_Text_AllenIntro:
-	.string "Did you just become a Trainer?\n"
-	.string "We're both beginners!$"
+	.string "Você acabou de virar TRAINER?\n"
+	.string "Nós dois somos iniciantes!$"
 
 Route102_Text_AllenDefeated:
-	.string "I called you because I thought\n"
-	.string "I could beat you…$"
+	.string "Liguei para você porque achei que\n"
+	.string "poderia vencer…$"
 
 Route102_Text_AllenPostBattle:
-	.string "I haven't won once yet…\n"
-	.string "I wish I would win soon…$"
+	.string "Ainda não venci nenhuma vez…\n"
+	.string "Queria vencer logo…$"
 
 Route102_Text_RickIntro:
-	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my BUG Pokémon!$"
+	.string "Hahah! Nossos olhares se cruzaram!\n"
+	.string "Vou te enfrentar com meus Insetos!$"
 
 Route102_Text_RickDefeated:
-	.string "Ow! Down and out!$"
+	.string "Ai! Acabou pra mim!$"
 
 Route102_Text_RickPostBattle:
-	.string "If you lock eyes with a Trainer,\n"
-	.string "you have to challenge! It's a rule!$"
+	.string "Se você cruzar o olhar com um TRAINER,\n"
+	.string "tem que desafiar! É uma regra!$"
 
 Route102_Text_TianaIntro:
 	.string "I'm going to keep winning and aim\n"
