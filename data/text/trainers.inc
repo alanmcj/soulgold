@@ -4218,65 +4218,65 @@ Route128_Text_AlexaPostBattle:
 	.string "não vou desistir por um revés.$"
 
 Route128_Text_RubenIntro:
-	.string "There is no stronger Trainer than I!$"
+	.string "Não existe Treinador mais forte que eu!$"
 
 Route128_Text_RubenDefeat:
-	.string "This can't be!$"
+	.string "Não pode ser!$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger Trainer\n"
-	.string "than you!$"
+	.string "Provavelmente não existe Treinador\n"
+	.string "mais forte que você!$"
 
 Route128_Text_WayneIntro:
-	.string "I want to visit EVER GRANDE, so I\n"
-	.string "caught myself a Pokémon that knows\l"
-	.string "the move WATERFALL to crest the falls.$"
+	.string "Quero visitar a EVER GRANDE, então\n"
+	.string "capturei um Pokémon que conhece o golpe\l"
+	.string "CACHOEIRA para subir as quedas.$"
 
 Route128_Text_WayneDefeat:
-	.string "I'm crestfallen!$"
+	.string "Estou arrasado!$"
 
 Route128_Text_WaynePostBattle:
-	.string "Awww, phooey!\p"
-	.string "My Pokémon knows WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "Ah, que droga!\p"
+	.string "Meu Pokémon conhece CACHOEIRA, mas\n"
+	.string "não tenho o distintivo de SOOTOPOLIS!$"
 
 Route128_Text_HarrisonIntro:
-	.string "You're looking awfully tough.\n"
-	.string "I wonder if I can win?$"
+	.string "Você parece bem forte.\n"
+	.string "Será que consigo vencer?$"
 
 Route128_Text_HarrisonDefeat:
-	.string "Ouch!\n"
-	.string "I guess it was impossible to win.$"
+	.string "Ai!\n"
+	.string "Acho que vencer era impossível.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "There are tough TrainerS galore\n"
-	.string "around EVER GRANDE.\p"
-	.string "Do you think I may be out\n"
-	.string "of my league?$"
+	.string "Há muitos Treinadores fortes\n"
+	.string "por toda a EVER GRANDE.\p"
+	.string "Você acha que estou fora\n"
+	.string "da minha liga?$"
 
 Route128_Text_CarleeIntro:
-	.string "The sunlight seems to be more harsh\n"
-	.string "in this area.$"
+	.string "A luz do sol parece mais forte\n"
+	.string "nesta área.$"
 
 Route128_Text_CarleeDefeat:
-	.string "I couldn't see very well because of\n"
-	.string "the sun's glare.$"
+	.string "Não consegui enxergar direito por causa\n"
+	.string "do brilho do sol.$"
 
 Route128_Text_CarleePostBattle:
-	.string "I should go back soon.\n"
-	.string "I need to reapply my sunscreen.$"
+	.string "Devo voltar logo.\n"
+	.string "Preciso passar protetor solar de novo.$"
 
 Route129_Text_ChaseIntro:
-	.string "This is my first triathlon.\n"
-	.string "I'm all tense and nervous!$"
+	.string "Esta é a minha primeira partida de triatlo.\n"
+	.string "Estou todo tenso e nervoso!$"
 
 Route129_Text_ChaseDefeat:
-	.string "Wroooaaar!\n"
-	.string "I failed to win!$"
+	.string "Grrroaaar!\n"
+	.string "Não consegui vencer!$"
 
 Route129_Text_ChasePostBattle:
-	.string "If I'm all tensed up, I won't be able to\n"
-	.string "give it my all.$"
+	.string "Se eu estiver todo tenso, não vou\n"
+	.string "conseguir dar o meu melhor.$"
 
 Route129_Text_AllisonIntro:
 	.string "I'm in the middle of a triathlon,\n"
