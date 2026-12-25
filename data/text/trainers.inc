@@ -4094,65 +4094,65 @@ Route127_Text_RogerPostBattle:
 	.string "O tango da embolada! Hahaha, enrosca!$"
 
 Route127_Text_AidanIntro:
-	.string "BIRD Pokémon have excellent vision.\n"
-	.string "They spot prey from great heights.$"
+	.string "Pokémon VOADOR têm visão excelente.\n"
+	.string "Eles avistam presas de grandes alturas.$"
 
 Route127_Text_AidanDefeat:
-	.string "Whew… I give up.$"
+	.string "Uf… Eu desisto.$"
 
 Route127_Text_AidanPostBattle:
-	.string "There're lots of diving spots in\n"
-	.string "the sea around here.\p"
-	.string "You can spot them easily from the sky\n"
-	.string "because of their darker color.$"
+	.string "Há muitos pontos de mergulho no\n"
+	.string "mar por aqui.\p"
+	.string "Dá para avistá-los facilmente do céu\n"
+	.string "por causa da cor mais escura.$"
 
 Route127_Text_KojiIntro:
-	.string "Run in your bare feet.\n"
-	.string "That will toughen up your soles!$"
+	.string "Corra descalço.\n"
+	.string "Isso deixa a sola do pé mais forte!$"
 
 Route127_Text_KojiDefeat:
-	.string "Yowch!\n"
-	.string "I got a pebble under a toenail!$"
+	.string "Ai!\n"
+	.string "Uma pedrinha entrou sob minha unha!$"
 
 Route127_Text_KojiPostBattle:
-	.string "Going barefoot feels great.\n"
-	.string "But your RUNNING SHOES are cool, too.$"
+	.string "Andar descalço é uma delícia.\n"
+	.string "Mas seu TÊNIS DE CORRIDA também é legal.$"
 
 Route127_Text_KojiRegister:
-	.string "This is what I do to people who beat me!\n"
-	.string "I hope we can do this again.$"
+	.string "É isso que faço com quem me vence!\n"
+	.string "Espero que possamos repetir isso.$"
 
 Route127_Text_KojiRematchIntro:
-	.string "I still run in my bare feet daily.\n"
-	.string "My soles are tough!$"
+	.string "Ainda corro descalço todos os dias.\n"
+	.string "Minhas solas são resistentes!$"
 
 Route127_Text_KojiRematchDefeat:
-	.string "Yowch!\n"
-	.string "Pebbles dug into my arches!$"
+	.string "Ai!\n"
+	.string "Pedrinhas entraram no meu arco do pé!$"
 
 Route127_Text_KojiPostRematch:
-	.string "Want to go barefoot for a while?\n"
-	.string "So I can try your RUNNING SHOES?$"
+	.string "Quer ficar descalço um tempo?\n"
+	.string "Assim testo seu TÊNIS DE CORRIDA?$"
 
 Route127_Text_AthenaIntro:
-	.string "We should have a slow and methodical\n"
-	.string "match.$"
+	.string "Deveríamos ter uma partida lenta\n"
+	.string "e metódica.$"
 
 Route127_Text_AthenaDefeat:
-	.string "You didn't give me the chance to\n"
-	.string "do any strategizing.$"
+	.string "Você não me deu chance de\n"
+	.string "montar uma estratégia.$"
 
 Route127_Text_AthenaPostBattle:
-	.string "When I'm surrounded by the blue sea\n"
-	.string "and sky, it feels as if time slows down.$"
+	.string "Quando estou cercada pelo mar azul\n"
+	.string "e pelo céu, parece que o tempo desacelera.$"
 
 Route128_Text_IsaiahIntro:
-	.string "EVER GRANDE CITY is still a long ways\n"
-	.string "away…$"
+	.string "A EVER GRANDE CITY ainda está\n"
+	.string "muito longe…$"
 
 Route128_Text_IsaiahDefeat:
-	.string "My first victory seems to be far\n"
-	.string "away, too…$"
+	.string "Minha primeira vitória também parece\n"
+	.string "muito distante…$"
 
 Route128_Text_IsaiahPostBattle:
 	.string "My whole life has been about losing,\n"
