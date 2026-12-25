@@ -3549,73 +3549,73 @@ Route123_Text_AlbertoDefeat:
 	.string "Mesmo perdendo, Pokémon VOADOR é legal!$"
 
 Route123_Text_AlbertoPostBattle:
-	.string "I gather BIRD Pokémon feathers that\n"
-	.string "scatter during battles.\p"
-	.string "I'm going to make a hat with\n"
-	.string "BIRD Pokémon feathers.$"
+	.string "Recolho as penas dos Pokémon VOADOR que\n"
+	.string "se espalham nas batalhas.\p"
+	.string "Vou fazer um chapéu com penas\n"
+	.string "de Pokémon VOADOR.$"
 
 Route123_Text_EdIntro:
-	.string "When there are no TrainerS around,\n"
-	.string "I let my Pokémon battle each other.\l"
-	.string "I watch them.$"
+	.string "Quando não há Treinadores por perto,\n"
+	.string "deixo meus Pokémon batalharem entre si.\l"
+	.string "Eu assisto.$"
 
 Route123_Text_EdDefeat:
-	.string "I kind of like your Pokémon.$"
+	.string "Meio que gosto dos seus Pokémon.$"
 
 Route123_Text_EdPostBattle:
-	.string "Hehe, I'm swiping your battling ideas!\n"
-	.string "I think they'll make me better.$"
+	.string "Hehe, estou copiando suas ideias!\n"
+	.string "Acho que elas vão me deixar melhor.$"
 
 Route123_Text_JonasIntro:
-	.string "I lay in ambush, and a Trainer has\n"
-	.string "landed in my trap!$"
+	.string "Fico de tocaia, e um Treinador caiu\n"
+	.string "na minha armadilha!$"
 
 Route123_Text_JonasDefeat:
-	.string "If you don't lose, how am I supposed\n"
-	.string "to have fun playing ninja?$"
+	.string "Se você não perder, como vou me divertir\n"
+	.string "brincando de ninja?$"
 
 Route123_Text_JonasPostBattle:
-	.string "I'm going to ambush a weaker-looking\n"
-	.string "Trainer next time.$"
+	.string "Da próxima vez, vou fazer tocaia\n"
+	.string "num Treinador com cara de mais fraco.$"
 
 Route123_Text_KayleyIntro:
-	.string "I just bought this parasol.\n"
-	.string "My cuteness should be up by a third!$"
+	.string "Acabei de comprar esta sombrinha.\n"
+	.string "Minha fofura deve aumentar em um terço!$"
 
 Route123_Text_KayleyDefeat:
-	.string "You're better than me by about\n"
-	.string "five times!$"
+	.string "Você é uns cinco vezes\n"
+	.string "melhor que eu!$"
 
 Route123_Text_KayleyPostBattle:
-	.string "Using accessories effectively is\n"
-	.string "the secret behind fashion appeal.$"
+	.string "Usar acessórios com eficiência é\n"
+	.string "o segredo do apelo da moda.$"
 
 Route124_Text_SpencerIntro:
-	.string "Hey, are you lost at sea?\p"
-	.string "If you can beat my Pokémon,\n"
-	.string "I can serve as your pilot.$"
+	.string "Ei, você está perdido no mar?\p"
+	.string "Se conseguir vencer meus Pokémon,\n"
+	.string "posso ser seu piloto.$"
 
 Route124_Text_SpencerDefeat:
-	.string "I lost my bearings in battle!$"
+	.string "Perdi meu rumo na batalha!$"
 
 Route124_Text_SpencerPostBattle:
-	.string "Many people lose their bearings at sea.\p"
-	.string "If you're that sort, you should refer\n"
-	.string "to the POKéNAV's MAP.$"
+	.string "Muita gente perde o rumo no mar.\p"
+	.string "Se for o seu caso, consulte o\n"
+	.string "MAPA do POKéNAV.$"
 
 Route124_Text_RolandIntro:
-	.string "Hm! You're riding a Pokémon instead\n"
-	.string "of swimming yourself…\p"
-	.string "I am envious!$"
+	.string "Hm! Você está montado em um Pokémon em vez\n"
+	.string "de nadar sozinho…\p"
+	.string "Estou com inveja!$"
 
 Route124_Text_RolandDefeat:
-	.string "Oh!\n"
-	.string "I can't…$"
+	.string "Ah!\n"
+	.string "Não consigo…$"
 
 Route124_Text_RolandPostBattle:
-	.string "I'm getting chilled…\n"
-	.string "I've been in the water too long…\p"
-	.string "I wish I could ride a Pokémon like you…$"
+	.string "Estou ficando gelado…\n"
+	.string "Estou na água há tempo demais…\p"
+	.string "Queria montar num Pokémon como você…$"
 
 Route124_Text_JennyIntro:
 	.string "If you just float in the sea like\n"
