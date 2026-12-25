@@ -538,76 +538,76 @@ gFameCheckerFlavorText_MrFuji1:: @ 0x81AFB76
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Este velhote entrou direto no\n"
 	.string "nosso ESCONDERIJO.\p"
 	.string "Aí começou a reclamar que o\n"
-	.string "TIME ROCKET maltrata Pokémon.\p"
+	.string "EQUIPE ROCKET maltrata Pokémon.\p"
 	.string "Então, estamos conversando sobre isso\n"
 	.string "como adultos.$"
 
 gFameCheckerFlavorText_MrFuji2:: @ 0x81AFC38
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pokémon FAN MAGAZINE\n"
-	.string "Monthly Grand Prize Drawing!\p"
-	.string "The application form is…\p"
-	.string "Gone! It's been clipped out.\n"
-	.string "Someone must have applied already.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}REVISTA DE FÃS Pokémon\n"
+	.string "Sorteio do grande prêmio mensal!\p"
+	.string "O formulário de inscrição está…\p"
+	.string "Sumiu! Foi recortado.\n"
+	.string "Alguém deve ter se inscrito antes.$"
 
 gFameCheckerFlavorText_MrFuji3:: @ 0x81AFCE9
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I hear that MR. FUJI's not from\n"
-	.string "these parts originally, either.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o MR. FUJI também não é\n"
+	.string "daqui, originalmente.$"
 
 gFameCheckerFlavorText_MrFuji4:: @ 0x81AFD49
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}It's a photo of BLAINE and\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É uma foto do BLAINE e do\n"
 	.string "MR. FUJI.\p"
-	.string "They're standing shoulder to\n"
-	.string "shoulder with big grins.$"
+	.string "Eles estão lado a lado,\n"
+	.string "com sorrisos enormes.$"
 
 gFameCheckerFlavorText_MrFuji5:: @ 0x81AFDC4
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: The shy MR. FUJI turned\n"
-	.string "down our interview requests.\p"
-	.string "He is a kindly man who is adored\n"
-	.string "and respected in LAVENDER TOWN.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: O tímido MR. FUJI recusou\n"
+	.string "nossos pedidos de entrevista.\p"
+	.string "Ele é um homem gentil, adorado\n"
+	.string "e respeitado em CIDADE LAVENDER.$"
 
 gFameCheckerFlavorText_Giovanni0:: @ 0x81AFE68
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TEAM ROCKET captures Pokémon from\n"
-	.string "around the world.\p"
-	.string "They're important tools for keeping\n"
-	.string "our criminal enterprise going.\p"
-	.string "I am the leader, GIOVANNI!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A EQUIPE ROCKET captura Pokémon de\n"
+	.string "todo o mundo.\p"
+	.string "Eles são ferramentas importantes para\n"
+	.string "manter a nossa empresa criminosa.\p"
+	.string "Eu sou o líder, GIOVANNI!$"
 
 gFameCheckerFlavorText_Giovanni1:: @ 0x81AFF23
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of Pokémon?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Those thugs that took over our\n"
-	.string "building…\p"
-	.string "Their BOSS said he was looking for\n"
-	.string "strong Pokémon.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aqueles bandidos que tomaram o nosso\n"
+	.string "prédio…\p"
+	.string "O CHEFE deles disse que procurava\n"
+	.string "Pokémon fortes.$"
 
 gFameCheckerFlavorText_Giovanni2:: @ 0x81AFFA8
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TEAM ROCKET's BOSS is terribly\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPE ROCKET é terrivelmente\n"
 	.string "cruel!\p"
-	.string "To him, Pokémon are just tools to\n"
-	.string "be used.$"
+	.string "Para ele, os Pokémon são apenas\n"
+	.string "ferramentas a serem usadas.$"
 
 gFameCheckerFlavorText_Giovanni3:: @ 0x81B0022
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Welcome to my hideout!\p"
-	.string "It shall be so until I can restore\n"
-	.string "TEAM ROCKET to its former glory.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bem-vindo ao meu esconderijo!\p"
+	.string "Será assim até eu devolver à\n"
+	.string "EQUIPE ROCKET a sua antiga glória.$"
 
 gFameCheckerFlavorText_Giovanni4:: @ 0x81B00A6
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Blow me away! GIOVANNI was the\n"
-	.string "GYM LEADER of VIRIDIAN?$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não acredito! O GIOVANNI era o\n"
+	.string "LÍDER DE GINÁSIO de VIRIDIAN?$"
 
 gFameCheckerFlavorText_Giovanni5:: @ 0x81B0106
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You… You're not GIOVANNI's kid,\n"
-	.string "are you?\p"
-	.string "No, that can't be right.\n"
-	.string "GIOVANNI's kid has red hair.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você… Você não é filho do GIOVANNI,\n"
+	.string "é?\p"
+	.string "Não, isso não pode ser.\n"
+	.string "O filho do GIOVANNI tem cabelo ruivo.$"
 
 
 gFameCheckerPersonName_ProfOak:: @ 0x81B0188
