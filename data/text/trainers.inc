@@ -202,89 +202,89 @@ Route103_Text_PeteIntro:
 	.string "Você deveria simplesmente nadar até lá!$"
 
 Route103_Text_PeteDefeated:
-	.string "Oh, that's good going!$"
+	.string "Ah, essa foi boa!$"
 
 Route103_Text_PetePostBattle:
-	.string "Oh, I understand where you're coming\n"
-	.string "from now.\p"
-	.string "If I had a Pokémon that trusty,\n"
-	.string "I'd want to SURF on it, too!$"
+	.string "Ah, agora entendo o que você\n"
+	.string "quis dizer.\p"
+	.string "Se eu tivesse um Pokémon assim,\n"
+	.string "também iria querer usar SURF!$"
 
 Route103_Text_IsabelleIntro:
-	.string "Watch where you're going!\n"
-	.string "We're going to crash!$"
+	.string "Olha por onde anda!\n"
+	.string "Vamos bater!$"
 
 Route103_Text_IsabelleDefeated:
-	.string "Groan…$"
+	.string "Ugh…$"
 
 Route103_Text_IsabellePostBattle:
-	.string "I'm a poor swimmer so I was practicing…\n"
-	.string "Sorry for almost crashing into you.$"
+	.string "Sou ruim de natação, então treinava…\n"
+	.string "Desculpe por quase bater em você.$"
 
 Route103_Text_RhettIntro:
-	.string "Whoa!\n"
-	.string "How'd you get into a space this small?$"
+	.string "Uau!\n"
+	.string "Como veio parar num espaço tão pequeno?$"
 
 Route103_Text_RhettDefeated:
-	.string "Whoa!\n"
-	.string "The kid can rock!$"
+	.string "Uau!\n"
+	.string "Você manda bem demais!$"
 
 Route103_Text_RhettPostBattle:
-	.string "Do you like cramped quarters\n"
-	.string "like this?$"
+	.string "Você gosta de lugares apertados\n"
+	.string "como este?$"
 
 Route103_Text_MarcosIntro:
-	.string "Did my guitar's wailing draw you in?$"
+	.string "O som da minha guitarra atraiu você?$"
 
 Route103_Text_MarcosDefeated:
-	.string "My one-man show is ruined…$"
+	.string "Meu show solo foi arruinado…$"
 
 Route103_Text_MarcosPostBattle:
-	.string "I was playing my guitar where few\n"
-	.string "people were around, but a lot of fans\l"
-	.string "have gathered.\p"
-	.string "Heh, maybe I should turn pro.$"
+	.string "Eu tocava guitarra onde havia poucas\n"
+	.string "pessoas, mas muitos fãs chegaram\l"
+	.string "e se reuniram.\p"
+	.string "Hehe, talvez eu deva me profissionalizar.$"
 
 Route104_Text_GinaIntro:
-	.string "GINA: Okay, let's battle with our\n"
-	.string "Pokémon!$"
+	.string "GINA: Certo, vamos batalhar com\n"
+	.string "nossos Pokémon!$"
 
 Route104_Text_GinaDefeat:
-	.string "GINA: Losing upsets me!$"
+	.string "GINA: Perder me deixa irritada!$"
 
 Route104_Text_GinaPostBattle:
-	.string "GINA: You are strong!\n"
-	.string "We have to train lots more!$"
+	.string "GINA: Você é forte!\n"
+	.string "Precisamos treinar muito mais!$"
 
 Route104_Text_GinaNotEnoughMons:
-	.string "GINA: Oh? Only one Pokémon?\n"
-	.string "Then, we don't battle with you.\p"
-	.string "If there's only one Pokémon, it will\n"
-	.string "be lonesome. That's not nice.$"
+	.string "GINA: Ah? Só um Pokémon?\n"
+	.string "Então, não batalhamos com você.\p"
+	.string "Se há só um Pokémon, ele vai\n"
+	.string "ficar sozinho. Isso não é legal.$"
 
 Route104_Text_MiaIntro:
-	.string "MIA: We are twins, so we battle\n"
-	.string "Pokémon together.$"
+	.string "MIA: Somos gêmeas, então batalhamos\n"
+	.string "Pokémon juntas.$"
 
 Route104_Text_MiaDefeat:
-	.string "MIA: We battled together, but we\n"
-	.string "both lost…$"
+	.string "MIA: Batalhamos juntas, mas nós\n"
+	.string "duas perdemos…$"
 
 Route104_Text_MiaPostBattle:
-	.string "MIA: We will train our Pokémon more\n"
-	.string "and be strong like you.$"
+	.string "MIA: Vamos treinar mais nossos Pokémon\n"
+	.string "e ser fortes como você.$"
 
 Route104_Text_MiaNotEnoughMons:
-	.string "MIA: You want to battle with us?\p"
-	.string "It's a big no-no if you don't have two\n"
-	.string "Pokémon with you.\l"
-	.string "We're too strong for you!$"
+	.string "MIA: Quer batalhar com a gente?\p"
+	.string "Não dá se você não tiver dois\n"
+	.string "Pokémon com você.\l"
+	.string "Somos fortes demais para você!$"
 
 Route104_Text_IvanIntro:
-	.string "Why keep it a secret?\n"
-	.string "I'm the WATER Pokémon expert!\p"
-	.string "Huh?\n"
-	.string "You don't know me?$"
+	.string "Por que manter isso em segredo?\n"
+	.string "Sou especialista em Pokémon tipo Água!\p"
+	.string "Hã?\n"
+	.string "Você não me conhece?$"
 
 Route104_Text_IvanDefeat:
 	.string "I thought I wasn't too bad, if I may\n"
