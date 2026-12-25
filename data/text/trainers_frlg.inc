@@ -738,71 +738,71 @@ OneIsland_KindleRoad_Text_BryceRematchIntro::
 	.string "quando você está ao ar livre.$"
 
 OneIsland_KindleRoad_Text_ClaireRematchIntro::
-	.string "I ate too much again, so will you\n"
-	.string "battle us for some exercise?$"
+	.string "Comi demais de novo, então você\n"
+	.string "quer batalhar comigo para se exercitar?$"
 
 OneIsland_KindleRoad_Text_KiaRematchIntro::
-	.string "KIA: My big brother and I make\n"
-	.string "an awesome combination!\p"
-	.string "We won't lose this time!$"
+	.string "KIA: Meu irmão mais velho e eu formamos\n"
+	.string "uma combinação incrível!\p"
+	.string "Não vamos perder desta vez!$"
 
 OneIsland_KindleRoad_Text_MikRematchIntro::
-	.string "MIK: Together with KIA, we're\n"
-	.string "afraid of nothing!\p"
-	.string "We'll prove it to you this time!$"
+	.string "MIK: Juntos com a KIA, não temos\n"
+	.string "medo de nada!\p"
+	.string "Vamos provar isso a você desta vez!$"
 
 ThreeIsland_BondBridge_Text_NikkiRematchIntro::
-	.string "Are we to battle again?$"
+	.string "Vamos batalhar de novo?$"
 
 ThreeIsland_BondBridge_Text_VioletRematchIntro::
-	.string "From where have you come, and\n"
-	.string "where are you bound?$"
+	.string "De onde você veio e para onde\n"
+	.string "está indo?$"
 
 ThreeIsland_BondBridge_Text_AmiraRematchIntro::
-	.string "I want to swim without my float\n"
-	.string "ring soon.$"
+	.string "Em breve quero nadar\n"
+	.string "sem a minha boia.$"
 
 ThreeIsland_BondBridge_Text_AlexisRematchIntro::
-	.string "Yay, yay!\n"
+	.string "Oba, oba!\n"
 	.string "Pokémon!$"
 
 ThreeIsland_BondBridge_Text_TishaRematchIntro::
-	.string "Oh, no, didn't I tell you already?\n"
-	.string "Please, stay away from me!$"
+	.string "Ah, não, eu já não disse?\n"
+	.string "Por favor, fique longe de mim!$"
 
 ThreeIsland_BondBridge_Text_JoyRematchIntro::
-	.string "JOY: We've gotten stronger!\n"
-	.string "Lots and lots!$"
+	.string "JOY: Nós ficamos mais fortes!\n"
+	.string "Muito, muito mais!$"
 
 ThreeIsland_BondBridge_Text_MegRematchIntro::
-	.string "MEG: You can't beat us today!$"
+	.string "MEG: Você não pode vencer a gente hoje!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro::
-	.string "Oh, hello!\p"
-	.string "Are you raising your Pokémon in a\n"
-	.string "good environment?$"
+	.string "Ah, olá!\p"
+	.string "Você está criando seus Pokémon em um\n"
+	.string "ambiente bom?$"
 
 FiveIsland_ResortGorgeous_Text_DaisyRematchIntro::
-	.string "With these hands, I will create\n"
-	.string "my victory today.$"
+	.string "Com estas mãos, vou criar\n"
+	.string "minha vitória hoje.$"
 
 FiveIsland_ResortGorgeous_Text_CelinaRematchIntro::
-	.string "Must I repeat myself?\n"
-	.string "I'm trying to paint.\l"
-	.string "Please keep out of my sight!$"
+	.string "Preciso repetir?\n"
+	.string "Estou tentando pintar.\l"
+	.string "Por favor, saia da minha vista!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaRematchIntro::
-	.string "I haven't made any progress…\n"
-	.string "I still can't get the right angle…$"
+	.string "Não fiz nenhum progresso…\n"
+	.string "Ainda não consigo achar o ângulo certo…$"
 
 FiveIsland_ResortGorgeous_Text_JackiRematchIntro::
-	.string "Oh, you will give me another\n"
-	.string "opportunity to match wits with you?$"
+	.string "Ah, você vai me dar outra chance de\n"
+	.string "medir forças com você?$"
 
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
-	.string "They're almost finished making the\n"
-	.string "pool for my Pokémon.\p"
-	.string "You must drop in for a visit.$"
+	.string "Estão quase terminando a piscina\n"
+	.string "para os meus Pokémon.\p"
+	.string "Você precisa passar aqui para uma visita.$"
 
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro::
 	.string "I'm a good runner.\n"
