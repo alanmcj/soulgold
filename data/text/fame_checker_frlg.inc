@@ -614,187 +614,187 @@ gFameCheckerPersonName_ProfOak:: @ 0x81B0188
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}PROF. OAK$"
 
 gFameCheckerPersonQuote_ProfOak:: @ 0x81B0198
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: PROF. OAK\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Why do Pokémon compete and battle\n"
-	.string "so hard for you?\p"
-	.string "They do so because they can see\n"
-	.string "the love and trust you have\l"
-	.string "towards Pokémon.\p"
-	.string "Never forget that.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: PROF. OAK\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que os Pokémon competem e batalham\n"
+	.string "tanto por você?\p"
+	.string "Eles fazem isso porque veem o amor\n"
+	.string "e a confiança que você tem\l"
+	.string "pelos Pokémon.\p"
+	.string "Nunca se esqueça disso.$"
 
 gFameCheckerPersonName_Daisy:: @ 0x81B0251
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}DAISY$"
 
 gFameCheckerPersonQuote_Daisy:: @ 0x81B025D
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: DAISY\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}While I was comfortably enjoying\n"
-	.string "my tea breaks, you've grown very\l"
-	.string "skilled and powerful.\p"
-	.string "I hope you'll remain a good rival\n"
-	.string "to my little brother.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: DAISY\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu aproveitava\n"
+	.string "tranquila minhas pausas para o chá, você\l"
+	.string "ficou muito hábil e poderoso.\p"
+	.string "Espero que continue sendo um bom rival\n"
+	.string "para o meu irmãozinho.$"
 
 gFameCheckerPersonName_Brock:: @ 0x81B030F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BROCK$"
 
 gFameCheckerPersonQuote_Brock:: @ 0x81B031B
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: BROCK\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}In this big world of ours, there\n"
-	.string "must be many tough TRAINERS.\p"
-	.string "Let's both keep training and\n"
-	.string "making ourselves stronger!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BROCK\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Neste mundo tão grande, deve haver\n"
+	.string "muitos TREINADORES fortes.\p"
+	.string "Vamos continuar treinando e\n"
+	.string "ficando mais fortes!$"
 
 gFameCheckerPersonName_Misty:: @ 0x81B03B3
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}MISTY$"
 
 gFameCheckerPersonQuote_Misty:: @ 0x81B03BF
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: MISTY\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm going to keep training here at\n"
-	.string "this GYM.\p"
-	.string "When I get better, I'd love to hit\n"
-	.string "the road and travel.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: MISTY\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Vou continuar treinando aqui, neste\n"
+	.string "GINÁSIO.\p"
+	.string "Quando eu melhorar, adoraria cair\n"
+	.string "na estrada e viajar.$"
 
 gFameCheckerPersonName_LtSurge:: @ 0x81B0446
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}LT. SURGE$"
 
 gFameCheckerPersonQuote_LtSurge:: @ 0x81B0456
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: LT. SURGE\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, kid!\n"
-	.string "You electrified me in our battle!\p"
-	.string "I didn't know that there were\n"
-	.string "gutsy TRAINERS like you.\p"
-	.string "It made me change my mind about\n"
-	.string "you!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LT. SURGE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}E aí, garoto!\n"
+	.string "Você me eletrizou na nossa batalha!\p"
+	.string "Eu não sabia que existiam\n"
+	.string "TREINADORES corajosos como você.\p"
+	.string "Você me fez mudar de ideia\n"
+	.string "sobre você!$"
 
 gFameCheckerPersonName_Erika:: @ 0x81B0504
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ERIKA$"
 
 gFameCheckerPersonQuote_Erika:: @ 0x81B0510
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: ERIKA\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am so glad that there are strong\n"
-	.string "TRAINERS like you.\p"
-	.string "That awareness alone inspires and\n"
-	.string "motivates me to try harder.\p"
-	.string "Please visit me again.\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: ERIKA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico muito feliz que existam TREINADORES\n"
+	.string "fortes como você.\p"
+	.string "Só essa consciência já me inspira e\n"
+	.string "me motiva a me esforçar mais.\p"
+	.string "Por favor, visite-me de novo.\n"
 	.string "Zzz…$"
 
 gFameCheckerPersonName_Koga:: @ 0x81B05C2
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}KOGA$"
 
 gFameCheckerPersonQuote_Koga:: @ 0x81B05CD
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: KOGA\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You and I, we must both set our\n"
-	.string "sights higher and work towards\l"
-	.string "meeting our challenges.\p"
-	.string "Now, I must go train my daughter.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: KOGA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você e eu precisamos mirar mais alto\n"
+	.string "e trabalhar para enfrentar\l"
+	.string "os nossos desafios.\p"
+	.string "Agora, preciso ir treinar a minha filha.$"
 
 gFameCheckerPersonName_Sabrina:: @ 0x81B0667
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}SABRINA$"
 
 gFameCheckerPersonQuote_Sabrina:: @ 0x81B0675
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: SABRINA\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The love you have towards your\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: SABRINA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O amor que você tem pelos seus\n"
 	.string "Pokémon…\p"
-	.string "It was a power that was never\n"
-	.string "bested by my psychic power.$"
+	.string "Foi um poder que nunca foi\n"
+	.string "superado pelo meu poder psíquico.$"
 
 gFameCheckerPersonName_Blaine:: @ 0x81B06FB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BLAINE$"
 
 gFameCheckerPersonQuote_Blaine:: @ 0x81B0708
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: BLAINE\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fire Pokémon!\n"
-	.string "They'll become even more powerful!\p"
-	.string "And now, a quiz. How many kinds of\n"
-	.string "FIRE-type Pokémon are there?$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BLAINE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus Pokémon de fogo!\n"
+	.string "Eles vão ficar ainda mais poderosos!\p"
+	.string "E agora, um quiz. Quantos tipos de\n"
+	.string "Pokémon do tipo FOGO existem?$"
 
 gFameCheckerPersonName_Lorelei:: @ 0x81B079F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}LORELEI$"
 
 gFameCheckerPersonQuote_Lorelei:: @ 0x81B07AD
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: LORELEI\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I needed to thank you for your\n"
-	.string "help.\p"
-	.string "But that has nothing to do with our\n"
-	.string "battles.\p"
-	.string "You'd better watch out next time!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LORELEI\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu precisava agradecer pela\n"
+	.string "sua ajuda.\p"
+	.string "Mas isso não tem nada a ver com\n"
+	.string "nossas batalhas.\p"
+	.string "É melhor se cuidar da próxima vez!$"
 
 gFameCheckerPersonName_Bruno:: @ 0x81B0845
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BRUNO$"
 
 gFameCheckerPersonQuote_Bruno:: @ 0x81B0851
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: BRUNO\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The super power of your Pokémon\n"
-	.string "and you I've experienced myself.\p"
-	.string "Next time, maybe I should show you\n"
-	.string "how to train yourself.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BRUNO\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O super poder dos seus Pokémon\n"
+	.string "e o seu eu mesmo já experimentei.\p"
+	.string "Da próxima vez, talvez eu deva\n"
+	.string "mostrar como treinar você mesmo.$"
 
 gFameCheckerPersonName_Agatha:: @ 0x81B08EE
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}AGATHA$"
 
 gFameCheckerPersonQuote_Agatha:: @ 0x81B08FB
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: AGATHA\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}When you grow older, don't you\n"
-	.string "dare go soft like that coot OAK!\p"
-	.string "Be like me and keep battling on!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: AGATHA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando você envelhecer, não se atreva\n"
+	.string "a amolecer como aquele velho do OAK!\p"
+	.string "Seja como eu e continue batalhando!$"
 
 gFameCheckerPersonName_Lance:: @ 0x81B097F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}LANCE$"
 
 gFameCheckerPersonQuote_Lance:: @ 0x81B098B
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: LANCE\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm considering going back to my\n"
-	.string "hometown.\p"
-	.string "I want to retrain my DRAGON-type\n"
-	.string "Pokémon and strengthen them.\p"
-	.string "I'd like to invite you to my\n"
-	.string "hometown one day.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LANCE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Estou pensando em voltar para a\n"
+	.string "minha cidade natal.\p"
+	.string "Quero treinar de novo meus Pokémon\n"
+	.string "do tipo DRAGÃO e fortalecê-los.\p"
+	.string "Gostaria de convidar você para a\n"
+	.string "minha cidade natal um dia.$"
 
 gFameCheckerPersonName_Bill:: @ 0x81B0A45
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BILL$"
 
 gFameCheckerPersonQuote_Bill:: @ 0x81B0A50
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: BILL\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, there! CELIO had nothing but\n"
-	.string "praise for you.\p"
-	.string "Hearing that makes me happy.\p"
-	.string "When you catch some rare Pokémon,\n"
-	.string "come show me, okay? Promise!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BILL\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ei, aí! O CELIO só tinha elogios\n"
+	.string "para você.\p"
+	.string "Ouvir isso me deixa feliz.\p"
+	.string "Quando você capturar algum Pokémon raro,\n"
+	.string "venha me mostrar, combinado? Prometa!$"
 
 gFameCheckerPersonName_MrFuji:: @ 0x81B0AFF
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}MR. FUJI$"
 
 gFameCheckerPersonQuote_MrFuji:: @ 0x81B0B0E
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: MR. FUJI\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Instead of hoping for the happiness\n"
-	.string "of just your Pokémon…\p"
-	.string "…Can I get you to wish for the\n"
-	.string "happiness of all Pokémon?$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: MR. FUJI\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Em vez de desejar a felicidade\n"
+	.string "só dos seus Pokémon…\p"
+	.string "…Posso pedir que deseje a felicidade\n"
+	.string "de todos os Pokémon?$"
 
 gFameCheckerPersonName_Giovanni:: @ 0x81B0BA6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}GIOVANNI$"
 
 gFameCheckerPersonQuote_Giovanni:: @ 0x81B0BB5
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: GIOVANNI\n"
-	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There is nothing that I wish to say\n"
-	.string "to you.\p"
-	.string "I will concentrate solely on\n"
-	.string "bettering myself, and none other.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: GIOVANNI\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não há nada que eu queira\n"
+	.string "dizer a você.\p"
+	.string "Vou me concentrar somente em\n"
+	.string "me aperfeiçoar, e em mais ninguém.$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak0:: @ 0x81B0C45
 	.string "PALLET TOWN$"
