@@ -992,74 +992,74 @@ Route109_Text_HaileyPostBattle:
 	.string "meus Pokémon vão ficar mais fortes.$"
 
 Route109_Text_ElijahIntro:
-	.string "For a guy as macho as me, this kind\n"
-	.string "of Pokémon is the perfect match!$"
+	.string "Para um cara tão machão como eu, esse\n"
+	.string "tipo de Pokémon é a combinação perfeita!$"
 
 Route109_Text_ElijahDefeated:
-	.string "I'm cool even in defeat, hey?$"
+	.string "Continuo legal até na derrota, né?$"
 
 Route109_Text_ElijahPostBattle:
-	.string "For a guy as macho as me, a port\n"
-	.string "is the perfect setting!\p"
-	.string "I guess I'll head for SLATEPORT.$"
+	.string "Para um cara tão machão como eu, um\n"
+	.string "porto é o cenário perfeito!\p"
+	.string "Acho que vou para SLATEPORT.$"
 
 Route110_Text_JacobIntro:
-	.string "Whoa! Watch it!\n"
-	.string "I guess you're not used to BIKE racing.$"
+	.string "Ei! Cuidado!\n"
+	.string "Parece que não gosta de corrida de BIKE.$"
 
 Route110_Text_JacobDefeated:
-	.string "Whoa!\n"
-	.string "My brakes failed!$"
+	.string "Eita!\n"
+	.string "Meus freios falharam!$"
 
 Route110_Text_JacobPostBattle:
-	.string "Flat tires and brake problems can\n"
-	.string "cause serious injury!\l"
-	.string "Inspect your BIKE for problems!$"
+	.string "Pneu furado e problema nos freios podem\n"
+	.string "causar ferimentos graves!\l"
+	.string "Inspecione sua BIKE!$"
 
 Route110_Text_AnthonyIntro:
-	.string "Yo, you!\n"
-	.string "Can you keep up with my speed?$"
+	.string "Ei, você!\n"
+	.string "Consegue acompanhar minha velocidade?$"
 
 Route110_Text_AnthonyDefeated:
-	.string "Crash and burn!$"
+	.string "Deu tudo errado!$"
 
 Route110_Text_AnthonyPostBattle:
-	.string "Speed alone won't let me win at Pokémon.\n"
-	.string "I need to reconsider this…$"
+	.string "Velocidade sozinha não me faz vencer\n"
+	.string "em Pokémon. Preciso repensar isso…$"
 
 Route110_Text_BenjaminIntro:
-	.string "Don't panic if your BIKE's going fast!$"
+	.string "Não entre em pânico se a BIKE acelerar!$"
 
 Route110_Text_BenjaminDefeated:
-	.string "I shouldn't panic during Pokémon\n"
-	.string "battles…$"
+	.string "Não devia entrar em pânico durante\n"
+	.string "batalhas Pokémon…$"
 
 Route110_Text_BenjaminPostBattle:
-	.string "There's no need to panic or stress.\n"
-	.string "Take it easy. There's plenty of time.$"
+	.string "Não há necessidade de pânico ou estresse.\n"
+	.string "Vá com calma. Há tempo de sobra.$"
 
 Route110_Text_BenjaminRegister:
-	.string "I'll keep chugging on without stressing.\n"
-	.string "Give me a shout if you're up to it.$"
+	.string "Vou continuar pedalando sem me estressar.\n"
+	.string "Me chame se estiver a fim.$"
 
 Route110_Text_BenjaminRematchIntro:
-	.string "Aren't you going a little too fast?\n"
-	.string "Take it easy and let's battle.$"
+	.string "Você não está indo rápido demais?\n"
+	.string "Vá com calma e vamos batalhar.$"
 
 Route110_Text_BenjaminRematchDefeated:
-	.string "I didn't panic, but I still lost…$"
+	.string "Não entrei em pânico, mas ainda perdi…$"
 
 Route110_Text_BenjaminRematchPostBattle:
-	.string "There's no need to panic or stress.\n"
-	.string "Take it easy. There's plenty of time.$"
+	.string "Não há necessidade de pânico ou estresse.\n"
+	.string "Vá com calma. Há tempo de sobra.$"
 
 Route110_Text_AbigailIntro:
-	.string "The triathlon is hard in the extreme.\p"
-	.string "You have to complete the three events\n"
-	.string "of swimming, cycling, and running.$"
+	.string "O triatlo é extremamente difícil.\p"
+	.string "Você precisa completar as três provas:\n"
+	.string "natação, ciclismo e corrida.$"
 
 Route110_Text_AbigailDefeated:
-	.string "Pokémon battles are hard, too!$"
+	.string "Batalhas Pokémon também são difíceis!$"
 
 Route110_Text_AbigailPostBattle:
 	.string "I'm exhausted, so I need a break.\n"
