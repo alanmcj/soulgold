@@ -605,68 +605,68 @@ Route21_South_Text_JackRematchIntro::
 	.string "É ali que eu os treino.$"
 
 Route21_South_Text_JeromeRematchIntro::
-	.string "Right now, I'm in another triathlon\n"
-	.string "meet!$"
+	.string "Agora estou em outro encontro\n"
+	.string "de triatlo!$"
 
 Route21_South_Text_RolandRematchIntro::
 	.string "Ahh!\n"
-	.string "Feel the sun and the wind!$"
+	.string "Sinta o sol e o vento!$"
 
 Route21_South_Text_ClaudeRematchIntro::
-	.string "Hey, cut it out already.\n"
-	.string "You always scare away the fish!$"
+	.string "Ei, para com isso!\n"
+	.string "Você sempre assusta os peixes!$"
 
 Route21_South_Text_NolanRematchIntro::
-	.string "Keep me company till I get a hit.$"
+	.string "Fique comigo até eu fisgar algo!$"
 
 Route21_North_Text_LilRematchIntro::
-	.string "LIL: Huh? A battle again?\n"
-	.string "IAN, can't you do it alone?$"
+	.string "LIL: Hã? Batalha de novo?\n"
+	.string "IAN, você não consegue fazer isso sozinho?$"
 
 Route21_North_Text_IanRematchIntro::
-	.string "IAN: My sis is still a slob.\n"
-	.string "Help me get her into shape!$"
+	.string "IAN: Minha irmã ainda é uma preguiçosa.\n"
+	.string "Me ajude a deixá-la em forma!$"
 
 Route25_Text_JoeyRematchIntro::
-	.string "I won't lose while I'm here!$"
+	.string "Não vou perder enquanto estiver aqui!$"
 
 Route25_Text_DanRematchIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "Papai me levou a uma festa incrível no\n"
+	.string "S.S. ANNE, em VERMILION CITY.$"
 
 Route25_Text_FlintRematchIntro::
-	.string "I'm a cool guy.\n"
-	.string "I've got a girlfriend!\p"
-	.string "I'll show her how cool I am for\n"
-	.string "sure this time!$"
+	.string "Sou um cara legal.\n"
+	.string "Tenho uma namorada!\p"
+	.string "Vou mostrar para ela o quanto\n"
+	.string "sou legal, com certeza desta vez!$"
 
 Route25_Text_KelseyRematchIntro::
-	.string "Hi!\n"
-	.string "My boyfriend is cool!\l"
-	.string "My conditioning's good today!$"
+	.string "Oi!\n"
+	.string "Meu namorado é legal!\l"
+	.string "Meu condicionamento está ótimo hoje!$"
 
 Route25_Text_ChadRematchIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you again!$"
+	.string "Eu tive uma sensação…\n"
+	.string "Eu sabia que devia batalhar com você!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "My friend has many cute Pokémon.\n"
-	.string "I'm so jealous!$"
+	.string "Minha amiga tem muitos Pokémon fofos.\n"
+	.string "Estou morrendo de inveja!$"
 
 Route25_Text_FranklinRematchIntro::
-	.string "I just trained up on MT. MOON,\n"
-	.string "but I've still got gas in the tank!$"
+	.string "Acabei de treinar no MT. MOON,\n"
+	.string "mas ainda tenho energia de sobra!$"
 
 Route25_Text_NobRematchIntro::
-	.string "A POKéMANIAC lives on the cape.\n"
-	.string "Have you seen his collection?$"
+	.string "Um POKéMANÍACO mora no cabo.\n"
+	.string "Você já viu a coleção dele?$"
 
 Route25_Text_WayneRematchIntro::
-	.string "You're going to see BILL again?\n"
-	.string "First, we battle!$"
+	.string "Você vai ver o BILL de novo?\n"
+	.string "Primeiro, batalha!$"
 
 Route24_Text_ShaneRematchIntro::
-	.string "I saw your feat from the grass!$"
+	.string "Eu vi o seu feito da grama!$"
 
 Route24_Text_EthanRematchIntro::
 	.string "Okay!\n"
