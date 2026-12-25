@@ -1,69 +1,69 @@
 Route3_Text_ColtonRematchIntro::
-	.string "Hey!\n"
-	.string "I saw you in VIRIDIAN FOREST!$"
+	.string "Ei!\n"
+	.string "Eu vi você na VIRIDIAN FOREST!$"
 
 Route3_Text_BenRematchIntro::
-	.string "Hi! I like shorts!\n"
-	.string "They're comfy and easy to wear!\p"
-	.string "You should be wearing shorts, too!$"
+	.string "Oi! Eu gosto de shorts!\n"
+	.string "Eles são confortáveis e fáceis de usar!\p"
+	.string "Você também deveria usar shorts!$"
 
 Route3_Text_JaniceRematchIntro::
-	.string "Excuse me!\n"
-	.string "You keep looking at me, don't you?$"
+	.string "Com licença!\n"
+	.string "Você fica me olhando, não é?$"
 
 Route3_Text_GregRematchIntro::
-	.string "You're a TRAINER, aren't you?\n"
-	.string "Let's get with it right away!$"
+	.string "Você é um TREINADOR, não é?\n"
+	.string "Vamos começar logo!$"
 
 Route3_Text_SallyRematchIntro::
-	.string "That look you give me…\n"
-	.string "It intrigues me so!$"
+	.string "Esse olhar que você me dá…\n"
+	.string "Me deixa muito intrigada!$"
 
 Route3_Text_CalvinRematchIntro::
-	.string "Hey! What's wrong with you?\n"
-	.string "You're still not wearing shorts!$"
+	.string "Ei! Qual é o seu problema?\n"
+	.string "Você ainda não está de shorts!$"
 
 Route3_Text_JamesRematchIntro::
-	.string "I'll battle you with the Pokémon\n"
-	.string "I started raising.$"
+	.string "Vou batalhar com o Pokémon\n"
+	.string "que comecei a criar.$"
 
 Route3_Text_RobinRematchIntro::
 	.string "Eek!\n"
-	.string "Did you push me?$"
+	.string "Você me empurrou?$"
 
 Route4_Text_CrissyRematchIntro::
-	.string "I always catch mushroom Pokémon\n"
-	.string "on MT. MOON.$"
+	.string "Eu sempre capturo Pokémon-cogumelo\n"
+	.string "no MT. MOON.$"
 
 Route6_Text_RickyRematchIntro::
-	.string "Oh! You're that nosy kid who\n"
-	.string "eavesdropped on us!$"
+	.string "Ah! Você é aquele garoto xereta que\n"
+	.string "escutou a nossa conversa!$"
 
 Route6_Text_NancyRematchIntro::
-	.string "Excuse me! Didn't I tell you that\n"
-	.string "this is a private conversation?\p"
-	.string "You shouldn't be listening in,\n"
-	.string "you uncouth person!$"
+	.string "Com licença! Eu não disse que\n"
+	.string "esta é uma conversa particular?\p"
+	.string "Você não devia ficar escutando,\n"
+	.string "seu grosseiro!$"
 
 Route6_Text_KeigoRematchIntro::
-	.string "I'm trying to find something good\n"
-	.string "that's not a BUG Pokémon, but…$"
+	.string "Estou tentando achar algo bom\n"
+	.string "que não seja um Pokémon INSETO, mas…$"
 
 Route6_Text_JeffRematchIntro::
-	.string "Huh?\n"
-	.string "You want to go with me again?$"
+	.string "Hã?\n"
+	.string "Quer ir comigo de novo?$"
 
 Route6_Text_IsabelleRematchIntro::
-	.string "Me?\n"
-	.string "Well, okay. I'll play this once.$"
+	.string "Eu?\n"
+	.string "Bem, tudo bem. Vou jogar só uma vez.$"
 
 Route6_Text_ElijahRematchIntro::
-	.string "Hey, long time!\n"
-	.string "Have you gotten better?$"
+	.string "Ei, faz tempo!\n"
+	.string "Você melhorou?$"
 
 Route8_Text_AidanRematchIntro::
-	.string "You are good at Pokémon, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Você é bom em Pokémon, mas como\n"
+	.string "está sua nota de química?$"
 
 Route8_Text_StanRematchIntro::
 	.string "All right!\n"
