@@ -117,122 +117,122 @@ gBirchDexRatingText_OnANationwideBasis::
 @ FRLG
 
 PokedexRating_Text_HowIsPokedexComingAlong::
-	.string "OAK: Good to see you!\n"
-	.string "How is your POKéDEX coming along?\p"
-	.string "Here, let me take a look.$"
+	.string "OAK: Que bom ver você!\n"
+	.string "Como está a sua POKéDEX?\p"
+	.string "Deixe-me dar uma olhada.$"
 
 PokedexRating_Text_SeenXOwnedY::
-	.string "The amount of progress you've made\n"
-	.string "on your POKéDEX is:\p"
-	.string "{STR_VAR_1} Pokémon seen and\n"
-	.string "{STR_VAR_2} Pokémon owned.\p"
-	.string "{FONT_NORMAL}PROF. OAK's rating:$"
+	.string "A quantidade de progresso que você fez\n"
+	.string "na sua POKéDEX é:\p"
+	.string "{STR_VAR_1} Pokémon vistos e\n"
+	.string "{STR_VAR_2} Pokémon capturados.\p"
+	.string "{FONT_NORMAL}Avaliação do PROF. OAK:$"
 
 PokedexRating_Text_LessThan10::
-	.string "You still have lots to do.\p"
-	.string "Go into every patch of grass you\n"
-	.string "see and look for Pokémon!$"
+	.string "Você ainda tem muito a fazer.\p"
+	.string "Vá a cada trecho de grama que\n"
+	.string "encontrar e procure Pokémon!$"
 
 PokedexRating_Text_LessThan20::
-	.string "It looks as if you're getting on\n"
-	.string "the right track!\p"
-	.string "I've given one of my AIDES a FLASH\n"
-	.string "HM. Make sure you go get it!$"
+	.string "Parece que você está no\n"
+	.string "caminho certo!\p"
+	.string "Dei um dos meus AJUDANTES a HM FLASH.\n"
+	.string "Não deixe de ir buscá-la!$"
 
 PokedexRating_Text_LessThan30::
-	.string "Your POKéDEX could use a bit more\n"
-	.string "volume still!\p"
-	.string "Try to catch other species of\n"
+	.string "Sua POKéDEX ainda precisa de um pouco\n"
+	.string "mais de volume!\p"
+	.string "Tente capturar outras espécies de\n"
 	.string "Pokémon!$"
 
 PokedexRating_Text_LessThan40::
-	.string "Good, it's apparent that you're\n"
-	.string "trying hard!\p"
-	.string "I've given one of my AIDES an\n"
-	.string "ITEMFINDER. Be sure to collect it!$"
+	.string "Bom, dá para ver que você está\n"
+	.string "se esforçando muito!\p"
+	.string "Dei um dos meus AJUDANTES um\n"
+	.string "ITEMFINDER. Não deixe de pegá-lo!$"
 
 PokedexRating_Text_LessThan50::
-	.string "Your POKéDEX is coming along quite\n"
-	.string "well!\p"
-	.string "I've given one of my AIDES an\n"
-	.string "AMULET COIN. Be sure to get it!$"
+	.string "Sua POKéDEX está indo muito\n"
+	.string "bem!\p"
+	.string "Dei um dos meus AJUDANTES uma\n"
+	.string "AMULET COIN. Não deixe de pegá-la!$"
 
 PokedexRating_Text_LessThan60::
-	.string "Ah, you've finally topped 50\n"
-	.string "species!\p"
-	.string "I've given one of my AIDES an EXP.\n"
-	.string "SHARE. Be sure to go get it!$"
+	.string "Ah, você finalmente passou de 50\n"
+	.string "espécies!\p"
+	.string "Dei um dos meus AJUDANTES um EXP.\n"
+	.string "SHARE. Não deixe de ir buscá-lo!$"
 
 PokedexRating_Text_LessThan70::
-	.string "Hoho! This is turning into quite the\n"
-	.string "respectable POKéDEX!$"
+	.string "Hoho! Isto está virando uma\n"
+	.string "POKéDEX bem respeitável!$"
 
 PokedexRating_Text_LessThan80::
-	.string "Very good!\p"
-	.string "I think you'll collect even more\n"
-	.string "Pokémon by going fishing!$"
+	.string "Muito bem!\p"
+	.string "Acho que você vai capturar ainda mais\n"
+	.string "Pokémon pescando!$"
 
 PokedexRating_Text_LessThan90::
-	.string "Wonderful! Let me guess… You\n"
-	.string "like to collect things, don't you?$"
+	.string "Maravilha! Deixe-me adivinhar… Você\n"
+	.string "gosta de colecionar coisas, não é?$"
 
 PokedexRating_Text_LessThan100::
-	.string "I'm impressed!\n"
-	.string "It must have been difficult to do!$"
+	.string "Estou impressionado!\n"
+	.string "Deve ter sido difícil de fazer!$"
 
 PokedexRating_Text_LessThan110::
-	.string "You've finally hit 100 species!\n"
-	.string "I can't believe how good you are!$"
+	.string "Você finalmente chegou a 100 espécies!\n"
+	.string "Não acredito como você é bom!$"
 
 PokedexRating_Text_LessThan120::
-	.string "You even have the evolved forms\n"
-	.string "of Pokémon! Super!$"
+	.string "Você até tem as formas evoluídas\n"
+	.string "dos Pokémon! Superbom!$"
 
 PokedexRating_Text_LessThan130::
-	.string "Excellent! Trade with friends to\n"
-	.string "get some more!$"
+	.string "Excelente! Troque com amigos para\n"
+	.string "conseguir mais!$"
 
 PokedexRating_Text_LessThan140::
-	.string "Outstanding!\n"
-	.string "You've become a real pro at this!$"
+	.string "Excepcional!\n"
+	.string "Você se tornou um verdadeiro profissional!$"
 
 PokedexRating_Text_LessThan150::
-	.string "I have nothing left to say!\n"
-	.string "You're the Pokémon PROFESSOR now!$"
+	.string "Não tenho mais nada a dizer!\n"
+	.string "Agora você é o PROFESSOR Pokémon!$"
 
 PokedexRating_Text_Complete::
-	.string "Your POKéDEX is entirely complete!\n"
-	.string "Congratulations!!$"
+	.string "Sua POKéDEX está totalmente completa!\n"
+	.string "Parabéns!!$"
 
 PokedexRating_Text_NationalDexSeenXOwnedY::
-	.string "And your NATIONAL POKéDEX is:\p"
-	.string "{STR_VAR_1} Pokémon seen and\n"
-	.string "{STR_VAR_2} Pokémon owned.$"
+	.string "E a sua POKéDEX NACIONAL é:\p"
+	.string "{STR_VAR_1} Pokémon vistos e\n"
+	.string "{STR_VAR_2} Pokémon capturados.$"
 
 PokedexRating_Text_LookForwardToFilledNationalDex::
-	.string "I'll be looking forward to seeing\n"
-	.string "you fill the NATIONAL POKéDEX!$"
+	.string "Estarei ansioso para vê-lo\n"
+	.string "completar a POKéDEX NACIONAL!$"
 
 PokedexRating_Text_YouveCompletedDex::
-	.string "Finally…\p"
-	.string "You've finally completed the\n"
+	.string "Finalmente…\p"
+	.string "Você finalmente completou a\n"
 	.string "POKéDEX!\p"
-	.string "It's magnificent!\n"
-	.string "Truly, this is a fantastic feat!$"
+	.string "É magnífico!\n"
+	.string "Realmente, isto é uma façanha fantástica!$"
 
 PokedexRating_Text_Wroooaaarrr::
 	.string "Wroooooooaaaaaarrrr!$"
 
 PokedexRating_Text_ThankYouMadeDreamReality::
-	.string "Thank you, {PLAYER}!\n"
-	.string "Sincerely, thank you!\l"
-	.string "You've made my dream a reality!$"
+	.string "Obrigado, {PLAYER}!\n"
+	.string "Sinceramente, obrigado!\l"
+	.string "Você tornou o meu sonho realidade!$"
 
 PokedexRating_Text_LoveSeeingYourPokedex::
-	.string "OAK: Ah, welcome!\p"
-	.string "Tell me, how is your POKéDEX\n"
-	.string "coming along?\p"
+	.string "OAK: Ah, bem-vindo!\p"
+	.string "Me conte, como está a sua\n"
+	.string "POKéDEX?\p"
 	.string "Wahaha!\p"
-	.string "Actually, I know how it is, but I\n"
-	.string "love seeing it anyway!\p"
-	.string "Let's see…$"
+	.string "Na verdade, eu sei como é, mas\n"
+	.string "adoro ver mesmo assim!\p"
+	.string "Vamos ver…$"
