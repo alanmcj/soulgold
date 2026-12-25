@@ -2815,66 +2815,66 @@ Route119_Text_CatherineRegister:
 	.string "Então vamos nos cadastrar!$"
 
 Route119_Text_CatherineRematchIntro:
-	.string "How's your journey with Pokémon\n"
-	.string "going?$"
+	.string "Como está sua jornada com\n"
+	.string "os Pokémon?$"
 
 Route119_Text_CatherineRematchDefeat:
-	.string "I'm still missing something…$"
+	.string "Ainda sinto que falta algo…$"
 
 Route119_Text_CatherinePostRematch:
-	.string "In the same way that you, as a Trainer,\n"
-	.string "rely on your Pokémon, your Pokémon\l"
-	.string "rely on you.$"
+	.string "Assim como você, como Treinador, depende\n"
+	.string "dos seus Pokémon, eles dependem\l"
+	.string "de você.$"
 
 Route119_Text_HughIntro:
-	.string "The vast sky holds untold promise!\p"
-	.string "Nothing can compare to the sheer\n"
-	.string "exhilaration of flight!$"
+	.string "O céu imenso guarda promessas sem fim!\p"
+	.string "Nada se compara à pura emoção\n"
+	.string "de voar!$"
 
 Route119_Text_HughDefeat:
-	.string "Down and out!$"
+	.string "Acabou para mim!$"
 
 Route119_Text_HughPostBattle:
-	.string "My BIRD Pokémon made my dreams of\n"
-	.string "flying come true!$"
+	.string "Meus Pokémon do tipo VOADOR realizaram\n"
+	.string "meu sonho de voar!$"
 
 Route119_Text_PhilIntro:
-	.string "I'll show you the true potential of me\n"
-	.string "and my BIRD Pokémon!$"
+	.string "Vou mostrar o verdadeiro potencial\n"
+	.string "meu e dos meus Pokémon VOADORES!$"
 
 Route119_Text_PhilDefeat:
-	.string "We lacked potential…$"
+	.string "Faltou potencial…$"
 
 Route119_Text_PhilPostBattle:
-	.string "Ever since I was a little kid, I always\n"
-	.string "admired BIRD Pokémon…$"
+	.string "Desde pequeno, sempre admirei\n"
+	.string "os Pokémon do tipo VOADOR…$"
 
 Route119_Text_YasuIntro:
-	.string "To lurk in shadows, and live in\n"
-	.string "darkness… That is my destiny.\p"
-	.string "I emerge to challenge you!$"
+	.string "Espreitar nas sombras, viver na escuridão…\n"
+	.string "Esse é o meu destino.\p"
+	.string "Saio para desafiar você!$"
 
 Route119_Text_YasuDefeat:
-	.string "I admit defeat!$"
+	.string "Admito a derrota!$"
 
 Route119_Text_YasuPostBattle:
-	.string "Those defeated in battle withdraw\n"
-	.string "quietly back into the shadows.\l"
-	.string "That, too, is destiny…$"
+	.string "Os derrotados em batalha se retiram\n"
+	.string "silenciosamente de volta às sombras.\l"
+	.string "Isso também é destino…$"
 
 Route119_Text_TakashiIntro:
-	.string "If you're not on your guard,\n"
-	.string "you're in for some pain!$"
+	.string "Se não ficar atento,\n"
+	.string "vai se dar mal!$"
 
 Route119_Text_TakashiDefeat:
-	.string "You're surprisingly good!$"
+	.string "Você é surpreendentemente bom!$"
 
 Route119_Text_TakashiPostBattle:
-	.string "My surprise attack ended in\n"
-	.string "failure…$"
+	.string "Meu ataque surpresa acabou\n"
+	.string "em fracasso…$"
 
 Route119_Text_HideoIntro:
-	.string "To hide a tree, use a forest!$"
+	.string "Para esconder uma árvore, use uma floresta!$"
 
 Route119_Text_HideoDefeat:
 	.string "I bow to your superiority.$"
