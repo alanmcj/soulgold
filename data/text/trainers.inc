@@ -125,81 +125,81 @@ Route103_Text_AmyRematchIntro:
 	.string "Nós batalhamos juntas!$"
 
 Route103_Text_AmyRematchDefeated:
-	.string "Amy: Aww, boo!\n"
-	.string "We couldn't win again…$"
+	.string "Amy: Ah, que pena!\n"
+	.string "Não conseguimos vencer de novo…$"
 
 Route103_Text_AmyRematchPostBattle:
-	.string "Amy: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TrainerS.$"
+	.string "Amy: Você precisa pensar em várias\n"
+	.string "coisas quando batalha\l"
+	.string "contra dois TRAINERS.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
-	.string "Amy: Uh-oh, you have only one\n"
-	.string "Pokémon with you.\l"
-	.string "You can't battle us like that.$"
+	.string "Amy: Ah, não, você tem só um\n"
+	.string "Pokémon com você.\l"
+	.string "Não dá para batalhar assim.$"
 
 Route103_Text_LivRematchIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Batalhamos juntas como uma\n"
+	.string "equipe só.$"
 
 Route103_Text_LivRematchDefeated:
-	.string "LIV: Awww, we lost again…\n"
-	.string "Big sister…$"
+	.string "LIV: Ahh, perdemos de novo…\n"
+	.string "Irmã mais velha…$"
 
 Route103_Text_LivRematchPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But why did we lose again?$"
+	.string "LIV: Trabalhamos perfeitamente juntas,\n"
+	.string "eu e minha irmã mais velha…\p"
+	.string "Mas por que perdemos de novo?$"
 
 Route103_Text_LivRematchNotEnoughPokemon:
-	.string "LIV: If you want to battle us, you\n"
-	.string "have to have two Pokémon!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se você quer batalhar contra nós,\n"
+	.string "precisa ter dois Pokémon!\l"
+	.string "Não é justo se não tiver!$"
 
 Route103_Text_AndrewIntro:
-	.string "Gah! My fishing line's all snarled up!\n"
-	.string "I'm getting frustrated and mean!\l"
-	.string "That's it! Battle me!$"
+	.string "Ah! Minha linha enroscou toda!\n"
+	.string "Estou ficando frustrado e grosso!\l"
+	.string "Pronto! Batalhe comigo!$"
 
 Route103_Text_AndrewDefeated:
-	.string "Gah! Lost it!\n"
-	.string "I'm even more annoyed now!$"
+	.string "Ah! Perdi!\n"
+	.string "Agora estou ainda mais irritado!$"
 
 Route103_Text_AndrewPostBattle:
-	.string "Gah, I'm still boiling mad…\n"
+	.string "Ah, ainda estou com muita raiva…\n"
 	.string "Grrrrr…$"
 
 Route103_Text_MiguelIntro:
-	.string "My Pokémon is delightfully adorable!\n"
-	.string "Don't be shy--I'll show you!$"
+	.string "Meu Pokémon é uma gracinha!\n"
+	.string "Não fique tímido, eu mostro!$"
 
 Route103_Text_MiguelDefeated:
-	.string "Oh, my gosh!\n"
-	.string "My darling Pokémon!$"
+	.string "Ai, meu Deus!\n"
+	.string "Meu querido Pokémon!$"
 
 Route103_Text_MiguelPostBattle:
-	.string "My delightful Pokémon looks darling\n"
-	.string "even when it's fainted!$"
+	.string "Meu Pokémon encantador fica uma gracinha\n"
+	.string "mesmo quando desmaiado!$"
 
 Route103_Text_MiguelRegister:
-	.string "I'll get you to come out and look in\n"
-	.string "on my delightful Pokémon again!$"
+	.string "Vou fazer você voltar para ver\n"
+	.string "meu Pokémon encantador de novo!$"
 
 Route103_Text_MiguelRematchIntro:
-	.string "Hi, you! My delightfully adorable\n"
-	.string "Pokémon has become more darling!$"
+	.string "Oi! Meu Pokémon fofinho\n"
+	.string "ficou ainda mais uma gracinha!$"
 
 Route103_Text_MiguelRematchDefeated:
 	.string "Oh!\n"
-	.string "My darling Pokémon!$"
+	.string "Meu querido Pokémon!$"
 
 Route103_Text_MiguelRematchPostBattle:
-	.string "The more I spend time with it,\n"
-	.string "the more adorable my Pokémon becomes.$"
+	.string "Quanto mais tempo passo com ele,\n"
+	.string "mais fofo meu Pokémon fica.$"
 
 Route103_Text_PeteIntro:
-	.string "This sort of distance…\n"
-	.string "You should just swim it!$"
+	.string "Essa distância…\n"
+	.string "Você deveria simplesmente nadar até lá!$"
 
 Route103_Text_PeteDefeated:
 	.string "Oh, that's good going!$"
