@@ -2285,70 +2285,70 @@ Route116_Text_KarenRematchDefeat:
 	.string "Perdi de novo?$"
 
 Route116_Text_KarenPostRematch:
-	.string "You've beaten ROXANNE?\n"
-	.string "I can't beat you, then. Not yet.$"
+	.string "Você venceu a ROXANNE?\n"
+	.string "Então não consigo vencer você. Ainda não.$"
 
 Route116_Text_SarahIntro:
-	.string "Just so you know, I've never once been\n"
-	.string "bested by anyone at anything.$"
+	.string "Só para saber, nunca ninguém\n"
+	.string "me superou em nada.$"
 
 Route116_Text_SarahDefeat:
-	.string "Oh, my goodness.\n"
-	.string "This is a new experience for me.$"
+	.string "Meu Deus.\n"
+	.string "Isso é uma experiência nova para mim.$"
 
 Route116_Text_SarahPostBattle:
-	.string "My life of luxury affords me all that\n"
-	.string "I could possibly desire.\p"
-	.string "However, when it comes to Pokémon,\n"
-	.string "my wealth has no meaning.$"
+	.string "Minha vida de luxo me proporciona tudo\n"
+	.string "o que eu possa desejar.\p"
+	.string "Mas, quando se trata de Pokémon,\n"
+	.string "minha riqueza não significa nada.$"
 
 Route116_Text_DawsonIntro:
-	.string "When you lay your eyes on my Pokémon's\n"
-	.string "gorgeous fur, their beauty will render\l"
-	.string "you helpless!$"
+	.string "Quando você pousar os olhos no pelo\n"
+	.string "lindo dos meus Pokémon, a beleza deles\l"
+	.string "vai deixar você indefeso!$"
 
 Route116_Text_DawsonDefeat:
-	.string "Oh, baby, say it isn't so!$"
+	.string "Ah, querido, diga que não é verdade!$"
 
 Route116_Text_DawsonPostBattle:
-	.string "Oh, no, no, no!\n"
-	.string "You've mussed up my Pokémon's fur!\l"
-	.string "You've ruined my hairdo, too!\l"
-	.string "I'll have to call my stylist now!$"
+	.string "Ah, não, não, não!\n"
+	.string "Você bagunçou o pelo dos meus Pokémon!\l"
+	.string "Também arruinou meu penteado!\l"
+	.string "Vou ter que ligar para o cabeleireiro!$"
 
 Route116_Text_DevanIntro:
-	.string "We'll rock you hard!$"
+	.string "Vamos te arrasar!$"
 
 Route116_Text_DevanDefeat:
 	.string "Aiyiyi!\n"
-	.string "No contest at all!$"
+	.string "Nem foi uma disputa!$"
 
 Route116_Text_DevanPostBattle:
-	.string "I should try different Pokémon\n"
-	.string "types, that's what I ought to do.$"
+	.string "Eu deveria experimentar outros tipos\n"
+	.string "de Pokémon, é isso que eu devia fazer.$"
 
 Route116_Text_JohnsonIntro:
-	.string "It's a dead end up here.\n"
-	.string "I'm bored, so can we battle?$"
+	.string "Aqui em cima é beco sem saída.\n"
+	.string "Estou entediado, então podemos batalhar?$"
 
 Route116_Text_JohnsonDefeat:
-	.string "That was fun even though I lost.$"
+	.string "Foi divertido, mesmo tendo perdido.$"
 
 Route116_Text_JohnsonPostBattle:
-	.string "Want to stay here and keep\n"
-	.string "me company?$"
+	.string "Quer ficar aqui e\n"
+	.string "me fazer companhia?$"
 
 Route117_Text_IsaacIntro:
-	.string "Listen, could I get you to battle\n"
-	.string "the Pokémon I'm raising?$"
+	.string "Escute, você poderia batalhar\n"
+	.string "contra os Pokémon que estou criando?$"
 
 Route117_Text_IsaacDefeat:
-	.string "You've raised yours superbly…$"
+	.string "Você criou os seus com maestria…$"
 
 Route117_Text_IsaacPostBattle:
-	.string "Pokémon isn't all about power.\p"
-	.string "Polishing a unique aspect of one's\n"
-	.string "character is another way of enjoying\l"
+	.string "Pokémon não é só sobre força.\p"
+	.string "Aprimorar um aspecto único do\n"
+	.string "caráter de cada um é outra forma de curtir\l"
 	.string "Pokémon.$"
 
 Route117_Text_IsaacRegister:
