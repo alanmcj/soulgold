@@ -1672,74 +1672,74 @@ Route113_Text_LaoDefeat:
 	.string "Com honra, admito a derrota!$"
 
 Route113_Text_LaoPostBattle:
-	.string "I must refine the art of concealment.\n"
-	.string "I bid thee farewell.$"
+	.string "Preciso aprimorar a arte de me esconder.\n"
+	.string "Adeus.$"
 
 Route113_Text_LaoRegister:
-	.string "Yiiyaah! Witness the ancient ninja\n"
-	.string "technique of POKéNAV registration!$"
+	.string "Iiiyah! Veja a antiga técnica ninja\n"
+	.string "de cadastro no POKéNAV!$"
 
 Route113_Text_LaoRematchIntro:
-	.string "From out of the ashes I leap! Hiyah!\n"
-	.string "I challenge thee!$"
+	.string "Das cinzas eu surjo! Hiyah!\n"
+	.string "Eu te desafio!$"
 
 Route113_Text_LaoRematchDefeat:
-	.string "With honor I admit defeat!$"
+	.string "Com honra, admito a derrota!$"
 
 Route113_Text_LaoPostRematch:
-	.string "My flawless concealment was let down\n"
-	.string "by my immature battle skills…\p"
-	.string "I bid thee farewell.$"
+	.string "Minha invisibilidade perfeita foi estragada\n"
+	.string "pela minha falta de habilidade em batalha…\p"
+	.string "Adeus.$"
 
 Route113_Text_LungIntro:
-	.string "Thanks for finding me!\n"
-	.string "But we still have to battle!$"
+	.string "Obrigado por me achar!\n"
+	.string "Mas ainda temos que batalhar!$"
 
 Route113_Text_LungDefeat:
-	.string "I'll use my ninjutsu on you…\n"
-	.string "“VOLCANIC ASH SWIRL CLOAK”!\p"
-	.string "…What?\n"
-	.string "It's already over?$"
+	.string "Vou usar meu ninjutsu em você…\n"
+	.string "“REDEMOINHO DE CINZA VULCÂNICA”!\p"
+	.string "…Hã?\n"
+	.string "Já acabou?$"
 
 Route113_Text_LungPostBattle:
-	.string "You know what's crummy about hiding?\n"
-	.string "It's lonely if no one comes along.$"
+	.string "Sabe o que é ruim em se esconder?\n"
+	.string "É solitário se ninguém aparecer.$"
 
 Route113_Text_ToriIntro:
-	.string "TORI: Both of us, we collect ashes.\n"
-	.string "We battle Pokémon, too.$"
+	.string "TORI: Nós duas coletamos cinzas.\n"
+	.string "Também batalhamos com Pokémon.$"
 
 Route113_Text_ToriDefeat:
-	.string "TORI: We lost… It's boring, so I'm going\n"
-	.string "to get some more ashes.$"
+	.string "TORI: Perdemos… É chato, então vou\n"
+	.string "pegar mais cinzas.$"
 
 Route113_Text_ToriPostBattle:
-	.string "TORI: How much ash do we have?\n"
-	.string "Enough for a WHITE FLUTE, I hope.$"
+	.string "TORI: Quanta cinza temos?\n"
+	.string "Espero que dê para uma WHITE FLUTE.$"
 
 Route113_Text_ToriNotEnoughMons:
-	.string "TORI: We want to battle 2-on-2.\n"
-	.string "If we didn't, we would lose!$"
+	.string "TORI: Queremos batalhar em 2 contra 2.\n"
+	.string "Se não for assim, perderemos!$"
 
 Route113_Text_TiaIntro:
-	.string "TIA: Both of us, we collect ashes.\n"
-	.string "We battle Pokémon, too.$"
+	.string "TIA: Nós duas coletamos cinzas.\n"
+	.string "Também batalhamos com Pokémon.$"
 
 Route113_Text_TiaDefeat:
-	.string "TIA: We couldn't win… It's boring,\n"
-	.string "so I'm getting some more ashes.$"
+	.string "TIA: Não conseguimos vencer… É chato,\n"
+	.string "então vou pegar mais cinzas.$"
 
 Route113_Text_TiaPostBattle:
-	.string "TIA: We have a lot of ashes!\n"
-	.string "I think enough for a WHITE FLUTE!$"
+	.string "TIA: Temos muitas cinzas!\n"
+	.string "Acho que o bastante para uma WHITE FLUTE!$"
 
 Route113_Text_TiaNotEnoughMons:
-	.string "TIA: We want to battle 2-on-2.\n"
-	.string "If we don't, we won't win!$"
+	.string "TIA: Queremos batalhar em 2 contra 2.\n"
+	.string "Se não for assim, não vamos vencer!$"
 
 Route113_Text_CobyIntro:
-	.string "Pfft, with these wings I can\n"
-	.string "flick you away!$"
+	.string "Pfft, com estas asas posso\n"
+	.string "varrer você para longe!$"
 
 Route113_Text_CobyDefeat:
 	.string "A… What?$"
