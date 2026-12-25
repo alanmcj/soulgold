@@ -4591,61 +4591,61 @@ Route133_Text_FranklinIntro:
 	.string "Vamos batalhar!$"
 
 Route133_Text_FranklinDefeat:
-	.string "Strong!\n"
-	.string "Too much so!$"
+	.string "Forte!\n"
+	.string "Forte demais!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough Trainer\n"
-	.string "like you would drift here…\l"
-	.string "I must be cursed…$"
+	.string "É só a minha sorte: um Treinador forte\n"
+	.string "como você foi parar aqui…\l"
+	.string "Devo estar amaldiçoado…$"
 
 Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery…\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted…$"
+	.string "Tenho levado uma vida de tristeza…\n"
+	.string "Fui abandonada, e fui parar\l"
+	.string "aqui…$"
 
 Route133_Text_DebraDefeat:
-	.string "Another loss…$"
+	.string "Mais uma derrota…$"
 
 Route133_Text_DebraPostBattle:
-	.string "A life adrift…\n"
-	.string "I don't want it anymore!$"
+	.string "Uma vida à deriva…\n"
+	.string "Não quero mais!$"
 
 Route133_Text_LindaIntro:
-	.string "Welcome!\n"
-	.string "I've been expecting you!$"
+	.string "Bem-vindo!\n"
+	.string "Estava esperando por você!$"
 
 Route133_Text_LindaDefeat:
-	.string "No! Please!$"
+	.string "Não! Por favor!$"
 
 Route133_Text_LindaPostBattle:
-	.string "A strong child Trainer…\n"
-	.string "That's so annoying!$"
+	.string "Uma criança Treinadora forte…\n"
+	.string "Que irritante!$"
 
 Route133_Text_WarrenIntro:
-	.string "I want to win like everyone else, but I\n"
-	.string "won't raise Pokémon like everyone else.$"
+	.string "Quero vencer como todo mundo, mas não\n"
+	.string "vou criar Pokémon como todo mundo.$"
 
 Route133_Text_WarrenDefeat:
-	.string "Darn it!\n"
-	.string "My way is still too slack!$"
+	.string "Droga!\n"
+	.string "Meu jeito ainda é frouxo demais!$"
 
 Route133_Text_WarrenPostBattle:
-	.string "It's way more fun to do things the way\n"
-	.string "I want than to be like everybody else.\l"
-	.string "I mean, that's obvious!$"
+	.string "É bem mais divertido fazer as coisas\n"
+	.string "do meu jeito do que ser como todo mundo.\l"
+	.string "Quer dizer, isso é óbvio!$"
 
 Route133_Text_BeckIntro:
-	.string "I came all the way out here with my\n"
-	.string "BIRD Pokémon.$"
+	.string "Vim até aqui com meu Pokémon\n"
+	.string "VOADOR.$"
 
 Route133_Text_BeckDefeat:
-	.string "You…\n"
-	.string "You're stunningly cool!$"
+	.string "Você…\n"
+	.string "Você é incrivelmente legal!$"
 
 Route133_Text_BeckPostBattle:
-	.string "I'd like to go back to FORTREE,\n"
-	.string "but I've grown to like this place, too.$"
+	.string "Gostaria de voltar para FORTREE,\n"
+	.string "mas também passei a gostar deste lugar.$"
 
 Route133_Text_MollieIntro:
 	.string "I must have battled thousands\n"
