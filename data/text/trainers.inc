@@ -4343,73 +4343,73 @@ Route130_Text_RodneyPostBattle:
 	.string "Combina com você!$"
 
 Route130_Text_KatieIntro:
-	.string "In the deep blue sea,\n"
-	.string "my shattered blue heart finds\l"
-	.string "comfort among waves.$"
+	.string "No mar azul profundo,\n"
+	.string "meu coração azul despedaçado encontra\l"
+	.string "conforto entre as ondas.$"
 
 Route130_Text_KatieDefeat:
-	.string "Like the vast blue sea,\n"
-	.string "the world of Pokémon spans\l"
-	.string "depths beyond belief.$"
+	.string "Como o vasto mar azul,\n"
+	.string "o mundo dos Pokémon tem profundezas\l"
+	.string "além do que se imagina.$"
 
 Route130_Text_KatiePostBattle:
-	.string "The world's children dream\n"
-	.string "of one day becoming\l"
-	.string "the Pokémon CHAMPION.$"
+	.string "As crianças do mundo sonham\n"
+	.string "em um dia se tornar\l"
+	.string "o CAMPEÃO Pokémon.$"
 
 Route130_Text_SantiagoIntro:
-	.string "Floating on the open sea like this…\n"
-	.string "It's peaceful.$"
+	.string "Boiando em mar aberto assim…\n"
+	.string "É tranquilo.$"
 
 Route130_Text_SantiagoDefeat:
-	.string "I needed to be a little less peaceful!$"
+	.string "Eu precisava ser um pouco menos tranquilo!$"
 
 Route130_Text_SantiagoPostBattle:
-	.string "Swimming and battling like this…\n"
-	.string "I'm one happy guy…$"
+	.string "Nadando e batalhando assim…\n"
+	.string "Sou um cara muito feliz…$"
 
 Route131_Text_RichardIntro:
-	.string "The sea is teeming with Pokémon.\n"
-	.string "It's not easy swimming, I tell you.$"
+	.string "O mar está cheio de Pokémon.\n"
+	.string "Não é fácil nadar, eu te digo.$"
 
 Route131_Text_RichardDefeat:
-	.string "Pokémon raised by TrainerS are\n"
-	.string "seriously tough…$"
+	.string "Os Pokémon criados por Treinadores\n"
+	.string "são realmente fortes…$"
 
 Route131_Text_RichardPostBattle:
-	.string "Gasp… Gasp…\n"
-	.string "I'm wiped out…\p"
-	.string "The going's easy. It's the leaving\n"
-	.string "that's the hard part.\p"
-	.string "Will I have any energy left to make\n"
-	.string "the return trip?$"
+	.string "Ufa… Ufa…\n"
+	.string "Estou acabado…\p"
+	.string "Ir é fácil. Sair é que\n"
+	.string "é a parte difícil.\p"
+	.string "Vou ter energia para\n"
+	.string "fazer a volta?$"
 
 Route131_Text_HermanIntro:
-	.string "The sea… The sea… The sea…\n"
-	.string "The sea as far as these eyes can see!\l"
-	.string "I'm sick and tired of the sea!$"
+	.string "O mar… O mar… O mar…\n"
+	.string "O mar até onde estes olhos alcançam!\l"
+	.string "Estou cansado do mar!$"
 
 Route131_Text_HermanDefeat:
 	.string "Bleah!$"
 
 Route131_Text_HermanPostBattle:
-	.string "Bored I am by the sea, but swim I must.\p"
-	.string "I'm a born swimmer!\n"
-	.string "That's what I am.$"
+	.string "Entediado com o mar, mas nadar eu devo.\p"
+	.string "Sou nadador nato!\n"
+	.string "É isso que eu sou.$"
 
 Route131_Text_SusieIntro:
-	.string "Hi, sweetie, wait!\n"
-	.string "We should battle, you and I!$"
+	.string "Oi, querido, espera!\n"
+	.string "Nós deveríamos batalhar, você e eu!$"
 
 Route131_Text_SusieDefeat:
-	.string "You're tough in spite of the way\n"
-	.string "you look!$"
+	.string "Você é forte apesar\n"
+	.string "da sua aparência!$"
 
 Route131_Text_SusiePostBattle:
-	.string "Did you see a guy over there who whines\n"
-	.string "that he's bored of the sea?\p"
-	.string "That's all talk.\n"
-	.string "He's hopelessly in love with the sea!$"
+	.string "Viu aquele cara ali que reclama\n"
+	.string "estar entediado com o mar?\p"
+	.string "É só conversa.\n"
+	.string "Ele é perdidamente apaixonado pelo mar!$"
 
 Route131_Text_KaraIntro:
 	.string "Why do men love bathing suits so much?\p"
