@@ -2214,75 +2214,75 @@ Route116_Text_JaniceDefeat:
 	.string "Você está um degrau acima de mim…$"
 
 Route116_Text_JanicePostBattle:
-	.string "Pokémon that possess cuteness and\n"
-	.string "power, that's ideal, I think.$"
+	.string "Pokémon que têm fofura e\n"
+	.string "força, esse é o ideal, acho.$"
 
 Route116_Text_JerryIntro:
-	.string "We learn all sorts of things at the\n"
+	.string "Aprendemos de tudo na\n"
 	.string "Trainer'S SCHOOL.\p"
-	.string "I want to test things out for real!$"
+	.string "Quero testar as coisas de verdade!$"
 
 Route116_Text_JerryDefeat:
-	.string "I slacked off in school…\n"
-	.string "That's why I lost.$"
+	.string "Relaxei nas aulas…\n"
+	.string "Por isso perdi.$"
 
 Route116_Text_JerryPostBattle:
-	.string "I'll have to redo some courses at\n"
-	.string "the Trainer'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Vou ter que refazer algumas matérias na\n"
+	.string "Trainer'S SCHOOL.\l"
+	.string "Se não, a ROXANNE vai ficar furiosa.$"
 
 Route116_Text_JerryRegister1:
-	.string "I learned at the Trainer'S SCHOOL\n"
-	.string "that a POKéNAV can register TrainerS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Aprendi na Trainer'S SCHOOL que um\n"
+	.string "POKéNAV pode cadastrar Treinadores.\p"
+	.string "Não entendo bem o que isso significa,\n"
+	.string "então posso só tentar?$"
 
 Route116_Text_JerryRegister2:
-	.string "I learned at the Trainer'S SCHOOL\n"
-	.string "that a POKéNAV can register TrainerS.\p"
-	.string "I don't really get what that means,\n"
-	.string "so can I just try it?$"
+	.string "Aprendi na Trainer'S SCHOOL que um\n"
+	.string "POKéNAV pode cadastrar Treinadores.\p"
+	.string "Não entendo bem o que isso significa,\n"
+	.string "então posso só tentar?$"
 
 Route116_Text_JerryRematchIntro:
-	.string "I've been studying seriously at the\n"
+	.string "Venho estudando muito na\n"
 	.string "Trainer'S SCHOOL.\l"
-	.string "I won't lose like I did last time.$"
+	.string "Não vou perder como da última vez.$"
 
 Route116_Text_JerryRematchDefeat:
-	.string "Hunh?\n"
-	.string "I studied diligently.$"
+	.string "Hã?\n"
+	.string "Eu estudei com dedicação.$"
 
 Route116_Text_JerryPostRematch:
-	.string "I'll have to redo some courses at\n"
-	.string "the Trainer'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "Vou ter que refazer algumas matérias na\n"
+	.string "Trainer'S SCHOOL.\l"
+	.string "Se não, a ROXANNE vai ficar furiosa.$"
 
 Route116_Text_KarenIntro:
-	.string "I study at school, and I study on\n"
-	.string "the way home, too!$"
+	.string "Estudo na escola e também estudo\n"
+	.string "no caminho de volta para casa!$"
 
 Route116_Text_KarenDefeat:
-	.string "I'm in shock--I lost?$"
+	.string "Estou chocada… Eu perdi?$"
 
 Route116_Text_KarenPostBattle:
-	.string "Awww, I'll never become an elegant\n"
-	.string "Trainer like ROXANNE this way!$"
+	.string "Ah, desse jeito nunca vou ser uma\n"
+	.string "Treinadora elegante como a ROXANNE!$"
 
 Route116_Text_KarenRegister1:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "Nossa! Isso é um POKéNAV?\n"
+	.string "Eu também tenho um! Por favor, me cadastre!$"
 
 Route116_Text_KarenRegister2:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "Nossa! Isso é um POKéNAV?\n"
+	.string "Eu também tenho um! Por favor, me cadastre!$"
 
 Route116_Text_KarenRematchIntro:
-	.string "I studied a whole lot since I saw you.\n"
-	.string "You must see my achievements!$"
+	.string "Estudei muito desde que vi você.\n"
+	.string "Você precisa ver minhas conquistas!$"
 
 Route116_Text_KarenRematchDefeat:
-	.string "I'm in shock.\n"
-	.string "I lost again?$"
+	.string "Estou chocada.\n"
+	.string "Perdi de novo?$"
 
 Route116_Text_KarenPostRematch:
 	.string "You've beaten ROXANNE?\n"
