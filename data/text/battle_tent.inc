@@ -312,8 +312,7 @@ SlateportCity_BattleTentLobby_Text_ReceivedPrize:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_RulesAreListed:
-	.string "As regras da Troca de Batalha\n"
-	.string "estão listadas.$"
+	.string "Regras da Troca de Batalha listadas.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
