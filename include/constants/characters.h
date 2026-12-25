@@ -80,6 +80,10 @@
 #define CHAR_LEFT_ARROW        0x7B
 #define CHAR_RIGHT_ARROW       0x7C
 //
+#define CHAR_a_TILDE           0x80 // PT-BR: ã (glyph copied from 'a')
+#define CHAR_o_TILDE           0x81 // PT-BR: õ (glyph copied from 'o')
+#define CHAR_A_TILDE           0x83 // PT-BR: Ã (glyph copied from 'A')
+#define CHAR_O_TILDE           0x88 // PT-BR: Õ (glyph copied from 'O')
 #define CHAR_SUPER_E           0x84
 #define CHAR_LESS_THAN         0x85
 #define CHAR_GREATER_THAN      0x86
