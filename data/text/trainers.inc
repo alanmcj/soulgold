@@ -3618,77 +3618,77 @@ Route124_Text_RolandPostBattle:
 	.string "Queria montar num Pokémon como você…$"
 
 Route124_Text_JennyIntro:
-	.string "If you just float in the sea like\n"
-	.string "this, Pokémon come around to play.$"
+	.string "Se você ficar só boiando no mar assim,\n"
+	.string "os Pokémon vêm brincar.$"
 
 Route124_Text_JennyDefeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Ah, droga.\n"
+	.string "Acabei perdendo.$"
 
 Route124_Text_JennyPostBattle:
-	.string "While swimming, I noticed that some\n"
-	.string "Pokémon attack, and some just watch.\p"
-	.string "I guess Pokémon have personalities\n"
-	.string "of their own.$"
+	.string "Enquanto nadava, percebi que alguns\n"
+	.string "Pokémon atacam, e outros só observam.\p"
+	.string "Acho que os Pokémon têm personalidades\n"
+	.string "próprias.$"
 
 Route124_Text_JennyRegister:
-	.string "It's only on a whim, but maybe I'll get\n"
-	.string "you to register me in your POKéNAV.$"
+	.string "É só por capricho, mas talvez eu peça\n"
+	.string "para você me cadastrar no seu POKéNAV.$"
 
 Route124_Text_JennyRematchIntro:
-	.string "If you just float in the sea like this,\n"
-	.string "TrainerS challenge you!$"
+	.string "Se você ficar boiando no mar assim,\n"
+	.string "Treinadores vão desafiar você!$"
 
 Route124_Text_JennyRematchDefeat:
-	.string "That's strange…\n"
-	.string "I lost again…$"
+	.string "Que estranho…\n"
+	.string "Perdi de novo…$"
 
 Route124_Text_JennyPostRematch:
-	.string "This has nothing to do with anything,\n"
-	.string "but maybe I'll visit the TRICK HOUSE.$"
+	.string "Isso não tem nada a ver com nada,\n"
+	.string "mas talvez eu visite a TRICK HOUSE.$"
 
 Route124_Text_GraceIntro:
-	.string "I'm growing bored of swimming…\n"
-	.string "How about a battle?$"
+	.string "Estou ficando entediada de nadar…\n"
+	.string "Que tal uma batalha?$"
 
 Route124_Text_GraceDefeat:
-	.string "I had no idea that you were\n"
-	.string "this strong!$"
+	.string "Não fazia ideia de que você era\n"
+	.string "tão forte!$"
 
 Route124_Text_GracePostBattle:
-	.string "All the effort you put in must have\n"
-	.string "made you this strong.$"
+	.string "Todo o esforço que você fez deve ter\n"
+	.string "deixado você tão forte.$"
 
 Route124_Text_ChadIntro:
-	.string "Fufufufu… I dive deep underwater\n"
-	.string "to go deep under cover.\l"
-	.string "Plumbing the depths is where I excel!$"
+	.string "Fufufufu… Eu mergulho fundo\n"
+	.string "para ficar bem escondido.\l"
+	.string "Explorar as profundezas é o meu forte!$"
 
 Route124_Text_ChadDefeat:
 	.string "Glub, glub, glub…\n"
-	.string "I'm sinking…$"
+	.string "Estou afundando…$"
 
 Route124_Text_ChadPostBattle:
-	.string "I have it on good authority that\n"
-	.string "there's a DIVE spot around here.\p"
-	.string "It gives me the urge to go deep\n"
-	.string "again…$"
+	.string "Tenho informação segura de que\n"
+	.string "há um ponto de DIVE por aqui.\p"
+	.string "Isso me dá vontade de ir fundo\n"
+	.string "de novo…$"
 
 Route124_Text_LilaIntro:
-	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Let's battle so I won't have to dwell\n"
-	.string "on that!$"
+	.string "LILA: Suspiro…\p"
+	.string "Aqui estou eu no mar, mas quem está comigo?\n"
+	.string "Meu irmãozinho!\p"
+	.string "Vamos batalhar para eu não ficar\n"
+	.string "pensando nisso!$"
 
 Route124_Text_LilaDefeat:
-	.string "LILA: ROY! It's your fault we lost!\n"
-	.string "You're in for it later!$"
+	.string "LILA: ROY! A culpa de perdermos é sua!\n"
+	.string "Você vai se ver comigo depois!$"
 
 Route124_Text_LilaPostBattle:
-	.string "LILA: Sigh…\p"
-	.string "If only it wasn't my little brother\n"
-	.string "next to me, but a nice boyfriend…$"
+	.string "LILA: Suspiro…\p"
+	.string "Se pelo menos quem estivesse\n"
+	.string "ao meu lado fosse um namorado legal…$"
 
 Route124_Text_LilaNotEnoughMons:
 	.string "LILA: You're planning to battle us?\n"
