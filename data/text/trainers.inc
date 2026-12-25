@@ -1601,75 +1601,75 @@ Route112_Text_ShaylaIntro:
 	.string "Eu me garanto bem!$"
 
 Route112_Text_ShaylaDefeat:
-	.string "Oh, how strong you are!\n"
-	.string "You've given me quite a shock!$"
+	.string "Ah, como você é forte!\n"
+	.string "Você me deu um belo susto!$"
 
 Route112_Text_ShaylaPostBattle:
-	.string "Are you busy right now?\n"
-	.string "I was thinking that maybe we can have\l"
-	.string "a rematch right now…\l"
-	.string "But it's all right if you're busy.$"
+	.string "Você está ocupado agora?\n"
+	.string "Eu estava pensando se poderíamos ter\l"
+	.string "uma revanche agora…\l"
+	.string "Mas tudo bem se estiver ocupado.$"
 
 Route113_Text_JaylenIntro:
-	.string "Can you guess why it's so cool\n"
-	.string "around here?$"
+	.string "Consegue adivinhar por que está tão\n"
+	.string "legal por aqui?$"
 
 Route113_Text_JaylenDefeat:
 	.string "Peeuuw!\n"
-	.string "That stinks!$"
+	.string "Que fedor!$"
 
 Route113_Text_JaylenPostBattle:
-	.string "The volcanic ash blocks the sun,\n"
-	.string "so it doesn't get very warm.\p"
-	.string "That's good for me--I can't stand heat!$"
+	.string "A cinza vulcânica bloqueia o sol,\n"
+	.string "então não fica muito quente.\p"
+	.string "Isso é bom para mim, não suporto calor!$"
 
 Route113_Text_DillonIntro:
-	.string "The volcano's eruption is proof that\n"
-	.string "the earth is alive.$"
+	.string "A erupção do vulcão prova que\n"
+	.string "a Terra está viva.$"
 
 Route113_Text_DillonDefeat:
-	.string "You're some kind of strong!$"
+	.string "Você é forte pra caramba!$"
 
 Route113_Text_DillonPostBattle:
-	.string "Ouch! Owww! I can't see!\n"
-	.string "I got ashes in my eyelashes!\p"
-	.string "Get it? Ashes and eyelashes?\p"
-	.string "Okay, that was bad, sorry…$"
+	.string "Ai! Ai! Não consigo enxergar!\n"
+	.string "Entrou cinza nos meus cílios!\p"
+	.string "Entendeu? Cinza e cílios?\p"
+	.string "Tá, essa foi ruim, desculpa…$"
 
 Route113_Text_MadelineIntro:
-	.string "I use this parasol to ward off this\n"
-	.string "filthy, yucky volcanic ash from\l"
-	.string "my dear NUMEL.$"
+	.string "Eu uso esta sombrinha para proteger\n"
+	.string "meu querido NUMEL dessa cinza vulcânica\l"
+	.string "suja e nojenta.$"
 
 Route113_Text_MadelineDefeat:
-	.string "Huff, huff…\n"
-	.string "I am exhausted…$"
+	.string "Ufa, ufa…\n"
+	.string "Estou exausta…$"
 
 Route113_Text_MadelinePostBattle:
-	.string "You're very good at this.\n"
-	.string "I must say I'm impressed!$"
+	.string "Você é muito bom nisso.\n"
+	.string "Devo dizer que estou impressionada!$"
 
 Route113_Text_MadelineRegister:
-	.string "Here, slide under my parasol.\n"
-	.string "Let me register you in my POKéNAV.$"
+	.string "Venha, entre embaixo da minha sombrinha.\n"
+	.string "Deixe eu cadastrar você no meu POKéNAV.$"
 
 Route113_Text_MadelineRematchIntro:
-	.string "Oh, hello, hasn't it been a while?\n"
-	.string "May I invite you to battle?$"
+	.string "Ah, oi, faz tempo, não é?\n"
+	.string "Posso convidar você para uma batalha?$"
 
 Route113_Text_MadelineRematchDefeat:
-	.string "Oh, how super!$"
+	.string "Ah, que demais!$"
 
 Route113_Text_MadelinePostRematch:
-	.string "You've remained very good at this.\n"
-	.string "I must say I'm impressed!$"
+	.string "Você continua muito bom nisso.\n"
+	.string "Devo dizer que estou impressionada!$"
 
 Route113_Text_LaoIntro:
-	.string "From out of the ashes I leap! Hiyah!\n"
-	.string "I challenge thee!$"
+	.string "Das cinzas eu surjo! Hiyah!\n"
+	.string "Eu te desafio!$"
 
 Route113_Text_LaoDefeat:
-	.string "With honor I admit defeat!$"
+	.string "Com honra, admito a derrota!$"
 
 Route113_Text_LaoPostBattle:
 	.string "I must refine the art of concealment.\n"
