@@ -1133,78 +1133,78 @@ Route110_Text_EdwinRegister:
 	.string "cadastros de MATCH CALL…$"
 
 Route110_Text_EdwinRematchIntro:
-	.string "Hi, have you caught any new Pokémon?\p"
-	.string "Could I see your Pokémon?\n"
-	.string "Just one look, please?$"
+	.string "Oi, pegou algum Pokémon novo?\p"
+	.string "Posso ver seu Pokémon?\n"
+	.string "Só uma olhadinha, por favor?$"
 
 Route110_Text_EdwinRematchDefeated:
-	.string "Your Pokémon…\n"
-	.string "I envy you.$"
+	.string "Seu Pokémon…\n"
+	.string "Eu invejo você.$"
 
 Route110_Text_EdwinRematchPostBattle:
-	.string "Oh, I long to make all rare Pokémon\n"
-	.string "mine!$"
+	.string "Ah, eu sonho em deixar todos os\n"
+	.string "Pokémon raros meus!$"
 
 Route110_Text_DaleIntro:
-	.string "Hey!\n"
-	.string "Don't sneak up behind me like that!$"
+	.string "Ei!\n"
+	.string "Não chegue de fininho assim por trás de mim!$"
 
 Route110_Text_DaleDefeated:
-	.string "I lost!\n"
-	.string "Drat!$"
+	.string "Perdi!\n"
+	.string "Droga!$"
 
 Route110_Text_DalePostBattle:
-	.string "Fishing is all about concentration.\n"
-	.string "You have to focus on the floater.$"
+	.string "Pescar é tudo sobre concentração.\n"
+	.string "Você tem que focar na boia.$"
 
 Route110_Text_IsabelIntro:
-	.string "Ahahaha! I would go anywhere to show\n"
-	.string "off my delightful Pokémon.$"
+	.string "Ahahaha! Eu iria a qualquer lugar para\n"
+	.string "exibir meus adoráveis Pokémon.$"
 
 Route110_Text_IsabelDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Ai, ai, assim não dá.$"
 
 Route110_Text_IsabelPostBattle:
-	.string "Rather than battling, perhaps I should\n"
-	.string "show off my Pokémon at the FAN CLUB.$"
+	.string "Em vez de batalhar, talvez eu deva\n"
+	.string "exibir meus Pokémon no FAN CLUB.$"
 
 Route110_Text_IsabelRegister:
-	.string "That wasn't close to what I could\n"
-	.string "do to show off my Pokémon.\p"
-	.string "I'll have you as my captive audience\n"
-	.string "as often as possible!$"
+	.string "Isso não chega nem perto do que eu\n"
+	.string "poderia fazer para exibir meus Pokémon.\p"
+	.string "Vou ter você como plateia cativa\n"
+	.string "sempre que possível!$"
 
 Route110_Text_IsabelRematchIntro:
-	.string "Ahahahaha! I would be happy to show\n"
-	.string "off my Pokémon as often as you like!$"
+	.string "Ahahahaha! Ficaria feliz em exibir\n"
+	.string "meus Pokémon sempre que quiser!$"
 
 Route110_Text_IsabelRematchDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Ai, ai, assim não dá.$"
 
 Route110_Text_IsabelRematchPostBattle:
-	.string "I don't think that I could ever stop\n"
-	.string "from showing off my Pokémon.\p"
-	.string "But I like to battle, too!$"
+	.string "Acho que nunca conseguiria parar\n"
+	.string "de exibir meus Pokémon.\p"
+	.string "Mas eu gosto de batalhar também!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool Pokémon in the grass\n"
-	.string "around here!$"
+	.string "Encontrei uns Pokémon legais no mato\n"
+	.string "aqui por perto!$"
 
 Route110_Text_TimmyDefeated:
-	.string "Being cool isn't enough to win…$"
+	.string "Ser legal não basta para vencer…$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with Pokémon you\n"
-	.string "just caught.$"
+	.string "É difícil batalhar com Pokémon que\n"
+	.string "você acabou de capturar.$"
 
 Route110_Text_AlyssaIntro:
-	.string "I fell off CYCLING ROAD…\p"
-	.string "I'll get over my embarrassment by\n"
-	.string "battling with you!$"
+	.string "Caí da CYCLING ROAD…\p"
+	.string "Vou superar meu constrangimento\n"
+	.string "batalhando com você!$"
 
 Route110_Text_AlyssaDefeated:
-	.string "Oops!\n"
-	.string "I ended up losing!$"
+	.string "Opa!\n"
+	.string "Acabei perdendo!$"
 
 Route110_Text_AlyssaPostBattle:
 	.string "Falling… Losing…\n"
