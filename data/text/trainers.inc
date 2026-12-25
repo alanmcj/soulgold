@@ -3483,70 +3483,70 @@ Route123_Text_FernandoDefeat:
 	.string "Eu ainda estava tocando a introdução!$"
 
 Route123_Text_FernandoPostBattle:
-	.string "You're rock steady.\n"
-	.string "I'd like to write a tune about you.$"
+	.string "Você é firme como uma rocha.\n"
+	.string "Gostaria de compor uma música sobre você.$"
 
 Route123_Text_FernandoRegister:
-	.string "The next time, lend your ears to\n"
-	.string "the full tune, will you?$"
+	.string "Da próxima vez, ouça a música\n"
+	.string "inteira, combinado?$"
 
 Route123_Text_FernandoRematchIntro:
-	.string "Today's the day I'm going to do it!\n"
-	.string "I'll turn out your lights before\l"
-	.string "I finish singing my song!$"
+	.string "Hoje é o dia em que vou fazer isso!\n"
+	.string "Vou apagar suas luzes antes de\l"
+	.string "terminar minha canção!$"
 
 Route123_Text_FernandoRematchDefeat:
-	.string "Hey, hold it!\n"
-	.string "I haven't even hit the chorus!$"
+	.string "Ei, espera!\n"
+	.string "Nem cheguei ao refrão!$"
 
 Route123_Text_FernandoPostRematch:
-	.string "I thought you'd be so enthralled\n"
-	.string "by my tune, you'd lose.$"
+	.string "Achei que você ficaria tão encantado\n"
+	.string "com minha música que perderia.$"
 
 Route123_Text_DavisIntro:
-	.string "This is my awesome BUG Pokémon!\n"
-	.string "My big brother got it for me.$"
+	.string "Este é meu incrível Pokémon Inseto!\n"
+	.string "Meu irmão mais velho me deu.$"
 
 Route123_Text_DavisDefeat:
 	.string "Waaaah!\n"
-	.string "You meanie!$"
+	.string "Seu chato!$"
 
 Route123_Text_DavisPostBattle:
-	.string "Don't tell my brother I lost.\n"
-	.string "You have to keep it a secret!$"
+	.string "Não conte para o meu irmão que perdi.\n"
+	.string "Você tem que guardar segredo!$"
 
 Route123_Text_JazmynIntro:
-	.string "My confidence will get a boost by\n"
-	.string "beating someone obviously strong!$"
+	.string "Minha confiança vai subir ao vencer\n"
+	.string "alguém obviamente forte!$"
 
 Route123_Text_JazmynDefeat:
-	.string "There goes my confidence…$"
+	.string "Lá se vai minha confiança…$"
 
 Route123_Text_JazmynPostBattle:
-	.string "They say that you can't judge a person\n"
-	.string "by their appearance.\p"
-	.string "But often, their looks don't lie…$"
+	.string "Dizem que não se deve julgar uma pessoa\n"
+	.string "pela aparência.\p"
+	.string "Mas, muitas vezes, a aparência não mente…$"
 
 Route123_Text_FrederickIntro:
-	.string "Hello, child!\n"
-	.string "Can you spare some time?$"
+	.string "Olá, criança!\n"
+	.string "Você tem um tempinho?$"
 
 Route123_Text_FrederickDefeat:
-	.string "Ah, a mighty capable child!\n"
-	.string "Let me contribute to your allowance.$"
+	.string "Ah, uma criança muito capaz!\n"
+	.string "Deixe-me contribuir para a sua mesada.$"
 
 Route123_Text_FrederickPostBattle:
-	.string "Contribute to your allowance?\n"
-	.string "Wasn't the prize money enough?$"
+	.string "Contribuir para a minha mesada?\n"
+	.string "O prêmio em dinheiro não foi suficiente?$"
 
 Route123_Text_AlbertoIntro:
-	.string "I have to tell you, BIRD Pokémon\n"
-	.string "are my obsession!\p"
-	.string "Birds are cool!\n"
-	.string "They're the best!$"
+	.string "Preciso contar: Pokémon do tipo VOADOR\n"
+	.string "são minha obsessão!\p"
+	.string "Pássaros são legais!\n"
+	.string "São os melhores!$"
 
 Route123_Text_AlbertoDefeat:
-	.string "Even in defeat, BIRD Pokémon are cool!$"
+	.string "Mesmo perdendo, Pokémon VOADOR é legal!$"
 
 Route123_Text_AlbertoPostBattle:
 	.string "I gather BIRD Pokémon feathers that\n"
