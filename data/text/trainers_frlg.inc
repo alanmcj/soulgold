@@ -198,76 +198,76 @@ Route11_Text_DillonRematchIntro::
 	.string "Mas acho que consigo vencer.$"
 
 Route11_Text_DirkRematchIntro::
-	.string "Fwahaha!\n"
-	.string "I have never lost!\p"
-	.string "…And if I did, I've forgotten all\n"
-	.string "about it!$"
+	.string "Uhahaha!\n"
+	.string "Eu nunca perdi!\p"
+	.string "…E, se perdi, já esqueci\n"
+	.string "tudo sobre isso!$"
 
 Route11_Text_DarianRematchIntro::
-	.string "I have never won before…\p"
-	.string "Perhaps I am destined to remain\n"
-	.string "that way…$"
+	.string "Eu nunca venci antes…\p"
+	.string "Talvez eu esteja destinado a\n"
+	.string "continuar assim…$"
 
 Route11_Text_YasuRematchIntro::
-	.string "I'm the best in my class.\n"
-	.string "I train every morning and night!$"
+	.string "Sou o melhor da minha turma.\n"
+	.string "Treino toda manhã e toda noite!$"
 
 Route11_Text_BernieRematchIntro::
-	.string "Keep your eyes out for live wires!$"
+	.string "Fique de olho nos fios elétricos!$"
 
 Route11_Text_DaveRematchIntro::
-	.string "I raised my Pokémon carefully.\n"
-	.string "They should be ready by now.\l"
-	.string "This time, they should win, too.$"
+	.string "Criei meus Pokémon com cuidado.\n"
+	.string "Já devem estar prontos.\l"
+	.string "Desta vez, eles também devem vencer.$"
 
 Route12_Text_NedRematchIntro::
-	.string "Yeah!\n"
-	.string "I got a bite, here!\l"
-	.string "Th-this might be the real thing!$"
+	.string "Sim!\n"
+	.string "Fisguei alguma coisa aqui!\l"
+	.string "Po-pode ser o peixe de verdade!$"
 
 Route12_Text_ChipRematchIntro::
-	.string "You're finally here.\n"
-	.string "Fishing is a waiting game.$"
+	.string "Você finalmente chegou.\n"
+	.string "Pescar é um jogo de espera.$"
 
 Route12_Text_JustinRematchIntro::
-	.string "Still can't find a MOON STONE…\n"
-	.string "Have you found one?$"
+	.string "Ainda não consigo achar uma MOON STONE…\n"
+	.string "Você encontrou alguma?$"
 
 Route12_Text_LucaRematchIntro::
-	.string "Electricity has always been my\n"
-	.string "specialty.\p"
-	.string "I don't know a thing about Pokémon\n"
-	.string "of the sea, though.$"
+	.string "Eletricidade sempre foi a\n"
+	.string "minha especialidade.\p"
+	.string "Mas não sei nada sobre\n"
+	.string "Pokémon do mar.$"
 
 Route12_Text_HankRematchIntro::
-	.string "The FISHING FOOL vs. Pokémon KID!\n"
-	.string "Another round, fight!$"
+	.string "O PESCADOR MALUCO vs. GAROTA POKÉMON!\n"
+	.string "Mais uma rodada, luta!$"
 
 Route12_Text_ElliotRematchIntro::
-	.string "I love fishing, don't get me wrong.\n"
-	.string "But, I wish I had more work…\l"
-	.string "…It's hard to give up fishing!$"
+	.string "Eu adoro pescar, não me entenda mal.\n"
+	.string "Mas queria ter mais trabalho…\l"
+	.string "…É difícil desistir da pesca!$"
 
 Route12_Text_AndrewRematchIntro::
-	.string "What's catching?\p"
-	.string "You'll never know unless you beat\n"
-	.string "me!$"
+	.string "O que está mordendo?\p"
+	.string "Você nunca vai saber, a menos\n"
+	.string "que me vença!$"
 
 Route12_Text_JesRematchIntro::
-	.string "JES: I'll win here today and\n"
-	.string "propose to my GIA.$"
+	.string "JES: Vou vencer aqui hoje e\n"
+	.string "pedir minha GIA em casamento.$"
 
 Route12_Text_GiaRematchIntro::
-	.string "GIA: Hey, JES…\n"
-	.string "I've been waiting a long time now.\p"
-	.string "If we win today, I'll marry you!$"
+	.string "GIA: Ei, JES…\n"
+	.string "Estou esperando há muito tempo.\p"
+	.string "Se vencermos hoje, caso com você!$"
 
 Route13_Text_SebastianRematchIntro::
-	.string "My bird Pokémon remember you!$"
+	.string "Meus Pokémon VOADORES lembram de você!$"
 
 Route13_Text_SusieRematchIntro::
-	.string "I want to be the best TRAINER \n"
-	.string "while I'm a kid!$"
+	.string "Quero ser o melhor TREINADOR\n"
+	.string "enquanto sou criança!$"
 
 Route13_Text_ValerieRematchIntro::
 	.string "Wow!\n"
