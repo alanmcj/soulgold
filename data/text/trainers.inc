@@ -702,80 +702,80 @@ Route107_Text_RayNotEnoughPokemon:
 	.string "vá buscar mais Pokémon!$"
 
 Route107_Text_CamronIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but I'm nowhere near tired!$"
+	.string "Estou no meio de um triatlo,\n"
+	.string "mas longe de estar cansado!$"
 
 Route107_Text_CamronDefeated:
-	.string "That exhausted me…$"
+	.string "Isso me esgotou…$"
 
 Route107_Text_CamronPostBattle:
-	.string "I still have swimming and running left\n"
-	.string "to do after this.\p"
-	.string "Am I going to be okay?$"
+	.string "Ainda tenho que nadar e correr\n"
+	.string "depois disso.\p"
+	.string "Vou ficar bem?$"
 
 Route108_Text_JeromeIntro:
-	.string "My dream is to swim the world's seven\n"
-	.string "seas!$"
+	.string "Meu sonho é nadar pelos sete\n"
+	.string "mares do mundo!$"
 
 Route108_Text_JeromeDefeated:
-	.string "I won't be able to swim the seven seas\n"
-	.string "like this…$"
+	.string "Não vou conseguir nadar pelos sete\n"
+	.string "mares desse jeito…$"
 
 Route108_Text_JeromePostBattle:
-	.string "Playing with marine Pokémon is one of\n"
-	.string "the pleasures of swimming!$"
+	.string "Brincar com Pokémon marinhos é um dos\n"
+	.string "prazeres de nadar!$"
 
 Route108_Text_MatthewIntro:
-	.string "Ahoy, there! Are you going out to\n"
-	.string "the ABANDONED SHIP, too?$"
+	.string "Ahoy, aí! Você também vai\n"
+	.string "ao ABANDONED SHIP?$"
 
 Route108_Text_MatthewDefeated:
-	.string "I'm sinking!\n"
+	.string "Estou afundando!\n"
 	.string "Glub… Glub…$"
 
 Route108_Text_MatthewPostBattle:
-	.string "Some people even go inside that\n"
-	.string "ABANDONED SHIP.$"
+	.string "Algumas pessoas até entram\n"
+	.string "naquele ABANDONED SHIP.$"
 
 Route108_Text_TaraIntro:
-	.string "My liar of a boyfriend told me that\n"
-	.string "I look great in a bikini…$"
+	.string "Meu namorado mentiroso me disse que\n"
+	.string "fico ótima de biquíni…$"
 
 Route108_Text_TaraDefeated:
-	.string "Oh, boo!$"
+	.string "Ah, que pena!$"
 
 Route108_Text_TaraPostBattle:
-	.string "Even if it's a lie, I love being told\n"
-	.string "I look great…\l"
-	.string "We girls are so complex…$"
+	.string "Mesmo que seja mentira, adoro ouvir\n"
+	.string "que estou ótima…\l"
+	.string "Nós, meninas, somos tão complexas…$"
 
 Route108_Text_MissyIntro:
-	.string "I love the sea!\n"
-	.string "I forget all my worries when I swim!$"
+	.string "Eu amo o mar!\n"
+	.string "Esqueço as preocupações quando nado!$"
 
 Route108_Text_MissyDefeated:
-	.string "When I lose a battle, I get all\n"
-	.string "stressed out!$"
+	.string "Quando perco uma batalha, fico\n"
+	.string "toda estressada!$"
 
 Route108_Text_MissyPostBattle:
-	.string "Work off your stress by swimming!\n"
-	.string "It's so healthy!$"
+	.string "Descarregue o estresse nadando!\n"
+	.string "É tão saudável!$"
 
 Route108_Text_CoryIntro:
-	.string "I love WATER-type Pokémon.\n"
-	.string "I love other Pokémon, too!$"
+	.string "Eu amo Pokémon do tipo Água.\n"
+	.string "Amo outros Pokémon também!$"
 
 Route108_Text_CoryDefeated:
-	.string "Waaah! I lost!\n"
+	.string "Waaah! Perdi!\n"
 	.string "Waaah! Waaah!$"
 
 Route108_Text_CoryPostBattle:
-	.string "Shouting is good for me!\n"
-	.string "It uplifts me!$"
+	.string "Gritar faz bem para mim!\n"
+	.string "Me anima!$"
 
 Route108_Text_CoryRegister:
-	.string "I love tough TrainerS, too!\n"
-	.string "Register me in your POKéNAV!$"
+	.string "Eu também amo Treinadores durões!\n"
+	.string "Cadastre-me no seu POKéNAV!$"
 
 Route108_Text_CoryRematchIntro:
 	.string "Win or lose, I love battling at sea!$"
