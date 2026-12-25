@@ -1364,86 +1364,86 @@ Route111_Text_WiltonIntro:
 	.string "seus Pokémon.$"
 
 Route111_Text_WiltonDefeat:
-	.string "I see, you've toughened them\n"
-	.string "considerably.$"
+	.string "Entendi, vocês ficaram\n"
+	.string "bem mais fortes.$"
 
 Route111_Text_WiltonPostBattle:
-	.string "Pokémon and TrainerS learn much\n"
-	.string "through battling.\p"
-	.string "What's important is to never give up\n"
-	.string "even if you lose.$"
+	.string "Pokémon e Treinadores aprendem muito\n"
+	.string "batalhando.\p"
+	.string "O importante é nunca desistir,\n"
+	.string "mesmo quando perde.$"
 
 Route111_Text_WiltonRegister:
-	.string "There is much to be learned from\n"
-	.string "your training style.\p"
-	.string "I request a rematch if it\n"
-	.string "behooves you.$"
+	.string "Há muito a aprender com\n"
+	.string "o seu jeito de treinar.\p"
+	.string "Peço uma revanche, se\n"
+	.string "lhe convier.$"
 
 Route111_Text_WiltonRematchIntro:
-	.string "We're training here to elevate our\n"
-	.string "game to the next level.\l"
-	.string "Stay and train with us!$"
+	.string "Estamos treinando aqui para levar\n"
+	.string "nosso jogo ao próximo nível.\l"
+	.string "Fique e treine com a gente!$"
 
 Route111_Text_WiltonRematchDefeat:
-	.string "Ooh, you're decent!$"
+	.string "Ooh, você é bom!$"
 
 Route111_Text_WiltonPostRematch:
-	.string "Since you're that strong, you should\n"
-	.string "aim for the Pokémon LEAGUE.$"
+	.string "Já que é tão forte, deveria mirar\n"
+	.string "na Liga Pokémon.$"
 
 Route111_Text_BrookeIntro:
-	.string "Oh, your Pokémon look like serious\n"
-	.string "actors.\l"
-	.string "I have to ask you for an engagement.$"
+	.string "Ah, seus Pokémon parecem atores\n"
+	.string "sérios.\l"
+	.string "Preciso pedir para contratar vocês!$"
 
 Route111_Text_BrookeDefeat:
-	.string "They didn't just look strong,\n"
-	.string "they are strong!$"
+	.string "Eles não só pareciam fortes,\n"
+	.string "eles são fortes!$"
 
 Route111_Text_BrookePostBattle:
-	.string "I thought I was raising my Pokémon\n"
-	.string "diligently, but, oh no, there is still\l"
-	.string "much to be done.$"
+	.string "Achei que estava criando meus Pokémon\n"
+	.string "com dedicação, mas, ah não, ainda há\l"
+	.string "muito a fazer.$"
 
 Route111_Text_BrookeRegister:
-	.string "I wish I could become friends with\n"
-	.string "more strong people like you!$"
+	.string "Queria poder ficar amiga de\n"
+	.string "mais pessoas fortes como você!$"
 
 Route111_Text_BrookeRematchIntro:
-	.string "You can make Pokémon stronger or\n"
-	.string "weaker depending on the moves you\l"
-	.string "teach them.\p"
-	.string "What kinds of moves do your Pokémon\n"
-	.string "know?$"
+	.string "Você pode deixar os Pokémon mais fortes ou\n"
+	.string "mais fracos dependendo dos golpes que\l"
+	.string "ensina a eles.\p"
+	.string "Que golpes seus Pokémon\n"
+	.string "conhecem?$"
 
 Route111_Text_BrookeRematchDefeat:
-	.string "You've taught them good moves!$"
+	.string "Você ensinou golpes bons para eles!$"
 
 Route111_Text_BrookePostRematch:
-	.string "Maybe I should have stopped my\n"
-	.string "Pokémon from evolving until they\l"
-	.string "learned better moves…$"
+	.string "Talvez eu devesse ter impedido meus\n"
+	.string "Pokémon de evoluir até aprenderem\l"
+	.string "golpes melhores…$"
 
 Route111_Text_CeliaIntro:
-	.string "I shouldn't have come to a place like\n"
-	.string "this for a picnic!$"
+	.string "Não devia ter vindo a um lugar\n"
+	.string "assim para um piquenique!$"
 
 Route111_Text_CeliaDefeat:
-	.string "Aww!\n"
-	.string "I really shouldn't have come!$"
+	.string "Ai!\n"
+	.string "Eu realmente não devia ter vindo!$"
 
 Route111_Text_CeliaPostBattle:
-	.string "In a sandstorm like this, I can't set\n"
-	.string "the places for a picnic even with my\l"
-	.string "GO-GOGGLES on…$"
+	.string "Numa tempestade de areia dessas, não\n"
+	.string "consigo montar o piquenique nem com\l"
+	.string "meus GO-GOGGLES…$"
 
 Route111_Text_BryanIntro:
-	.string "How tough are you?\n"
-	.string "We shall expose that secret!$"
+	.string "Quão forte você é?\n"
+	.string "Vamos descobrir esse segredo!$"
 
 Route111_Text_BryanDefeat:
-	.string "Oh! Your strength!\n"
-	.string "It is shrouded in mystery!$"
+	.string "Oh! Sua força!\n"
+	.string "Está envolta em mistério!$"
 
 Route111_Text_BryanPostBattle:
 	.string "This desert hoards mysteries in\n"
