@@ -851,72 +851,72 @@ Route109_Text_RickyIntro:
 	.string "na SEASHORE HOUSE…$"
 
 Route109_Text_RickyDefeated:
-	.string "Groan…$"
+	.string "Ugh…$"
 
 Route109_Text_RickyPostBattle:
-	.string "I'm getting famished… My inner tube\n"
-	.string "looks like a giant doughnut…$"
+	.string "Estou ficando faminto… Minha boia\n"
+	.string "parece uma rosquinha gigante…$"
 
 Route109_Text_RickyRegister:
-	.string "Will you have another match with me\n"
-	.string "when I'm not all thirsty?$"
+	.string "Você topa uma revanche comigo\n"
+	.string "quando eu não estiver com tanta sede?$"
 
 Route109_Text_RickyRematchIntro:
-	.string "I'm hungry, but I've got enough pep in\n"
-	.string "me for a battle!$"
+	.string "Estou com fome, mas tenho energia\n"
+	.string "suficiente para uma batalha!$"
 
 Route109_Text_RickyRematchDefeated:
-	.string "I lost…\n"
-	.string "It's because I'm hungry…$"
+	.string "Perdi…\n"
+	.string "Foi porque estou com fome…$"
 
 Route109_Text_RickyRematchPostBattle:
-	.string "When you eat on a beach, everything\n"
-	.string "seems to taste a little better.$"
+	.string "Quando você come na praia, tudo\n"
+	.string "parece ter um gosto um pouco melhor.$"
 
 Route109_Text_LolaIntro:
-	.string "Doesn't a beach umbrella look like\n"
-	.string "a giant flower?$"
+	.string "Não acha que o guarda-sol da praia\n"
+	.string "parece uma flor gigante?$"
 
 Route109_Text_LolaDefeated:
-	.string "Mommy!$"
+	.string "Mamãe!$"
 
 Route109_Text_LolaPostBattle:
-	.string "If you look at the beach from the sky,\n"
-	.string "it looks like a big flower garden!$"
+	.string "Se você olhar a praia do céu, parece\n"
+	.string "um grande jardim de flores!$"
 
 Route109_Text_LolaRegister:
-	.string "Me?\n"
-	.string "I'm here every day!$"
+	.string "Eu?\n"
+	.string "Estou aqui todo dia!$"
 
 Route109_Text_LolaRematchIntro:
-	.string "I'm not losing to you again!\n"
-	.string "That's why I have my inner tube!$"
+	.string "Não vou perder de novo para você!\n"
+	.string "Por isso tenho minha boia!$"
 
 Route109_Text_LolaRematchDefeated:
-	.string "Mommy!$"
+	.string "Mamãe!$"
 
 Route109_Text_LolaRematchPostBattle:
-	.string "If I have an inner tube, me and my\n"
-	.string "Pokémon's cuteness goes way up!$"
+	.string "Se eu tenho uma boia, a fofura\n"
+	.string "de mim e dos meus Pokémon aumenta muito!$"
 
 Route109_Text_AustinaIntro:
-	.string "I can't swim without my inner tube,\n"
-	.string "but I won't lose at Pokémon!$"
+	.string "Não consigo nadar sem minha boia,\n"
+	.string "mas não vou perder para Pokémon!$"
 
 Route109_Text_AustinaDefeated:
-	.string "Did I lose because I have an inner\n"
-	.string "tube?$"
+	.string "Perdi por causa da\n"
+	.string "boia?$"
 
 Route109_Text_AustinaPostBattle:
-	.string "My inner tube is a fashion item.\n"
-	.string "I can't be seen without it.$"
+	.string "Minha boia é um item de moda.\n"
+	.string "Não posso ser vista sem ela.$"
 
 Route109_Text_GwenIntro:
-	.string "Hi, big Trainer.\n"
-	.string "Will you battle with me?$"
+	.string "Oi, Treinador grandão.\n"
+	.string "Quer batalhar comigo?$"
 
 Route109_Text_GwenDefeated:
-	.string "Oh, you're strong.$"
+	.string "Ah, você é forte.$"
 
 Route109_Text_GwenPostBattle:
 	.string "How did you get to be so strong?$"
