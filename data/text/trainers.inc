@@ -3826,75 +3826,75 @@ Route125_Text_SharonPostBattle:
 	.string "Estou impressionada!$"
 
 Route125_Text_ErnestIntro:
-	.string "Ahoy! I'm a buff, tough SAILOR!\n"
-	.string "I've braved the world's seas!$"
+	.string "Ahoy! Sou um MARINHEIRO forte e musculoso!\n"
+	.string "Já enfrentei os mares do mundo!$"
 
 Route125_Text_ErnestDefeat:
-	.string "Gwrroooar!\n"
-	.string "I couldn't win!$"
+	.string "Grrrrr!\n"
+	.string "Não consegui vencer!$"
 
 Route125_Text_ErnestPostBattle:
-	.string "The tide ebbs and flows inside the\n"
+	.string "A maré sobe e desce dentro da\n"
 	.string "SHOAL CAVE.\p"
-	.string "By the way, it's about six hours from\n"
-	.string "high tide to low tide. Did you know?$"
+	.string "A propósito, são cerca de seis horas da\n"
+	.string "maré alta até a maré baixa. Sabia?$"
 
 Route125_Text_ErnestRegister:
-	.string "Register me in your POKéNAV,\n"
-	.string "and I'll tell you something good.$"
+	.string "Cadastre-me no seu POKéNAV\n"
+	.string "e eu conto uma coisa boa.$"
 
 Route125_Text_ErnestRematchIntro:
-	.string "It's high time I get my payback\n"
-	.string "from you! Come on, we're battling!$"
+	.string "Chegou a hora de me vingar\n"
+	.string "de você! Vamos batalhar!$"
 
 Route125_Text_ErnestRematchDefeat:
-	.string "I couldn't win!\n"
-	.string "I flat out couldn't win!$"
+	.string "Não consegui vencer!\n"
+	.string "Simplesmente não consegui!$"
 
 Route125_Text_ErnestRematchPostBattle:
-	.string "The SHOAL CAVE…\p"
-	.string "There are places you can and can't\n"
-	.string "get to depending on the rise and fall\l"
-	.string "of the tide.\p"
-	.string "By the way, it's about six hours from\n"
-	.string "high tide to low tide. Don't forget!$"
+	.string "A SHOAL CAVE…\p"
+	.string "Há lugares que você pode ou não\n"
+	.string "acessar, conforme a maré sobe\l"
+	.string "e desce.\p"
+	.string "A propósito, são cerca de seis horas da\n"
+	.string "maré alta até a maré baixa. Não esqueça!$"
 
 Route125_Text_KimIntro:
-	.string "KIM: A funny old man lives in the\n"
-	.string "SHOAL CAVE. Someone told me.\l"
-	.string "Are you going to see him, too?$"
+	.string "KIM: Um velhinho engraçado mora na\n"
+	.string "SHOAL CAVE. Alguém me contou.\l"
+	.string "Você também vai vê-lo?$"
 
 Route125_Text_KimDefeat:
-	.string "KIM: I thought we would win.$"
+	.string "KIM: Achei que a gente ia vencer.$"
 
 Route125_Text_KimPostBattle:
-	.string "KIM: A funny old man lives in the\n"
-	.string "SHOAL CAVE, doesn't he?\p"
-	.string "Let's go see him, IRIS!$"
+	.string "KIM: Um velhinho engraçado mora na\n"
+	.string "SHOAL CAVE, não mora?\p"
+	.string "Vamos lá ver ele, IRIS!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "KIM: No, no, no! You need two Pokémon,\n"
-	.string "or it's just no good!$"
+	.string "KIM: Não, não, não! Precisa de dois Pokémon,\n"
+	.string "senão não vale nada!$"
 
 Route125_Text_IrisIntro:
-	.string "IRIS: KIM, can you tell me what we're\n"
-	.string "looking for out here?$"
+	.string "IRIS: KIM, você sabe me dizer o que\n"
+	.string "estamos procurando por aqui?$"
 
 Route125_Text_IrisDefeat:
-	.string "IRIS: Oh, we came sort of close.$"
+	.string "IRIS: Ah, quase chegamos lá.$"
 
 Route125_Text_IrisPostBattle:
-	.string "IRIS: KIM, are we really going into\n"
-	.string "the SHOAL CAVE?\l"
-	.string "We'll get all wet.$"
+	.string "IRIS: KIM, vamos mesmo entrar na\n"
+	.string "SHOAL CAVE?\l"
+	.string "Vamos nos molhar todos.$"
 
 Route125_Text_IrisNotEnoughMons:
-	.string "IRIS: Oh, we could never, ever do\n"
-	.string "anything like a 2-on-1 battle.$"
+	.string "IRIS: Ah, nunca faríamos\n"
+	.string "uma batalha de 2 contra 1.$"
 
 Route125_Text_PresleyIntro:
-	.string "Why would a BIRDKEEPER like me\n"
-	.string "come out to the sea?$"
+	.string "Por que um BIRDKEEPER como eu\n"
+	.string "viria até o mar?$"
 
 Route125_Text_PresleyDefeat:
 	.string "Okay.\n"
