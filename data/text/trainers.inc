@@ -1880,74 +1880,74 @@ Route114_Text_BerniePostBattle:
 	.string "do fogo.$"
 
 Route114_Text_BernieRegister:
-	.string "You set my spirit on fire.\n"
-	.string "Let's register each other!$"
+	.string "Você incendiou meu espírito!\n"
+	.string "Vamos nos cadastrar!$"
 
 Route114_Text_BernieRematchIntro:
-	.string "Have you learned to keep water handy\n"
-	.string "for campfires?$"
+	.string "Você aprendeu a deixar água por perto\n"
+	.string "para as fogueiras?$"
 
 Route114_Text_BernieRematchDefeat:
-	.string "I got hosed down before I could\n"
-	.string "flare up, I guess.$"
+	.string "Acabaram me molhando antes de eu\n"
+	.string "conseguir pegar fogo, acho.$"
 
 Route114_Text_BerniePostRematch:
-	.string "You really do have to be careful with\n"
-	.string "any sort of fire in a forest.\p"
-	.string "Don't ever underestimate the power\n"
-	.string "of fire.$"
+	.string "Você realmente precisa ter cuidado com\n"
+	.string "qualquer tipo de fogo numa floresta.\p"
+	.string "Nunca subestime o poder\n"
+	.string "do fogo.$"
 
 Route114_Text_ClaudeIntro:
-	.string "If we were fishing, you wouldn't stand\n"
-	.string "a chance against me.\l"
-	.string "So, bring on your Pokémon!$"
+	.string "Se estivéssemos pescando, você não teria\n"
+	.string "chance contra mim.\l"
+	.string "Então, traga seus Pokémon!$"
 
 Route114_Text_ClaudeDefeat:
-	.string "If we were fishing, I would've won…$"
+	.string "Pescando, eu teria vencido…$"
 
 Route114_Text_ClaudePostBattle:
-	.string "I think I'll try my luck at landing\n"
-	.string "a big one at METEOR FALLS.\p"
-	.string "There has to be something in there.\n"
-	.string "I just know it.$"
+	.string "Acho que vou tentar a sorte para pegar\n"
+	.string "um grande em METEOR FALLS.\p"
+	.string "Tem que ter alguma coisa lá.\n"
+	.string "Eu sei que tem.$"
 
 Route114_Text_NolanIntro:
-	.string "I like to fish. But I also like to\n"
-	.string "battle!\p"
-	.string "If anyone challenges me, I'm there,\n"
-	.string "even if I'm fishing.$"
+	.string "Gosto de pescar. Mas também gosto de\n"
+	.string "batalhar!\p"
+	.string "Se alguém me desafiar, eu topo,\n"
+	.string "mesmo estando pescando.$"
 
 Route114_Text_NolanDefeat:
-	.string "I like to battle, but that doesn't\n"
-	.string "mean I'm good at it…$"
+	.string "Gosto de batalhar, mas isso não\n"
+	.string "significa que sou bom nisso…$"
 
 Route114_Text_NolanPostBattle:
-	.string "This time I'll do it!\p"
-	.string "I always think that, so I can't walk\n"
-	.string "away from fishing or Pokémon.$"
+	.string "Desta vez eu vou conseguir!\p"
+	.string "Sempre penso isso, então não consigo\n"
+	.string "largar a pesca nem os Pokémon.$"
 
 Route114_Text_TyraIntro:
-	.string "TYRA: Well, sure.\n"
-	.string "I'm in the mood for it.\l"
-	.string "I'll teach you a little about Pokémon.$"
+	.string "TYRA: Claro.\n"
+	.string "Estou com vontade.\l"
+	.string "Vou ensinar um pouco sobre Pokémon a você.$"
 
 Route114_Text_TyraDefeat:
-	.string "TYRA: What an amazing battle style!$"
+	.string "TYRA: Que estilo de batalha incrível!$"
 
 Route114_Text_TyraPostBattle:
-	.string "TYRA: I was teaching my junior IVY\n"
-	.string "about Pokémon.$"
+	.string "TYRA: Eu estava ensinando sobre Pokémon\n"
+	.string "para minha caçula IVY.$"
 
 Route114_Text_TyraNotEnoughMons:
-	.string "TYRA: Giggle…\n"
-	.string "If you want to battle with us, just one\l"
-	.string "Pokémon isn't enough!$"
+	.string "TYRA: Hihi…\n"
+	.string "Se quiser batalhar com a gente, um\l"
+	.string "Pokémon só não basta!$"
 
 Route114_Text_IvyIntro:
-	.string "IVY: Who taught you about Pokémon?$"
+	.string "IVY: Quem ensinou você sobre Pokémon?$"
 
 Route114_Text_IvyDefeat:
-	.string "IVY: What an amazing battle style!$"
+	.string "IVY: Que estilo de batalha incrível!$"
 
 Route114_Text_IvyPostBattle:
 	.string "IVY: I started training Pokémon\n"
