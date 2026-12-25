@@ -1207,79 +1207,79 @@ Route110_Text_AlyssaDefeated:
 	.string "Acabei perdendo!$"
 
 Route110_Text_AlyssaPostBattle:
-	.string "Falling… Losing…\n"
-	.string "This is so humiliating for me!$"
+	.string "Caindo… Perdendo…\n"
+	.string "Isso é tão humilhante para mim!$"
 
 Route110_Text_JosephIntro:
-	.string "Okay! Full-throttle time! If you can't\n"
-	.string "groove, you get left behind!$"
+	.string "Tá bom! Hora de acelerar! Se não\n"
+	.string "acompanhar o ritmo, fica para trás!$"
 
 Route110_Text_JosephDefeated:
-	.string "You got into the groove all right…$"
+	.string "Você pegou o ritmo, sim…$"
 
 Route110_Text_JosephPostBattle:
-	.string "This isn't going to bring me down!\n"
-	.string "Losing has made me a better man!$"
+	.string "Isso não vai me derrubar!\n"
+	.string "Perder me fez um homem melhor!$"
 
 Route110_Text_KalebIntro:
-	.string "When cute Pokémon help each other…\n"
-	.string "You won't see a more adorable sight!$"
+	.string "Quando Pokémon fofos se ajudam…\n"
+	.string "Não existe cena mais adorável!$"
 
 Route110_Text_KalebDefeated:
-	.string "Have you no compassion or pity?$"
+	.string "Você não tem compaixão nem pena?$"
 
 Route110_Text_KalebPostBattle:
-	.string "Okay, okay, you've done the best you\n"
-	.string "could, my pretties.$"
+	.string "Tudo bem, tudo bem, vocês fizeram\n"
+	.string "o melhor que podiam, meus queridinhos.$"
 
 Route111_Text_DrewIntro:
-	.string "Oh, hey! Those GO-GOGGLES suit you.\n"
-	.string "But I think they look better on me.\p"
-	.string "Let's decide who they look better on\n"
-	.string "with a battle!$"
+	.string "Ei! Esses GO-GOGGLES combinam com você.\n"
+	.string "Mas acho que ficam melhor em mim.\p"
+	.string "Vamos decidir quem fica melhor com\n"
+	.string "eles numa batalha!$"
 
 Route111_Text_DrewDefeat:
-	.string "I couldn't see what was happening at\n"
-	.string "my sides because of the GO-GOGGLES.$"
+	.string "Não conseguia ver o que acontecia\n"
+	.string "dos lados por causa dos GO-GOGGLES.$"
 
 Route111_Text_DrewPostBattle:
-	.string "The GO-GOGGLES make it possible to\n"
-	.string "get through sandstorms.\l"
-	.string "That makes me happy!$"
+	.string "Os GO-GOGGLES tornam possível\n"
+	.string "atravessar tempestades de areia.\l"
+	.string "Isso me deixa feliz!$"
 
 Route111_Text_HeidiIntro:
-	.string "I'm having a picnic in the desert.\p"
-	.string "You can always find a Trainer,\n"
-	.string "so I can enjoy a battle here, too!$"
+	.string "Estou fazendo um piquenique no deserto.\p"
+	.string "Sempre dá para achar um Treinador,\n"
+	.string "posso curtir uma batalha aqui também!$"
 
 Route111_Text_HeidiDefeat:
-	.string "Ohhh! You're mean!$"
+	.string "Ohhh! Você é malvado!$"
 
 Route111_Text_HeidiPostBattle:
-	.string "When you're battling in a sandstorm,\n"
-	.string "watch out for your Pokémon's HP.\p"
-	.string "It can faint if you don't keep\n"
-	.string "an eye on it!$"
+	.string "Numa batalha em tempestade de areia,\n"
+	.string "fique de olho no HP dos seus Pokémon.\p"
+	.string "Eles podem desmaiar se você\n"
+	.string "não ficar de olho!$"
 
 Route111_Text_BeauIntro:
-	.string "Wearing these GO-GOGGLES makes me\n"
-	.string "feel like a superhero.\l"
-	.string "Right now, nobody can beat me!$"
+	.string "Usar esses GO-GOGGLES me faz\n"
+	.string "sentir um super-herói.\l"
+	.string "Agora, ninguém pode me vencer!$"
 
 Route111_Text_BeauDefeat:
-	.string "I can't win on spirit alone…$"
+	.string "Não dá para vencer só com entusiasmo…$"
 
 Route111_Text_BeauPostBattle:
-	.string "I'm going to be a real hero one day.\n"
-	.string "I'm going to work harder to make me\l"
-	.string "and my Pokémon stronger.$"
+	.string "Um dia vou ser um verdadeiro herói.\n"
+	.string "Vou me esforçar mais para deixar a mim\l"
+	.string "e aos meus Pokémon mais fortes!$"
 
 Route111_Text_BeckyIntro:
-	.string "I heard there are fossils to be found\n"
-	.string "in the desert. Where could they be?$"
+	.string "Ouvi dizer que há fósseis no deserto.\n"
+	.string "Onde será que estão?$"
 
 Route111_Text_BeckyDefeat:
-	.string "I came up short…$"
+	.string "Não dei conta…$"
 
 Route111_Text_BeckyPostBattle:
 	.string "If they can find fossils in the desert,\n"
