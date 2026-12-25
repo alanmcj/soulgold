@@ -4530,65 +4530,65 @@ Route132_Text_KiyoDefeat:
 	.string "Admito a derrota.$"
 
 Route132_Text_KiyoPostBattle:
-	.string "Urggh…\n"
-	.string "You're a Pokémon fanatic, aren't you?\p"
-	.string "You must contemplate Pokémon 24 hours\n"
-	.string "a day, don't you?$"
+	.string "Urgh…\n"
+	.string "Você é fanático por Pokémon, não é?\p"
+	.string "Deve pensar em Pokémon 24 horas\n"
+	.string "por dia, não é?$"
 
 Route132_Text_MakaylaIntro:
-	.string "I'm always with my husband,\n"
-	.string "but I can win even without him.$"
+	.string "Estou sempre com meu marido,\n"
+	.string "mas posso vencer mesmo sem ele.$"
 
 Route132_Text_MakaylaDefeat:
-	.string "Oh, I guess I wasn't good enough.$"
+	.string "Ah, acho que não fui boa o bastante.$"
 
 Route132_Text_MakaylaPostBattle:
-	.string "That young man over there looks just\n"
-	.string "like my husband when he was young.\p"
-	.string "He's making me blush!$"
+	.string "Aquele rapaz ali parece igualzinho\n"
+	.string "ao meu marido quando era jovem.\p"
+	.string "Ele me deixa corada!$"
 
 Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
+	.string "Alguém está me observando com atenção.\n"
+	.string "Foi você?$"
 
 Route132_Text_JonathanDefeat:
-	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
+	.string "Uau!\n"
+	.string "Isso é bem forte, sim!$"
 
 Route132_Text_JonathanPostBattle:
-	.string "I can't shake this feeling that\n"
-	.string "someone's watching me.\p"
-	.string "I can't concentrate!$"
+	.string "Não consigo me livrar da sensação de que\n"
+	.string "alguém está me observando.\p"
+	.string "Não consigo me concentrar!$"
 
 Route132_Text_PaxtonIntro:
-	.string "Now where could my wife have gone?\n"
-	.string "I'm always with her.\l"
-	.string "I wonder if I can win on my own.$"
+	.string "Onde será que minha esposa foi parar?\n"
+	.string "Eu estou sempre com ela.\l"
+	.string "Será que consigo vencer sozinho?$"
 
 Route132_Text_PaxtonDefeat:
-	.string "Ah, I see that I couldn't manage\n"
-	.string "to win on my own after all.$"
+	.string "Ah, vejo que não consegui vencer\n"
+	.string "sozinho, afinal.$"
 
 Route132_Text_PaxtonPostBattle:
-	.string "My wife must be looking for me.\n"
-	.string "I'd best go find her right away.$"
+	.string "Minha esposa deve estar me procurando.\n"
+	.string "É melhor ir encontrá-la logo.$"
 
 Route132_Text_DarcyIntro:
-	.string "I liked training here by myself.\n"
-	.string "It's awful that all these people came!$"
+	.string "Eu gostava de treinar aqui sozinha.\n"
+	.string "É péssimo que tanta gente tenha vindo!$"
 
 Route132_Text_DarcyDefeat:
-	.string "Okay! I won't complain about other\n"
-	.string "people being here.$"
+	.string "Tudo bem! Não vou reclamar de\n"
+	.string "outras pessoas estarem aqui.$"
 
 Route132_Text_DarcyPostBattle:
-	.string "I suppose I can partner up with that\n"
-	.string "old man and challenge that other team.$"
+	.string "Acho que posso fazer dupla com aquele\n"
+	.string "velhinho e desafiar aquela outra equipe.$"
 
 Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
-	.string "Let's battle!$"
+	.string "A correnteza trouxe você até aqui também?\n"
+	.string "Deve ser o destino.\l"
+	.string "Vamos batalhar!$"
 
 Route133_Text_FranklinDefeat:
 	.string "Strong!\n"
