@@ -1,58 +1,58 @@
 CableClub_Text_WelcomeWhichCableClubService:
-	.string "Welcome to the Pokémon CABLE\n"
-	.string "CLUB.\p"
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+	.string "Bem-vindo ao CLUBE DE CONEXÃO\n"
+	.string "Pokémon!\p"
+	.string "Qual dos nossos serviços\n"
+	.string "deseja usar?$"
 
 CableClub_Text_WhichService:
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+	.string "Qual dos nossos serviços\n"
+	.string "deseja usar?$"
 
 CableClub_Text_TradeUsingLinkCable::
-	.string "Trade Pokémon with another player\n"
-	.string "using a GBA Game Link cable.$"
+	.string "Trocar Pokémon com outro jogador\n"
+	.string "usando um cabo Game Link do GBA.$"
 
 CableClub_Text_BattleUsingLinkCable::
-	.string "You may battle another TRAINER\n"
-	.string "using a GBA Game Link cable.$"
+	.string "Você pode batalhar com outro TREINADOR\n"
+	.string "usando um cabo Game Link do GBA.$"
 
 CableClub_Text_RecordCornerUsingLinkCable::
-	.string "You can use the RECORD CORNER with\n"
-	.string "others using a GBA Game Link cable.$"
+	.string "Você pode usar o CANTO DE REGISTROS com\n"
+	.string "outros usando um cabo Game Link do GBA.$"
 
 @ Unused
 CableClub_Text_CloseThisMenu:
-	.string "Close this menu.$"
+	.string "Fechar este menu.$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle:
-	.string "For a DOUBLE BATTLE, you must\n"
-	.string "have at least two Pokémon.$"
+	.string "Para a BATALHA DUPLA, é preciso\n"
+	.string "ter pelo menos dois Pokémon.$"
 
 CableClub_Text_NeedTwoMonsToTrade:
-	.string "For trading, you must have at\n"
-	.string "least two Pokémon with you.$"
+	.string "Para trocar, é preciso ter\n"
+	.string "pelo menos dois Pokémon com você.$"
 
 CableClub_Text_CantTradeEnigmaBerry:
-	.string "A Pokémon holding the {STR_VAR_1}\n"
-	.string "BERRY can't be traded.$"
+	.string "Um Pokémon segurando a {STR_VAR_1}\n"
+	.string "BAYA não pode ser trocado.$"
 
 gText_PleaseWaitForLink::
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+	.string "Aguarde.\n"
+	.string "… … Botão B: Cancelar$"
 
 gText_ConfirmLinkWhenPlayersReady::
-	.string "When all players are ready…\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+	.string "Quando todos estiverem prontos…\n"
+	.string "Botão A: Confirmar\l"
+	.string "Botão B: Cancelar$"
 
 gText_ConfirmStartLinkWithXPlayers::
-	.string "Start link with {STR_VAR_1} players.\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+	.string "Iniciar conexão com {STR_VAR_1} jogadores.\n"
+	.string "Botão A: Confirmar\l"
+	.string "Botão B: Cancelar$"
 
 gText_AwaitingLinkup::
-	.string "Awaiting linkup…\n"
-	.string "… … B Button: Cancel$"
+	.string "Aguardando conexão…\n"
+	.string "… … Botão B: Cancelar$"
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
