@@ -664,105 +664,105 @@ gText_ApprenticeLevelModeThanks15::
 	.string "Vamos nos encontrar de novo!$"
 
 gText_ApprenticeWhatHeldItem0::
-	.string "Sigh… Sob…\n"
-	.string "Oh, {PLAYER}!\p"
-	.string "I'm all tangled up in a dilemma\n"
-	.string "that I can't decide.\p"
-	.string "I can't decide what I should make\n"
-	.string "my {STR_VAR_1} hold.\p"
-	.string "Please tell me, {PLAYER}.\n"
-	.string "What item should I make it hold?$"
+	.string "Suspiro… Soluço…\n"
+	.string "Ah, {PLAYER}!\p"
+	.string "Estou em um dilema\n"
+	.string "e não consigo decidir.\p"
+	.string "Não consigo decidir qual item\n"
+	.string "meu {STR_VAR_1} deve segurar.\p"
+	.string "Por favor, me diga, {PLAYER}.\n"
+	.string "Qual item devo fazer ele segurar?$"
 
 gText_ApprenticeHoldNothing0::
-	.string "Oh, really? I shouldn't make\n"
-	.string "my {STR_VAR_1} hold anything?$"
+	.string "Ah, sério? Não devo fazer\n"
+	.string "meu {STR_VAR_1} segurar nada?$"
 
 gText_ApprenticeThanksNoHeldItem0::
-	.string "Oh, okay! I'm delighted it's settled!\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Thank you so much!$"
+	.string "Ah, tudo bem! Fico feliz que foi resolvido!\n"
+	.string "Incrível! Demais! Auuuh!\p"
+	.string "Muito obrigado!$"
 
 gText_ApprenticeThanksHeldItem0::
-	.string "Oh, I'm so glad…\n"
-	.string "I think I have that {STR_VAR_1}, too.\p"
-	.string "I'm delighted it's settled!\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Thank you so much!$"
+	.string "Ah, que alegria…\n"
+	.string "Acho que eu também tenho esse {STR_VAR_1}.\p"
+	.string "Fico feliz que foi resolvido!\n"
+	.string "Incrível! Demais! Auuuh!\p"
+	.string "Muito obrigado!$"
 
 gText_ApprenticeItemAlreadyRecommended0::
-	.string "Waaaah! Please don't be mean!\p"
-	.string "That item {STR_VAR_1} was already\n"
-	.string "recommended to me before, sob…\p"
-	.string "Or do you mean I shouldn't make\n"
-	.string "my {STR_VAR_2} hold anything?$"
+	.string "Waaaah! Por favor, não seja mau!\p"
+	.string "Esse item {STR_VAR_1} já\n"
+	.string "foi recomendado para mim antes, soluço…\p"
+	.string "Ou você quer dizer que eu não devo fazer\n"
+	.string "meu {STR_VAR_2} segurar nada?$"
 
 gText_ApprenticeWhatHeldItem1::
-	.string "Yay! It's {PLAYER}!\n"
-	.string "Great! I wanted to ask you something!\p"
-	.string "Do you make your Pokémon hold items?\n"
-	.string "I want to make mine hold items, but…\p"
-	.string "What item would be good for\n"
-	.string "{STR_VAR_1} to hold?\p"
-	.string "What do you think?$"
+	.string "Iupi! É você, {PLAYER}!\n"
+	.string "Ótimo! Queria perguntar uma coisa!\p"
+	.string "Você faz seus Pokémon segurarem itens?\n"
+	.string "Quero que os meus segurem, mas…\p"
+	.string "Qual item seria bom para\n"
+	.string "{STR_VAR_1} segurar?\p"
+	.string "O que acha?$"
 
 gText_ApprenticeHoldNothing1::
-	.string "Huh? You mean my {STR_VAR_1} doesn't\n"
-	.string "have to hold anything?$"
+	.string "Hã? Quer dizer que meu {STR_VAR_1}\n"
+	.string "não precisa segurar nada?$"
 
 gText_ApprenticeThanksNoHeldItem1::
-	.string "Oh, I get it! I'll do that!\n"
-	.string "Thanks for teaching me!$"
+	.string "Ah, entendi! Vou fazer isso!\n"
+	.string "Obrigado por me ensinar!$"
 
 gText_ApprenticeThanksHeldItem1::
-	.string "Oh, wow! One {STR_VAR_1}, huh?\n"
-	.string "Okay, I'll do that!\p"
-	.string "Thanks for teaching me!$"
+	.string "Ah, uau! Um {STR_VAR_1}, né?\n"
+	.string "Certo, vou fazer isso!\p"
+	.string "Obrigado por me ensinar!$"
 
 gText_ApprenticeItemAlreadyRecommended1::
-	.string "Oh, uh, no, that's not what I meant.\n"
-	.string "I want to know about a different item\l"
-	.string "than the ones I already know.\p"
-	.string "Or do you mean that my Pokémon doesn't\n"
-	.string "have to hold anything this time?$"
+	.string "Ah, não, não é isso que eu quis dizer.\n"
+	.string "Quero saber sobre um item diferente\l"
+	.string "dos que já conheço.\p"
+	.string "Ou você quer dizer que meu Pokémon não\n"
+	.string "precisa segurar nada desta vez?$"
 
 gText_ApprenticeWhatHeldItem2::
-	.string "{PLAYER}, hello!\n"
-	.string "It's about my {STR_VAR_1}…\p"
-	.string "I want to make it hold a good item.\n"
-	.string "What would be good for it?$"
+	.string "{PLAYER}, oi!\n"
+	.string "É sobre o meu {STR_VAR_1}…\p"
+	.string "Quero que ele segure um bom item.\n"
+	.string "O que seria bom para ele?$"
 
 gText_ApprenticeHoldNothing2::
-	.string "Oh, then my {STR_VAR_1} doesn't have\n"
-	.string "to hold anything?$"
+	.string "Ah, então meu {STR_VAR_1} não\n"
+	.string "precisa segurar nada?$"
 
 gText_ApprenticeThanksNoHeldItem2::
-	.string "Okay, I got it!\n"
-	.string "See you again!$"
+	.string "Certo, entendi!\n"
+	.string "Até a próxima!$"
 
 gText_ApprenticeThanksHeldItem2::
-	.string "Oh, the item {STR_VAR_1}?\n"
-	.string "Understood!\p"
-	.string "I'll do my best to find one!\n"
-	.string "See you again!$"
+	.string "Ah, o item {STR_VAR_1}?\n"
+	.string "Entendido!\p"
+	.string "Vou me esforçar para encontrar um!\n"
+	.string "Até a próxima!$"
 
 gText_ApprenticeItemAlreadyRecommended2::
-	.string "Somebody taught me about\n"
-	.string "the {STR_VAR_1} already.\p"
-	.string "I want my Pokémon to hold a different\n"
-	.string "kind of item.\p"
-	.string "Or do you think {STR_VAR_2} doesn't\n"
-	.string "have to hold anything?$"
+	.string "Alguém já me ensinou sobre\n"
+	.string "o {STR_VAR_1}.\p"
+	.string "Quero que meu Pokémon segure um tipo\n"
+	.string "diferente de item.\p"
+	.string "Ou você acha que {STR_VAR_2} não\n"
+	.string "precisa segurar nada?$"
 
 gText_ApprenticeWhatHeldItem3::
-	.string "Hello, {PLAYER}…\n"
-	.string "I'm sorry to disturb you, but I have\l"
-	.string "something else I wanted to ask you.\p"
-	.string "I don't think I'm good enough to win\n"
-	.string "matches on my own, so I'm thinking of\l"
-	.string "making my {STR_VAR_1} hold an item.\p"
-	.string "But I don't know what would be good.\p"
-	.string "{PLAYER}, please, could you decide\n"
-	.string "for me?$"
+	.string "Olá, {PLAYER}…\n"
+	.string "Me desculpe por incomodar, mas tenho\l"
+	.string "outra coisa que queria perguntar.\p"
+	.string "Acho que não sou bom o bastante para\n"
+	.string "vencer partidas sozinho, então penso em\l"
+	.string "fazer meu {STR_VAR_1} segurar um item.\p"
+	.string "Mas não sei qual seria bom.\p"
+	.string "{PLAYER}, por favor, pode decidir\n"
+	.string "por mim?$"
 
 gText_ApprenticeHoldNothing3::
 	.string "A Pokémon belonging to someone like me\n"
