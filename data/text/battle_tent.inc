@@ -213,76 +213,76 @@ VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize:
 	.string "de 3 vitórias, entregamos este prêmio.$"
 
 SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Welcome to the BATTLE TENT\n"
-	.string "SLATEPORT SITE!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Tournament.$"
+	.string "Bem-vindo à TENDA DE BATALHA\n"
+	.string "UNIDADE SLATEPORT!\p"
+	.string "Sou seu guia no Torneio de\n"
+	.string "Troca de Batalha.$"
 
 SlateportCity_BattleTentLobby_Text_TakeChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap challenge?$"
+	.string "Deseja participar do desafio\n"
+	.string "de Troca de Batalha?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSlateportTent:
-	.string "Here at the SLATEPORT BATTLE TENT,\n"
-	.string "we hold Battle Swap events\l"
-	.string "using rental Pokémon.\p"
-	.string "First, you will be loaned three\n"
-	.string "Pokémon specifically for this event.\p"
-	.string "Using the supplied rental Pokémon,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental Pokémon.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win three times in\l"
-	.string "a row, you will earn a fine prize.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "Aqui, na TENDA DE BATALHA DE SLATEPORT,\n"
+	.string "realizamos eventos de Troca de Batalha\l"
+	.string "com Pokémon alugados.\p"
+	.string "Primeiro, você receberá emprestados três\n"
+	.string "Pokémon especialmente para este evento.\p"
+	.string "Usando os Pokémon alugados fornecidos,\n"
+	.string "você deve realizar uma BATALHA SIMPLES.\p"
+	.string "Se vencer, poderá trocar\n"
+	.string "um dos seus Pokémon alugados.\p"
+	.string "Repita este ciclo de batalhar e\n"
+	.string "trocar. Se vencer três vezes\l"
+	.string "seguidas, ganhará um ótimo prêmio.\p"
+	.string "Se quiser interromper seu\n"
+	.string "desafio, salve o jogo.\p"
+	.string "Se não salvar antes de interromper,\n"
+	.string "será desclassificado.$"
 
 SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+	.string "Aguardamos sua próxima visita.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Level 100?$"
+	.string "Em qual nível deseja desafiar?\n"
+	.string "Nível 50 ou Nível 100?$"
 
 SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save data. Is that okay?$"
+	.string "Antes de começar o desafio,\n"
+	.string "preciso salvar os dados. Pode ser?$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping:
-	.string "Okay, I will hold your Pokémon for\n"
-	.string "safekeeping while you compete.$"
+	.string "Certo, vou guardar seus Pokémon\n"
+	.string "com segurança enquanto você compete.$"
 
 SlateportCity_BattleTentLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+	.string "Por favor, por este lado.$"
 
 SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+	.string "Muito obrigado por participar!\p"
+	.string "Vou devolver seus Pokémon em troca\n"
+	.string "dos Pokémon alugados.\p"
+	.string "Também preciso salvar os resultados\n"
+	.string "do evento. Aguarde, por favor.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.$"
+	.string "Vou devolver seus Pokémon em troca\n"
+	.string "dos Pokémon alugados.$"
 
 SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons:
-	.string "Congratulations!\n"
-	.string "You've won three straight matches!\p"
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+	.string "Parabéns!\n"
+	.string "Você venceu três partidas seguidas!\p"
+	.string "Vou devolver seus Pokémon em troca\n"
+	.string "dos Pokémon alugados.\p"
+	.string "Também preciso salvar os resultados\n"
+	.string "do evento. Aguarde, por favor.$"
 
 SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
-	.string "In recognition of your 3-win streak,\n"
-	.string "we award you this prize.$"
+	.string "Em reconhecimento à sua sequência\n"
+	.string "de 3 vitórias, entregamos este prêmio.$"
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
 	.string "Oh?\n"
