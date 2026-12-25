@@ -2021,71 +2021,71 @@ Route115_Text_TimothyRematchIntro:
 	.string "Venha, faça-me companhia!$"
 
 Route115_Text_TimothyRematchDefeat:
-	.string "As strong as ever!$"
+	.string "Tão forte quanto sempre!$"
 
 Route115_Text_TimothyPostRematch:
-	.string "All it takes is effort!\p"
-	.string "I lost because I haven't put in enough\n"
-	.string "effort!$"
+	.string "Basta se esforçar!\p"
+	.string "Perdi porque não me esforcei\n"
+	.string "o bastante!$"
 
 Route115_Text_KoichiIntro:
-	.string "You!\p"
-	.string "My MACHOP!\p"
-	.string "Demand a battle!$"
+	.string "Você!\p"
+	.string "Meu MACHOP!\p"
+	.string "Exijo uma batalha!$"
 
 Route115_Text_KoichiDefeat:
-	.string "Ouch, ouch, ouch!$"
+	.string "Ai, ai, ai!$"
 
 Route115_Text_KoichiPostBattle:
-	.string "My MACHOP crew!\p"
-	.string "So long as they seek power, I will\n"
-	.string "grow strong with them!$"
+	.string "Minha turma de MACHOP!\p"
+	.string "Desde que busquem poder, eu vou\n"
+	.string "crescer forte junto com eles!$"
 
 Route115_Text_NobIntro:
-	.string "My strongest skill is busting bricks\n"
-	.string "with my forehead!$"
+	.string "Minha habilidade mais forte é quebrar\n"
+	.string "tijolos com a testa!$"
 
 Route115_Text_NobDefeat:
-	.string "Ugwaaaah!\n"
-	.string "My head is busted!$"
+	.string "Uuuaaah!\n"
+	.string "Minha cabeça quebrou!$"
 
 Route115_Text_NobPostBattle:
-	.string "I've been teaching my Pokémon karate.\p"
-	.string "It looks like they'll get a lot better\n"
-	.string "than me. I'm excited about that.$"
+	.string "Estou ensinando karatê aos meus Pokémon.\p"
+	.string "Parece que eles vão ficar bem melhores\n"
+	.string "do que eu. Estou animado com isso.$"
 
 Route115_Text_NobRegister:
-	.string "You impress me! Give me a rematch\n"
-	.string "after I redo my training!$"
+	.string "Você me impressionou! Me dê uma revanche\n"
+	.string "depois que eu refizer meu treino!$"
 
 Route115_Text_NobRematchIntro:
-	.string "After you beat me, we trained hard to\n"
-	.string "improve our skills.\l"
-	.string "Come on, give us a rematch!$"
+	.string "Depois que você me venceu, treinamos muito\n"
+	.string "para melhorar.\l"
+	.string "Vamos, nos dê uma revanche!$"
 
 Route115_Text_NobRematchDefeat:
-	.string "Ugwaaah!\n"
-	.string "We lost again!$"
+	.string "Uuuaaah!\n"
+	.string "Perdemos de novo!$"
 
 Route115_Text_NobPostRematch:
-	.string "My Pokémon will grow stronger!\n"
-	.string "I'll redouble my training!$"
+	.string "Meus Pokémon vão ficar mais fortes!\n"
+	.string "Vou redobrar meu treino!$"
 
 Route115_Text_CyndyIntro:
-	.string "This beach is my secret training spot!\n"
-	.string "Don't come butting in!$"
+	.string "Esta praia é meu local secreto de treino!\n"
+	.string "Não venha se intrometer!$"
 
 Route115_Text_CyndyDefeat:
-	.string "I haven't trained enough!$"
+	.string "Ainda não treinei o bastante!$"
 
 Route115_Text_CyndyPostBattle:
-	.string "The sand acts as a cushion to reduce\n"
-	.string "impact and prevent injury.\l"
-	.string "This is the perfect place to train.$"
+	.string "A areia funciona como um amortecedor para\n"
+	.string "reduzir o impacto e evitar lesões.\l"
+	.string "Este é o lugar perfeito para treinar.$"
 
 Route115_Text_CyndyRegister:
-	.string "Okay, fine, you're free to come here.\n"
-	.string "In return, I'd like to battle you again.$"
+	.string "Tudo bem, você pode vir aqui.\n"
+	.string "Em troca, quero batalhar com você de novo.$"
 
 Route115_Text_CyndyRematchIntro:
 	.string "Okay, let's get this battle on!$"
