@@ -4412,63 +4412,63 @@ Route131_Text_SusiePostBattle:
 	.string "Ele é perdidamente apaixonado pelo mar!$"
 
 Route131_Text_KaraIntro:
-	.string "Why do men love bathing suits so much?\p"
-	.string "They all ogle me!$"
+	.string "Por que os homens adoram tanto maiôs?\p"
+	.string "Todos ficam me secando!$"
 
 Route131_Text_KaraDefeat:
-	.string "I'm out of my depth!$"
+	.string "Estou fora do meu alcance!$"
 
 Route131_Text_KaraPostBattle:
-	.string "Maybe it's not my bathing suit that\n"
-	.string "makes men look. It must be my beauty!$"
+	.string "Talvez não seja o maiô que\n"
+	.string "faz os homens olharem. Deve ser a beleza!$"
 
 Route131_Text_ReliIntro:
-	.string "RELI: We'll work together as siblings\n"
-	.string "to take you on!$"
+	.string "RELI: Vamos trabalhar juntos, como irmãos,\n"
+	.string "para enfrentar você!$"
 
 Route131_Text_ReliDefeat:
-	.string "RELI: We couldn't win even though we\n"
-	.string "worked together…$"
+	.string "RELI: Não conseguimos vencer, mesmo\n"
+	.string "trabalhando juntos…$"
 
 Route131_Text_ReliPostBattle:
-	.string "RELI: The people of PACIFIDLOG are\n"
-	.string "together with the sea and Pokémon from\l"
-	.string "the time they are born.$"
+	.string "RELI: O povo de PACIFIDLOG vive\n"
+	.string "junto com o mar e os Pokémon desde\l"
+	.string "que nasce.$"
 
 Route131_Text_ReliNotEnoughMons:
-	.string "RELI: You don't have two Pokémon?\n"
-	.string "We can't enjoy a battle, then.$"
+	.string "RELI: Você não tem dois Pokémon?\n"
+	.string "Então não dá para batalharmos.$"
 
 Route131_Text_IanIntro:
-	.string "IAN: I'm doing my best together with\n"
-	.string "my sis!$"
+	.string "IAN: Estou dando o meu melhor junto\n"
+	.string "com a minha irmã!$"
 
 Route131_Text_IanDefeat:
-	.string "IAN: I did my best with my sis,\n"
-	.string "but we still couldn't win…$"
+	.string "IAN: Dei o meu melhor com a minha irmã,\n"
+	.string "mas mesmo assim não vencemos…$"
 
 Route131_Text_IanPostBattle:
-	.string "IAN: You know how PACIFIDLOG is\n"
-	.string "a floating town?\p"
-	.string "So, wherever there is the sea,\n"
-	.string "that's a part of PACIFIDLOG!$"
+	.string "IAN: Você sabe que PACIFIDLOG é\n"
+	.string "uma cidade flutuante?\p"
+	.string "Então, onde houver mar,\n"
+	.string "isso faz parte de PACIFIDLOG!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "IAN: If you have two Pokémon,\n"
-	.string "we'll take you on!$"
+	.string "IAN: Se você tiver dois Pokémon,\n"
+	.string "enfrentamos você!$"
 
 Route131_Text_TaliaIntro:
-	.string "If you can beat me, I'll give you some\n"
-	.string "great information!$"
+	.string "Se você conseguir me vencer, eu\n"
+	.string "dou uma ótima informação!$"
 
 Route131_Text_TaliaDefeat:
-	.string "Oh?\n"
-	.string "Did I lose?$"
+	.string "Ah?\n"
+	.string "Eu perdi?$"
 
 Route131_Text_TaliaPostBattle:
-	.string "There is an odd place nearby.\n"
-	.string "There's a huge tower there.\l"
-	.string "Why don't you go take a look?$"
+	.string "Há um lugar estranho por perto.\n"
+	.string "Tem uma torre enorme lá.\l"
+	.string "Por que não vai dar uma olhada?$"
 
 Route131_Text_KevinIntro:
 	.string "The people of PACIFIDLOG are\n"
