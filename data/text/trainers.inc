@@ -2488,69 +2488,69 @@ Route117_Text_AnnaAndMegRegister:
 	.string "calmamente! Você vai voltar, não vai?$"
 
 Route117_Text_AnnaNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two Pokémon with you.$"
+	.string "ANNA: Se quiser batalhar contra nós,\n"
+	.string "traga dois Pokémon.$"
 
 Route117_Text_MegIntro:
-	.string "MEG: I'm going to tag up with my super\n"
-	.string "senior student partner and beat you!$"
+	.string "MEG: Vou formar dupla com minha\n"
+	.string "super veterana e vencer você!$"
 
 Route117_Text_MegDefeat:
-	.string "MEG: Oh, no!\n"
-	.string "I'm sorry, ANNA! I let you down…$"
+	.string "MEG: Ah, não!\n"
+	.string "Desculpa, ANNA! Eu decepcionei você…$"
 
 Route117_Text_MegPostBattle:
-	.string "MEG: I dragged ANNA down…\n"
-	.string "If I didn't, she would have won!$"
+	.string "MEG: Eu atrapalhei a ANNA…\n"
+	.string "Se não fosse por mim, ela teria vencido!$"
 
 Route117_Text_MegNotEnoughMons:
-	.string "MEG: Do you only have one Pokémon?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Você só tem um Pokémon?\n"
+	.string "Então não podemos batalhar com você.\p"
+	.string "Queremos uma batalha em 2 contra 2.$"
 
 Route117_Text_AnnaRematchIntro:
-	.string "ANNA: I can't keep losing in front of\n"
-	.string "my junior partner, right?$"
+	.string "ANNA: Não posso perder de novo na frente\n"
+	.string "da minha parceira júnior, né?$"
 
 Route117_Text_AnnaRematchDefeat:
-	.string "ANNA: I couldn't get into the groove.$"
+	.string "ANNA: Não consegui entrar no ritmo.$"
 
 Route117_Text_AnnaPostRematch:
-	.string "ANNA: Your Pokémon have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: Seus Pokémon têm boas\n"
+	.string "combinações.\p"
+	.string "Eu diria que você só fica atrás de nós!$"
 
 Route117_Text_AnnaRematchNotEnoughMons:
-	.string "ANNA: If you want to battle us,\n"
-	.string "bring two Pokémon with you.$"
+	.string "ANNA: Se quiser batalhar contra nós,\n"
+	.string "traga dois Pokémon.$"
 
 Route117_Text_MegRematchIntro:
-	.string "MEG: I'm going to tag up with my\n"
-	.string "senior partner and win this time!$"
+	.string "MEG: Vou formar dupla com minha\n"
+	.string "veterana e vencer desta vez!$"
 
 Route117_Text_MegRematchDefeat:
-	.string "MEG: Too strong!$"
+	.string "MEG: Forte demais!$"
 
 Route117_Text_MegPostRematch:
-	.string "MEG: I battled together with my\n"
-	.string "senior partner, but we lost…\p"
-	.string "That's so discouraging…$"
+	.string "MEG: Batalhei junto com minha veterana,\n"
+	.string "mas perdemos…\p"
+	.string "Que desanimador…$"
 
 Route117_Text_MegRematchNotEnoughMons:
-	.string "MEG: Do you only have one Pokémon?\n"
-	.string "We can't battle with you, then.\p"
-	.string "We want to have a 2-on-2 battle.$"
+	.string "MEG: Você só tem um Pokémon?\n"
+	.string "Então não podemos batalhar com você.\p"
+	.string "Queremos uma batalha em 2 contra 2.$"
 
 Route117_Text_MelinaIntro:
-	.string "Isn't it nice? To battle while looking\n"
-	.string "at pretty flowers?$"
+	.string "Não é gostoso? Batalhar enquanto\n"
+	.string "olha para flores bonitas?$"
 
 Route117_Text_MelinaDefeat:
-	.string "Oh, that's quite impressive!$"
+	.string "Ah, isso foi bem impressionante!$"
 
 Route117_Text_MelinaPostBattle:
-	.string "It feels wonderful to go for a jog\n"
-	.string "while looking at flowers.$"
+	.string "É maravilhoso fazer uma corrida\n"
+	.string "olhando para as flores.$"
 
 Route117_Text_BrandiIntro:
 	.string "Let me demonstrate the power\n"
