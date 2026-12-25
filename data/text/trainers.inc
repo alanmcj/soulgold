@@ -2088,68 +2088,68 @@ Route115_Text_CyndyRegister:
 	.string "Em troca, quero batalhar com você de novo.$"
 
 Route115_Text_CyndyRematchIntro:
-	.string "Okay, let's get this battle on!$"
+	.string "Certo, vamos começar a batalha!$"
 
 Route115_Text_CyndyRematchDefeat:
-	.string "I can battle but my Pokémon…$"
+	.string "Consigo batalhar, mas meus Pokémon…$"
 
 Route115_Text_CyndyPostRematch:
-	.string "Even when I lose, I still get some\n"
-	.string "enjoyment out of it.\l"
-	.string "It must be that I love Pokémon.$"
+	.string "Mesmo quando perco, ainda me divirto\n"
+	.string "um pouco.\l"
+	.string "Deve ser porque eu amo Pokémon.$"
 
 Route115_Text_HectorIntro:
-	.string "I have a rare Pokémon!\n"
-	.string "Would you like me to show you?$"
+	.string "Tenho um Pokémon raro!\n"
+	.string "Quer que eu mostre a você?$"
 
 Route115_Text_HectorDefeat:
-	.string "You…\n"
-	.string "You want my Pokémon, don't you?$"
+	.string "Você…\n"
+	.string "Você quer o meu Pokémon, não quer?$"
 
 Route115_Text_HectorPostBattle:
-	.string "I have this rare Pokémon.\n"
-	.string "It's enough to keep me satisfied.$"
+	.string "Eu tenho este Pokémon raro.\n"
+	.string "Ele basta para me deixar satisfeito.$"
 
 Route115_Text_KyraIntro:
-	.string "I'll battle while I'm running!\n"
-	.string "Try to keep up with me!$"
+	.string "Vou batalhar enquanto corro!\n"
+	.string "Tente me acompanhar!$"
 
 Route115_Text_KyraDefeat:
-	.string "Gasp, gasp…$"
+	.string "Ufa, ufa…$"
 
 Route115_Text_KyraPostBattle:
-	.string "I made the mistake of trying to battle\n"
-	.string "while running!\p"
-	.string "I should take a run to calm down…$"
+	.string "Cometi o erro de tentar batalhar\n"
+	.string "correndo!\p"
+	.string "Devo dar uma volta para me acalmar…$"
 
 Route115_Text_JaidenIntro:
-	.string "Take that!\n"
-	.string "Ultra Pokémon ninja attack!$"
+	.string "Toma essa!\n"
+	.string "Ataque ninja Ultra Pokémon!$"
 
 Route115_Text_JaidenDefeat:
 	.string "Waaah!\n"
-	.string "Our strategy failed!$"
+	.string "Nossa estratégia falhou!$"
 
 Route115_Text_JaidenPostBattle:
-	.string "But my Pokémon were ultra,\n"
-	.string "weren't they?$"
+	.string "Mas meus Pokémon eram ultra,\n"
+	.string "não eram?$"
 
 Route115_Text_HeleneIntro:
-	.string "My Pokémon have black belt-level\n"
-	.string "strength!$"
+	.string "Meus Pokémon têm força\n"
+	.string "de faixa-preta!$"
 
 Route115_Text_HeleneDefeat:
-	.string "This is too humiliating!$"
+	.string "Isso é humilhante demais!$"
 
 Route115_Text_HelenePostBattle:
-	.string "I rarely meet anyone who's better\n"
-	.string "than me…\p"
-	.string "I get it now!\n"
-	.string "You're a GYM LEADER, aren't you?$"
+	.string "Raramente encontro alguém melhor\n"
+	.string "do que eu…\p"
+	.string "Agora entendi!\n"
+	.string "Você é um LÍDER DE GINÁSIO, não é?$"
 
 Route115_Text_AlixIntro:
-	.string "Our eyes met!\n"
-	.string "There's no getting away now!$"
+	.string "Nossos olhos se cruzaram!\n"
+	.string "Não tem mais como escapar!$"
 
 Route115_Text_AlixDefeat:
 	.string "Gah!\n"
