@@ -3420,67 +3420,67 @@ Route123_Text_JackiRegister:
 	.string "Pode ser?$"
 
 Route123_Text_JackiRematchIntro:
-	.string "Have you awoken the psychic powers\n"
-	.string "within you?$"
+	.string "Você despertou os poderes psíquicos\n"
+	.string "dentro de você?$"
 
 Route123_Text_JackiRematchDefeat:
-	.string "Astounding!$"
+	.string "Impressionante!$"
 
 Route123_Text_JackiPostRematch:
-	.string "Your power with Pokémon…\n"
-	.string "That could be a psychic power, too.$"
+	.string "Seu poder com os Pokémon…\n"
+	.string "Isso também pode ser um poder psíquico.$"
 
 Route123_Text_MiuIntro:
-	.string "MIU: Hello, Trainer. I hope your\n"
-	.string "Pokémon won't cry when they lose.$"
+	.string "MIU: Olá, Treinador. Espero que seus\n"
+	.string "Pokémon não chorem quando perderem.$"
 
 Route123_Text_MiuDefeat:
-	.string "MIU: Uh-oh, we lost.$"
+	.string "MIU: Ops, perdemos.$"
 
 Route123_Text_MiuPostBattle:
-	.string "MIU: Trainer, your Pokémon are\n"
-	.string "strong because you are friends.$"
+	.string "MIU: Treinador, seus Pokémon são\n"
+	.string "fortes porque são amigos.$"
 
 Route123_Text_MiuNotEnoughMons:
-	.string "MIU: It's no fun to battle if you\n"
-	.string "don't have two Pokémon.$"
+	.string "MIU: Não tem graça batalhar se você\n"
+	.string "não tiver dois Pokémon.$"
 
 Route123_Text_YukiIntro:
-	.string "YUKI: Okay!\n"
-	.string "We're beating the Trainer's Pokémon!$"
+	.string "YUKI: Certo!\n"
+	.string "Vamos vencer os Pokémon do Treinador!$"
 
 Route123_Text_YukiDefeat:
-	.string "YUKI: Uh-oh, we lost.$"
+	.string "YUKI: Ops, perdemos.$"
 
 Route123_Text_YukiPostBattle:
-	.string "YUKI: Why are you so strong?\n"
-	.string "We've never lost before.$"
+	.string "YUKI: Por que você é tão forte?\n"
+	.string "Nunca perdemos antes.$"
 
 Route123_Text_YukiNotEnoughMons:
-	.string "YUKI: It's no fun to battle if you\n"
-	.string "don't have two Pokémon.$"
+	.string "YUKI: Não tem graça batalhar se você\n"
+	.string "não tiver dois Pokémon.$"
 
 Route123_Text_KindraIntro:
 	.string "MT. PYRE…\n"
-	.string "Where the spirits of Pokémon sleep…\l"
-	.string "Will your Pokémon sleep?$"
+	.string "Onde dormem os espíritos dos Pokémon…\l"
+	.string "Seus Pokémon vão dormir?$"
 
 Route123_Text_KindraDefeat:
-	.string "Overflowing with vitality…$"
+	.string "Transbordando de vitalidade…$"
 
 Route123_Text_KindraPostBattle:
 	.string "MT. PYRE…\n"
-	.string "Where the spirits of Pokémon sleep…\p"
-	.string "It must overflow with a power that\n"
-	.string "soothes spirits…$"
+	.string "Onde dormem os espíritos dos Pokémon…\p"
+	.string "Deve transbordar de um poder que\n"
+	.string "acalma os espíritos…$"
 
 Route123_Text_FernandoIntro:
-	.string "I'll turn your lights out while\n"
-	.string "I rip through this tune!$"
+	.string "Vou apagar suas luzes enquanto\n"
+	.string "toco essa música!$"
 
 Route123_Text_FernandoDefeat:
-	.string "Hey, hold it!\n"
-	.string "I was still playing the intro!$"
+	.string "Ei, espera!\n"
+	.string "Eu ainda estava tocando a introdução!$"
 
 Route123_Text_FernandoPostBattle:
 	.string "You're rock steady.\n"
