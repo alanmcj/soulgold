@@ -1813,71 +1813,71 @@ Route114_Text_LucasPostBattle:
 	.string "com nevascas e avalanches.$"
 
 Route114_Text_ShaneIntro:
-	.string "Camping's fun! You can fish, roast\n"
-	.string "marshmallows, and tell spooky stories!\p"
-	.string "But the best of all are the Pokémon\n"
-	.string "battles!$"
+	.string "Acampar é divertido! Dá para pescar, assar\n"
+	.string "marshmallows e contar histórias de terror!\p"
+	.string "Mas o melhor de tudo são as\n"
+	.string "batalhas Pokémon!$"
 
 Route114_Text_ShaneDefeat:
-	.string "Way too strong!$"
+	.string "Forte demais!$"
 
 Route114_Text_ShanePostBattle:
-	.string "I think it's great that I can go\n"
-	.string "camping with my Pokémon.$"
+	.string "Acho ótimo que posso acampar\n"
+	.string "com meus Pokémon.$"
 
 Route114_Text_NancyIntro:
-	.string "I need to exercise after a meal.\n"
-	.string "Let's have a match!$"
+	.string "Preciso me exercitar depois de comer.\n"
+	.string "Vamos batalhar!$"
 
 Route114_Text_NancyDefeat:
-	.string "Oh, no!$"
+	.string "Ah, não!$"
 
 Route114_Text_NancyPostBattle:
-	.string "I just had a tasty meal.\n"
-	.string "I'm getting drowsy…$"
+	.string "Acabei de comer uma refeição deliciosa.\n"
+	.string "Estou ficando sonolenta…$"
 
 Route114_Text_SteveIntro:
-	.string "Ufufufufufu…\n"
-	.string "Want to battle against my Pokémon?$"
+	.string "Ufufufufu…\n"
+	.string "Quer batalhar contra os meus Pokémon?$"
 
 Route114_Text_SteveDefeat:
-	.string "M-My Pokémon…$"
+	.string "M-meu Pokémon…$"
 
 Route114_Text_StevePostBattle:
-	.string "A big body that's all lumpy and hard,\n"
-	.string "enormous horns, and vicious fangs…\p"
-	.string "Ufufufufu…\n"
-	.string "I wish I had a Pokémon like that…$"
+	.string "Um corpo grande, todo cheio de calombos\n"
+	.string "e duro, chifres enormes e presas cruéis…\p"
+	.string "Ufufufu…\n"
+	.string "Queria ter um Pokémon assim…$"
 
 Route114_Text_SteveRegister:
-	.string "Don't forget what you've done to me!\n"
-	.string "I'll make it so you can't forget!$"
+	.string "Não esqueça o que você fez comigo!\n"
+	.string "Vou fazer você nunca esquecer!$"
 
 Route114_Text_SteveRematchIntro:
-	.string "Ufufufufufu…\n"
-	.string "Come on, battle my Pokémon…$"
+	.string "Ufufufufu…\n"
+	.string "Vamos, batalhe com meus Pokémon…$"
 
 Route114_Text_SteveRematchDefeat:
-	.string "I feel so lucky getting to see your\n"
-	.string "Pokémon…$"
+	.string "Me sinto tão sortudo por ver\n"
+	.string "seus Pokémon…$"
 
 Route114_Text_StevePostRematch:
-	.string "Ufufufufufu…\p"
-	.string "When I see Pokémon battling, I get all\n"
-	.string "shivery and shaky…$"
+	.string "Ufufufu…\p"
+	.string "Quando vejo Pokémon batalhando, eu fico\n"
+	.string "todo arrepiado e trêmulo…$"
 
 Route114_Text_BernieIntro:
-	.string "If you're lighting a campfire,\n"
-	.string "make sure you have water handy.$"
+	.string "Se for acender uma fogueira,\n"
+	.string "tenha água por perto.$"
 
 Route114_Text_BernieDefeat:
-	.string "Thanks for dousing my fire!$"
+	.string "Obrigado por apagar meu fogo!$"
 
 Route114_Text_BerniePostBattle:
-	.string "You really do have to be careful with\n"
-	.string "any sort of fire in a forest.\p"
-	.string "Don't ever underestimate the power\n"
-	.string "of fire.$"
+	.string "Você realmente precisa ter cuidado com\n"
+	.string "qualquer tipo de fogo numa floresta.\p"
+	.string "Nunca subestime o poder\n"
+	.string "do fogo.$"
 
 Route114_Text_BernieRegister:
 	.string "You set my spirit on fire.\n"
