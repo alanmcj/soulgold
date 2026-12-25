@@ -4700,73 +4700,73 @@ Route134_Text_AlexDefeat:
 	.string "Esgotado de novo…$"
 
 Route134_Text_AlexPostBattle:
-	.string "My BIRD Pokémon get tired quickly after\n"
-	.string "a long flight…$"
+	.string "Meus Pokémon VOADORES cansam rápido\n"
+	.string "depois de um longo voo…$"
 
 Route134_Text_HitoshiIntro:
-	.string "You're a Pokémon Trainer.\n"
-	.string "No need for words. We battle now.$"
+	.string "Você é um Treinador Pokémon.\n"
+	.string "Não precisamos de palavras. Vamos lutar.$"
 
 Route134_Text_HitoshiDefeat:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed…$"
+	.string "Fui eu quem desafiou você e perdi.\n"
+	.string "Estou profundamente envergonhado…$"
 
 Route134_Text_AaronIntro:
-	.string "The savage tide in this area serves to\n"
-	.string "make us stronger than ever.$"
+	.string "A maré selvagem desta área nos torna\n"
+	.string "mais fortes do que nunca.$"
 
 Route134_Text_AaronDefeat:
-	.string "I willingly concede defeat.$"
+	.string "Admito minha derrota de bom grado.$"
 
 Route134_Text_AaronPostBattle:
-	.string "We will return for more training at\n"
+	.string "Voltaremos para mais treinos em\n"
 	.string "METEOR FALLS.\p"
-	.string "If you'd like, you should go, too.\n"
-	.string "It will definitely toughen you up!$"
+	.string "Se quiser, vá também.\n"
+	.string "Com certeza vai deixar você mais forte!$"
 
 Route134_Text_KelvinIntro:
-	.string "O-our boat!\n"
-	.string "The tide carried it away!$"
+	.string "N-nosso barco!\n"
+	.string "A maré o levou embora!$"
 
 Route134_Text_KelvinDefeat:
 	.string "Awawawawah!\n"
-	.string "Please, stop! Please!$"
+	.string "Por favor, pare! Por favor!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted Pokémon\n"
-	.string "can still SURF, but it feels wrong.$"
+	.string "Se não pudermos usar SURF, como vamos\n"
+	.string "voltar para casa?\p"
+	.string "Sei que um Pokémon desmaiado ainda\n"
+	.string "pode usar SURF, mas parece errado.$"
 
 Route134_Text_MarleyIntro:
-	.string "Can your Pokémon dodge our\n"
-	.string "lightning-quick attacks?$"
+	.string "Seus Pokémon conseguem desviar dos\n"
+	.string "nossos ataques relâmpago?$"
 
 Route134_Text_MarleyDefeat:
-	.string "I never knew such a technique existed!\n"
-	.string "You've defeated us thoroughly.$"
+	.string "Eu nunca soube que essa técnica existia!\n"
+	.string "Você nos derrotou por completo.$"
 
 Route134_Text_MarleyPostBattle:
-	.string "I haven't lost my passion for speed.\n"
-	.string "I will try harder.$"
+	.string "Não perdi minha paixão por velocidade.\n"
+	.string "Vou me esforçar mais.$"
 
 Route134_Text_ReynaIntro:
-	.string "My Pokémon can't be taken down\n"
-	.string "easily!$"
+	.string "Meus Pokémon não podem ser\n"
+	.string "derrubados com facilidade!$"
 
 Route134_Text_ReynaDefeat:
-	.string "You're kidding!\n"
-	.string "Explain how I lost!$"
+	.string "Você está brincando!\n"
+	.string "Explique como eu perdi!$"
 
 Route134_Text_ReynaPostBattle:
 	.string "Haha!\n"
-	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TrainerS I happen to meet!$"
+	.string "Você venceu, sem dúvida!\p"
+	.string "Vou subir de novo enfrentando\n"
+	.string "Treinadores que encontrar pelo caminho!$"
 
 Route134_Text_HudsonIntro:
 	.string "Listen, have you seen another SAILOR\n"
