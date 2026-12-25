@@ -468,76 +468,76 @@ Route17_Text_CoreyRematchIntro::
 	.string "Seja um rebelde!$"
 
 Route17_Text_JaxonRematchIntro::
-	.string "Yep, that's a nice BIKE!\n"
-	.string "How's it handle?$"
+	.string "Pois é, que BIKE legal!\n"
+	.string "Como ele se comporta?$"
 
 Route17_Text_WilliamRematchIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+	.string "Sai daqui, garoto!\n"
+	.string "Estou exausto!$"
 
 Route18_Text_WiltonRematchIntro::
-	.string "I've been checking every grassy\n"
-	.string "area for new Pokémon.\p"
-	.string "But it's not always easy…$"
+	.string "Tenho verificado cada área de\n"
+	.string "mato em busca de novos Pokémon.\p"
+	.string "Mas nem sempre é fácil…$"
 
 Route18_Text_RamiroRematchIntro::
-	.string "Koorukukukoo!\n"
-	.string "Is my birdcall getting better?$"
+	.string "Kuruuukukukoo!\n"
+	.string "Meu canto de pássaro está melhorando?$"
 
 Route18_Text_JacobRematchIntro::
-	.string "I warned you before, this is my\n"
-	.string "turf!\p"
-	.string "I don't want you coming around.$"
+	.string "Já avisei antes, este é o meu\n"
+	.string "território!\p"
+	.string "Não quero você por aqui.$"
 
 Route19_Text_RichardRematchIntro::
-	.string "I'm almost warmed up to go\n"
-	.string "out for a swim.$"
+	.string "Estou quase aquecido para\n"
+	.string "sair para nadar.$"
 
 Route19_Text_ReeceRematchIntro::
-	.string "Wait! Slow down!\n"
-	.string "What if you have a heart attack?$"
+	.string "Espera! Calma!\n"
+	.string "E se você tiver um ataque cardíaco?$"
 
 Route19_Text_MatthewRematchIntro::
-	.string "I love swimming!\n"
-	.string "I guess you're the surfing type.$"
+	.string "Eu adoro nadar!\n"
+	.string "Acho que você é do tipo que surfa.$"
 
 Route19_Text_DouglasRematchIntro::
-	.string "What's beyond the horizon?\n"
-	.string "Have you seen?$"
+	.string "O que tem além do horizonte?\n"
+	.string "Você já viu?$"
 
 Route19_Text_DavidRematchIntro::
-	.string "I tried diving for Pokémon again,\n"
-	.string "but it was a no-go like before.$"
+	.string "Tentei mergulhar atrás de Pokémon de novo,\n"
+	.string "mas não deu certo, como antes.$"
 
 Route19_Text_TonyRematchIntro::
-	.string "I look at the sea to forget all\n"
-	.string "the bad things that happened.\p"
-	.string "…Like losing to you the last time!$"
+	.string "Olho para o mar para esquecer\n"
+	.string "todas as coisas ruins que aconteceram.\p"
+	.string "…Como perder para você da última vez!$"
 
 Route19_Text_AnyaRematchIntro::
-	.string "You always get to ride your\n"
+	.string "Você sempre pode andar no seu\n"
 	.string "Pokémon…\p"
-	.string "It looks so relaxing.\n"
-	.string "Can I have it if I win?$"
+	.string "Parece tão relaxante.\n"
+	.string "Posso ficar com ele se eu vencer?$"
 
 Route19_Text_AliceRematchIntro::
-	.string "Swimming's great!\n"
-	.string "Sunburns aren't!$"
+	.string "Nadar é ótimo!\n"
+	.string "Queimaduras de sol não são!$"
 
 Route19_Text_AxleRematchIntro::
-	.string "These waters are treacherous!\n"
-	.string "You shouldn't come back here!$"
+	.string "Essas águas são traiçoeiras!\n"
+	.string "Você não deveria voltar aqui!$"
 
 Route19_Text_ConnieRematchIntro::
-	.string "I swam here with my friends…\n"
-	.string "I'm tired…\l"
-	.string "Must we really battle again?$"
+	.string "Nadei aqui com meus amigos…\n"
+	.string "Estou cansada…\l"
+	.string "Precisamos mesmo batalhar de novo?$"
 
 Route19_Text_LiaRematchIntro::
-	.string "LIA: You know my brother just\n"
-	.string "became a TRAINER, right?\p"
-	.string "I want to make him better, so I\n"
-	.string "need your help again.$"
+	.string "LIA: Você sabe que meu irmão acabou\n"
+	.string "de se tornar TREINADOR, né?\p"
+	.string "Quero ajudá-lo a melhorar, então\n"
+	.string "preciso da sua ajuda de novo.$"
 
 Route19_Text_LucRematchIntro::
 	.string "LUC: My big sis taught me all\n"
