@@ -1950,75 +1950,75 @@ Route114_Text_IvyDefeat:
 	.string "IVY: Que estilo de batalha incrível!$"
 
 Route114_Text_IvyPostBattle:
-	.string "IVY: I started training Pokémon\n"
-	.string "because TYRA, my student mentor,\l"
-	.string "taught me!$"
+	.string "IVY: Comecei a treinar Pokémon\n"
+	.string "porque a TYRA, minha tutora,\l"
+	.string "me ensinou!$"
 
 Route114_Text_IvyNotEnoughMons:
-	.string "IVY: Do you only have one Pokémon?\n"
-	.string "I think it must feel lonesome.$"
+	.string "IVY: Você só tem um Pokémon?\n"
+	.string "Deve ser solitário.$"
 
 Route114_Text_KaiIntro:
-	.string "I landed a big one!\n"
-	.string "A huge one, I tell you!$"
+	.string "Peguei um grande!\n"
+	.string "Um enorme, eu digo!$"
 
 Route114_Text_KaiDefeat:
-	.string "What was that about?\n"
-	.string "Did mine lose in size?$"
+	.string "O que foi isso?\n"
+	.string "O meu diminuiu de tamanho?$"
 
 Route114_Text_KaiPostBattle:
-	.string "Okay!\n"
-	.string "I'll just fish me a bigger one!$"
+	.string "Tudo bem!\n"
+	.string "Vou pescar um ainda maior!$"
 
 Route114_Text_CharlotteIntro:
-	.string "Me!\n"
-	.string "I'm not just a pretty face!$"
+	.string "Eu!\n"
+	.string "Não sou só um rostinho bonito!$"
 
 Route114_Text_CharlotteDefeat:
-	.string "That wasn't cute in the least!$"
+	.string "Isso não foi nada fofo!$"
 
 Route114_Text_CharlottePostBattle:
-	.string "I don't want a Pokémon that's\n"
-	.string "just cute.\p"
-	.string "I adore cute ones that have a quirk\n"
-	.string "or two!$"
+	.string "Não quero um Pokémon que seja\n"
+	.string "só fofo.\p"
+	.string "Eu adoro os fofos que têm uma\n"
+	.string "ou duas esquisitices!$"
 
 Route114_Text_AngelinaIntro:
-	.string "Have you made your Pokémon evolve\n"
-	.string "very much?$"
+	.string "Você já fez seus Pokémon evoluírem\n"
+	.string "muitas vezes?$"
 
 Route114_Text_AngelinaDefeat:
-	.string "Oh, I see.\n"
-	.string "That's good to know.$"
+	.string "Ah, entendi.\n"
+	.string "Bom saber disso.$"
 
 Route114_Text_AngelinaPostBattle:
-	.string "Some Pokémon change so much when\n"
-	.string "they evolve, it's startling!$"
+	.string "Alguns Pokémon mudam tanto quando\n"
+	.string "evoluem que dá até susto!$"
 
 Route115_Text_TimothyIntro:
 	.string "Hm…\n"
-	.string "You seem rather capable…\l"
-	.string "Let me keep you company!$"
+	.string "Você parece bem capaz…\l"
+	.string "Deixe-me fazer companhia a você!$"
 
 Route115_Text_TimothyDefeat:
-	.string "You're much stronger than\n"
-	.string "I'd imagined!$"
+	.string "Você é muito mais forte do que\n"
+	.string "eu imaginava!$"
 
 Route115_Text_TimothyPostBattle:
-	.string "There is no such thing as a born genius.\n"
-	.string "It all depends on effort!\l"
-	.string "That is what I believe…$"
+	.string "Não existe gênio nato.\n"
+	.string "Tudo depende do esforço!\l"
+	.string "Isso é o que eu acredito…$"
 
 Route115_Text_TimothyRegister:
-	.string "Hmm… A loss this thorough has been\n"
-	.string "a distant memory.\p"
-	.string "If you would allow it, I wish for\n"
-	.string "another opportunity to do battle.$"
+	.string "Hmm… Uma derrota tão completa\n"
+	.string "já era uma lembrança distante.\p"
+	.string "Se você permitir, eu gostaria de\n"
+	.string "outra oportunidade para batalhar.$"
 
 Route115_Text_TimothyRematchIntro:
-	.string "Hm… As always, your agility speaks\n"
-	.string "for itself.\l"
-	.string "Come, keep me company!$"
+	.string "Hm… Como sempre, sua agilidade fala\n"
+	.string "por si só.\l"
+	.string "Venha, faça-me companhia!$"
 
 Route115_Text_TimothyRematchDefeat:
 	.string "As strong as ever!$"
