@@ -287,94 +287,94 @@ Route104_Text_IvanIntro:
 	.string "Você não me conhece?$"
 
 Route104_Text_IvanDefeat:
-	.string "I thought I wasn't too bad, if I may\n"
-	.string "say so, but I guess not… Bleah…$"
+	.string "Achei que não era tão ruim, sabe?\n"
+	.string "Acho que não… Bleah…$"
 
 Route104_Text_IvanPostBattle:
-	.string "I got too into fishing.\n"
-	.string "I forgot I had to raise my Pokémon…$"
+	.string "Me empolguei demais com a pesca.\n"
+	.string "Esqueci de treinar meus Pokémon…$"
 
 Route104_Text_BillyIntro:
-	.string "Leaving footprints in the sand is\n"
-	.string "so fun!$"
+	.string "Deixar pegadas na areia é\n"
+	.string "muito divertido!$"
 
 Route104_Text_BillyDefeat:
-	.string "Waah! I got sand in my runners!\n"
-	.string "They're all gritty!$"
+	.string "Waah! Entrou areia no meu tênis!\n"
+	.string "Está tudo cheio de grãos!$"
 
 Route104_Text_BillyPostBattle:
-	.string "I want to leave my footprints in\n"
-	.string "the sand everywhere, but they\l"
-	.string "disappear quickly…$"
+	.string "Quero deixar minhas pegadas na\n"
+	.string "areia em todo lugar, mas elas\l"
+	.string "somem rápido…$"
 
 Route104_Text_HaleyIntro:
-	.string "Should I…\n"
-	.string "Or shouldn't I?\p"
-	.string "Okay, sure, I will battle!$"
+	.string "Devo…\n"
+	.string "Ou não devo?\p"
+	.string "Tudo bem, claro, eu vou batalhar!$"
 
 Route104_Text_HaleyDefeat:
-	.string "I shouldn't have battled…$"
+	.string "Eu não deveria ter batalhado…$"
 
 Route104_Text_HaleyPostBattle:
-	.string "If you're faced with a decision and\n"
-	.string "you let someone else choose for you,\l"
-	.string "you will regret it, however things\l"
-	.string "turn out.$"
+	.string "Se você está diante de uma decisão e\n"
+	.string "deixa outra pessoa escolher por você,\l"
+	.string "vai se arrepender, aconteça o que\l"
+	.string "acontecer.$"
 
 Route104_Text_HaleyRegister1:
-	.string "You're strong, but should I register\n"
-	.string "you in my POKéNAV?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Você é forte, mas devo cadastrar\n"
+	.string "você no meu POKéNAV?\l"
+	.string "Talvez não devesse…\p"
+	.string "Tudo bem, claro, vou cadastrar você!$"
 
 Route104_Text_HaleyRegister2:
-	.string "You're strong, but should I register\n"
-	.string "you in my POKéNAV?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Você é forte, mas devo cadastrar\n"
+	.string "você no meu POKéNAV?\l"
+	.string "Talvez não devesse…\p"
+	.string "Tudo bem, claro, vou cadastrar você!$"
 
 Route104_Text_HaleyRematchIntro:
-	.string "Come on, battle with me!$"
+	.string "Vamos, batalhe comigo!$"
 
 Route104_Text_HaleyRematchDefeat:
 	.string "Ohh…\n"
-	.string "I thought I could win…$"
+	.string "Achei que poderia vencer…$"
 
 Route104_Text_HaleyPostRematch:
-	.string "I made the decision to battle, so\n"
-	.string "I can accept this loss with grace.\p"
-	.string "I am still upset about losing!$"
+	.string "Eu decidi batalhar, então\n"
+	.string "aceito esta derrota com elegância.\p"
+	.string "Mas ainda estou chateada por ter perdido!$"
 
 Route104_Text_WinstonIntro:
-	.string "Oh, sure, I'll accept your challenge.\n"
-	.string "I have a lot of money.$"
+	.string "Ah, claro, aceito seu desafio.\n"
+	.string "Tenho muito dinheiro.$"
 
 Route104_Text_WinstonDefeat:
-	.string "Why couldn't I win?$"
+	.string "Por que não consegui vencer?$"
 
 Route104_Text_WinstonPostBattle:
-	.string "There are some things money can't buy.\n"
-	.string "That's Pokémon…$"
+	.string "Há coisas que o dinheiro não compra.\n"
+	.string "Esses são os Pokémon…$"
 
 Route104_Text_WinstonRegister1:
 	.string "Hm?\n"
-	.string "Ah, you've obtained a POKéNAV.\p"
-	.string "I will gladly register you.\n"
-	.string "After all, I have plenty of money.$"
+	.string "Ah, você obteve um POKéNAV.\p"
+	.string "Terei prazer em cadastrar você.\n"
+	.string "Afinal, tenho muito dinheiro.$"
 
 Route104_Text_WinstonRegister2:
 	.string "Hm?\n"
-	.string "Ah, you've obtained a POKéNAV.\p"
-	.string "I will gladly register you.\n"
-	.string "After all, I have plenty of money.$"
+	.string "Ah, você obteve um POKéNAV.\p"
+	.string "Terei prazer em cadastrar você.\n"
+	.string "Afinal, tenho muito dinheiro.$"
 
 Route104_Text_WinstonRematchIntro:
-	.string "After I lost to you, I learned a bunch\n"
-	.string "of things about Pokémon.$"
+	.string "Depois que perdi, aprendi muitas\n"
+	.string "coisas sobre Pokémon.$"
 
 Route104_Text_WinstonRematchDefeat:
-	.string "I lost again?\n"
-	.string "Why couldn't I win?$"
+	.string "Perdi de novo?\n"
+	.string "Por que não consegui vencer?$"
 
 Route104_Text_WinstonPostRematch:
 	.string "I'm fabulously wealthy, but I can't\n"
