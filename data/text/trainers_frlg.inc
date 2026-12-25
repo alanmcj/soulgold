@@ -944,49 +944,49 @@ SevenIsland_SevaultCanyon_Text_CyndyRematchIntro::
 	.string "Meu condicionamento está em plena forma!$"
 
 SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
-	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest Pokémon…\p"
-	.string "It doesn't mean a thing if you don't\n"
-	.string "know how to use them properly!$"
+	.string "Não importa se você tem o Pokémon\n"
+	.string "mais forte…\p"
+	.string "Não significa nada se você não\n"
+	.string "souber usá-los direito!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+	.string "Trabalho para proteger o meio ambiente.\n"
+	.string "Em troca, a natureza me protege!$"
 
 SevenIsland_SevaultCanyon_Text_KatelynRematchIntro::
-	.string "Every time we meet, you have those\n"
-	.string "snazzy shoes on.$"
+	.string "Sempre que nos encontramos, você usa\n"
+	.string "esses tênis chamativos.$"
 
 SevenIsland_SevaultCanyon_Text_LeroyRematchIntro::
-	.string "You must have gotten tougher.\n"
-	.string "Let me battle you, please!$"
+	.string "Você deve ter ficado mais forte.\n"
+	.string "Deixe-me batalhar com você, por favor!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I won't lose this time.\n"
-	.string "Absolutely not!$"
+	.string "Recebi a melhor educação possível\n"
+	.string "para me tornar tão forte.\p"
+	.string "Não vou perder desta vez.\n"
+	.string "Com certeza, não!$"
 
 SevenIsland_SevaultCanyon_Text_LexRematchIntro::
-	.string "LEX: My darling NYA, together\n"
-	.string "we will win for certain!$"
+	.string "LEX: Minha querida NYA, juntos\n"
+	.string "vamos vencer com certeza!$"
 
 SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
-	.string "NYA: I won't drag down my mentor\n"
-	.string "LEX! We're going to win!$"
+	.string "NYA: Não vou atrapalhar meu mentor\n"
+	.string "LEX! Vamos vencer!$"
 
 SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Have you discovered anything about\n"
-	.string "this stone chamber?$"
+	.string "Você descobriu algo sobre\n"
+	.string "esta câmara de pedra?$"
 
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
-	.string "A mystic Pokémon is said to sleep\n"
-	.string "inside here.$"
+	.string "Diz-se que um Pokémon místico dorme\n"
+	.string "aqui dentro.$"
 
 SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
-	.string "My teacher is showing me how to\n"
-	.string "paint some more.$"
+	.string "Minha professora está me ensinando\n"
+	.string "a pintar mais.$"
 
 SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber again.$"
+	.string "Hoje, além da nossa aula,\n"
+	.string "viemos ver a câmara de novo.$"
