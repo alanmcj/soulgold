@@ -462,85 +462,85 @@ Route105_Text_DominikDefeated:
 	.string "Agora estou me sentindo triste…$"
 
 Route105_Text_DominikPostBattle:
-	.string "Why is the sea blue?\p"
-	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "Por que o mar é azul?\p"
+	.string "Aprendi isso no MUSEU de\n"
+	.string "SLATEPORT, mas esqueci.$"
 
 Route105_Text_BeverlyIntro:
-	.string "My body feels lighter in the water.\n"
-	.string "It's as if I've gotten slimmer!$"
+	.string "Sinto meu corpo mais leve na água.\n"
+	.string "Parece que emagreci!$"
 
 Route105_Text_BeverlyDefeated:
-	.string "I'm floating…$"
+	.string "Estou flutuando…$"
 
 Route105_Text_PostBattle:
-	.string "Your body weight is reduced to just\n"
-	.string "one tenth in the water.\p"
-	.string "That would make me…\n"
-	.string "Whoops! I'm not telling you my weight!$"
+	.string "Na água, seu peso corporal fica\n"
+	.string "reduzido a apenas um décimo.\p"
+	.string "Isso faria eu…\n"
+	.string "Ops! Não vou contar meu peso!$"
 
 Route105_Text_ImaniIntro:
-	.string "The blue, blue sky…\n"
-	.string "The vast sea…\l"
-	.string "It's so peaceful…$"
+	.string "O céu azul, azul…\n"
+	.string "O mar imenso…\l"
+	.string "É tão tranquilo…$"
 
 Route105_Text_ImaniDefeated:
-	.string "I lost while I was lounging!$"
+	.string "Perdi enquanto relaxava!$"
 
 Route105_Text_ImaniPostBattle:
-	.string "I want to be told I'm relaxing to be\n"
-	.string "with. Giggle.$"
+	.string "Quero ouvir que sou uma companhia\n"
+	.string "relaxante. Hihi.$"
 
 Route105_Text_AndresIntro:
-	.string "I'm convinced that the sea keeps\n"
-	.string "secrets from us.$"
+	.string "Estou convencido de que o mar\n"
+	.string "guarda segredos de nós.$"
 
 Route105_Text_AndresDefeated:
-	.string "Yes…\n"
-	.string "I am no good at battling…$"
+	.string "Pois é…\n"
+	.string "Não sou bom em batalhas…$"
 
 Route105_Text_AndresPostBattle:
-	.string "I'm sure there are many secrets to be\n"
-	.string "discovered in the world's seas.\p"
-	.string "I mean to find them all!$"
+	.string "Tenho certeza de que há muitos segredos\n"
+	.string "a descobrir nos mares do mundo.\p"
+	.string "Quero encontrar todos!$"
 
 Route105_Text_AndresRegister:
-	.string "Huh? I'm so weak, but you're willing\n"
-	.string "to register me in your POKéNAV?$"
+	.string "Hã? Sou tão fraco, mas você quer\n"
+	.string "me cadastrar no seu POKéNAV?$"
 
 Route105_Text_AndresRematchIntro:
-	.string "I've told you that I'm weak…\n"
-	.string "Are you sure you want to do this?$"
+	.string "Já te disse que sou fraco…\n"
+	.string "Tem certeza que quer fazer isso?$"
 
 Route105_Text_AndresRematchDefeated:
-	.string "Yes…\n"
-	.string "I didn't think I could win.$"
+	.string "Pois é…\n"
+	.string "Não achei que conseguiria vencer.$"
 
 Route105_Text_AndresRematchPostBattle:
-	.string "I may be weak at battling, but my\n"
-	.string "drive to explore can't be bested.\p"
-	.string "I will travel the seas all around\n"
-	.string "the world!$"
+	.string "Posso ser fraco em batalhas, mas\n"
+	.string "minha vontade de explorar não tem igual.\p"
+	.string "Vou percorrer os mares do\n"
+	.string "mundo inteiro!$"
 
 Route105_Text_JosueIntro:
-	.string "I'm exhausted from swimming.\n"
-	.string "I'm just not used to it.\p"
-	.string "I need a battle for a change of pace!$"
+	.string "Estou exausto de nadar.\n"
+	.string "Não estou acostumado.\p"
+	.string "Preciso de uma batalha para mudar o ritmo!$"
 
 Route105_Text_JosueDefeated:
-	.string "I lost because I battled at sea.$"
+	.string "Perdi porque batalhei no mar.$"
 
 Route105_Text_JosuePostBattle:
-	.string "Yeah, for me, the sky is a much better\n"
-	.string "match than the sea.$"
+	.string "É, para mim, o céu combina\n"
+	.string "muito mais do que o mar.$"
 
 Route106_Text_ElliotIntro:
-	.string "Which do you prefer, fishing in the\n"
-	.string "sea or a stream?$"
+	.string "Você prefere pescar no mar\n"
+	.string "ou num riacho?$"
 
 Route106_Text_ElliotDefeated:
-	.string "Like in deep-sea fishing, I lost\n"
-	.string "spectacularly!$"
+	.string "Como na pesca em alto-mar, perdi\n"
+	.string "de forma espetacular!$"
 
 Route106_Text_ElliotPostBattle:
 	.string "Fishing is the greatest whether it's\n"
