@@ -4155,67 +4155,67 @@ Route128_Text_IsaiahDefeat:
 	.string "muito distante…$"
 
 Route128_Text_IsaiahPostBattle:
-	.string "My whole life has been about losing,\n"
-	.string "but I will never give up!$"
+	.string "Minha vida toda foi feita de derrotas,\n"
+	.string "mas nunca vou desistir!$"
 
 Route128_Text_IsaiahRegister:
-	.string "I know I'm not good now, but I think\n"
-	.string "I can win eventually.\p"
-	.string "Please register me in your POKéNAV.$"
+	.string "Sei que não sou bom agora, mas acho que\n"
+	.string "um dia vou vencer.\p"
+	.string "Por favor, cadastre-me no seu POKéNAV.$"
 
 Route128_Text_IsaiahRematchIntro:
-	.string "I'm still feeling good. I'll keep on\n"
-	.string "swimming to EVER GRANDE CITY.$"
+	.string "Ainda estou me sentindo bem. Vou\n"
+	.string "continuar nadando até a EVER GRANDE CITY.$"
 
 Route128_Text_IsaiahRematchDefeat:
-	.string "I've yet to taste my first victory…$"
+	.string "Ainda não provei minha primeira vitória…$"
 
 Route128_Text_IsaiahPostRematch:
-	.string "I'll eventually reach EVER GRANDE CITY\n"
-	.string "where I can eventually win…$"
+	.string "Um dia chego à EVER GRANDE CITY,\n"
+	.string "onde poderei vencer…$"
 
 Route128_Text_KatelynIntro:
-	.string "You have to swim, cycle, and then run\n"
-	.string "a marathon in a triathlon.\p"
-	.string "It's a grueling race that consists\n"
-	.string "of three events.$"
+	.string "Num triatlo você precisa nadar, pedalar\n"
+	.string "e depois correr uma maratona.\p"
+	.string "É uma corrida exaustiva,\n"
+	.string "formada por três provas.$"
 
 Route128_Text_KatelynDefeat:
-	.string "A Pokémon battle is grueling, too…$"
+	.string "Uma batalha Pokémon também é exaustiva…$"
 
 Route128_Text_KatelynPostBattle:
-	.string "I have to ride a BIKE next, but…\n"
-	.string "I'm about to throw in the towel…$"
+	.string "Agora preciso pedalar, mas…\n"
+	.string "estou prestes a desistir…$"
 
 Route128_Text_KatelynRegister:
-	.string "Well, I may as well make the best\n"
-	.string "of this. I'd like a rematch sometime.$"
+	.string "Bem, posso aproveitar ao máximo\n"
+	.string "isso. Gostaria de uma revanche algum dia.$"
 
 Route128_Text_KatelynRematchIntro:
-	.string "A triathlon is long. But I guess the\n"
-	.string "road to become the Pokémon CHAMPION\l"
-	.string "is also a long and grueling one.$"
+	.string "Um triatlo é longo. Mas acho que o\n"
+	.string "caminho para se tornar o CAMPEÃO Pokémon\l"
+	.string "também é longo e exaustivo.$"
 
 Route128_Text_KatelynRematchDefeat:
-	.string "A Pokémon battle really is harsh\n"
-	.string "and unforgiving…$"
+	.string "Uma batalha Pokémon é realmente\n"
+	.string "dura e implacável…$"
 
 Route128_Text_KatelynPostRematch:
-	.string "You should give serious thought to\n"
-	.string "challenges on VICTORY ROAD.$"
+	.string "Você deveria pensar seriamente\n"
+	.string "nos desafios da VICTORY ROAD.$"
 
 Route128_Text_AlexaIntro:
-	.string "We've been working so hard to mount\n"
-	.string "a Pokémon LEAGUE challenge…\p"
-	.string "We can't afford to lose now!$"
+	.string "Trabalhamos muito para montar\n"
+	.string "um desafio da LIGA Pokémon…\p"
+	.string "Não podemos perder agora!$"
 
 Route128_Text_AlexaDefeat:
-	.string "Oh!\n"
-	.string "How could this happen?!$"
+	.string "Ah!\n"
+	.string "Como isso pôde acontecer?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "After all I've done to get here,\n"
-	.string "I won't give up after one setback.$"
+	.string "Depois de tudo o que fiz para chegar aqui,\n"
+	.string "não vou desistir por um revés.$"
 
 Route128_Text_RubenIntro:
 	.string "There is no stronger Trainer than I!$"
