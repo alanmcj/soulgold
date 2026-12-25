@@ -849,226 +849,226 @@ gFameCheckerFlavorTextOriginLocation_Brock4::
 	.string "MT. MOON$"
 
 gFameCheckerFlavorTextOriginLocation_Brock5::
-	.string "PEWTER MUSEUM$"
+	.string "MUSEU PEWTER$"
 
 gFameCheckerFlavorTextOriginLocation_Misty0::
-	.string "CERULEAN CITY$"
+	.string "CIDADE CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Misty1::
-	.string "CERULEAN GYM$"
+	.string "GINÁSIO CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Misty2::
-	.string "CERULEAN GYM$"
+	.string "GINÁSIO CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Misty3::
-	.string "SEAFOAM ISLANDS$"
+	.string "ILHAS ESPUMA$"
 
 gFameCheckerFlavorTextOriginLocation_Misty4::
-	.string "CERULEAN CAPE$"
+	.string "CABO CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Misty5::
-	.string "CERULEAN CITY$"
+	.string "CIDADE CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge0::
-	.string "VERMILION CITY$"
+	.string "CIDADE VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge1::
-	.string "VERMILION GYM$"
+	.string "GINÁSIO VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge2::
-	.string "VERMILION GYM$"
+	.string "GINÁSIO VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge3::
-	.string "VERMILION GYM$"
+	.string "GINÁSIO VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge4::
-	.string "VERMILION GYM$"
+	.string "GINÁSIO VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_LtSurge5::
-	.string "VERMILION CITY$"
+	.string "CIDADE VERMILION$"
 
 gFameCheckerFlavorTextOriginLocation_Erika0::
-	.string "CELADON CITY$"
+	.string "CIDADE CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Erika1::
-	.string "CELADON GYM$"
+	.string "GINÁSIO CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Erika2::
-	.string "CELADON GYM$"
+	.string "GINÁSIO CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Erika3::
-	.string "CELADON GYM$"
+	.string "GINÁSIO CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Erika4::
-	.string "CELADON GYM$"
+	.string "GINÁSIO CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Erika5::
-	.string "CELADON MANSION$"
+	.string "MANSÃO CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Koga0::
-	.string "FUCHSIA CITY$"
+	.string "CIDADE FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga1::
-	.string "FUCHSIA GYM$"
+	.string "GINÁSIO FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga2::
-	.string "FUCHSIA GYM$"
+	.string "GINÁSIO FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga3::
-	.string "FUCHSIA CITY$"
+	.string "CIDADE FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga4::
-	.string "FUCHSIA CITY$"
+	.string "CIDADE FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Koga5::
-	.string "SAFARI ZONE$"
+	.string "ZONA SAFARI$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina0::
-	.string "SAFFRON CITY$"
+	.string "CIDADE AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina1::
-	.string "THREE ISLAND$"
+	.string "ILHA TRÊS$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina2::
-	.string "SAFFRON GYM$"
+	.string "GINÁSIO AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina3::
-	.string "SAFFRON GYM$"
+	.string "GINÁSIO AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina4::
-	.string "SAFFRON CITY$"
+	.string "CIDADE AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Sabrina5::
-	.string "SAFFRON GYM$"
+	.string "GINÁSIO AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine0::
-	.string "CINNABAR ISLAND$"
+	.string "ILHA CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine1::
-	.string "CINNABAR GYM$"
+	.string "GINÁSIO CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine2::
-	.string "CINNABAR GYM$"
+	.string "GINÁSIO CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine3::
-	.string "CINNABAR ISLAND$"
+	.string "ILHA CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine4::
-	.string "CINNABAR GYM$"
+	.string "GINÁSIO CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine5::
 	.string "RESORT GORGEOUS$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei0::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei1::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei2::
-	.string "FOUR ISLAND$"
+	.string "ILHA QUATRO$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei3::
-	.string "FIVE ISLAND$"
+	.string "ILHA CINCO$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei4::
-	.string "FOUR ISLAND$"
+	.string "ILHA QUATRO$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei5::
-	.string "FOUR ISLAND$"
+	.string "ILHA QUATRO$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno0::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno1::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno2::
-	.string "SAFFRON CITY$"
+	.string "CIDADE AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno3::
-	.string "EMBER SPA$"
+	.string "SPA EMBER$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno4::
-	.string "TWO ISLAND$"
+	.string "ILHA DOIS$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno5::
-	.string "SEVAULT CANYON$"
+	.string "CANYON SEVAULT$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha0::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha1::
-	.string "INDIGO PLATEAU$"
+	.string "PLANALTO ÍNDIGO$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha2::
-	.string "INDIGO PLATEAU$"
+	.string "PLANALTO ÍNDIGO$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha3::
-	.string "SEVEN ISLAND$"
+	.string "ILHA SETE$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha4::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha5::
-	.string "SIX ISLAND$"
+	.string "ILHA SEIS$"
 
 gFameCheckerFlavorTextOriginLocation_Lance0::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Lance1::
-	.string "Pokémon LEAGUE$"
+	.string "LIGA Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_Lance2::
-	.string "SAFFRON CITY$"
+	.string "CIDADE AZAFRÃO$"
 
 gFameCheckerFlavorTextOriginLocation_Lance3::
-	.string "CELADON DEPT.$"
+	.string "LOJA CELADON$"
 
 gFameCheckerFlavorTextOriginLocation_Lance4::
-	.string "INDIGO PLATEAU$"
+	.string "PLANALTO ÍNDIGO$"
 
 gFameCheckerFlavorTextOriginLocation_Lance5::
-	.string "INDIGO PLATEAU$"
+	.string "PLANALTO ÍNDIGO$"
 
 gFameCheckerFlavorTextOriginLocation_Bill0::
-	.string "CERULEAN CITY$"
+	.string "CIDADE CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Bill1::
-	.string "CERULEAN CITY$"
+	.string "CIDADE CERULEAN$"
 
 gFameCheckerFlavorTextOriginLocation_Bill2::
-	.string "FUCHSIA CITY$"
+	.string "CIDADE FUCHSIA$"
 
 gFameCheckerFlavorTextOriginLocation_Bill3::
-	.string "ONE ISLAND$"
+	.string "ILHA UM$"
 
 gFameCheckerFlavorTextOriginLocation_Bill4::
-	.string "ONE ISLAND$"
+	.string "ILHA UM$"
 
 gFameCheckerFlavorTextOriginLocation_Bill5::
-	.string "ONE ISLAND$"
+	.string "ILHA UM$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji0::
-	.string "LAVENDER TOWN$"
+	.string "CIDADE LAVENDER$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji1::
-	.string "Pokémon TOWER$"
+	.string "TORRE Pokémon$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji2::
-	.string "LAVENDER TOWN$"
+	.string "CIDADE LAVENDER$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji3::
-	.string "LAVENDER TOWN$"
+	.string "CIDADE LAVENDER$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji4::
-	.string "CINNABAR GYM$"
+	.string "GINÁSIO CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji5::
-	.string "CINNABAR ISLAND$"
+	.string "ILHA CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni0::
-	.string "ROCKET HIDEOUT$"
+	.string "ESCONDERIJO ROCKET$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni1::
 	.string "SILPH CO.$"
@@ -1077,70 +1077,70 @@ gFameCheckerFlavorTextOriginLocation_Giovanni2::
 	.string "SILPH CO.$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni3::
-	.string "VIRIDIAN GYM$"
+	.string "GINÁSIO VIRIDIAN$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni4::
-	.string "VIRIDIAN GYM$"
+	.string "GINÁSIO VIRIDIAN$"
 
 gFameCheckerFlavorTextOriginLocation_Giovanni5::
-	.string "ROCKET WAREHOUSE$"
+	.string "DEPÓSITO ROCKET$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak1::
 	.string "PROF. OAK$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak2::
-	.string "AIDE$"
+	.string "AJUDANTE$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak3::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak4::
 	.string "AGATHA$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak5::
-	.string "AIDE$"
+	.string "AJUDANTE$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy0::
-	.string "AIDE$"
+	.string "AJUDANTE$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy1::
-	.string "WOMAN$"
+	.string "MULHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy2::
-	.string "MAN$"
+	.string "HOMEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy3::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy4::
-	.string "OLD LADY$"
+	.string "SENHORA IDOSA$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock1::
 	.string "BROCK$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock2::
-	.string "YOUNG MAN$"
+	.string "JOVEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock3::
-	.string "BOY$"
+	.string "MENINO$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock4::
-	.string "MAN$"
+	.string "HOMEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty1::
 	.string "MISTY$"
@@ -1149,16 +1149,16 @@ gFameCheckerFlavorTextOriginObjectName_Misty2::
 	.string "LUIS$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty3::
-	.string "YOUNG MAN$"
+	.string "JOVEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty4::
-	.string "DAME$"
+	.string "SENHORA$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge1::
 	.string "LT. SURGE$"
@@ -1173,10 +1173,10 @@ gFameCheckerFlavorTextOriginObjectName_LtSurge4::
 	.string "DWAYNE$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika1::
 	.string "ERIKA$"
@@ -1191,10 +1191,10 @@ gFameCheckerFlavorTextOriginObjectName_Erika4::
 	.string "ERIKA$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga1::
 	.string "KOGA$"
@@ -1206,16 +1206,16 @@ gFameCheckerFlavorTextOriginObjectName_Koga3::
 	.string "CHARINE$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga4::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga5::
-	.string "MAN$"
+	.string "HOMEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina1::
-	.string "YOUNG MAN$"
+	.string "JOVEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina2::
 	.string "SABRINA$"
@@ -1224,13 +1224,13 @@ gFameCheckerFlavorTextOriginObjectName_Sabrina3::
 	.string "SABRINA$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina4::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina5::
 	.string "TYRON$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine0::
-	.string "SIGN$"
+	.string "PLACA$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine1::
 	.string "BLAINE$"
@@ -1239,13 +1239,13 @@ gFameCheckerFlavorTextOriginObjectName_Blaine2::
 	.string "DEREK$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine3::
-	.string "WOMAN$"
+	.string "MULHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine4::
-	.string "PHOTO$"
+	.string "FOTO$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei0::
 	.string "LORELEI$"
@@ -1254,16 +1254,16 @@ gFameCheckerFlavorTextOriginObjectName_Lorelei1::
 	.string "LORELEI$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei2::
-	.string "OLD MAN$"
+	.string "VELHO$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei3::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei4::
-	.string "LITTLE GIRL$"
+	.string "MENINA$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei5::
-	.string "OLD LADY$"
+	.string "SENHORA IDOSA$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno0::
 	.string "BRUNO$"
@@ -1272,13 +1272,13 @@ gFameCheckerFlavorTextOriginObjectName_Bruno1::
 	.string "BRUNO$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno2::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno3::
 	.string "CRUSHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno4::
-	.string "WOMAN$"
+	.string "MULHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno5::
 	.string "CRUSHER$"
@@ -1293,13 +1293,13 @@ gFameCheckerFlavorTextOriginObjectName_Agatha2::
 	.string "CRUSHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Agatha3::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Agatha4::
 	.string "AGATHA$"
 
 gFameCheckerFlavorTextOriginObjectName_Agatha5::
-	.string "OLD LADY$"
+	.string "SENHORA IDOSA$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance0::
 	.string "LANCE$"
@@ -1308,16 +1308,16 @@ gFameCheckerFlavorTextOriginObjectName_Lance1::
 	.string "LANCE$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance2::
-	.string "WOMAN$"
+	.string "MULHER$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance3::
-	.string "LITTLE GIRL$"
+	.string "MENINA$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance4::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance5::
-	.string "YOUNG MAN$"
+	.string "JOVEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Bill0::
 	.string "{RIVAL}$"
