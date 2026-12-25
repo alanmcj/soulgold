@@ -621,85 +621,85 @@ Route107_Text_TonyDefeated:
 	.string "Estou chocado!$"
 
 Route107_Text_TonyPostBattle:
-	.string "I swim the seas with a heart full of\n"
-	.string "dreams…\p"
-	.string "It's a song!\n"
-	.string "Anyways, I'm swimming some more.$"
+	.string "Nado pelos mares com o coração\n"
+	.string "cheio de sonhos…\p"
+	.string "É uma canção!\n"
+	.string "Enfim, vou nadar mais um pouco.$"
 
 Route107_Text_TonyRegister:
-	.string "You've shocked me to the bone!\n"
-	.string "Well, so you won't forget me…$"
+	.string "Você me deu um choque até os ossos!\n"
+	.string "Bom, para não me esquecer…$"
 
 Route107_Text_TonyRematchIntro:
-	.string "Swimming in the big, wide sea,\n"
-	.string "my Pokémon has grown stronger!$"
+	.string "Nadando no mar grande e amplo,\n"
+	.string "meu Pokémon ficou mais forte!$"
 
 Route107_Text_TonyRematchDefeated:
-	.string "What a shock!\p"
-	.string "My Pokémon has gotten stronger, but\n"
-	.string "I stayed weak as a Trainer!$"
+	.string "Que choque!\p"
+	.string "Meu Pokémon ficou mais forte, mas\n"
+	.string "eu continuei fraco como Treinador!$"
 
 Route107_Text_TonyRematchPostBattle:
-	.string "What you learn in battle makes you\n"
-	.string "a stronger Trainer.\l"
-	.string "The waves taught me that.$"
+	.string "O que você aprende na batalha faz de\n"
+	.string "você um Treinador mais forte.\l"
+	.string "As ondas me ensinaram isso.$"
 
 Route107_Text_DeniseIntro:
-	.string "Do you know a little town called\n"
+	.string "Você conhece uma cidadezinha chamada\n"
 	.string "DEWFORD?$"
 
 Route107_Text_DeniseDefeated:
-	.string "I hate this!$"
+	.string "Odeio isso!$"
 
 Route107_Text_DenisePostBattle:
-	.string "A weird saying is getting really\n"
-	.string "trendy at DEWFORD HALL.$"
+	.string "Uma frase esquisita está ficando\n"
+	.string "muito na moda no DEWFORD HALL.$"
 
 Route107_Text_BethIntro:
-	.string "Did you want to battle me?\n"
-	.string "Sure, I'll go with you!$"
+	.string "Você queria batalhar comigo?\n"
+	.string "Claro, eu vou com você!$"
 
 Route107_Text_BethDefeated:
-	.string "I wasn't good enough for you.$"
+	.string "Não fui bom o suficiente para você.$"
 
 Route107_Text_BethPostBattle:
-	.string "I think you're going to keep getting\n"
-	.string "better. I'll go for it, too!$"
+	.string "Acho que você vai continuar\n"
+	.string "melhorando. Eu também vou!$"
 
 Route107_Text_LisaIntro:
-	.string "LISA: We challenge you as a sister\n"
-	.string "and brother!$"
+	.string "LISA: Desafiamos você como irmã\n"
+	.string "e irmão!$"
 
 Route107_Text_LisaDefeated:
-	.string "LISA: Awesome.\n"
-	.string "You're in a different class of tough.$"
+	.string "LISA: Incrível.\n"
+	.string "Você é de outra categoria de durão.$"
 
 Route107_Text_LisaPostBattle:
-	.string "LISA: Do you have any friends who\n"
-	.string "would go to the beach with you?$"
+	.string "LISA: Você tem algum amigo que\n"
+	.string "iria à praia com você?$"
 
 Route107_Text_LisaNotEnoughPokemon:
-	.string "LISA: If you want to battle with us,\n"
-	.string "bring more Pokémon.$"
+	.string "LISA: Se quiser batalhar com a gente,\n"
+	.string "traga mais Pokémon.$"
 
 Route107_Text_RayIntro:
-	.string "RAY: We always battle Pokémon,\n"
-	.string "me and my sister.\p"
-	.string "I always lose, but we can beat you\n"
-	.string "2-on-2!$"
+	.string "RAY: A gente sempre batalha com Pokémon,\n"
+	.string "eu e minha irmã.\p"
+	.string "Eu sempre perco, mas juntos\n"
+	.string "podemos vencer você em 2 contra 2!$"
 
 Route107_Text_RayDefeated:
-	.string "RAY: Wowee, you're at a higher level\n"
-	.string "than us!$"
+	.string "RAY: Uau, você está num nível\n"
+	.string "mais alto que o nosso!$"
 
 Route107_Text_RayPostBattle:
-	.string "RAY: My sister gave me my Pokémon.\n"
-	.string "I raised it, and now it's my important\l"
-	.string "partner!$"
+	.string "RAY: Minha irmã me deu meu Pokémon.\n"
+	.string "Eu o criei, e agora é meu\l"
+	.string "parceiro importante!$"
 
 Route107_Text_RayNotEnoughPokemon:
-	.string "RAY: If you want to battle us,\n"
-	.string "go bring some more Pokémon!$"
+	.string "RAY: Se quiser batalhar com a gente,\n"
+	.string "vá buscar mais Pokémon!$"
 
 Route107_Text_CamronIntro:
 	.string "I'm in the middle of a triathlon,\n"
