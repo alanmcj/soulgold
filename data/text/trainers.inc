@@ -4769,31 +4769,31 @@ Route134_Text_ReynaPostBattle:
 	.string "Treinadores que encontrar pelo caminho!$"
 
 Route134_Text_HudsonIntro:
-	.string "Listen, have you seen another SAILOR\n"
-	.string "around here?$"
+	.string "Ei, você viu outro MARINHEIRO\n"
+	.string "por aqui?$"
 
 Route134_Text_HudsonDefeat:
-	.string "Now, that's something!$"
+	.string "Agora, isso sim!$"
 
 Route134_Text_HudsonPostBattle:
-	.string "Our boat drifted out to sea.\p"
-	.string "My buddy's a timid fellow, so I'm\n"
-	.string "worried about him.$"
+	.string "Nosso barco foi levado para o mar.\p"
+	.string "Meu amigo é tímido, então\n"
+	.string "estou preocupado com ele.$"
 
 VSSeeker_Text_BatteryNotChargedNeedXSteps::
-	.string "The battery isn't charged enough.\p"
-	.string "No. of steps required to fully\n"
-	.string "charge the battery: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
+	.string "A bateria não está carregada o suficiente.\p"
+	.string "Passos necessários para carregar\n"
+	.string "totalmente a bateria: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "There are no defeated regular\n"
-	.string "Trainers to reset on this route.{PAUSE_UNTIL_PRESS}$"
+	.string "Não há Treinadores comuns derrotados\n"
+	.string "para redefinir nesta rota.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_OnlyWorksOnRoutes::
-	.string "The Vs. Seeker can only be used\n"
-	.string "while traveling on a route.{PAUSE_UNTIL_PRESS}$"
+	.string "O Vs. Seeker só pode ser usado\n"
+	.string "enquanto você viaja por uma rota.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersReset::
-	.string "Every defeated regular Trainer on\n"
-	.string "this route is ready to battle again!\p"
-	.string "Speak to them to start the battle.{PAUSE_UNTIL_PRESS}$"
+	.string "Cada Treinador comum derrotado nesta\n"
+	.string "rota está pronto para batalhar de novo!\p"
+	.string "Fale com eles para iniciar a batalha.{PAUSE_UNTIL_PRESS}$"
