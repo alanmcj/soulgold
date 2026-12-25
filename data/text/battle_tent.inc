@@ -286,37 +286,38 @@ SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
 	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+	.string "Parece que você não tem espaço para isto.\p"
+	.string "Por favor, libere espaço na MOCHILA\n"
+	.string "e me avise.$"
 
 SlateportCity_BattleTentLobby_Text_BeenWaitingForYou:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+	.string "Estávamos esperando por você!\p"
+	.string "Antes de retomar seu desafio,\n"
+	.string "preciso salvar o jogo.$"
 
 SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+	.string "Lamento dizer, mas você não salvou\n"
+	.string "antes de sair do jogo da última vez.\p"
+	.string "Por isso, você foi desclassificado\n"
+	.string "do seu desafio.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnPersonalMons:
-	.string "We'll return your personal Pokémon.$"
+	.string "Vamos devolver os seus Pokémon pessoais.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recebeu o prêmio\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+	.string "As regras da Troca de Batalha\n"
+	.string "estão listadas.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Qual tópico deseja ler?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
 	.string "In a Battle Swap event, you may use\n"
