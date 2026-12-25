@@ -2746,73 +2746,73 @@ Route119_Text_GregIntro:
 	.string "Então, vamos batalhar!$"
 
 Route119_Text_GregDefeat:
-	.string "You're pretty strong!$"
+	.string "Você é bem forte!$"
 
 Route119_Text_GregPostBattle:
-	.string "Until you go away somewhere, we'll\n"
-	.string "keep on mimicking your every move.$"
+	.string "Enquanto você não for embora, vamos\n"
+	.string "continuar IMITANDO seus movimentos.$"
 
 Route119_Text_KentIntro:
-	.string "The MIMIC CIRCLE was formed by people\n"
-	.string "who like to MIMIC.\p"
-	.string "A battle starts the instant we meet!$"
+	.string "O MIMIC CIRCLE foi formado por pessoas\n"
+	.string "que gostam de IMITAR.\p"
+	.string "A batalha começa assim que nos vemos!$"
 
 Route119_Text_KentDefeat:
-	.string "I give up!$"
+	.string "Desisto!$"
 
 Route119_Text_KentPostBattle:
-	.string "Won't you join our MIMIC CIRCLE?$"
+	.string "Não quer entrar para o nosso MIMIC CIRCLE?$"
 
 Route119_Text_JacksonIntro:
-	.string "Who has the knowledge and\n"
-	.string "the technique for survival?\p"
-	.string "Pokémon RANGERS, that's who!$"
+	.string "Quem tem o conhecimento e a técnica\n"
+	.string "para sobreviver?\p"
+	.string "Pokémon RANGERS, é quem!$"
 
 Route119_Text_JacksonDefeat:
-	.string "I didn't have enough Pokémon\n"
-	.string "know-how…$"
+	.string "Não tive conhecimento de Pokémon\n"
+	.string "suficiente…$"
 
 Route119_Text_JacksonPostBattle:
-	.string "To break away from civilization and\n"
-	.string "awaken the wild spirit within!\p"
-	.string "That's our vision.$"
+	.string "Romper com a civilização e despertar\n"
+	.string "o espírito selvagem dentro de nós!\p"
+	.string "Essa é a nossa visão.$"
 
 Route119_Text_JacksonRegister:
-	.string "I hope you'll give me a rematch without\n"
-	.string "mocking my lack of knowledge.$"
+	.string "Espero que você me dê uma revanche sem\n"
+	.string "zombar da minha falta de conhecimento.$"
 
 Route119_Text_JacksonRematchIntro:
-	.string "I'm going to regain my wild spirit by\n"
-	.string "being together with Pokémon.$"
+	.string "Vou recuperar meu espírito selvagem\n"
+	.string "estando junto dos Pokémon.$"
 
 Route119_Text_JacksonRematchDefeat:
-	.string "You've remained strong!$"
+	.string "Você continua forte!$"
 
 Route119_Text_JacksonPostRematch:
-	.string "Believe in your Pokémon.\n"
-	.string "Believe in yourself.\p"
-	.string "The road will reveal itself to you.$"
+	.string "Acredite nos seus Pokémon.\n"
+	.string "Acredite em você mesmo.\p"
+	.string "O caminho vai se revelar para você.$"
 
 Route119_Text_CatherineIntro:
-	.string "Oh? Look at you.\p"
-	.string "For someone on an adventure,\n"
-	.string "you're traveling awfully light.$"
+	.string "Ah? Olha só você.\p"
+	.string "Para alguém em aventura,\n"
+	.string "você viaja muito leve.$"
 
 Route119_Text_CatherineDefeat:
-	.string "Accidents happen when you're not\n"
-	.string "prepared!$"
+	.string "Acidentes acontecem quando você não\n"
+	.string "está preparado!$"
 
 Route119_Text_CatherinePostBattle:
-	.string "You're traveling light but you have\n"
-	.string "everything you need.\p"
-	.string "You're on top of things mentally and\n"
-	.string "physically, too.$"
+	.string "Você viaja leve, mas tem tudo\n"
+	.string "o que precisa.\p"
+	.string "Está bem preparado mental\n"
+	.string "e fisicamente também.$"
 
 Route119_Text_CatherineRegister:
-	.string "Do you have a POKéNAV?\n"
-	.string "It's a must-have tool for any Trainer.\p"
-	.string "Oh, you do have one!\n"
-	.string "Let's register each other, then!$"
+	.string "Você tem um POKéNAV?\n"
+	.string "Ferramenta essencial para Treinadores.\p"
+	.string "Ah, você tem um!\n"
+	.string "Então vamos nos cadastrar!$"
 
 Route119_Text_CatherineRematchIntro:
 	.string "How's your journey with Pokémon\n"
