@@ -66,70 +66,70 @@ Route8_Text_AidanRematchIntro::
 	.string "está sua nota de química?$"
 
 Route8_Text_StanRematchIntro::
-	.string "All right!\n"
-	.string "Let's play another game!$"
+	.string "Certo!\n"
+	.string "Vamos jogar outra partida!$"
 
 Route8_Text_GlennRematchIntro::
-	.string "You need strategy to win at\n"
-	.string "battling.\p"
-	.string "Are you following my advice?$"
+	.string "Você precisa de estratégia para vencer\n"
+	.string "nas batalhas.\p"
+	.string "Está seguindo meus conselhos?$"
 
 Route8_Text_PaigeRematchIntro::
-	.string "I've collected many NIDORAN.\n"
-	.string "I don't want them to evolve, but…$"
+	.string "Eu já capturei muitos NIDORAN.\n"
+	.string "Não quero que evoluam, mas…$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "School is fun, but I still think\n"
-	.string "Pokémon are fun, too.$"
+	.string "A escola é divertida, mas eu ainda acho que\n"
+	.string "Pokémon também são divertidos.$"
 
 Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH and PERSIAN are so cute,\n"
-	.string "meow, meow, meow!$"
+	.string "MEOWTH e PERSIAN são tão fofos,\n"
+	.string "miau, miau, miau!$"
 
 Route8_Text_MeganRematchIntro::
-	.string "We may look silly standing here\n"
-	.string "like this, but I can still battle.$"
+	.string "Podemos parecer bobos parados aqui\n"
+	.string "desse jeito, mas ainda consigo batalhar.$"
 
 Route8_Text_RichRematchIntro::
-	.string "I'm a rambling, gaming dude!\n"
-	.string "I'm on a winning streak!$"
+	.string "Sou um cara falante e viciado em jogos!\n"
+	.string "Estou numa sequência de vitórias!$"
 
 Route8_Text_JuliaRematchIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "Pokémon?\p"
-	.string "You already know, don't you?$"
+	.string "Qual Pokémon é fofo, redondo\n"
+	.string "e fofinho?\p"
+	.string "Você já sabe, não sabe?$"
 
 Route8_Text_RicardoRematchIntro::
-	.string "My bike's still acting up, man.$"
+	.string "Minha bicicleta ainda está com defeito.$"
 
 Route8_Text_JarenRematchIntro::
-	.string "Okay, kid!\n"
-	.string "Don't expect mercy this time!$"
+	.string "Certo, garoto!\n"
+	.string "Não espere misericórdia desta vez!$"
 
 Route8_Text_EliRematchIntro::
-	.string "ELI: Our twin power became even\n"
-	.string "better!$"
+	.string "ELI: Nosso poder gêmeo ficou\n"
+	.string "ainda melhor!$"
 
 Route8_Text_AnneRematchIntro::
-	.string "ANNE: Our twin power powered up!$"
+	.string "ANNE: Nosso poder gêmeo aumentou!$"
 
 Route9_Text_AliciaRematchIntro::
-	.string "We're to battle again?\n"
-	.string "This time, you're mine!$"
+	.string "Vamos batalhar de novo?\n"
+	.string "Desta vez, você é meu!$"
 
 Route9_Text_ChrisRematchIntro::
-	.string "I haven't forgotten you were with\n"
-	.string "those good-looking Pokémon.$"
+	.string "Não esqueci que você estava com\n"
+	.string "aqueles Pokémon bonitões.$"
 
 Route9_Text_DrewRematchIntro::
-	.string "I'm taking ROCK TUNNEL to go to\n"
+	.string "Estou indo pelo ROCK TUNNEL para\n"
 	.string "LAVENDER…\p"
-	.string "But I keep getting stopped by\n"
-	.string "everyone along the way…$"
+	.string "Mas continuo sendo parado por\n"
+	.string "todo mundo pelo caminho…$"
 
 Route9_Text_CaitlinRematchIntro::
-	.string "Don't you dare patronize me today!\n"
-	.string "We're playing for keeps!$"
+	.string "Não ouse me subestimar hoje!\n"
+	.string "Estamos jogando para valer!$"
 
 Route9_Text_JeremyRematchIntro::
 	.string "Bwahaha!\n"
