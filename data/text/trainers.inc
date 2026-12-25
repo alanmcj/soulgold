@@ -919,77 +919,77 @@ Route109_Text_GwenDefeated:
 	.string "Ah, você é forte.$"
 
 Route109_Text_GwenPostBattle:
-	.string "How did you get to be so strong?$"
+	.string "Como você ficou tão forte?$"
 
 Route109_Text_CarterIntro:
-	.string "Wahahah! This dude's going to catch\n"
-	.string "himself a big one!$"
+	.string "Wahahah! Esse cara vai pescar\n"
+	.string "um grande!$"
 
 Route109_Text_CarterDefeated:
-	.string "This dude just lost one…$"
+	.string "Esse cara acabou de perder uma…$"
 
 Route109_Text_CarterPostBattle:
-	.string "This dude thinks you're a big one.\n"
-	.string "No, you're a big-one-to-be!$"
+	.string "Esse cara acha que você é um grande.\n"
+	.string "Não, você é um grande em formação!$"
 
 Route109_Text_PaulIntro:
-	.string "PAUL: Well, this is a mood-breaker.\p"
-	.string "I wish you wouldn't disturb our\n"
-	.string "precious time together.$"
+	.string "PAUL: Nossa, que jeito de estragar o clima.\p"
+	.string "Queria que você não atrapalhasse\n"
+	.string "nosso tempo precioso juntos.$"
 
 Route109_Text_PaulDefeated:
-	.string "PAUL: Well, I give up.$"
+	.string "PAUL: Bom, eu desisto.$"
 
 Route109_Text_PaulPostBattle:
-	.string "PAUL: Well, don't tell anyone that\n"
-	.string "we're here.\l"
-	.string "This is just our private world of two!$"
+	.string "PAUL: Bom, não conte a ninguém que\n"
+	.string "estamos aqui.\l"
+	.string "Este é nosso mundo particular de dois!$"
 
 Route109_Text_PaulNotEnoughPokemon:
-	.string "PAUL: We're totally, deeply in love.\n"
-	.string "That's why we make our Pokémon battle\l"
-	.string "together.$"
+	.string "PAUL: Estamos totalmente, profundamente\n"
+	.string "apaixonados. Por isso fazemos nossos\l"
+	.string "Pokémon batalhar juntos.$"
 
 Route109_Text_MelIntro:
-	.string "MEL: We're, like, totally in love.\n"
-	.string "Our romance is heating up all of HOENN!$"
+	.string "MEL: A gente está, tipo, apaixonado.\n"
+	.string "Nosso romance esquenta todo HOENN!$"
 
 Route109_Text_MelDefeated:
-	.string "MEL: We lost, and it's my fault!\n"
-	.string "PAUL will hate me!$"
+	.string "MEL: A gente perdeu, e a culpa é minha!\n"
+	.string "PAUL vai me odiar!$"
 
 Route109_Text_MelPostBattle:
-	.string "MEL: Um, PAUL, are you angry with me?\n"
-	.string "Please don't be angry.$"
+	.string "MEL: Hum, PAUL, você está bravo comigo?\n"
+	.string "Por favor, não fique bravo.$"
 
 Route109_Text_MelNotEnoughPokemon:
-	.string "MEL: We're, like, deeply and truly in love.\n"
-	.string "That's why we make our Pokémon\l"
-	.string "battle together.$"
+	.string "MEL: A gente está, tipo, profundamente\n"
+	.string "e de verdade apaixonado. Por isso\l"
+	.string "fazemos nossos Pokémon batalhar juntos.$"
 
 Route109_Text_ChandlerIntro:
-	.string "Tadaah! See?\n"
-	.string "My inner tube's round!$"
+	.string "Tcharam! Viu?\n"
+	.string "Minha boia é redonda!$"
 
 Route109_Text_ChandlerDefeated:
-	.string "Oh, oh!\n"
-	.string "Too bad!$"
+	.string "Ah, ah!\n"
+	.string "Que pena!$"
 
 Route109_Text_ChandlerPostBattle:
-	.string "After I showed you my round inner\n"
-	.string "tube, too…$"
+	.string "Depois que mostrei minha boia\n"
+	.string "redonda para você também…$"
 
 Route109_Text_HaileyIntro:
-	.string "I can't swim, so I'm pretending\n"
-	.string "to swim.$"
+	.string "Não sei nadar, então finjo\n"
+	.string "que estou nadando.$"
 
 Route109_Text_HaileyDefeated:
-	.string "I thought so!\n"
-	.string "I didn't think we could win.$"
+	.string "Eu sabia!\n"
+	.string "Não achei que a gente poderia vencer.$"
 
 Route109_Text_HaileyPostBattle:
-	.string "When I learn how to swim, I think\n"
-	.string "my Pokémon will become tougher.$"
+	.string "Quando eu aprender a nadar, acho que\n"
+	.string "meus Pokémon vão ficar mais fortes.$"
 
 Route109_Text_ElijahIntro:
 	.string "For a guy as macho as me, this kind\n"
