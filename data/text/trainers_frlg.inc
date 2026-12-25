@@ -338,73 +338,73 @@ Route14_Text_IsaacRematchIntro::
 	.string "Cala a boca e batalha.$"
 
 Route14_Text_GeraldRematchIntro::
-	.string "We've been riding here because of\n"
-	.string "the wide-open spaces.$"
+	.string "Estamos pedalando aqui por causa dos\n"
+	.string "espaços abertos.$"
 
 Route14_Text_MalikRematchIntro::
-	.string "Pokémon battle, right?\n"
-	.string "Cool! Rumble!$"
+	.string "Batalha Pokémon, né?\n"
+	.string "Legal! Vamos nessa!$"
 
 Route14_Text_KiriRematchIntro::
-	.string "KIRI: JAN, I hope we win today.$"
+	.string "KIRI: JAN, espero que a gente vença hoje.$"
 
 Route14_Text_JanRematchIntro::
-	.string "JAN: KIRI, here we go!\n"
-	.string "Let's win for sure this time!$"
+	.string "JAN: KIRI, lá vamos nós!\n"
+	.string "Vamos vencer com certeza desta vez!$"
 
 Route15_Text_KindraRematchIntro::
-	.string "I'm going to keep battling with the\n"
-	.string "Pokémon I got in trades.$"
+	.string "Vou continuar batalhando com os\n"
+	.string "Pokémon que consegui nas trocas.$"
 
 Route15_Text_BeckyRematchIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it one more go!$"
+	.string "Você parece gentil, então acho que\n"
+	.string "consigo vencer você.\p"
+	.string "Vou tentar mais uma vez!$"
 
 Route15_Text_EdwinRematchIntro::
-	.string "When I whistle, bird Pokémon\n"
-	.string "gather around.\p"
-	.string "They're amazingly cute!$"
+	.string "Quando eu assobio, os Pokémon VOADORES\n"
+	.string "se reúnem ao meu redor.\p"
+	.string "São incrivelmente fofos!$"
 
 Route15_Text_ChesterRematchIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "Wait, aren't you that TRAINER…$"
+	.string "Hmm? Meus pássaros estão tremendo!\n"
+	.string "Espere, você não é aquele TREINADOR…$"
 
 Route15_Text_GraceRematchIntro::
-	.string "Oh, you're a little cutie!\n"
-	.string "So like a darling Pokémon!\l"
-	.string "I remember you now!$"
+	.string "Ah, você é um fofinho!\n"
+	.string "Parece um Pokémon querido!\l"
+	.string "Agora me lembro de você!$"
 
 Route15_Text_OliviaRematchIntro::
-	.string "I raise Pokémon for protection\n"
-	.string "because I live alone.\p"
-	.string "That hasn't changed.$"
+	.string "Crio Pokémon para proteção\n"
+	.string "porque moro sozinha.\p"
+	.string "Isso não mudou.$"
 
 Route15_Text_ErnestRematchIntro::
-	.string "Hey, kid! C'mon!\n"
-	.string "I got these off some loser!$"
+	.string "Ei, garoto! Vamos!\n"
+	.string "Peguei estes do um perdedor!$"
 
 Route15_Text_AlexRematchIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "Vai ter que entregar todo o seu dinheiro\n"
+	.string "quando perder para mim, garoto!$"
 
 Route15_Text_CeliaRematchIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading Pokémon, of course.$"
+	.string "O que está rolando de legal?\n"
+	.string "Trocar Pokémon, claro.$"
 
 Route15_Text_YazminRematchIntro::
-	.string "Want to play with my Pokémon\n"
-	.string "again?$"
+	.string "Quer jogar com meus Pokémon\n"
+	.string "de novo?$"
 
 Route15_Text_MyaRematchIntro::
-	.string "MYA: Hi, we keep meeting,\n"
-	.string "don't we?\p"
-	.string "Help me train my little brother\n"
-	.string "again?$"
+	.string "MYA: Oi, a gente não para de se encontrar,\n"
+	.string "não é?\p"
+	.string "Pode me ajudar a treinar\n"
+	.string "meu irmãozinho de novo?$"
 
 Route15_Text_RonRematchIntro::
-	.string "RON: My sister's gotten more\n"
-	.string "powerful…$"
+	.string "RON: Minha irmã ficou\n"
+	.string "mais forte…$"
 
 Route16_Text_LaoRematchIntro::
 	.string "What do you want?$"
