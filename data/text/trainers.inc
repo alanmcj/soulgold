@@ -4030,68 +4030,68 @@ Route126_Text_SiennaDefeat:
 	.string "Você tinha mais coração!$"
 
 Route126_Text_SiennaPostBattle:
-	.string "I need to cool down now…\n"
-	.string "I think I'll go for a dive.$"
+	.string "Preciso esfriar a cabeça agora…\n"
+	.string "Acho que vou mergulhar.$"
 
 Route127_Text_CamdenIntro:
-	.string "I can see it in your face.\n"
-	.string "You want to challenge me.$"
+	.string "Dá para ver no seu rosto.\n"
+	.string "Você quer me desafiar.$"
 
 Route127_Text_CamdenDefeat:
 	.string "Awawawawawa…$"
 
 Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
+	.string "Uma partida bem jogada me deixa\n"
+	.string "revigorado e sereno.$"
 
 Route127_Text_DonnyIntro:
-	.string "Do you have a rival whom you just\n"
-	.string "hate to lose against?$"
+	.string "Você tem um rival para quem\n"
+	.string "detesta perder?$"
 
 Route127_Text_DonnyDefeat:
-	.string "Arrrgh!\n"
-	.string "I hate losing!$"
+	.string "Argh!\n"
+	.string "Odeio perder!$"
 
 Route127_Text_DonnyPostBattle:
-	.string "If you have a rival, don't you get the\n"
-	.string "feeling that you have to keep getting\l"
-	.string "better?$"
+	.string "Se você tem um rival, não sente que\n"
+	.string "precisa continuar melhorando?\l"
+	.string "Não?$"
 
 Route127_Text_JonahIntro:
-	.string "Through fishing, I have attained a\n"
-	.string "state of becalmed serenity…\p"
-	.string "Please, allow me to demonstrate…$"
+	.string "Pela pesca, alcancei um estado de\n"
+	.string "serenidade calma…\p"
+	.string "Por favor, deixe-me demonstrar…$"
 
 Route127_Text_JonahDefeat:
-	.string "Though I have lost, my heart remains\n"
-	.string "calm…$"
+	.string "Embora eu tenha perdido, meu coração\n"
+	.string "continua calmo…$"
 
 Route127_Text_JonahPostBattle:
-	.string "It matters not that I catch nothing.\n"
-	.string "The line remains in the water…$"
+	.string "Não importa que eu não pegue nada.\n"
+	.string "A linha continua na água…$"
 
 Route127_Text_HenryIntro:
-	.string "Whoops! Don't tell me I snagged\n"
-	.string "a SURFING Pokémon?$"
+	.string "Opa! Não me diga que fisguei\n"
+	.string "um Pokémon de SURFE?$"
 
 Route127_Text_HenryDefeat:
-	.string "I can't keep up!$"
+	.string "Não consigo acompanhar!$"
 
 Route127_Text_HenryPostBattle:
-	.string "It'd be a handful if I hooked\n"
-	.string "your tough Pokémon!$"
+	.string "Seria um problema se eu fisgasse\n"
+	.string "seus Pokémon mais fortes!$"
 
 Route127_Text_RogerIntro:
-	.string "Well, hey! This is a match between\n"
-	.string "a Pokémon fan and a fishing buff!$"
+	.string "Bem, olá! Esta é uma partida entre\n"
+	.string "um fã de Pokémon e um entusiasta da pesca!$"
 
 Route127_Text_RogerDefeat:
-	.string "No! My line's all tangled!\n"
-	.string "The party's over!$"
+	.string "Não! Minha linha embolou toda!\n"
+	.string "A festa acabou!$"
 
 Route127_Text_RogerPostBattle:
-	.string "My fishing line's doing a dance!\n"
-	.string "The tangle tango! Hahaha, snarl!$"
+	.string "Minha linha de pesca está dançando!\n"
+	.string "O tango da embolada! Hahaha, enrosca!$"
 
 Route127_Text_AidanIntro:
 	.string "BIRD Pokémon have excellent vision.\n"
