@@ -3287,72 +3287,72 @@ Route121_Text_CristinPostRematch:
 	.string "Não acredito que isso está acontecendo…$"
 
 Route121_Text_CaleIntro:
-	.string "Can't you see that I have all this\n"
-	.string "stuff with me?\p"
-	.string "Despite that, you still insist that\n"
-	.string "we battle?$"
+	.string "Você não vê que estou com um monte de\n"
+	.string "coisas comigo?\p"
+	.string "Mesmo assim, insiste\n"
+	.string "em batalhar?$"
 
 Route121_Text_CaleDefeat:
-	.string "Of course I lost!\n"
-	.string "I'm holding stuff in both hands!$"
+	.string "Claro que perdi!\n"
+	.string "Estou com coisas nas duas mãos!$"
 
 Route121_Text_CalePostBattle:
-	.string "I bought too much stuff at\n"
-	.string "the LILYCOVE DEPT. STORE.\p"
-	.string "It's up the road from here.\n"
-	.string "I wish I had a BAG like yours.$"
+	.string "Comprei coisas demais na\n"
+	.string "LILYCOVE DEPT. STORE.\p"
+	.string "Fica logo ali na frente.\n"
+	.string "Queria ter uma BAG como a sua.$"
 
 Route121_Text_MylesIntro:
-	.string "There's nothing I love more than\n"
-	.string "checking out other people's Pokémon!$"
+	.string "Não há nada que eu ame mais do que\n"
+	.string "observar os Pokémon dos outros!$"
 
 Route121_Text_MylesDefeat:
-	.string "Super awesome!$"
+	.string "Super incrível!$"
 
 Route121_Text_MylesPostBattle:
-	.string "They're great, your Pokémon!\n"
-	.string "How do you raise them?$"
+	.string "Seus Pokémon são ótimos!\n"
+	.string "Como você os cria?$"
 
 Route121_Text_PatIntro:
-	.string "I want everybody to see the Pokémon\n"
-	.string "I've raised!$"
+	.string "Quero que todo mundo veja os Pokémon\n"
+	.string "que eu criei!$"
 
 Route121_Text_PatDefeat:
-	.string "Wow!\n"
-	.string "Spectacular!$"
+	.string "Uau!\n"
+	.string "Espetacular!$"
 
 Route121_Text_PatPostBattle:
-	.string "I raise every Pokémon with the same\n"
-	.string "love and care--I don't pick favorites.$"
+	.string "Eu crio todos os Pokémon com o mesmo\n"
+	.string "amor e cuidado, não tenho preferidos.$"
 
 Route121_Text_MarcelIntro:
-	.string "My Pokémon have never tasted defeat!\n"
-	.string "On their next win, I'm entering them\l"
-	.string "in CONTESTS.$"
+	.string "Meus Pokémon nunca provaram a derrota!\n"
+	.string "Na próxima vitória deles, vou inscrevê-los\l"
+	.string "em CONTESTS.$"
 
 Route121_Text_MarcelDefeat:
-	.string "Oh, now what happened here?$"
+	.string "Ah, o que aconteceu aqui?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "I may have to train my gang some more\n"
-	.string "before entering any CONTEST.$"
+	.string "Talvez eu precise treinar mais minha turma\n"
+	.string "antes de inscrever alguém em CONTESTS.$"
 
 Route123_Text_WendyIntro:
-	.string "Want to determine how strong you are?\n"
-	.string "I'll be the test!$"
+	.string "Quer descobrir o quanto você é forte?\n"
+	.string "Eu serei o teste!$"
 
 Route123_Text_WendyDefeat:
-	.string "You passed with flying colors!$"
+	.string "Você passou com louvor!$"
 
 Route123_Text_WendyPostBattle:
-	.string "To best even me…\n"
-	.string "Your strength is marvelous!$"
+	.string "Superar até a mim…\n"
+	.string "Sua força é maravilhosa!$"
 
 Route123_Text_BraxtonIntro:
-	.string "You seem to have a big collection\n"
-	.string "of GYM BADGES.\p"
-	.string "Let me see if you're actually worthy of\n"
-	.string "those BADGES!$"
+	.string "Você parece ter uma grande coleção\n"
+	.string "de distintivos de Ginásio.\p"
+	.string "Deixe-me ver se você é mesmo digno\n"
+	.string "desses distintivos!$"
 
 Route123_Text_BraxtonDefeat:
 	.string "Oh, you're worthy, all right!$"
