@@ -778,77 +778,77 @@ Route108_Text_CoryRegister:
 	.string "Cadastre-me no seu POKéNAV!$"
 
 Route108_Text_CoryRematchIntro:
-	.string "Win or lose, I love battling at sea!$"
+	.string "Ganhando ou perdendo, amo batalhar no mar!$"
 
 Route108_Text_CoryRematchDefeated:
-	.string "Waaah! I lost again!\n"
+	.string "Waaah! Perdi de novo!\n"
 	.string "Waaah! Waaah!$"
 
 Route108_Text_CoryRematchPostBattle:
-	.string "If you're faced with a challenge,\n"
-	.string "try shouting at the sea!$"
+	.string "Se você enfrentar um desafio,\n"
+	.string "tente gritar para o mar!$"
 
 Route108_Text_CarolinaIntro:
-	.string "I take huge pride in my Pokémon.\n"
-	.string "We'll show you one speedy battle!$"
+	.string "Tenho muito orgulho dos meus Pokémon.\n"
+	.string "Vamos mostrar uma batalha bem rápida!$"
 
 Route108_Text_CarolinaDefeated:
-	.string "That wasn't cute at all.$"
+	.string "Isso não foi nada fofo.$"
 
 Route108_Text_CarolinaPostBattle:
-	.string "Since I'm at sea like this, I wouldn't\n"
-	.string "mind putting on a pink, frilly swimsuit…$"
+	.string "Já que estou no mar assim, não me importaria\n"
+	.string "de usar um maiô rosa com babados…$"
 
 Route109_Text_DavidIntro:
-	.string "Hiyah! Look at my chiseled abs!\n"
-	.string "This is what you call “cut”!$"
+	.string "Hiyah! Olhem meus abdominais esculpidos!\n"
+	.string "Isso é o que chamam de “definido”!$"
 
 Route109_Text_DavidDefeated:
 	.string "Aiyah!\n"
-	.string "Flubbed out!$"
+	.string "Me atrapalhei!$"
 
 Route109_Text_DavidPostBattle:
 	.string "Hiyah!\p"
-	.string "My sculpted abs have nothing to do\n"
-	.string "with Pokémon battles!$"
+	.string "Meus abdominais esculpidos não têm\n"
+	.string "nada a ver com batalhas Pokémon!$"
 
 Route109_Text_AliceIntro:
-	.string "Are you properly protected against\n"
-	.string "the sun?$"
+	.string "Você está bem protegido contra\n"
+	.string "o sol?$"
 
 Route109_Text_AliceDefeated:
-	.string "Ouch, ouch, ouch!$"
+	.string "Ai, ai, ai!$"
 
 Route109_Text_AlicePostBattle:
-	.string "Cheeks are the most prone to burning!$"
+	.string "As bochechas queimam mais que tudo!$"
 
 Route109_Text_HueyIntro:
-	.string "I've laid anchor in ports around\n"
-	.string "the world, but SLATEPORT's the best.$"
+	.string "Já ancorei em portos do mundo todo,\n"
+	.string "mas SLATEPORT é o melhor.$"
 
 Route109_Text_HueyDefeated:
-	.string "You're the best!$"
+	.string "Você é o melhor!$"
 
 Route109_Text_HueyPostBattle:
-	.string "In the best port was the best\n"
-	.string "Trainer…$"
+	.string "No melhor porto, estava o melhor\n"
+	.string "Treinador…$"
 
 Route109_Text_EdmondIntro:
 	.string "Urrrrppp…\n"
-	.string "Battle? With me?$"
+	.string "Batalha? Comigo?$"
 
 Route109_Text_EdmondDefeated:
 	.string "Urp… Ooooooohhhhhh…\n"
 	.string "Urrrrpppp…$"
 
 Route109_Text_EdmondPostBattle:
-	.string "I'm usually stronger than this!\n"
-	.string "I'm just seasick as a dog!\p"
-	.string "I'm a SAILOR, but…$"
+	.string "Costumo ser mais forte que isso!\n"
+	.string "Só estou com enjoo de mar!\p"
+	.string "Sou MARINHEIRO, mas…$"
 
 Route109_Text_RickyIntro:
-	.string "I'm thirsty… I could go for a SODA POP\n"
-	.string "at the SEASHORE HOUSE…$"
+	.string "Estou com sede… Eu toparia uma SODA POP\n"
+	.string "na SEASHORE HOUSE…$"
 
 Route109_Text_RickyDefeated:
 	.string "Groan…$"
