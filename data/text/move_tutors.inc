@@ -164,74 +164,74 @@ MoveTutor_Text_SubstituteTaught:
 	.string "Espero que você também pense assim!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "I can't do this anymore!\p"
-	.string "It's utterly hopeless!\p"
-	.string "I'm a FIGHTING-type TRAINER,\n"
-	.string "so I can't win at the MOSSDEEP GYM\l"
-	.string "no matter how hard I try!\p"
-	.string "Argh! Punch! Punch! Punch!\n"
-	.string "Punch! Punch! Punch!\p"
-	.string "What, don't look at me that way!\n"
-	.string "I'm only hitting the ground!\p"
-	.string "Or do you want me to teach your\n"
-	.string "Pokémon DYNAMICPUNCH?$"
+	.string "Não aguento mais!\p"
+	.string "É totalmente sem esperança!\p"
+	.string "Sou um TREINADOR do tipo LUTA,\n"
+	.string "então não consigo vencer o GINÁSIO\l"
+	.string "de MOSSDEEP, por mais que eu tente!\p"
+	.string "Arght! Soco! Soco! Soco!\n"
+	.string "Soco! Soco! Soco!\p"
+	.string "Que foi, não me olhe desse jeito!\n"
+	.string "Eu só estou socando o chão!\p"
+	.string "Ou você quer que eu ensine\n"
+	.string "DYNAMICPUNCH ao seu Pokémon?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
-	.string "Darn! You're even making fun of me?\n"
-	.string "Punch! Punch! Punch!$"
+	.string "Droga! Até você está zombando de mim?\n"
+	.string "Soco! Soco! Soco!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "What? You do? You're a good person!\n"
-	.string "Which Pokémon should I teach?$"
+	.string "Quê? Você quer? Você é uma boa pessoa!\n"
+	.string "Qual Pokémon devo ensinar?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "I want you to win at the MOSSDEEP GYM\n"
-	.string "using that DYNAMICPUNCH!$"
+	.string "Quero que você vença o GINÁSIO\n"
+	.string "de MOSSDEEP com esse DYNAMICPUNCH!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "Sigh…\p"
-	.string "SOOTOPOLIS's GYM LEADER is really\n"
-	.string "lovably admirable.\p"
-	.string "But that also means I have many\n"
-	.string "rivals for his attention.\p"
-	.string "He's got appeal with a DOUBLE-EDGE.\n"
-	.string "I couldn't even catch his eye.\p"
-	.string "Please, let me teach your Pokémon\n"
-	.string "the move DOUBLE-EDGE!$"
+	.string "Suspiro…\p"
+	.string "O LÍDER DO GINÁSIO de SOOTOPOLIS é\n"
+	.string "realmente admirável e encantador.\p"
+	.string "Mas isso também quer dizer que tenho\n"
+	.string "muitos rivais disputando a atenção dele.\p"
+	.string "Ele se encanta com DOUBLE-EDGE.\n"
+	.string "Eu nem consegui chamar a atenção dele.\p"
+	.string "Por favor, deixe-me ensinar ao seu Pokémon\n"
+	.string "o golpe DOUBLE-EDGE!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
-	.string "Oh…\n"
-	.string "Even you rejected me…$"
+	.string "Ah…\n"
+	.string "Até você me rejeitou…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Okay, which Pokémon should I teach\n"
+	.string "Certo, qual Pokémon devo ensinar\n"
 	.string "DOUBLE-EDGE?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
-	.string "I won't live for love anymore!\n"
-	.string "I'll become tough!$"
+	.string "Não vou mais viver por amor!\n"
+	.string "Vou me tornar forte!$"
 
 MoveTutor_Text_ExplosionTeach:
-	.string "I don't intend to be going nowhere\n"
-	.string "fast in the sticks like this forever.\p"
-	.string "You watch me, I'll get out to the city\n"
-	.string "and become a huge hit.\p"
-	.string "Seriously, I'm going to cause\n"
-	.string "a huge EXPLOSION of popularity!\p"
-	.string "If you overheard that, I'll happily\n"
-	.string "teach EXPLOSION to your Pokémon!$"
+	.string "Não pretendo ficar parado no\n"
+	.string "interior assim para sempre.\p"
+	.string "Você vai ver, vou para a cidade\n"
+	.string "e vou fazer um sucesso enorme.\p"
+	.string "Sério, vou causar uma\n"
+	.string "EXPLOSÃO de popularidade!\p"
+	.string "Se você ouviu isso, terei prazer\n"
+	.string "em ensinar EXPLOSION ao seu Pokémon!$"
 
 MoveTutor_Text_ExplosionDeclined:
-	.string "Gaah! You're turning me down because\n"
-	.string "I live in the country?$"
+	.string "Ah! Está recusando porque\n"
+	.string "eu moro no interior?$"
 
 MoveTutor_Text_ExplosionWhichMon:
-	.string "Fine! An EXPLOSION it is!\n"
-	.string "Which Pokémon wants to blow up?$"
+	.string "Tudo bem! Então vai ser EXPLOSION!\n"
+	.string "Qual Pokémon quer explodir?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught Pokémon\n"
-	.string "how to use EXPLOSION, but I've yet\l"
-	.string "to ignite my own EXPLOSION…\p"
-	.string "Maybe it's because deep down,\n"
-	.string "I would rather stay here…$"
+	.string "Por muito tempo, ensinei Pokémon a\n"
+	.string "usar EXPLOSION, mas ainda não consegui\l"
+	.string "causar a minha própria EXPLOSION…\p"
+	.string "Talvez seja porque, no fundo,\n"
+	.string "eu prefiro ficar aqui…$"
