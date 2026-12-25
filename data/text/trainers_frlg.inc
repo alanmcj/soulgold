@@ -407,65 +407,65 @@ Route15_Text_RonRematchIntro::
 	.string "mais forte…$"
 
 Route16_Text_LaoRematchIntro::
-	.string "What do you want?$"
+	.string "O que você quer?$"
 
 Route16_Text_KojiRematchIntro::
-	.string "Nice BIKE!\n"
-	.string "Hand it over quick!$"
+	.string "Belo BIKE!\n"
+	.string "Passa logo pra cá!$"
 
 Route16_Text_LukeRematchIntro::
-	.string "Come out and play, little mouse.\n"
-	.string "I'll treat you right!$"
+	.string "Saia para brincar, ratinho.\n"
+	.string "Vou tratar você bem!$"
 
 Route16_Text_HideoRematchIntro::
-	.string "Hey, wait a second!\n"
-	.string "Don't call me and then run away!$"
+	.string "Ei, espera um pouco!\n"
+	.string "Não me chama e depois sai correndo!$"
 
 Route16_Text_CamronRematchIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I really need a punching bag!$"
+	.string "Estou com fome e de mau humor!\n"
+	.string "Preciso muito de um saco de pancadas!$"
 
 Route16_Text_RubenRematchIntro::
-	.string "Hey, there!\n"
-	.string "We'll have ourselves a good time!$"
+	.string "Ei, aí!\n"
+	.string "Vamos nos divertir bastante!$"
 
 Route16_Text_JedRematchIntro::
-	.string "JED: Are you here to see our\n"
-	.string "love, which knows no bounds?$"
+	.string "JED: Você veio ver o nosso\n"
+	.string "amor, que não conhece limites?$"
 
 Route16_Text_LeaRematchIntro::
-	.string "LEA: Sometimes, the intensity of\n"
-	.string "our love scares me.$"
+	.string "LEA: Às vezes, a intensidade do\n"
+	.string "nosso amor me assusta.$"
 
 Route17_Text_RaulRematchIntro::
-	.string "I told you, there's no getting rich\n"
-	.string "quick in battling kids.$"
+	.string "Eu já disse, não dá para enriquecer\n"
+	.string "rápido batalhando contra crianças.$"
 
 Route17_Text_IsaiahRematchIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+	.string "Tenho muito orgulho do meu corpo, garoto.\n"
+	.string "Vamos!$"
 
 Route17_Text_VirgilRematchIntro::
-	.string "You out for a stroll?$"
+	.string "Está passeando?$"
 
 Route17_Text_BillyRematchIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+	.string "Somos BIKERS!\n"
+	.string "Dominamos as estradas, cara!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "VOLTORB's going to seriously\n"
-	.string "electrify you today!$"
+	.string "O VOLTORB vai eletrificar você\n"
+	.string "seriamente hoje!$"
 
 Route17_Text_ZeekRematchIntro::
-	.string "I leveled up my Pokémon, but it\n"
-	.string "absolutely won't evolve. Why?$"
+	.string "Subi de nível meus Pokémon, mas eles\n"
+	.string "não evoluem de jeito nenhum. Por quê?$"
 
 Route17_Text_JamalRematchIntro::
-	.string "Gaah! I really need to exercise\n"
-	.string "and seriously trim some flab!$"
+	.string "Caramba! Preciso mesmo me exercitar\n"
+	.string "e perder essa gordura!$"
 
 Route17_Text_CoreyRematchIntro::
-	.string "Be a rebel!$"
+	.string "Seja um rebelde!$"
 
 Route17_Text_JaxonRematchIntro::
 	.string "Yep, that's a nice BIKE!\n"
