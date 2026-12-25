@@ -1,70 +1,70 @@
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
-	.string "This move can be learned only\n"
-	.string "once. Is that okay?$"
+	.string "Este golpe só pode ser aprendido\n"
+	.string "uma vez. Tudo bem?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "Heh! My Pokémon totally rules!\n"
-	.string "It's cooler than any Pokémon!\p"
-	.string "I was lipping off with a swagger in\n"
-	.string "my step like that when the CHAIRMAN\l"
-	.string "chewed me out.\p"
-	.string "That took the swagger out of my step.\p"
-	.string "If you'd like, I'll teach the move\n"
-	.string "SWAGGER to a Pokémon of yours.$"
+	.string "Hehe! Meu Pokémon é demais!\n"
+	.string "É mais legal que qualquer Pokémon!\p"
+	.string "Eu estava me exibindo, cheio de\n"
+	.string "marra, quando o PRESIDENTE\l"
+	.string "me deu uma bronca.\p"
+	.string "Isso tirou toda a minha marra.\p"
+	.string "Se quiser, posso ensinar o golpe\n"
+	.string "SWAGGER a um dos seus Pokémon.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "What, no? Can't you get into\n"
-	.string "the spirit of things?$"
+	.string "Como assim, não? Não consegue\n"
+	.string "entrar no espírito da coisa?$"
 
 MoveTutor_Text_SwaggerWhichMon:
-	.string "All right, which Pokémon wants to\n"
-	.string "learn how to SWAGGER?$"
+	.string "Certo, qual Pokémon quer\n"
+	.string "aprender a SWAGGER?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "I'll just praise my Pokémon from now\n"
-	.string "on without the swagger.$"
+	.string "Daqui em diante, vou elogiar meus\n"
+	.string "Pokémon sem marra.$"
 
 MoveTutor_Text_RolloutTeach:
-	.string "Did you know that you can go from\n"
-	.string "here a long way in that direction\l"
-	.string "without changing direction?\p"
-	.string "I might even be able to roll\n"
-	.string "that way.\p"
-	.string "Do you think your Pokémon will\n"
-	.string "want to roll, too?\p"
-	.string "I can teach one the move ROLLOUT\n"
-	.string "if you'd like.$"
+	.string "Sabia que dá para ir daqui\n"
+	.string "bem longe nessa direção\l"
+	.string "sem mudar de direção?\p"
+	.string "Talvez eu até consiga rolar\n"
+	.string "por esse caminho.\p"
+	.string "Será que seu Pokémon também\n"
+	.string "vai querer rolar?\p"
+	.string "Posso ensinar o golpe ROLLOUT a um\n"
+	.string "deles, se quiser.$"
 
 MoveTutor_Text_RolloutDeclined:
-	.string "You don't need to be shy about it.\n"
-	.string "Let's roll!$"
+	.string "Não precisa ter vergonha.\n"
+	.string "Vamos rolar!$"
 
 MoveTutor_Text_RolloutWhichMon:
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the Pokémon looked like me.$"
+	.string "Ehehe, claro! Seria ótimo se o\n"
+	.string "Pokémon ficasse parecido comigo.$"
 
 MoveTutor_Text_RolloutTaught:
-	.string "Rolling around in the grass makes me\n"
-	.string "happy. Come on, let's roll!$"
+	.string "Rolar na grama me deixa\n"
+	.string "feliz. Vamos, vamos rolar!$"
 
 MoveTutor_Text_FuryCutterTeach:
-	.string "There's a move that gets stronger\n"
-	.string "when you keep using it in a row.\p"
-	.string "It's a BUG-type move, and it is\n"
-	.string "wickedly cool.\p"
-	.string "It's called FURY CUTTER.\n"
-	.string "Want me to teach it to a Pokémon?$"
+	.string "Existe um golpe que fica mais forte\n"
+	.string "quando você o usa várias vezes seguidas.\p"
+	.string "É um golpe do tipo INSETO, e é\n"
+	.string "incrivelmente legal.\p"
+	.string "Ele se chama FURY CUTTER.\n"
+	.string "Quer que eu ensine a um Pokémon?$"
 
 MoveTutor_Text_FuryCutterDeclined:
-	.string "We're not on the same wavelength.$"
+	.string "Não estamos na mesma sintonia.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
-	.string "Yay!\n"
-	.string "Show me which Pokémon I should teach.$"
+	.string "Oba!\n"
+	.string "Mostre qual Pokémon devo ensinar.$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "I get a thrill watching to see if\n"
-	.string "the move keeps hitting in succession!$"
+	.string "Fico animado vendo se o golpe\n"
+	.string "continua acertando em sequência!$"
 
 MoveTutor_MimicTeach:
 	.string "Ah, young one!\p"
