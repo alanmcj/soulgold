@@ -3016,74 +3016,74 @@ Route120_Text_JeffreyDefeat:
 Route120_Text_JeffreyPostBattle:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…$"
+	.string "Vou me esforçar mais…$"
 
 Route120_Text_JeffreyRegister:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Do you have a POKéNAV…?$"
+	.string "Você tem um POKéNAV…?$"
 
 Route120_Text_JeffreyRematchIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle again?$"
+	.string "Quer batalhar de novo?$"
 
 Route120_Text_JeffreyRematchDefeat:
 	.string "… … … … … …\n"
-	.string "I lost again…$"
+	.string "Perdi de novo…$"
 
 Route120_Text_JeffreyPostRematch:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "I'll try harder…\l"
-	.string "For my precious BUG Pokémon…$"
+	.string "Vou me esforçar mais…\l"
+	.string "Pelos meus queridos Pokémon Inseto…$"
 
 Route120_Text_JenniferIntro:
-	.string "Pokémon have many special abilities.\n"
-	.string "If you want to become a first-class\l"
-	.string "Trainer, learn about them.$"
+	.string "Pokémon têm muitas habilidades especiais.\n"
+	.string "Se quiser se tornar um Treinador de primeira\l"
+	.string "linha, aprenda sobre elas.$"
 
 Route120_Text_JenniferDefeat:
-	.string "You're obviously thinking.$"
+	.string "Você obviamente está pensando.$"
 
 Route120_Text_JenniferPostBattle:
-	.string "The special abilities of Pokémon\n"
-	.string "will make battle styles change.$"
+	.string "As habilidades especiais dos Pokémon\n"
+	.string "fazem os estilos de batalha mudarem.$"
 
 Route120_Text_ChipIntro:
-	.string "Who might you be?\p"
-	.string "Are you perhaps searching for ancient\n"
-	.string "ruins that are rumored to possibly\l"
-	.string "exist according to legend?$"
+	.string "Quem você seria?\p"
+	.string "Está procurando ruínas antigas\n"
+	.string "que dizem existir\l"
+	.string "segundo a lenda?$"
 
 Route120_Text_ChipDefeat:
-	.string "What a disgraceful setback…$"
+	.string "Que revés vergonhoso…$"
 
 Route120_Text_ChipPostBattle:
-	.string "That giant rock… I would like to\n"
-	.string "believe it may indeed contain ancient\l"
-	.string "ruins. But I see no entrance.$"
+	.string "Aquela pedra gigante… Gostaria de\n"
+	.string "acreditar que há ruínas antigas nela.\l"
+	.string "Mas não vejo entrada.$"
 
 Route120_Text_ClarissaIntro:
-	.string "Why am I carrying this parasol?\p"
-	.string "I'll tell you if you can win against me.$"
+	.string "Por que estou carregando esta sombrinha?\p"
+	.string "Eu conto se você vencer de mim.$"
 
 Route120_Text_ClarissaDefeat:
-	.string "A parasol can't ward off Pokémon\n"
-	.string "attacks…$"
+	.string "Sombrinha não protege de golpes\n"
+	.string "Pokémon…$"
 
 Route120_Text_ClarissaPostBattle:
-	.string "I don't think strong sunlight is good\n"
-	.string "for my Pokémon.\l"
-	.string "So I shield them with my parasol.$"
+	.string "Acho que o sol forte não faz bem para\n"
+	.string "os meus Pokémon.\l"
+	.string "Então eu os protejo com a minha sombrinha.$"
 
 Route120_Text_AngelicaIntro:
-	.string "Me, Pokémon, and my parasol…\p"
-	.string "If any one of them is missing,\n"
-	.string "the picture of beauty will be ruined.$"
+	.string "Eu, os Pokémon e minha sombrinha…\p"
+	.string "Se faltar qualquer um deles,\n"
+	.string "o quadro de beleza fica arruinado.$"
 
 Route120_Text_AngelicaDefeat:
-	.string "You've completely ruined my beauty…$"
+	.string "Você arruinou minha beleza…$"
 
 Route120_Text_AngelicaPostBattle:
 	.string "A parasol wouldn't suit you at all.\p"
