@@ -540,69 +540,69 @@ Route19_Text_LiaRematchIntro::
 	.string "preciso da sua ajuda de novo.$"
 
 Route19_Text_LucRematchIntro::
-	.string "LUC: My big sis taught me all\n"
-	.string "about Pokémon.\p"
-	.string "I wonder if I'm better?$"
+	.string "LUC: Minha irmã mais velha me ensinou\n"
+	.string "tudo sobre Pokémon.\p"
+	.string "Será que estou melhor?$"
 
 Route20_Text_BarryRematchIntro::
-	.string "The water is shallow here.\n"
-	.string "There are many people swimming.$"
+	.string "A água é rasa aqui.\n"
+	.string "Há muita gente nadando.$"
 
 Route20_Text_ShirleyRematchIntro::
-	.string "Are you jealous that I'm\n"
-	.string "vacationing on SEAFOAM?$"
+	.string "Está com inveja de eu estar\n"
+	.string "de férias em SEAFOAM?$"
 
 Route20_Text_TiffanyRematchIntro::
-	.string "I love floating with the fishes\n"
-	.string "here among the waves.$"
+	.string "Adoro boiar aqui com os peixes\n"
+	.string "entre as ondas.$"
 
 Route20_Text_IreneRematchIntro::
-	.string "Were you on vacation, too?$"
+	.string "Você também estava de férias?$"
 
 Route20_Text_DeanRematchIntro::
-	.string "Check out my physique!\p"
-	.string "It's even more buff than ever\n"
-	.string "before!$"
+	.string "Olhe meu físico!\p"
+	.string "Está ainda mais forte\n"
+	.string "do que antes!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "Why are you riding a Pokémon?\n"
-	.string "Haven't you learned to swim yet?$"
+	.string "Por que você está montado em um Pokémon?\n"
+	.string "Você ainda não aprendeu a nadar?$"
 
 Route20_Text_RogerRematchIntro::
-	.string "I rode my bird Pokémon here.$"
+	.string "Vim montado no meu Pokémon VOADOR.$"
 
 Route20_Text_NoraRematchIntro::
-	.string "My boyfriend gave me big pearls.\n"
-	.string "And, they've grown bigger!$"
+	.string "Meu namorado me deu pérolas grandes.\n"
+	.string "E elas cresceram!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "I swam here from CINNABAR ISLAND.\n"
-	.string "It wasn't easy, like I said.$"
+	.string "Nadei daqui da CINNABAR ISLAND.\n"
+	.string "Não foi fácil, como eu disse.$"
 
 Route20_Text_MelissaRematchIntro::
-	.string "CINNABAR, in the west, has a LAB\n"
-	.string "for Pokémon.\p"
-	.string "My daddy works there.$"
+	.string "CINNABAR, no oeste, tem um LABORATÓRIO\n"
+	.string "para Pokémon.\p"
+	.string "Meu papai trabalha lá.$"
 
 Route21_North_Text_RonaldRematchIntro::
-	.string "You want to know if the fish are\n"
-	.string "biting?$"
+	.string "Você quer saber se os peixes\n"
+	.string "estão mordendo?$"
 
 Route21_North_Text_WadeRematchIntro::
-	.string "I got a big haul again!\n"
-	.string "Wanna go for it once more?$"
+	.string "Eu peguei muita coisa de novo!\n"
+	.string "Quer tentar mais uma vez?$"
 
 Route21_North_Text_SpencerRematchIntro::
-	.string "The sea cleanses my body and soul!$"
+	.string "O mar purifica meu corpo e minha alma!$"
 
 @ Unused trainer from RB that had a rematch intro added
 Route21_North_Text_CueBallRematchIntro::
-	.string "きょうも　およぎに\n"
-	.string "きちまったぜ$"
+	.string "Hoje também vim nadar,\n"
+	.string "cara!$"
 
 Route21_South_Text_JackRematchIntro::
-	.string "I caught my Pokémon at sea.\n"
-	.string "And that's where I train them.$"
+	.string "Peguei meus Pokémon no mar.\n"
+	.string "É ali que eu os treino.$"
 
 Route21_South_Text_JeromeRematchIntro::
 	.string "Right now, I'm in another triathlon\n"
