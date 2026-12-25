@@ -1446,77 +1446,77 @@ Route111_Text_BryanDefeat:
 	.string "Está envolta em mistério!$"
 
 Route111_Text_BryanPostBattle:
-	.string "This desert hoards mysteries in\n"
-	.string "its shifting sands!$"
+	.string "Este deserto guarda mistérios\n"
+	.string "em suas areias movediças!$"
 
 Route111_Text_BrandenIntro:
-	.string "I'll give you some of my sandwich\n"
-	.string "if you'll lose.$"
+	.string "Eu te dou um pouco do meu sanduíche\n"
+	.string "se você perder.$"
 
 Route111_Text_BrandenDefeat:
-	.string "Tch! I thought a sandwich would be\n"
-	.string "enough of a bribe…$"
+	.string "Tch! Achei que um sanduíche seria\n"
+	.string "suborno suficiente…$"
 
 Route111_Text_BrandenPostBattle:
-	.string "My SANDSHREW loves eating\n"
-	.string "my sandwiches.$"
+	.string "Meu SANDSHREW adora comer\n"
+	.string "meus sanduíches.$"
 
 Route111_Text_TyronIntro:
-	.string "This is my favorite kind of Pokémon!$"
+	.string "Este é o meu tipo de Pokémon favorito!$"
 
 Route111_Text_TyronDefeat:
-	.string "Wait!\n"
-	.string "Did you get a good look at my Pokémon?$"
+	.string "Espera!\n"
+	.string "Você deu uma boa olhada no meu Pokémon?$"
 
 Route111_Text_TyronPostBattle:
-	.string "When having a battle, I get a kick out\n"
-	.string "of showing off my Pokémon.\p"
-	.string "I bet everyone feels that way when\n"
-	.string "they enter a battle!$"
+	.string "Quando batalho, eu adoro\n"
+	.string "exibir meus Pokémon.\p"
+	.string "Aposto que todo mundo sente isso\n"
+	.string "quando entra numa batalha!$"
 
 Route111_Text_CelinaIntro:
-	.string "Show me how to put a little excitement\n"
-	.string "into my life.$"
+	.string "Me mostre como colocar um pouco de emoção\n"
+	.string "na minha vida.$"
 
 Route111_Text_CelinaDefeat:
-	.string "Oh… My…\n"
-	.string "That was too much excitement.$"
+	.string "Ah… Meu…\n"
+	.string "Foi emoção demais.$"
 
 Route111_Text_CelinaPostBattle:
-	.string "My pulse is still racing.\n"
-	.string "You're one fabulous Trainer.$"
+	.string "Meu coração ainda está acelerado.\n"
+	.string "Você é um Treinador fabuloso.$"
 
 Route111_Text_HaydenIntro:
-	.string "When you're as famished as I am,\n"
-	.string "there is no room for pity!$"
+	.string "Quando você está tão faminto quanto eu,\n"
+	.string "não há espaço para pena!$"
 
 Route111_Text_HaydenDefeat:
-	.string "Groan…$"
+	.string "Urgh…$"
 
 Route111_Text_HaydenPostBattle:
-	.string "My stomach is grumbling!\n"
-	.string "Maybe I can grill some BERRIES…$"
+	.string "Meu estômago está roncando!\n"
+	.string "Talvez eu possa grelhar algumas BERRIES…$"
 
 Route111_Text_BiancaIntro:
-	.string "Did you come from MAUVILLE?\n"
-	.string "Then you should be full of energy!$"
+	.string "Você veio de MAUVILLE?\n"
+	.string "Então deve estar cheio de energia!$"
 
 Route111_Text_BiancaDefeat:
-	.string "Ooh lala!\n"
-	.string "That's a lot to take!$"
+	.string "Nossa!\n"
+	.string "Foi demais para aguentar!$"
 
 Route111_Text_BiancaPostBattle:
-	.string "This road here…\n"
-	.string "You have quite a ways to travel.$"
+	.string "Esta estrada aqui…\n"
+	.string "Você ainda tem um bom caminho pela frente.$"
 
 Route112_Text_BriceIntro:
 	.string "Hahahaha!\n"
-	.string "How about we have a battle?\l"
-	.string "You and me!\l"
+	.string "Que tal uma batalha?\l"
+	.string "Você e eu!\l"
 	.string "Hahahaha!$"
 
 Route112_Text_BriceDefeat:
-	.string "I lost!\n"
+	.string "Perdi!\n"
 	.string "Hahahaha!$"
 
 Route112_Text_BricePostBattle:
