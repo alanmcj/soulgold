@@ -2553,69 +2553,69 @@ Route117_Text_MelinaPostBattle:
 	.string "olhando para as flores.$"
 
 Route117_Text_BrandiIntro:
-	.string "Let me demonstrate the power\n"
-	.string "hidden within a PSYCHIC Pokémon!$"
+	.string "Deixe-me demonstrar o poder escondido\n"
+	.string "dentro de um Pokémon do tipo PSÍQUICO!$"
 
 Route117_Text_BrandiDefeat:
-	.string "Astonishing!$"
+	.string "Impressionante!$"
 
 Route117_Text_BrandiPostBattle:
-	.string "PSYCHIC Pokémon are complex.\n"
-	.string "You should try catching some.$"
+	.string "Pokémon do tipo PSÍQUICO são complexos.\n"
+	.string "Você deveria tentar capturar alguns.$"
 
 Route117_Text_AishaIntro:
-	.string "Concentrate on getting the win.\n"
-	.string "That's how I battle!$"
+	.string "Concentre-se em conseguir a vitória.\n"
+	.string "É assim que eu batalho!$"
 
 Route117_Text_AishaDefeat:
-	.string "I don't waste any time being angry\n"
-	.string "over a loss--I would rather train.$"
+	.string "Não perco tempo irritada com uma derrota,\n"
+	.string "prefiro treinar.$"
 
 Route117_Text_AishaPostBattle:
-	.string "I think that if you worry about losing,\n"
-	.string "you're more likely to lose.$"
+	.string "Acho que, se você se preocupa em perder,\n"
+	.string "tem mais chance de perder.$"
 
 Route118_Text_RoseIntro:
-	.string "The aroma of flowers has a magical\n"
-	.string "power. It cleanses us body and soul.$"
+	.string "O aroma das flores tem um poder mágico.\n"
+	.string "Ele purifica o corpo e a alma.$"
 
 Route118_Text_RoseDefeat:
-	.string "Oh, dear me.\n"
-	.string "I seem to have lost.$"
+	.string "Ai, meu Deus.\n"
+	.string "Parece que perdi.$"
 
 Route118_Text_RosePostBattle:
-	.string "Flowers, Pokémon…\n"
-	.string "I love whatever smells nice.\p"
-	.string "Stinky things…\n"
-	.string "I'll pass.$"
+	.string "Flores, Pokémon…\n"
+	.string "Eu amo tudo que tem cheiro bom.\p"
+	.string "Coisas fedidas…\n"
+	.string "Passo essa.$"
 
 Route118_Text_RoseRegister:
-	.string "Sniff… That odor--it's a POKéNAV!\n"
-	.string "We must register each other!$"
+	.string "Fungando… Esse cheiro, é um POKéNAV!\n"
+	.string "Precisamos nos cadastrar!$"
 
 Route118_Text_RoseRematchIntro:
-	.string "Were you drawn here by the sweet\n"
-	.string "aroma?$"
+	.string "Você foi atraído aqui pelo\n"
+	.string "aroma doce?$"
 
 Route118_Text_RoseRematchDefeat:
-	.string "The power of aroma…\n"
-	.string "It didn't seem to do much.$"
+	.string "O poder do aroma…\n"
+	.string "Parece que não fez muito efeito.$"
 
 Route118_Text_RosePostRematch:
-	.string "If you use a sweet aroma properly,\n"
-	.string "Pokémon will be attracted by it.$"
+	.string "Se você usar bem um aroma doce,\n"
+	.string "os Pokémon serão atraídos por ele.$"
 
 Route118_Text_PerryIntro:
-	.string "BIRD Pokémon that FLY elegantly in\n"
-	.string "the sky… They're the best!$"
+	.string "Pokémon do tipo VOADOR que VOAM com\n"
+	.string "elegância no céu… São os melhores!$"
 
 Route118_Text_PerryDefeat:
 	.string "Urgh…\n"
-	.string "I crashed…$"
+	.string "Eu caí…$"
 
 Route118_Text_PerryPostBattle:
-	.string "You've got great Pokémon.\n"
-	.string "I'll have to train mine better.$"
+	.string "Você tem ótimos Pokémon.\n"
+	.string "Vou ter que treinar os meus melhor.$"
 
 Route118_Text_ChesterIntro:
 	.string "Take flight!\n"
