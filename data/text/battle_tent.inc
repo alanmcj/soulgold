@@ -319,42 +319,42 @@ SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
 	.string "Qual tópico deseja ler?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three Pokémon.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same Pokémon.$"
+	.string "Em uma Troca de Batalha, você pode usar\n"
+	.string "apenas três Pokémon.\p"
+	.string "Tanto ao alugar quanto ao trocar,\n"
+	.string "sua equipe não pode ter dois ou mais\l"
+	.string "do mesmo Pokémon.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap Pokémon only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those Pokémon\n"
-	.string "used by the beaten TRAINER.$"
+	.string "Você só pode trocar Pokémon com o\n"
+	.string "TREINADOR que acabou de derrotar.\p"
+	.string "Só pode escolher entre os Pokémon\n"
+	.string "usados pelo TREINADOR derrotado.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's Pokémon.\p"
-	.string "You will not be able to swap Pokémon\n"
-	.string "with the third TRAINER in the event.$"
+	.string "Após cada batalha vencida, você pode\n"
+	.string "trocar por um dos Pokémon do\l"
+	.string "oponente derrotado.\p"
+	.string "Não será possível trocar Pokémon\n"
+	.string "com o terceiro TREINADOR do evento.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping Pokémon.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the Pokémon you are\l"
-	.string "about to receive.\p"
-	.string "Second, the Pokémon on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+	.string "Há dois pontos-chave a saber\n"
+	.string "sobre a troca de Pokémon.\p"
+	.string "Primeiro, ao trocar, você não pode ver\n"
+	.string "os atributos do Pokémon que vai\l"
+	.string "receber.\p"
+	.string "Segundo, os Pokémon da sua equipe\n"
+	.string "ficam enfileirados na ordem em que\l"
+	.string "foram alugados.\p"
+	.string "Essa sequência permanece a mesma\n"
+	.string "mesmo após as trocas.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainMonRules:
-	.string "The Pokémon of the SLATEPORT\n"
-	.string "BATTLE TENT are all rentals.\p"
-	.string "All rental Pokémon are kept at\n"
-	.string "Level 30.$"
+	.string "Os Pokémon da TENDA DE BATALHA\n"
+	.string "SLATEPORT são todos alugados.\p"
+	.string "Todos os Pokémon alugados são mantidos\n"
+	.string "no Nível 30.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
