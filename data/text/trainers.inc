@@ -3963,71 +3963,71 @@ Route126_Text_BrendaDefeat:
 	.string "Ah, nããão!$"
 
 Route126_Text_BrendaPostBattle:
-	.string "I love frolicking with Pokémon in\n"
-	.string "the sea like this!$"
+	.string "Adoro brincar com Pokémon no mar\n"
+	.string "assim!$"
 
 Route126_Text_PabloIntro:
-	.string "Check out this sculpted body!\n"
-	.string "I'm more cut than a BLACK BELT!$"
+	.string "Olhe este corpo esculpido!\n"
+	.string "Estou mais definido que um FAIXA-PRETA!$"
 
 Route126_Text_PabloDefeat:
-	.string "Whoops! Too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Forte demais!\n"
+	.string "Nada mal! Nada mal mesmo!$"
 
 Route126_Text_PabloPostBattle:
-	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and Pokémon harder!$"
+	.string "Perder para você estimulou meus sentidos!\n"
+	.string "Vou treinar a mim e aos Pokémon ainda mais!$"
 
 Route126_Text_PabloRegister:
-	.string "Yep, you're not bad at all!\n"
-	.string "I'd like to get to know you more!$"
+	.string "Pois é, você não é nada mal!\n"
+	.string "Gostaria de conhecer você melhor!$"
 
 Route126_Text_PabloRematchIntro:
-	.string "Check out this beautiful body!\n"
-	.string "I'm more shapely than a SWIMMER!$"
+	.string "Olhe este corpo lindo!\n"
+	.string "Estou mais torneado que um NADADOR!$"
 
 Route126_Text_PabloRematchDefeat:
-	.string "Whoops! Really too strong!\n"
-	.string "Not bad! Not bad at all!$"
+	.string "Ops! Realmente forte demais!\n"
+	.string "Nada mal! Nada mal mesmo!$"
 
 Route126_Text_PabloPostRematch:
-	.string "I'm going to train even harder!\n"
-	.string "You're a great motivator!\l"
-	.string "You have to come back again!$"
+	.string "Vou treinar ainda mais!\n"
+	.string "Você é um ótimo motivador!\l"
+	.string "Precisa voltar de novo!$"
 
 Route126_Text_LeonardoIntro:
-	.string "I couldn't even swim last year,\n"
-	.string "but now I'm a decent SWIMMER.\p"
-	.string "I think I'm capable of anything now.$"
+	.string "No ano passado eu nem sabia nadar,\n"
+	.string "mas agora sou um NADADOR razoável.\p"
+	.string "Acho que sou capaz de qualquer coisa agora.$"
 
 Route126_Text_LeonardoDefeat:
-	.string "Sheesh, getting greedy didn't do\n"
-	.string "a thing for me.$"
+	.string "Puxa, ser ganancioso não\n"
+	.string "adiantou nada para mim.$"
 
 Route126_Text_LeonardoPostBattle:
-	.string "If you practice at something,\n"
-	.string "you will get better at it.\p"
-	.string "You're young--don't be afraid to\n"
-	.string "try all sorts of things!$"
+	.string "Se você praticar algo,\n"
+	.string "vai ficar melhor nisso.\p"
+	.string "Você é jovem, não tenha medo de\n"
+	.string "experimentar todo tipo de coisa!$"
 
 Route126_Text_IsobelIntro:
-	.string "If seawater gets up your nose,\n"
-	.string "doesn't it feel terrible?$"
+	.string "Se a água do mar entra no seu nariz,\n"
+	.string "não é horrível?$"
 
 Route126_Text_IsobelDefeat:
-	.string "Ack! Why, you…\n"
+	.string "Ah! Como você ousa…\n"
 	.string "Glub!$"
 
 Route126_Text_IsobelPostBattle:
-	.string "Ooh, I choked on some water!\n"
-	.string "It's bitter! It's salty!!$"
+	.string "Ooh, engoli um pouco de água!\n"
+	.string "Está amarga! Está salgada!!$"
 
 Route126_Text_SiennaIntro:
-	.string "I'm throwing my whole heart\n"
-	.string "into this!$"
+	.string "Estou dando tudo de mim\n"
+	.string "nisto!$"
 
 Route126_Text_SiennaDefeat:
-	.string "You had more heart!$"
+	.string "Você tinha mais coração!$"
 
 Route126_Text_SiennaPostBattle:
 	.string "I need to cool down now…\n"
