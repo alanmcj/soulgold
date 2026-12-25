@@ -133,69 +133,69 @@ Route9_Text_CaitlinRematchIntro::
 
 Route9_Text_JeremyRematchIntro::
 	.string "Bwahaha!\n"
-	.string "Great! I was bored again, eh!$"
+	.string "Ótimo! Eu estava entediado de novo, hein!$"
 
 Route9_Text_BriceRematchIntro::
 	.string "Hahaha!\n"
-	.string "A little toughie, as always!$"
+	.string "Um pouco difícil, como sempre!$"
 
 Route9_Text_BrentRematchIntro::
-	.string "I got up early every day to train\n"
-	.string "my Pokémon from cocoons!$"
+	.string "Eu acordava cedo todo dia para treinar\n"
+	.string "meus Pokémon dos casulos!$"
 
 Route9_Text_AlanRematchIntro::
 	.string "Hahahaha!\n"
-	.string "I'll win this time!$"
+	.string "Vou vencer desta vez!$"
 
 Route9_Text_ConnerRematchIntro::
-	.string "Go win, my super BUG Pokémon!$"
+	.string "Vá e vença, meu super Pokémon INSETO!$"
 
 Route10_Text_MarkRematchIntro::
-	.string "Wow, you came here again?\n"
-	.string "Maybe you're a POKéMANIAC, too?\l"
-	.string "Want to see my collection?$"
+	.string "Uau, você veio aqui de novo?\n"
+	.string "Talvez você também seja um POKéMANÍACO?\l"
+	.string "Quer ver minha coleção?$"
 
 Route10_Text_ClarkRematchIntro::
 	.string "Ha-hahah-ah-ha!\n"
-	.string "I can't stop sneezing!$"
+	.string "Não consigo parar de espirrar!$"
 
 Route10_Text_HermanRematchIntro::
-	.string "Hi, kid!\n"
-	.string "Did I show you my Pokémon?$"
+	.string "Oi, garoto!\n"
+	.string "Já mostrei a você meus Pokémon?$"
 
 Route10_Text_HeidiRematchIntro::
-	.string "I went out to a Pokémon GYM again.\p"
-	.string "…But I lost as usual.$"
+	.string "Fui de novo a um GINÁSIO Pokémon.\p"
+	.string "…Mas perdi, como sempre.$"
 
 Route10_Text_TrentRematchIntro::
 	.string "Ah!\n"
-	.string "This mountain air is delicious!\l"
-	.string "It's so good, I can't leave!$"
+	.string "Este ar da montanha é delicioso!\l"
+	.string "É tão bom que não consigo ir embora!$"
 
 Route10_Text_CarolRematchIntro::
-	.string "My head is starting to spin.\n"
-	.string "I've been hiking for too long…$"
+	.string "Minha cabeça está começando a girar.\n"
+	.string "Estou caminhando há tempo demais…$"
 
 Route11_Text_HugoRematchIntro::
-	.string "Win, lose, or draw!\n"
-	.string "Now for our rematch!$"
+	.string "Ganhando, perdendo ou empatando!\n"
+	.string "Agora, a nossa revanche!$"
 
 Route11_Text_JasperRematchIntro::
-	.string "Competing is the ultimate thrill.\n"
-	.string "I still can't get enough!$"
+	.string "Competir é a emoção máxima.\n"
+	.string "Ainda não me canso disso!$"
 
 Route11_Text_EddieRematchIntro::
-	.string "You know, right?\n"
-	.string "Let's go, but don't cheat!$"
+	.string "Você sabe, né?\n"
+	.string "Vamos lá, mas não trapaceie!$"
 
 Route11_Text_BraxtonRematchIntro::
-	.string "Hi, there!\p"
-	.string "But be careful!\n"
-	.string "I'm still laying down some cables!$"
+	.string "Oi, aí!\p"
+	.string "Mas tome cuidado!\n"
+	.string "Ainda estou passando alguns cabos!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "I became a TRAINER a while ago.\n"
-	.string "But, I think I can win.$"
+	.string "Eu me tornei TREINADOR faz um tempo.\n"
+	.string "Mas acho que consigo vencer.$"
 
 Route11_Text_DirkRematchIntro::
 	.string "Fwahaha!\n"
