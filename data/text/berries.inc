@@ -73,82 +73,82 @@ Route120_Text_IllGetMoreBerriesFromBerryMaster:
 	.string "BERRY MASTER.$"
 
 LilycoveCity_Text_BerrySuitsYou:
-	.string "When it gets right down to it…\p"
-	.string "The same way suits suit me perfectly,\n"
-	.string "a crisp breeze suits the sea.\p"
-	.string "And you, a Berry suits you to a “T”…\p"
-	.string "Why should that be so?$"
+	.string "No fim das contas…\p"
+	.string "Assim como combina comigo,\n"
+	.string "uma brisa fresca combina com o mar.\p"
+	.string "E uma BAYA combina perfeitamente…\p"
+	.string "Por que será?$"
 
 LilycoveCity_Text_BecauseYoureTrainer:
-	.string "When it gets right down to it…\p"
-	.string "It's because you're a Trainer!$"
+	.string "No fim das contas…\p"
+	.string "É porque você é um TREINADOR!$"
 
 LilycoveCity_Text_PokeblocksSuitPokemon:
-	.string "When it gets right down to it…\p"
-	.string "The way dignified simplicity suits me,\n"
-	.string "{POKEBLOCK}S perfectly suit Pokémon.$"
+	.string "No fim das contas…\p"
+	.string "Como a simplicidade digna combina comigo,\n"
+	.string "os {POKEBLOCK}s combinam com os Pokémon.$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry:
-	.string "You may call me the Berry MASTER.\p"
-	.string "I dream of filling the world with\n"
-	.string "beautiful flowers, so I raise Berries\l"
-	.string "and hand them out to everyone.\p"
-	.string "You're deserving of one!$"
+	.string "Pode me chamar de BERRY MASTER.\p"
+	.string "Sonho em encher o mundo com\n"
+	.string "flores lindas, por isso cultivo BAYAS\l"
+	.string "e as distribuo a todos.\p"
+	.string "Você merece uma!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother:
-	.string "Why be stingy?\n"
-	.string "Take another!$"
+	.string "Por que ser mesquinho?\n"
+	.string "Pegue mais uma!$"
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop:
-	.string "Be sure to visit the PRETTY PETAL\n"
-	.string "flower shop near RUSTBORO.\p"
-	.string "Let flowers fill the world!$"
+	.string "Não deixe de visitar a loja de flores\n"
+	.string "PRETTY PETAL perto de RUSTBORO.\p"
+	.string "Que as flores encham o mundo!$"
 
 Route123_BerryMastersHouse_Text_DoneForToday:
-	.string "I'm done for today.\n"
-	.string "Come again another day.\p"
-	.string "Let flowers fill the world!$"
+	.string "Já terminei por hoje.\n"
+	.string "Volte em outro dia.\p"
+	.string "Que as flores encham o mundo!$"
 
 Route123_BerryMastersHouse_Text_HeardAGoodSayingLately:
-	.string "The way my husband grows Berries,\n"
-	.string "oh, he's the best in the world.\p"
-	.string "He makes me proud, that he does.\p"
-	.string "Incidentally, child, have you heard\n"
-	.string "a good saying lately?$"
+	.string "Do jeito que meu marido cultiva BAYAS,\n"
+	.string "ah, ele é o melhor do mundo.\p"
+	.string "Ele me deixa orgulhosa, deixa.\p"
+	.string "A propósito, criança, você ouviu\n"
+	.string "alguma boa frase ultimamente?$"
 
 Route123_BerryMastersHouse_Text_InspirationalTakeThis:
-	.string "Ah! What a remarkable saying!\n"
-	.string "Inspirational, it is!\p"
-	.string "I want you to have this.$"
+	.string "Ah! Que frase notável!\n"
+	.string "Inspiradora, sem dúvida!\p"
+	.string "Quero que você fique com isto.$"
 
 Route123_BerryMastersHouse_Text_GoodSayingTakeThis:
-	.string "Oh! A good saying it is.\n"
-	.string "You're quite remarkable.\p"
-	.string "I want you to have this.$"
+	.string "Oh! Que boa frase.\n"
+	.string "Você é bem notável.\p"
+	.string "Quero que você fique com isto.$"
 
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife:
-	.string "Our four grandchildren should become\n"
-	.string "more accomplished than my husband.\p"
-	.string "Joy never goes out of my life!$"
+	.string "Nossos quatro netos devem se tornar\n"
+	.string "mais realizados do que meu marido.\p"
+	.string "A alegria nunca sai da minha vida!$"
 
 Route123_BerryMastersHouse_Text_Ah:
 	.string "Ah…$"
 
 Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop:
-	.string "Hello!\p"
-	.string "This is the Pretty Petal flower shop.\n"
-	.string "Spreading flowers all over the world!$"
+	.string "Olá!\p"
+	.string "Esta é a loja de flores Pretty Petal.\n"
+	.string "Espalhando flores pelo mundo!$"
 
 Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries:
-	.string "{PLAYER}{KUN}, would you like to learn about\n"
-	.string "Berries?$"
+	.string "{PLAYER}{KUN}, quer aprender sobre\n"
+	.string "BAYAS?$"
 
 Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries:
-	.string "Your name is?\p"
+	.string "Qual é o seu nome?\p"
 	.string "{PLAYER}{KUN}.\n"
-	.string "That's a nice name.\p"
-	.string "{PLAYER}{KUN}, would you like to learn about\n"
-	.string "Berries?$"
+	.string "Que nome bonito.\p"
+	.string "{PLAYER}{KUN}, quer aprender sobre\n"
+	.string "BAYAS?$"
 
 Route104_PrettyPetalFlowerShop_Text_BerriesExplanation:
 	.string "Berries grow on trees that thrive\n"
