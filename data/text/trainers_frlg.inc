@@ -270,72 +270,72 @@ Route13_Text_SusieRematchIntro::
 	.string "enquanto sou criança!$"
 
 Route13_Text_ValerieRematchIntro::
-	.string "Wow!\n"
-	.string "You got more cool BADGES!$"
+	.string "Uau!\n"
+	.string "Você conseguiu mais distintivos legais!$"
 
 Route13_Text_GwenRematchIntro::
-	.string "My cutely grown Pokémon wish to\n"
-	.string "become reacquainted with you.$"
+	.string "Meus Pokémon, que cresceram lindamente,\n"
+	.string "querem reencontrar você.$"
 
 Route13_Text_AlmaRematchIntro::
-	.string "I cleaned out my savings and\n"
-	.string "bought more CARBOS.$"
+	.string "Esvaziei minhas economias e\n"
+	.string "comprei mais CARBOS.$"
 
 Route13_Text_PerryRematchIntro::
-	.string "I'm not going to lose this time.\n"
-	.string "The wind's blowing my way!$"
+	.string "Não vou perder desta vez.\n"
+	.string "O vento está soprando a meu favor!$"
 
 Route13_Text_LolaRematchIntro::
-	.string "Oh, you're back?\p"
-	.string "Sure, I'll play again with you,\n"
-	.string "sweetie.$"
+	.string "Ah, você voltou?\p"
+	.string "Claro, jogo de novo com você,\n"
+	.string "querido.$"
 
 Route13_Text_SheilaRematchIntro::
-	.string "Can't you forget that you battled\n"
-	.string "with me?$"
+	.string "Não consegue esquecer que batalhou\n"
+	.string "comigo?$"
 
 Route13_Text_JaredRematchIntro::
-	.string "What're you starin' at?$"
+	.string "Que foi, tá olhando o quê?$"
 
 Route13_Text_RobertRematchIntro::
-	.string "I always go with bird Pokémon.\n"
-	.string "I've dedicated myself to them.$"
+	.string "Eu sempre escolho Pokémon VOADORES.\n"
+	.string "Me dediquei totalmente a eles.$"
 
 Route14_Text_CarterRematchIntro::
-	.string "I used TMs to teach good moves\n"
-	.string "to my Pokémon.$"
+	.string "Usei MTs para ensinar bons golpes\n"
+	.string "aos meus Pokémon.$"
 
 Route14_Text_MitchRematchIntro::
-	.string "My bird Pokémon should be ready\n"
-	.string "for battle this time.$"
+	.string "Meus Pokémon VOADORES devem estar\n"
+	.string "prontos para a batalha desta vez.$"
 
 Route14_Text_BeckRematchIntro::
-	.string "Are you using TMs on Pokémon?\n"
-	.string "Just holding them is useless.$"
+	.string "Você está usando MTs nos Pokémon?\n"
+	.string "Só segurá-las não adianta nada.$"
 
 Route14_Text_MarlonRematchIntro::
-	.string "Have you taught your bird Pokémon\n"
-	.string "how to FLY?\p"
-	.string "You'll be able to soar with it into\n"
-	.string "the sky! Give it a try.$"
+	.string "Você já ensinou FLY ao seu\n"
+	.string "Pokémon VOADOR?\p"
+	.string "Assim vocês podem voar pelo\n"
+	.string "céu juntos! Experimente.$"
 
 Route14_Text_DonaldRematchIntro::
-	.string "The legend of the winged mirages…\n"
-	.string "You've heard it, right?$"
+	.string "A lenda das miragens aladas…\n"
+	.string "Você já ouviu falar, né?$"
 
 Route14_Text_BennyRematchIntro::
-	.string "I'm really not into it, but okay.\n"
-	.string "Let's go!$"
+	.string "Não é bem o meu tipo, mas tudo bem.\n"
+	.string "Vamos lá!$"
 
 Route14_Text_LukasRematchIntro::
-	.string "Hey!\n"
-	.string "I remember you!\p"
-	.string "C'mon, c'mon.\n"
-	.string "Let's go, let's go, let's go!$"
+	.string "Ei!\n"
+	.string "Eu me lembro de você!\p"
+	.string "Vamos, vamos.\n"
+	.string "Vamos lá, vamos lá, vamos lá!$"
 
 Route14_Text_IsaacRematchIntro::
-	.string "You're here again, huh?\n"
-	.string "Shut up and battle.$"
+	.string "Você voltou de novo, hein?\n"
+	.string "Cala a boca e batalha.$"
 
 Route14_Text_GeraldRematchIntro::
 	.string "We've been riding here because of\n"
