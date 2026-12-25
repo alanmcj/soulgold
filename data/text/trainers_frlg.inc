@@ -805,78 +805,78 @@ FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
 	.string "Você precisa passar aqui para uma visita.$"
 
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro::
-	.string "I'm a good runner.\n"
-	.string "I've gotten even faster!$"
+	.string "Sou um bom corredor.\n"
+	.string "Fiquei ainda mais rápido!$"
 
 FiveIsland_ResortGorgeous_Text_TobyRematchIntro::
-	.string "I say, friend!\n"
-	.string "Let us enjoy our time together!$"
+	.string "Digo, amigo!\n"
+	.string "Vamos aproveitar nosso tempo juntos!$"
 
 FiveIsland_MemorialPillar_Text_MiloRematchIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS. Remember me?\p"
-	.string "That's right, I'm the one who loves\n"
-	.string "birds for their beaks!$"
+	.string "Sou o mais velho dos IRMÃOS PÁSSARO.\n"
+	.string "Lembra de mim?\p"
+	.string "Isso mesmo, sou quem adora\n"
+	.string "pássaros pelos bicos!$"
 
 FiveIsland_MemorialPillar_Text_ChazRematchIntro::
-	.string "I'm the middle kid of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I'm the one that loves wings.\n"
-	.string "Let's battle again!$"
+	.string "Sou o do meio dos IRMÃOS\n"
+	.string "PÁSSARO.\p"
+	.string "Sou quem adora as asas.\n"
+	.string "Vamos batalhar de novo!$"
 
 FiveIsland_MemorialPillar_Text_HaroldRematchIntro::
-	.string "I'm the youngest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I love birds for their down.\n"
-	.string "I didn't think I'd see you again!$"
+	.string "Sou o mais novo dos IRMÃOS\n"
+	.string "PÁSSARO.\p"
+	.string "Adoro pássaros pela penugem.\n"
+	.string "Não achei que veria você de novo!$"
 
 SixIsland_OutcastIsland_Text_TylorRematchIntro::
-	.string "I'm still having no luck at all.\n"
-	.string "A battle'd be a change of pace!$"
+	.string "Continuo sem sorte nenhuma.\n"
+	.string "Uma batalha seria uma mudança de ritmo!$"
 
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
-	.string "Gasp… Gasp…\p"
-	.string "I swam here from SIX ISLAND's port\n"
-	.string "in one go again.$"
+	.string "Uf… Uf…\p"
+	.string "Nadei daqui do porto de SIX ISLAND\n"
+	.string "de uma vez só, de novo.$"
 
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
-	.string "You always come along while I'm\n"
-	.string "swimming.$"
+	.string "Você sempre aparece enquanto\n"
+	.string "estou nadando.$"
 
 SixIsland_OutcastIsland_Text_AvaRematchIntro::
-	.string "AVA: Let's have another\n"
-	.string "two-on-two marine battle today!$"
+	.string "AVA: Vamos ter outra batalha marinha\n"
+	.string "de 2 contra 2 hoje!$"
 
 SixIsland_OutcastIsland_Text_GebRematchIntro::
-	.string "GEB: My big sister and I are way\n"
-	.string "tougher than before!$"
+	.string "GEB: Minha irmã mais velha e eu estamos\n"
+	.string "bem mais fortes do que antes!$"
 
 SixIsland_GreenPath_Text_JaclynRematchIntro::
-	.string "…Huh?\p"
-	.string "I envision my house, but TELEPORT\n"
-	.string "always brings me here!$"
+	.string "…Hã?\p"
+	.string "Eu imagino minha casa, mas o TELEPORT\n"
+	.string "sempre me traz para cá!$"
 
 SixIsland_WaterPath_Text_RoseRematchIntro::
-	.string "Oh, hello.\n"
-	.string "A pleasant breeze is blowing again.$"
+	.string "Ah, olá.\n"
+	.string "Uma brisa agradável está soprando de novo.$"
 
 SixIsland_WaterPath_Text_EdwardRematchIntro::
-	.string "Hehehe, I'm practicing in secret\n"
-	.string "again.$"
+	.string "Hehehe, estou treinando escondido\n"
+	.string "de novo.$"
 
 SixIsland_WaterPath_Text_SamirRematchIntro::
-	.string "What, you're sick of seeing\n"
-	.string "SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!\n"
-	.string "Battle with me again.$"
+	.string "O quê, você está cansado de ver\n"
+	.string "NADADORES como eu?\p"
+	.string "Ah, não me odeie!\n"
+	.string "Batalha comigo de novo.$"
 
 SixIsland_WaterPath_Text_DeniseRematchIntro::
-	.string "Sigh…\n"
-	.string "My boyfriend's busy again…$"
+	.string "Suspiro…\n"
+	.string "Meu namorado está ocupado de novo…$"
 
 SixIsland_WaterPath_Text_EarlRematchIntro::
-	.string "Come on, tell me, where are the\n"
-	.string "mountains around these parts?$"
+	.string "Vamos, me diga, onde ficam as\n"
+	.string "montanhas por aqui?$"
 
 SixIsland_WaterPath_Text_MiuRematchIntro::
 	.string "MIU: Hello, Pokémon!\n"
