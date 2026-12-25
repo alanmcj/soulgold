@@ -797,7 +797,7 @@ gFameCheckerPersonQuote_Giovanni:: @ 0x81B0BB5
 	.string "me aperfeiçoar, e em mais ninguém.$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak0:: @ 0x81B0C45
-	.string "PALLET TOWN$"
+	.string "CIDADE PALLET$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak1::
 	.string "LABORATÓRIO$"
