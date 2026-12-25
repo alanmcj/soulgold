@@ -1062,75 +1062,75 @@ Route110_Text_AbigailDefeated:
 	.string "Batalhas Pokémon também são difíceis!$"
 
 Route110_Text_AbigailPostBattle:
-	.string "I'm exhausted, so I need a break.\n"
-	.string "It's important to get proper rest.$"
+	.string "Estou exausta, então preciso de uma pausa.\n"
+	.string "É importante descansar direito.$"
 
 Route110_Text_AbigailRegister:
-	.string "You know, I like you!\n"
-	.string "Let's have a rematch on CYCLING ROAD.$"
+	.string "Sabe, eu gosto de você!\n"
+	.string "Vamos fazer uma revanche na CYCLING ROAD.$"
 
 Route110_Text_AbigailRematchIntro:
-	.string "Isn't it neat to hold a battle while\n"
-	.string "cycling?$"
+	.string "Não é legal batalhar\n"
+	.string "pedalando?$"
 
 Route110_Text_AbigailRematchDefeated:
-	.string "Wow…\n"
-	.string "How could you be so strong?$"
+	.string "Uau…\n"
+	.string "Como você consegue ser tão forte?$"
 
 Route110_Text_AbigailRematchPostBattle:
-	.string "Were you going after a record?\p"
-	.string "I'm sorry if I held you up!$"
+	.string "Você estava tentando bater um recorde?\p"
+	.string "Desculpa se atrapalhei você!$"
 
 Route110_Text_JasmineIntro:
-	.string "I've been riding without stopping.\n"
-	.string "My thighs are like rocks!$"
+	.string "Estou pedalando sem parar.\n"
+	.string "Minhas coxas estão duras como pedra!$"
 
 Route110_Text_JasmineDefeated:
-	.string "I'm worried about muscle cramps…$"
+	.string "Estou preocupada com as câimbras…$"
 
 Route110_Text_JasminePostBattle:
-	.string "Oh, you have some GYM BADGES?\n"
-	.string "No wonder you're so strong!$"
+	.string "Ah, você tem alguns distintivos de Ginásio?\n"
+	.string "Não é à toa que é tão forte!$"
 
 Route110_Text_EdwardIntro:
-	.string "I have foreseen your intentions!\n"
-	.string "I cannot possibly lose!$"
+	.string "Eu previ suas intenções!\n"
+	.string "Não tenho como perder!$"
 
 Route110_Text_EdwardDefeated:
-	.string "I failed to prophesize my own demise!$"
+	.string "Não previ a minha própria derrota!$"
 
 Route110_Text_EdwardPostBattle:
-	.string "I see your future…\p"
+	.string "Vejo o seu futuro…\p"
 	.string "Hmm…\n"
-	.string "I see a shining light…$"
+	.string "Vejo uma luz brilhante…$"
 
 Route110_Text_JaclynIntro:
 	.string "Ahahahaha!\n"
-	.string "I'll dazzle you with my wonders!$"
+	.string "Vou deslumbrar você com minhas maravilhas!$"
 
 Route110_Text_JaclynDefeated:
-	.string "I wondrously lost!$"
+	.string "Perdi de um jeito maravilhoso!$"
 
 Route110_Text_JaclynPostBattle:
-	.string "You managed to win only because it was\n"
-	.string "a wonder! Yes, a wonder!\l"
-	.string "Don't think you can win all the time!$"
+	.string "Você só venceu porque foi\n"
+	.string "uma maravilha! Sim, uma maravilha!\l"
+	.string "Não pense que vai ganhar sempre!$"
 
 Route110_Text_EdwinIntro:
-	.string "Could I see your Pokémon?\n"
-	.string "Just one look, please?$"
+	.string "Posso ver seu Pokémon?\n"
+	.string "Só uma olhadinha, por favor?$"
 
 Route110_Text_EdwinDefeated:
-	.string "I wanted to complete\n"
-	.string "my collection…$"
+	.string "Eu queria completar\n"
+	.string "minha coleção…$"
 
 Route110_Text_EdwinPostBattle:
-	.string "When I see a Pokémon that I don't know,\n"
-	.string "my passion as a collector is ignited!$"
+	.string "Quando vejo um Pokémon que não conheço,\n"
+	.string "minha paixão de colecionador se acende!$"
 
 Route110_Text_EdwinRegister:
-	.string "I like collecting MATCH CALL\n"
-	.string "registrations, too…$"
+	.string "Eu também gosto de colecionar\n"
+	.string "cadastros de MATCH CALL…$"
 
 Route110_Text_EdwinRematchIntro:
 	.string "Hi, have you caught any new Pokémon?\p"
