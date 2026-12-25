@@ -3151,72 +3151,72 @@ Route121_Text_VanessaPostBattle:
 	.string "para varrer a MASTER CLASS.$"
 
 Route121_Text_WalterIntro:
-	.string "With my Pokémon, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Com meus Pokémon, viajei\n"
+	.string "pelos quatro cantos do mundo.\p"
+	.string "Pode-se dizer que tenho certa confiança\n"
+	.string "nas minhas habilidades.$"
 
 Route121_Text_WalterDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, muito bem jogado.$"
 
 Route121_Text_WalterPostBattle:
-	.string "I would like to circle the globe once\n"
-	.string "again with my Pokémon.$"
+	.string "Gostaria de dar mais uma volta ao mundo\n"
+	.string "com meus Pokémon.$"
 
 Route121_Text_WalterRegister:
-	.string "Your Pokémon prowess is remarkable.\n"
-	.string "Allow me to register you as a memento.$"
+	.string "Sua habilidade com os Pokémon é notável.\n"
+	.string "Deixe-me cadastrar você como lembrança.$"
 
 Route121_Text_WalterRematchIntro:
-	.string "With my Pokémon, I have traveled\n"
-	.string "to the world's four corners.\p"
-	.string "You might say I have some confidence\n"
-	.string "in my abilities.$"
+	.string "Com meus Pokémon, viajei\n"
+	.string "pelos quatro cantos do mundo.\p"
+	.string "Pode-se dizer que tenho certa confiança\n"
+	.string "nas minhas habilidades.$"
 
 Route121_Text_WalterRematchDefeat:
-	.string "Ah, well played.$"
+	.string "Ah, muito bem jogado.$"
 
 Route121_Text_WalterPostRematch:
-	.string "Your Pokémon and you…\p"
-	.string "Your prowess together will be\n"
-	.string "considered strong, even overseas.$"
+	.string "Você e seus Pokémon…\p"
+	.string "Juntos, sua habilidade será\n"
+	.string "considerada forte, até no exterior.$"
 
 Route121_Text_TammyIntro:
-	.string "There are powers beyond our\n"
-	.string "understanding in the world…$"
+	.string "Há poderes além da nossa\n"
+	.string "compreensão no mundo…$"
 
 Route121_Text_TammyDefeat:
-	.string "I have lost…$"
+	.string "Eu perdi…$"
 
 Route121_Text_TammyPostBattle:
 	.string "MT. PYRE…\n"
-	.string "There is a mysterious power\l"
-	.string "at work there…$"
+	.string "Há um poder misterioso atuando\l"
+	.string "lá…$"
 
 Route121_Text_KateIntro:
-	.string "KATE: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "KATE: Juntas, somos destemidas!\n"
+	.string "Vamos mostrar o quanto somos fortes!$"
 
 Route121_Text_KateDefeat:
-	.string "KATE: I blew it in front of my junior\n"
-	.string "student partner…$"
+	.string "KATE: Estraguei tudo na frente da minha\n"
+	.string "parceira júnior…$"
 
 Route121_Text_KatePostBattle:
-	.string "KATE: When someone's relying on me,\n"
-	.string "I get this urge to look cool in front\l"
-	.string "of them…$"
+	.string "KATE: Quando alguém depende de mim,\n"
+	.string "dá vontade de parecer legal na frente\l"
+	.string "dela…$"
 
 Route121_Text_KateNotEnoughMons:
-	.string "KATE: If you've only got one Pokémon,\n"
-	.string "we can't battle with you.\p"
-	.string "That would be bullying.$"
+	.string "KATE: Se você só tem um Pokémon,\n"
+	.string "não podemos batalhar com você.\p"
+	.string "Seria covardia.$"
 
 Route121_Text_JoyIntro:
-	.string "JOY: Together, we're fearless!\n"
-	.string "We'll demonstrate how tough we are!$"
+	.string "JOY: Juntas, somos destemidas!\n"
+	.string "Vamos mostrar o quanto somos fortes!$"
 
 Route121_Text_JoyDefeat:
-	.string "JOY: Please forgive me, KATE!$"
+	.string "JOY: Por favor, me perdoe, KATE!$"
 
 Route121_Text_JoyPostBattle:
 	.string "JOY: Ehehe, I'll have to train with KATE,\n"
