@@ -2352,67 +2352,67 @@ Route117_Text_IsaacPostBattle:
 	.string "Pokémon.$"
 
 Route117_Text_IsaacRegister:
-	.string "I'm going to redouble my training.\n"
-	.string "Would you come look in on us?$"
+	.string "Vou redobrar meu treino.\n"
+	.string "Vocês podiam vir dar uma olhada?$"
 
 Route117_Text_IsaacRematchIntro:
-	.string "The Pokémon I've been raising are\n"
-	.string "looking good, just like before.$"
+	.string "Os Pokémon que estou criando estão\n"
+	.string "ótimos, como antes.$"
 
 Route117_Text_IsaacRematchDefeat:
-	.string "You know how to raise them properly.\n"
-	.string "You might have DAY CARE skills…$"
+	.string "Você sabe criá-los direito.\n"
+	.string "Você pode ter habilidades de DAY CARE…$"
 
 Route117_Text_IsaacPostRematch:
-	.string "Your Pokémon are growing good!\n"
-	.string "You should enter them in CONTESTS.$"
+	.string "Seus Pokémon estão crescendo bem!\n"
+	.string "Você deveria inscrevê-los em CONTESTS.$"
 
 Route117_Text_LydiaIntro:
-	.string "Please, allow me to evaluate if you\n"
-	.string "have raised your Pokémon properly.$"
+	.string "Por favor, deixe-me avaliar se você\n"
+	.string "criou bem seus Pokémon.$"
 
 Route117_Text_LydiaDefeat:
-	.string "Yes, they are growing properly.$"
+	.string "Sim, eles estão crescendo direito.$"
 
 Route117_Text_LydiaPostBattle:
-	.string "Try raising Pokémon with more\n"
-	.string "attention to their character traits.$"
+	.string "Experimente criar Pokémon com mais\n"
+	.string "atenção aos traços de personalidade.$"
 
 Route117_Text_LydiaRegister:
-	.string "I'm glad I met a superb Trainer in you.\n"
-	.string "I hope to see you again.$"
+	.string "Fico feliz em ter conhecido um Treinador\n"
+	.string "excelente em você. Espero ver você de novo.$"
 
 Route117_Text_LydiaRematchIntro:
-	.string "Allow me to reevaluate if you have\n"
-	.string "raised your Pokémon properly.$"
+	.string "Deixe-me reavaliar se você\n"
+	.string "criou bem seus Pokémon.$"
 
 Route117_Text_LydiaRematchDefeat:
-	.string "They are growing admirably.$"
+	.string "Eles estão crescendo admiravelmente.$"
 
 Route117_Text_LydiaPostRematch:
-	.string "Pokémon seem to like different kinds\n"
-	.string "of {POKEBLOCK}S, depending on their nature.$"
+	.string "Pokémon gostam de tipos diferentes\n"
+	.string "de {POKEBLOCK}, conforme a natureza deles.$"
 
 Route117_Text_DylanIntro:
-	.string "I'm in the middle of a triathlon, but,\n"
-	.string "whatever, let's have a battle!$"
+	.string "Estou no meio de um triatlo, mas,\n"
+	.string "enfim, vamos batalhar!$"
 
 Route117_Text_DylanDefeat:
-	.string "I ran out of energy!$"
+	.string "Fiquei sem energia!$"
 
 Route117_Text_DylanPostBattle:
-	.string "I may have blown it…\p"
-	.string "I might have dropped to last during\n"
-	.string "that battle…$"
+	.string "Acho que estraguei tudo…\p"
+	.string "Talvez eu tenha caído para o último\n"
+	.string "lugar durante aquela batalha…$"
 
 Route117_Text_DylanRegister:
-	.string "Pokémon have to be strong, too?\n"
-	.string "I'd like you to train me!$"
+	.string "Pokémon também precisam ser fortes?\n"
+	.string "Queria que você me treinasse!$"
 
 Route117_Text_DylanRematchIntro:
-	.string "I'm smack in the middle of a triathlon,\n"
-	.string "but I'm comfortably ahead.\l"
-	.string "Let's make this a quick battle!$"
+	.string "Estou bem no meio de um triatlo,\n"
+	.string "mas estou confortavelmente à frente.\l"
+	.string "Vamos fazer uma batalha rápida!$"
 
 Route117_Text_DylanRematchDefeat:
 	.string "I ran out of energy again!$"
