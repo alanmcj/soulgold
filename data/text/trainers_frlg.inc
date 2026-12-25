@@ -879,69 +879,69 @@ SixIsland_WaterPath_Text_EarlRematchIntro::
 	.string "montanhas por aqui?$"
 
 SixIsland_WaterPath_Text_MiuRematchIntro::
-	.string "MIU: Hello, Pokémon!\n"
-	.string "It's time to play again!$"
+	.string "MIU: Olá, Pokémon!\n"
+	.string "Hora de jogar de novo!$"
 
 SixIsland_WaterPath_Text_MiaRematchIntro::
-	.string "MIA: Hello, Pokémon!\n"
-	.string "It's time to battle again!$"
+	.string "MIA: Olá, Pokémon!\n"
+	.string "Hora de batalhar de novo!$"
 
 SixIsland_RuinValley_Text_StanlyRematchIntro::
-	.string "There appear to be many secrets\n"
-	.string "still unsolved in this world.$"
+	.string "Parecem existir muitos segredos\n"
+	.string "ainda não resolvidos neste mundo.$"
 
 SixIsland_RuinValley_Text_FosterRematchIntro::
-	.string "Hi, didn't we meet before?\n"
-	.string "What compelled you to come back?$"
+	.string "Oi, a gente não se conheceu antes?\n"
+	.string "O que fez você voltar?$"
 
 SixIsland_RuinValley_Text_LarryRematchIntro::
-	.string "It's been said that there are\n"
-	.string "mysterious stones on this island.\p"
-	.string "Have you discovered anything since\n"
-	.string "we last met?$"
+	.string "Dizem que há pedras misteriosas\n"
+	.string "nesta ilha.\p"
+	.string "Você descobriu alguma coisa desde\n"
+	.string "a nossa última vez?$"
 
 SixIsland_RuinValley_Text_DarylRematchIntro::
-	.string "A rematch with you, so high up!$"
+	.string "Uma revanche com você, tão alto assim!$"
 
 SixIsland_RuinValley_Text_HectorRematchIntro::
-	.string "I'm pretty familiar with the land\n"
-	.string "around these parts.$"
+	.string "Conheço bem a região\n"
+	.string "por aqui.$"
 
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
-	.string "I sensed your approach.$"
+	.string "Senti você se aproximando.$"
 
 SevenIsland_TrainerTower_Text_RodetteRematchIntro::
-	.string "Somewhere on this island, peculiar\n"
-	.string "Pokémon are sleeping.$"
+	.string "Em algum lugar desta ilha, Pokémon\n"
+	.string "peculiares estão dormindo.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahRematchIntro::
 	.string "Kyahaha!\p"
-	.string "Coming back won't change a thing.\n"
-	.string "I'll flick you away effortlessly!$"
+	.string "Voltar não vai mudar nada.\n"
+	.string "Vou jogar você para longe sem esforço!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro::
-	.string "Howdy! You're a member of my\n"
-	.string "fan club, isn't that right?$"
+	.string "Olá! Você é membro do meu\n"
+	.string "fã-clube, não é?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasRematchIntro::
-	.string "This island is too spread out…\n"
-	.string "Patrolling the place is a drag…$"
+	.string "Esta ilha é espalhada demais…\n"
+	.string "Patrulhar o lugar é um saco…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineRematchIntro::
-	.string "I don't forgive people who abuse\n"
+	.string "Não perdoo quem maltrata\n"
 	.string "Pokémon!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro::
-	.string "EVE: I'll team up with JON and\n"
-	.string "battle together again.$"
+	.string "EVE: Vou fazer dupla com JON e\n"
+	.string "batalhar junto de novo.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonRematchIntro::
-	.string "JON: When I'm with EVE, it feels\n"
-	.string "like we could never lose, not ever.$"
+	.string "JON: Quando estou com EVE, parece que\n"
+	.string "nunca poderíamos perder, jamais.$"
 
 SevenIsland_SevaultCanyon_Text_CyndyRematchIntro::
-	.string "Let's have another battle.\n"
-	.string "My conditioning's in top form!$"
+	.string "Vamos ter outra batalha.\n"
+	.string "Meu condicionamento está em plena forma!$"
 
 SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
 	.string "It doesn't matter if you happen to\n"
