@@ -3691,79 +3691,79 @@ Route124_Text_LilaPostBattle:
 	.string "ao meu lado fosse um namorado legal…$"
 
 Route124_Text_LilaNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two Pokémon.$"
+	.string "LILA: Você quer batalhar conosco?\n"
+	.string "Só se tiver dois Pokémon.$"
 
 Route124_Text_RoyIntro:
-	.string "ROY: My big sister is tough at Pokémon!\p"
-	.string "Don't cry when you lose!$"
+	.string "ROY: Minha irmã mais velha é boa em Pokémon!\p"
+	.string "Não chore quando perder!$"
 
 Route124_Text_RoyDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out…$"
+	.string "ROY: Ops…\n"
+	.string "Minha irmã mais velha vai me dar uma bronca…$"
 
 Route124_Text_RoyPostBattle:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "That's why she doesn't have a\n"
-	.string "boyfriend.$"
+	.string "ROY: Minha irmã mais velha é assustadora\n"
+	.string "quando fica brava.\p"
+	.string "Por isso ela não tem\n"
+	.string "namorado.$"
 
 Route124_Text_LilaRoyRegister:
-	.string "ROY: Will you battle with us again?\n"
-	.string "But take it easy next time, okay?$"
+	.string "ROY: Vai batalhar com a gente de novo?\n"
+	.string "Mas vai com calma da próxima vez, tá?$"
 
 Route124_Text_RoyNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two Pokémon, then.$"
+	.string "ROY: Você quis batalhar com a gente?\n"
+	.string "Então traga dois Pokémon.$"
 
 Route124_Text_LilaRematchIntro:
-	.string "LILA: Sigh…\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Oh, hi, it's been a while. Let's battle\n"
-	.string "so I won't have to dwell on things!$"
+	.string "LILA: Suspiro…\p"
+	.string "Aqui estou eu no mar, mas quem está comigo?\n"
+	.string "Meu irmãozinho!\p"
+	.string "Ah, oi, faz tempo. Vamos batalhar\n"
+	.string "para eu não ficar pensando nisso!$"
 
 Route124_Text_LilaRematchDefeat:
 	.string "LILA: ROY!\n"
-	.string "It's your fault we lost again!\p"
-	.string "We're having a training session later!$"
+	.string "A culpa de perdermos de novo é sua!\p"
+	.string "Teremos um treino mais tarde!$"
 
 Route124_Text_LilaPostRematch:
-	.string "LILA: Sigh…\p"
-	.string "If I had a nice boyfriend, we'd beat\n"
-	.string "anyone with lovely combinations…$"
+	.string "LILA: Suspiro…\p"
+	.string "Com um namorado legal,\n"
+	.string "venceríamos com lindas combinações…$"
 
 Route124_Text_LilaRematchNotEnoughMons:
-	.string "LILA: You're planning to battle us?\n"
-	.string "Not unless you have two Pokémon.$"
+	.string "LILA: Você quer batalhar conosco?\n"
+	.string "Só se tiver dois Pokémon.$"
 
 Route124_Text_RoyRematchIntro:
-	.string "ROY: If we lose, I'll catch heck.\n"
-	.string "I'm going to go totally all out!$"
+	.string "ROY: Se perdermos, vou levar bronca.\n"
+	.string "Vou dar tudo de mim!$"
 
 Route124_Text_RoyRematchDefeat:
-	.string "ROY: Uh-oh…\n"
-	.string "My big sister will chew me out again.$"
+	.string "ROY: Ops…\n"
+	.string "Minha irmã vai me dar bronca de novo.$"
 
 Route124_Text_RoyPostRematch:
-	.string "ROY: My big sister is really scary\n"
-	.string "when she gets angry.\p"
-	.string "She's going to make me train really\n"
-	.string "hard with Pokémon later…$"
+	.string "ROY: Minha irmã mais velha é assustadora\n"
+	.string "quando fica brava.\p"
+	.string "Ela vai me fazer treinar muito\n"
+	.string "com Pokémon depois…$"
 
 Route124_Text_RoyRematchNotEnoughMons:
-	.string "ROY: Did you want to battle us?\n"
-	.string "Bring two Pokémon, then.$"
+	.string "ROY: Você quis batalhar conosco?\n"
+	.string "Então traga dois Pokémon.$"
 
 Route124_Text_DeclanIntro:
-	.string "Here I am swimming by my lonesome\n"
-	.string "on this wide, beautiful sea.\p"
-	.string "There's no other word for it.\n"
-	.string "This is pathetic!$"
+	.string "Estou aqui nadando sozinho\n"
+	.string "neste mar largo e lindo.\p"
+	.string "Não há outra palavra para isso.\n"
+	.string "É patético!$"
 
 Route124_Text_DeclanDefeat:
-	.string "I'm feeling blue.\n"
-	.string "Blue as the sky…$"
+	.string "Estou me sentindo triste.\n"
+	.string "Azul como o céu…$"
 
 Route124_Text_DeclanPostBattle:
 	.string "I should chat up lady SWIMMERS\n"
