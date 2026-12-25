@@ -377,89 +377,89 @@ Route104_Text_WinstonRematchDefeat:
 	.string "Por que não consegui vencer?$"
 
 Route104_Text_WinstonPostRematch:
-	.string "I'm fabulously wealthy, but I can't\n"
-	.string "seem to win at Pokémon…\p"
-	.string "It's so deep, the world of Pokémon…$"
+	.string "Sou riquíssimo, mas não consigo\n"
+	.string "vencer em Pokémon…\p"
+	.string "É tão profundo, o mundo dos Pokémon…$"
 
 Route104_Text_CindyIntro:
-	.string "We must have been fated to meet.\n"
-	.string "May I ask you for a battle?$"
+	.string "Devíamos estar destinados a nos\n"
+	.string "encontrar. Posso pedir uma batalha?$"
 
 Route104_Text_CindyDefeat:
-	.string "Oh, my!$"
+	.string "Ah, nossa!$"
 
 Route104_Text_CindyPostBattle:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "“Oi” é o começo de “tchau.”\n"
+	.string "Espero nos encontrar de novo.$"
 
 Route104_Text_CindyRegister1:
-	.string "Hello, we meet again.\p"
-	.string "We seem to be drawn together. Let's\n"
-	.string "register each other in our POKéNAVS.$"
+	.string "Oi, nos encontramos de novo.\p"
+	.string "Parece que somos atraídos. Vamos\n"
+	.string "nos cadastrar nos POKéNAVS.$"
 
 Route104_Text_CindyRegister2:
-	.string "We should commemorate how we seem\n"
-	.string "to be drawn to each other.\p"
-	.string "Let's register each other in our\n"
+	.string "Devíamos comemorar essa atração\n"
+	.string "que sentimos uma pela outra.\p"
+	.string "Vamos nos cadastrar nos\n"
 	.string "POKéNAVS.$"
 
 Route104_Text_CindyRematchIntro:
-	.string "Hello, we meet again.\n"
-	.string "May I ask you for a battle?$"
+	.string "Oi, nos encontramos de novo.\n"
+	.string "Posso pedir uma batalha?$"
 
 Route104_Text_CindyRematchDefeat:
-	.string "Oh, my…\n"
-	.string "I did the best that I could…$"
+	.string "Ah, meu…\n"
+	.string "Fiz o melhor que pude…$"
 
 Route104_Text_CindyPostRematch:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "“Oi” é o começo de “tchau.”\n"
+	.string "Espero nos encontrar de novo.$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking Pokémon!\p"
-	.string "It has this magical quality to it!\n"
-	.string "It surely looks tough, yes it does!$"
+	.string "Pesquei um Pokémon bem durão!\p"
+	.string "Ele tem uma qualidade mágica!\n"
+	.string "Com certeza parece durão, e parece mesmo!$"
 
 Route104_Text_DarianDefeat:
-	.string "What the…$"
+	.string "Mas o quê…$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "Ei, MAGIKARP, você não faz jus\n"
+	.string "ao seu nome, faz?$"
 
 Route105_Text_FosterIntro:
-	.string "There's supposed to be a mystical\n"
-	.string "rock around here.\l"
-	.string "Do you know anything about it?$"
+	.string "Dizem que há uma pedra mística\n"
+	.string "por aqui.\l"
+	.string "Você sabe alguma coisa sobre ela?$"
 
 Route105_Text_FosterDefeated:
-	.string "I was thinking too much about that\n"
-	.string "rock, while my Pokémon remained weak…$"
+	.string "Eu pensava demais naquela\n"
+	.string "pedra, e meus Pokémon seguiam fracos…$"
 
 Route105_Text_FosterPostBattle:
-	.string "I can spend hours and hours staring\n"
-	.string "at a nice rock without growing bored.$"
+	.string "Posso passar horas olhando para\n"
+	.string "uma pedra bonita sem me entediar.$"
 
 Route105_Text_LuisIntro:
-	.string "Whew! I was worried that a kid was\n"
-	.string "drowning when I saw you.\p"
-	.string "You seem to be okay, so what do you\n"
-	.string "say to a battle?$"
+	.string "Uf! Achei que uma criança estava\n"
+	.string "se afogando quando vi você.\p"
+	.string "Parece que você está bem, então\n"
+	.string "que tal uma batalha?$"
 
 Route105_Text_LuisDefeated:
 	.string "Glub… Glub…$"
 
 Route105_Text_LuisPostBattle:
-	.string "If you are drowning, the signal is to\n"
-	.string "wave one arm toward the beach.$"
+	.string "Se alguém está se afogando, o sinal é\n"
+	.string "acenar um braço em direção à praia.$"
 
 Route105_Text_DominikIntro:
-	.string "Swimming the deep blue sea…\n"
-	.string "It feels the greatest!$"
+	.string "Nadar no mar azul profundo…\n"
+	.string "É a melhor sensação!$"
 
 Route105_Text_DominikDefeated:
-	.string "I lost…\n"
-	.string "Now I'm feeling blue…$"
+	.string "Perdi…\n"
+	.string "Agora estou me sentindo triste…$"
 
 Route105_Text_DominikPostBattle:
 	.string "Why is the sea blue?\p"
