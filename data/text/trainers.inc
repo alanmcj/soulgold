@@ -3219,72 +3219,72 @@ Route121_Text_JoyDefeat:
 	.string "JOY: Por favor, me perdoe, KATE!$"
 
 Route121_Text_JoyPostBattle:
-	.string "JOY: Ehehe, I'll have to train with KATE,\n"
-	.string "my senior student partner, again.$"
+	.string "JOY: Ehehe, vou ter que treinar com a KATE,\n"
+	.string "minha parceira veterana, de novo.$"
 
 Route121_Text_JoyNotEnoughMons:
-	.string "JOY: You need at least two Pokémon\n"
-	.string "if you're going to challenge us!$"
+	.string "JOY: Precisa de ao menos dois Pokémon\n"
+	.string "se quiser nos desafiar!$"
 
 Route121_Text_JessicaIntro:
-	.string "Stop! Have a good look at my precious\n"
-	.string "Pokémon!$"
+	.string "Pare! Olhe bem para os meus\n"
+	.string "preciosos Pokémon!$"
 
 Route121_Text_JessicaDefeat:
-	.string "Oh, how dare you!\n"
-	.string "Don't take it so seriously!$"
+	.string "Ah, como você ousa!\n"
+	.string "Não leve tão a sério!$"
 
 Route121_Text_JessicaPostBattle:
-	.string "Maybe I'll go catch more Pokémon at\n"
-	.string "the SAFARI.$"
+	.string "Talvez eu vá capturar mais Pokémon no\n"
+	.string "SAFARI.$"
 
 Route121_Text_JessicaRegister:
-	.string "I took it easy on you this time!\n"
-	.string "It won't be that way the next time!$"
+	.string "Peguei leve com você desta vez!\n"
+	.string "Da próxima não vai ser assim!$"
 
 Route121_Text_JessicaRematchIntro:
-	.string "My precious Pokémon grew!\n"
-	.string "Have a good look!$"
+	.string "Meus preciosos Pokémon cresceram!\n"
+	.string "Olhe bem!$"
 
 Route121_Text_JessicaRematchDefeat:
-	.string "Oh, how dare you!\n"
-	.string "You still won't take it easy!$"
+	.string "Ah, como você ousa!\n"
+	.string "Você continua sem pegar leve!$"
 
 Route121_Text_JessicaPostRematch:
-	.string "Maybe I'll go catch more Pokémon at\n"
-	.string "the SAFARI.$"
+	.string "Talvez eu vá capturar mais Pokémon no\n"
+	.string "SAFARI.$"
 
 Route121_Text_CristinIntro:
-	.string "I have this routine.\n"
-	.string "Defeat five TrainerS a day.\l"
-	.string "Guess what? You're number five!$"
+	.string "Eu tenho uma rotina.\n"
+	.string "Derrotar cinco Treinadores por dia.\l"
+	.string "Adivinha? Você é o número cinco!$"
 
 Route121_Text_CristinDefeat:
-	.string "No!\n"
-	.string "You're horrid!$"
+	.string "Não!\n"
+	.string "Você é horrível!$"
 
 Route121_Text_CristinPostBattle:
-	.string "I didn't expect to lose this easily…\n"
-	.string "I'll win next time!$"
+	.string "Não esperava perder tão fácil…\n"
+	.string "Vou vencer da próxima vez!$"
 
 Route121_Text_CristinRegister:
-	.string "That was total humiliation!\n"
-	.string "I won't forget you…\l"
-	.string "Hand over your POKéNAV!$"
+	.string "Foi uma humilhação total!\n"
+	.string "Não vou esquecer você…\l"
+	.string "Entregue seu POKéNAV!$"
 
 Route121_Text_CristinRematchIntro:
-	.string "I have this new routine.\n"
-	.string "Defeat ten TrainerS a day.\l"
-	.string "Guess what? You're number ten!$"
+	.string "Eu tenho uma nova rotina.\n"
+	.string "Derrotar dez Treinadores por dia.\l"
+	.string "Adivinha? Você é o número dez!$"
 
 Route121_Text_CristinRematchDefeat:
-	.string "Wait! That's nasty!\n"
-	.string "I demand a rematch!$"
+	.string "Espera! Que sujeira!\n"
+	.string "Exijo uma revanche!$"
 
 Route121_Text_CristinPostRematch:
-	.string "An opponent I just can't beat…\n"
-	.string "Snivel…\l"
-	.string "I can't believe this is happening…$"
+	.string "Um adversário que não consigo vencer…\n"
+	.string "Snif…\l"
+	.string "Não acredito que isso está acontecendo…$"
 
 Route121_Text_CaleIntro:
 	.string "Can't you see that I have all this\n"
