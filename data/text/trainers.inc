@@ -2152,66 +2152,66 @@ Route115_Text_AlixIntro:
 	.string "Não tem mais como escapar!$"
 
 Route115_Text_AlixDefeat:
-	.string "Gah!\n"
-	.string "Not bad!$"
+	.string "Ah!\n"
+	.string "Não foi nada mal!$"
 
 Route115_Text_AlixPostBattle:
-	.string "Oh, well.\n"
-	.string "I think I will TELEPORT home.$"
+	.string "Bom, paciência.\n"
+	.string "Acho que vou TELEPORTAR para casa.$"
 
 Route115_Text_MarleneIntro:
-	.string "You've disturbed my meditation…\n"
-	.string "You'll be punished for it.$"
+	.string "Você perturbou minha meditação…\n"
+	.string "Vai ser punido por isso.$"
 
 Route115_Text_MarleneDefeat:
-	.string "You've broken my concentration!$"
+	.string "Você quebrou minha concentração!$"
 
 Route115_Text_MarlenePostBattle:
-	.string "I was meditating with my Pokémon.\n"
-	.string "But this place isn't very peaceful…$"
+	.string "Eu estava meditando com meus Pokémon.\n"
+	.string "Mas este lugar não é nada tranquilo…$"
 
 Route116_Text_ClarkIntro:
-	.string "If the tunnel doesn't go through, then\n"
-	.string "I'll just go over the top.$"
+	.string "Se o túnel não sair, eu vou\n"
+	.string "simplesmente passar por cima.$"
 
 Route116_Text_ClarkDefeat:
-	.string "Gasp… Gasp…\n"
-	.string "Losing made me tired…$"
+	.string "Ufa… Ufa…\n"
+	.string "Perder me deixou cansado…$"
 
 Route116_Text_ClarkPostBattle:
-	.string "It's no big deal if there's no tunnel.\n"
-	.string "To a HIKER, mountains are roads!$"
+	.string "Não tem problema se não houver túnel.\n"
+	.string "Para um HIKER, montanhas são estradas!$"
 
 Route116_Text_JoeyIntro:
-	.string "My Pokémon rule!\n"
-	.string "Check them out!$"
+	.string "Meus Pokémon mandam!\n"
+	.string "Dêem uma olhada neles!$"
 
 Route116_Text_JoeyDefeat:
-	.string "Ouch! A scrape!\n"
-	.string "I have to put on a bandage!$"
+	.string "Ai! Um arranhão!\n"
+	.string "Tenho que pôr um curativo!$"
 
 Route116_Text_JoeyPostBattle:
-	.string "Bandages are signs of toughness!\n"
-	.string "I've got another one!$"
+	.string "Curativos são sinal de força!\n"
+	.string "Tenho mais um!$"
 
 Route116_Text_JoseIntro:
-	.string "My BUG Pokémon are tough!\n"
-	.string "Let's battle!$"
+	.string "Meus Pokémon do tipo Inseto são fortes!\n"
+	.string "Vamos batalhar!$"
 
 Route116_Text_JoseDefeat:
-	.string "I lost!\n"
-	.string "I thought I had you!$"
+	.string "Perdi!\n"
+	.string "Achei que tinha vencido você!$"
 
 Route116_Text_JosePostBattle:
-	.string "BUG Pokémon evolve quickly.\n"
-	.string "So they get strong quickly, too.$"
+	.string "Pokémon do tipo Inseto evoluem rápido.\n"
+	.string "Então ficam fortes rápido também.$"
 
 Route116_Text_JaniceIntro:
-	.string "Let me teach you how strong my\n"
-	.string "adorable Pokémon is!$"
+	.string "Deixe-me mostrar o quanto meu\n"
+	.string "adorável Pokémon é forte!$"
 
 Route116_Text_JaniceDefeat:
-	.string "You're a notch above me…$"
+	.string "Você está um degrau acima de mim…$"
 
 Route116_Text_JanicePostBattle:
 	.string "Pokémon that possess cuteness and\n"
