@@ -543,82 +543,82 @@ Route106_Text_ElliotDefeated:
 	.string "de forma espetacular!$"
 
 Route106_Text_ElliotPostBattle:
-	.string "Fishing is the greatest whether it's\n"
-	.string "in the sea or a stream.\l"
-	.string "You agree with me, right?$"
+	.string "Pescar é ótimo, seja no mar ou\n"
+	.string "num riacho.\l"
+	.string "Você concorda comigo, né?$"
 
 Route106_Text_ElliotRegister:
-	.string "Fishing's great, but so is battling.\n"
-	.string "If you don't mind, can we meet again?$"
+	.string "Pescar é ótimo, mas batalhar também.\n"
+	.string "Se não se importar, a gente se vê de novo?$"
 
 Route106_Text_ElliotRematchIntro:
-	.string "I caught a bunch of Pokémon fishing.\n"
-	.string "I'll show you an impressive battle!$"
+	.string "Peguei um monte de Pokémon pescando.\n"
+	.string "Vou te mostrar uma batalha impressionante!$"
 
 Route106_Text_ElliotRematchDefeated:
-	.string "I lost again spectacularly!$"
+	.string "Perdi de novo, de forma espetacular!$"
 
 Route106_Text_ElliotRematchPostBattle:
-	.string "Win or lose, Pokémon are the greatest!\n"
-	.string "You agree with me, right?$"
+	.string "Ganhando ou perdendo, os Pokémon\n"
+	.string "são o máximo! Você concorda comigo, né?$"
 
 Route106_Text_NedIntro:
-	.string "What do people do if they need to go\n"
-	.string "to a washroom?\p"
-	.string "What if my ROD hooks a big one while\n"
-	.string "I'm in the washroom? I just can't go…$"
+	.string "O que as pessoas fazem quando precisam\n"
+	.string "ir ao banheiro?\p"
+	.string "E se a ROD fisgar um grande\n"
+	.string "enquanto estou no banheiro? Não dá…$"
 
 Route106_Text_NedDefeated:
-	.string "I lost because I'm trying to not go\n"
-	.string "to the washroom…$"
+	.string "Perdi porque estou tentando não\n"
+	.string "ir ao banheiro…$"
 
 Route106_Text_NedPostBattle:
-	.string "Oh, no! I've got this feeling I'll hook\n"
-	.string "a big one!$"
+	.string "Ah, não! Tenho a sensação de que\n"
+	.string "vou fisgar um grande!$"
 
 Route106_Text_DouglasIntro:
-	.string "Hahahah! I'm a lousy runner, but in\n"
-	.string "the water you can't catch me!$"
+	.string "Hahaha! Sou um corredor ruim, mas na\n"
+	.string "água ninguém me alcança!$"
 
 Route106_Text_DouglasDefeated:
-	.string "I give up!$"
+	.string "Desisto!$"
 
 Route106_Text_DouglasPostBattle:
-	.string "I wouldn't lose in a swim race…$"
+	.string "Eu não perderia numa corrida de natação…$"
 
 Route106_Text_KylaIntro:
-	.string "The sea is my backyard. I'm not going\n"
-	.string "to take it easy because you're a kid!$"
+	.string "O mar é o meu quintal. Não vou pegar\n"
+	.string "leve só porque você é criança!$"
 
 Route106_Text_KylaDefeated:
-	.string "Did you take it easy on me by any\n"
-	.string "chance?$"
+	.string "Você pegou leve comigo, por\n"
+	.string "acaso?$"
 
 Route106_Text_KylaPostBattle:
-	.string "Drifting along with the waves…\n"
-	.string "I love it! Why don't you give it a try?$"
+	.string "Boiando com as ondas…\n"
+	.string "Adoro! Por que você não experimenta?$"
 
 Route107_Text_DarrinIntro:
-	.string "Yawn…\p"
-	.string "I must have drifted off to sleep while\n"
-	.string "I was drifting in the waves.$"
+	.string "Bocejo…\p"
+	.string "Devo ter cochilado enquanto\n"
+	.string "boiava nas ondas.$"
 
 Route107_Text_DarrinDefeated:
-	.string "Ahaha, I lost…\n"
-	.string "I'll take a snooze, I think…$"
+	.string "Ahaha, perdi…\n"
+	.string "Acho que vou tirar uma soneca…$"
 
 Route107_Text_DarrinPostBattle:
-	.string "Floating and being rocked by\n"
-	.string "the waves--it's like sleeping in\l"
-	.string "a plush, comfy bed.$"
+	.string "Flutuar e ser embalado pelas ondas é\n"
+	.string "como dormir numa cama macia\l"
+	.string "e confortável.$"
 
 Route107_Text_TonyIntro:
-	.string "The sea is like my backyard.\n"
-	.string "Let's battle!$"
+	.string "O mar é como o meu quintal.\n"
+	.string "Vamos batalhar!$"
 
 Route107_Text_TonyDefeated:
-	.string "I lost on my home field…\n"
-	.string "I'm in shock!$"
+	.string "Perdi no meu campo de casa…\n"
+	.string "Estou chocado!$"
 
 Route107_Text_TonyPostBattle:
 	.string "I swim the seas with a heart full of\n"
