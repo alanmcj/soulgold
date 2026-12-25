@@ -358,76 +358,76 @@ SlateportCity_BattleTentLobby_Text_ExplainMonRules:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+	.string "As regras da TENDA DE BATALHA\n"
+	.string "VERDANTURF estão listadas.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Qual tópico deseja ler?$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules:
-	.string "Here at the VERDANTURF BATTLE TENT,\n"
-	.string "Pokémon are required to think and\l"
-	.string "battle by themselves.\p"
-	.string "Unlike in the wild, Pokémon that live\n"
-	.string "with people behave differently\l"
-	.string "depending on their nature.$"
+	.string "Aqui, na TENDA DE BATALHA VERDANTURF,\n"
+	.string "os Pokémon precisam pensar e\l"
+	.string "batalhar por conta própria.\p"
+	.string "Ao contrário dos selvagens, os Pokémon que\n"
+	.string "convivem com pessoas agem de forma\l"
+	.string "diferente, conforme a sua natureza.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules:
-	.string "Depending on its nature, a Pokémon\n"
-	.string "may prefer to attack no matter what.\p"
-	.string "Another Pokémon may prefer to protect\n"
-	.string "itself from any harm.\p"
-	.string "Yet another may enjoy vexing or\n"
-	.string "confounding its foes.\p"
-	.string "Depending on its nature, a Pokémon\n"
-	.string "will have favorite moves that it is good\l"
-	.string "at using.\p"
-	.string "It may also dislike certain moves that\n"
-	.string "it has trouble using.$"
+	.string "Conforme a sua natureza, um Pokémon\n"
+	.string "pode preferir atacar, custe o que custar.\p"
+	.string "Outro Pokémon pode preferir se proteger\n"
+	.string "de qualquer dano.\p"
+	.string "Já outro pode gostar de irritar ou\n"
+	.string "confundir os seus inimigos.\p"
+	.string "Conforme a sua natureza, um Pokémon\n"
+	.string "terá golpes favoritos que é bom\l"
+	.string "em usar.\p"
+	.string "Também pode não gostar de certos golpes\n"
+	.string "que tem dificuldade em usar.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
-	.string "There are offensive moves that inflict\n"
-	.string "direct damage on the foe.\p"
-	.string "There are defensive moves that are\n"
-	.string "used to prepare for enemy attacks or\l"
-	.string "used to heal HP and so on.\p"
-	.string "There are also other somewhat-odd\n"
-	.string "moves that may enfeeble the foes with\l"
-	.string "stat problems including poison and \l"
-	.string "paralysis.\p"
-	.string "Pokémon will consider using moves in\n"
-	.string "these three categories.$"
+	.string "Existem golpes ofensivos que causam\n"
+	.string "dano direto ao inimigo.\p"
+	.string "Existem golpes defensivos usados para\n"
+	.string "se preparar para ataques inimigos ou\l"
+	.string "recuperar PS, entre outros.\p"
+	.string "Há também golpes um tanto estranhos\n"
+	.string "que podem enfraquecer os inimigos com\l"
+	.string "problemas de status, como veneno e\l"
+	.string "paralisia.\p"
+	.string "Os Pokémon consideram usar golpes nestas\n"
+	.string "três categorias.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
-	.string "When not under command by its TRAINER,\n"
-	.string "a Pokémon may be unable to effectively\l"
-	.string "use certain moves.\p"
-	.string "A Pokémon is not good at using any\n"
-	.string "move that it dislikes.\p"
-	.string "If a Pokémon only knows moves that\n"
-	.string "do not match its nature, it will often\l"
-	.string "be unable to live up to its potential.$"
+	.string "Quando não está sob o comando do seu\n"
+	.string "TREINADOR, um Pokémon pode não conseguir\l"
+	.string "usar certos golpes com eficiência.\p"
+	.string "Um Pokémon não é bom em usar nenhum\n"
+	.string "golpe de que não gosta.\p"
+	.string "Se um Pokémon só conhece golpes que\n"
+	.string "não combinam com sua natureza, muitas\l"
+	.string "vezes não atingirá o seu potencial.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
-	.string "Depending on its nature, a Pokémon may\n"
-	.string "start using moves that don't match its\l"
-	.string "nature when it is in trouble.\p"
-	.string "If a Pokémon begins behaving oddly\n"
-	.string "in a pinch, watch it carefully.$"
+	.string "Conforme a sua natureza, um Pokémon pode\n"
+	.string "começar a usar golpes que não combinam com\l"
+	.string "sua natureza quando está em apuros.\p"
+	.string "Se um Pokémon começar a agir de forma\n"
+	.string "estranha em apuros, observe-o com atenção.$"
 
 BattleTentLobby_Text_ExplainLevelRules:
-	.string "At this BATTLE TENT, the levels of\n"
-	.string "your opponents will be adjusted to\l"
-	.string "match the levels of your Pokémon.\p"
-	.string "However, no TRAINER you face will\n"
-	.string "have any Pokémon below Level 30.$"
+	.string "Nesta TENDA DE BATALHA, o nível dos seus\n"
+	.string "oponentes será ajustado para\l"
+	.string "igualar o nível dos seus Pokémon.\p"
+	.string "No entanto, nenhum TREINADOR enfrentado\n"
+	.string "terá Pokémon abaixo do Nível 30.$"
 
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+	.string "As regras da TENDA DE BATALHA\n"
+	.string "VERDANTURF estão listadas.$"
