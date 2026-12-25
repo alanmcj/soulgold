@@ -2618,67 +2618,67 @@ Route118_Text_PerryPostBattle:
 	.string "Vou ter que treinar os meus melhor.$"
 
 Route118_Text_ChesterIntro:
-	.string "Take flight!\n"
-	.string "My BIRD Pokémon!$"
+	.string "Voem!\n"
+	.string "Meus Pokémon do tipo VOADOR!$"
 
 Route118_Text_ChesterDefeat:
-	.string "They did take flight…$"
+	.string "Eles voaram, sim…$"
 
 Route118_Text_ChesterPostBattle:
-	.string "If they'd get stronger, they'd be able\n"
-	.string "to fly more freely…$"
+	.string "Se ficassem mais fortes, conseguiriam\n"
+	.string "voar com mais liberdade…$"
 
 Route118_Text_BarnyIntro:
-	.string "I'm a FISHERMAN, but also a Trainer.\n"
-	.string "I'm raising the Pokémon I caught.$"
+	.string "Sou FISHERMAN, mas também Treinador.\n"
+	.string "Estou criando os Pokémon que capturei.$"
 
 Route118_Text_BarnyDefeat:
-	.string "I thought I was doing okay in my\n"
-	.string "training…$"
+	.string "Achei que estava me saindo bem\n"
+	.string "no treino…$"
 
 Route118_Text_BarnyPostBattle:
-	.string "I couldn't win by training Pokémon\n"
-	.string "while I fished…\p"
-	.string "Was I doing things in half measures?$"
+	.string "Não consegui vencer treinando Pokémon\n"
+	.string "enquanto pescava…\p"
+	.string "Será que fiz tudo pela metade?$"
 
 Route118_Text_WadeIntro:
-	.string "For FISHERMEN, equipment is the key.\p"
-	.string "But for TrainerS, the key ingredients\n"
-	.string "are Pokémon and heart, of course!$"
+	.string "Para FISHERMAN, o equipamento é a chave.\p"
+	.string "Mas para Treinadores, os ingredientes\n"
+	.string "principais são Pokémon e coração, claro!$"
 
 Route118_Text_WadeDefeat:
-	.string "I was beaten in heart?$"
+	.string "Fui vencido no coração?$"
 
 Route118_Text_WadePostBattle:
-	.string "Come to think of it, fishing is a battle\n"
-	.string "between a FISHERMAN and a Pokémon.$"
+	.string "Pensando bem, pescar é uma batalha\n"
+	.string "entre um FISHERMAN e um Pokémon.$"
 
 Route118_Text_DaltonIntro:
-	.string "Let my melody rock your soul!$"
+	.string "Deixe minha melodia sacudir sua alma!$"
 
 Route118_Text_DaltonDefeat:
-	.string "La-lalala…$"
+	.string "La-lalalá…$"
 
 Route118_Text_DaltonPostBattle:
-	.string "An electric guitar doesn't always\n"
-	.string "have to be noisy…\p"
-	.string "It can be strummed to squeeze out\n"
-	.string "this heart-stirring melody…$"
+	.string "Uma guitarra elétrica nem sempre\n"
+	.string "precisa ser barulhenta…\p"
+	.string "Dá para dedilhá-la para extrair\n"
+	.string "esta melodia que mexe com o coração…$"
 
 Route118_Text_DaltonRegister:
-	.string "When I compose better melodies,\n"
-	.string "you have to come listen, okay?$"
+	.string "Quando eu compuser melhores melodias,\n"
+	.string "você tem que vir ouvir, tá?$"
 
 Route118_Text_DaltonRematchIntro:
-	.string "A melody from my Pokémon and me…\n"
-	.string "Let us deliver it to your soul.$"
+	.string "Uma melodia minha e dos meus Pokémon…\n"
+	.string "Vamos entregá-la à sua alma.$"
 
 Route118_Text_DaltonRematchDefeat:
-	.string "La-lalala…$"
+	.string "La-lalalá…$"
 
 Route118_Text_DaltonPostRematch:
-	.string "When I play, my emotions should reach\n"
-	.string "you through my electric guitar…$"
+	.string "Quando eu tocar, minhas emoções devem\n"
+	.string "chegar a você pela guitarra elétrica…$"
 
 Route118_Text_DeandreIntro:
 	.string "Go, go, go!\n"
