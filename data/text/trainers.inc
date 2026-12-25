@@ -3897,70 +3897,70 @@ Route125_Text_PresleyIntro:
 	.string "viria até o mar?$"
 
 Route125_Text_PresleyDefeat:
-	.string "Okay.\n"
-	.string "I'll tell you why I'm here.$"
+	.string "Certo.\n"
+	.string "Vou contar por que estou aqui.$"
 
 Route125_Text_PresleyPostBattle:
-	.string "I put a message in a bottle and put\n"
-	.string "it out to sea.\p"
-	.string "I'm sure that a girl SWIMMER will\n"
-	.string "find it!$"
+	.string "Coloquei uma mensagem numa garrafa e\n"
+	.string "a joguei no mar.\p"
+	.string "Tenho certeza de que uma NADADORA\n"
+	.string "vai encontrá-la!$"
 
 Route125_Text_AuronIntro:
-	.string "Hey! Was it you throwing garbage\n"
-	.string "into the sea?$"
+	.string "Ei! Foi você que jogou lixo\n"
+	.string "no mar?$"
 
 Route125_Text_AuronDefeat:
-	.string "Oh, you weren't throwing trash into\n"
-	.string "the sea.$"
+	.string "Ah, você não jogou lixo\n"
+	.string "no mar.$"
 
 Route125_Text_AuronPostBattle:
-	.string "I found an unsightly bottle bobbing\n"
-	.string "in the waves earlier.\p"
-	.string "It angers me that someone would\n"
-	.string "pollute the sea!$"
+	.string "Mais cedo encontrei uma garrafa feia\n"
+	.string "boiando nas ondas.\p"
+	.string "Dá raiva saber que alguém\n"
+	.string "polui o mar!$"
 
 Route126_Text_BarryIntro:
-	.string "Swimming is a full-body workout!\n"
-	.string "You will get fit!$"
+	.string "Nadar é um exercício para o corpo todo!\n"
+	.string "Você vai ficar em forma!$"
 
 Route126_Text_BarryDefeat:
-	.string "I admit it!\n"
-	.string "You win!$"
+	.string "Eu admito!\n"
+	.string "Você venceu!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Thanks to my daily swimming routine…\n"
-	.string "Look! Feast your eyes on this physique!$"
+	.string "Graças à minha rotina diária de natação…\n"
+	.string "Olhe! Admire este físico!$"
 
 Route126_Text_DeanIntro:
-	.string "This towering white mountain of rock\n"
-	.string "is SOOTOPOLIS CITY.$"
+	.string "Esta imponente montanha branca de pedra\n"
+	.string "é a SOOTOPOLIS CITY.$"
 
 Route126_Text_DeanDefeat:
-	.string "I was done in?$"
+	.string "Fui derrotado?$"
 
 Route126_Text_DeanPostBattle:
-	.string "I can't find the entrance to\n"
-	.string "SOOTOPOLIS. Where could it be?$"
+	.string "Não consigo achar a entrada de\n"
+	.string "SOOTOPOLIS. Onde ela estará?$"
 
 Route126_Text_NikkiIntro:
 	.string "Ufufufufu!\n"
-	.string "I'm a mermaid!$"
+	.string "Eu sou uma sereia!$"
 
 Route126_Text_NikkiDefeat:
-	.string "My fantasy burst as if it were a bubble!\n"
+	.string "Minha fantasia estourou como uma bolha!\n"
 	.string "Blub, blub, blub…$"
 
 Route126_Text_NikkiPostBattle:
-	.string "You thrashed me… I want to\n"
-	.string "disappear in a wave of despair…$"
+	.string "Você me arrasou… Quero desaparecer\n"
+	.string "numa onda de desespero…$"
 
 Route126_Text_BrendaIntro:
-	.string "Hello, kiddo!\n"
-	.string "Want a battle with me?$"
+	.string "Olá, garotinho!\n"
+	.string "Quer batalhar comigo?$"
 
 Route126_Text_BrendaDefeat:
-	.string "Oh, noooooh!$"
+	.string "Ah, nããão!$"
 
 Route126_Text_BrendaPostBattle:
 	.string "I love frolicking with Pokémon in\n"
