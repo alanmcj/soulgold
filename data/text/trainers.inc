@@ -1282,86 +1282,86 @@ Route111_Text_BeckyDefeat:
 	.string "Não dei conta…$"
 
 Route111_Text_BeckyPostBattle:
-	.string "If they can find fossils in the desert,\n"
-	.string "it must have been a sea before.$"
+	.string "Se dá para achar fósseis no deserto,\n"
+	.string "é porque antes ali era um mar.$"
 
 Route111_Text_DustyIntro:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\l"
-	.string "I am to be challenged?$"
+	.string "Por trinta anos procurei\n"
+	.string "ruínas antigas!\l"
+	.string "Então vou ser desafiado?$"
 
 Route111_Text_DustyDefeat:
-	.string "While I have searched for ruins,\n"
-	.string "I've not searched for strong Pokémon.$"
+	.string "Enquanto procurava ruínas,\n"
+	.string "não procurei Pokémon fortes.$"
 
 Route111_Text_DustyPostBattle:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years?\n"
-	.string "Which was it now?$"
+	.string "Por trinta anos procurei\n"
+	.string "ruínas antigas!\p"
+	.string "Não, espera, foram quarenta anos?\n"
+	.string "Qual era mesmo?$"
 
 Route111_Text_DustyRegister:
-	.string "I haven't been searching for any\n"
-	.string "tough Pokémon.\p"
-	.string "But, for some reason, I sure do like\n"
+	.string "Não estou procurando nenhum\n"
+	.string "Pokémon durão.\p"
+	.string "Mas, por algum motivo, eu adoro\n"
 	.string "POKéNAVS.$"
 
 Route111_Text_DustyRematchIntro:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years?\n"
-	.string "Anyway, am I to be challenged?$"
+	.string "Por trinta anos procurei\n"
+	.string "ruínas antigas!\p"
+	.string "Não, espera, foram quarenta anos?\n"
+	.string "Enfim, vou ser desafiado?$"
 
 Route111_Text_DustyRematchDefeat:
-	.string "I've found no ruins, nor have I found\n"
-	.string "any strong Pokémon…$"
+	.string "Não encontrei ruínas, nem encontrei\n"
+	.string "nenhum Pokémon forte…$"
 
 Route111_Text_DustyPostRematch:
-	.string "For thirty years I have searched for\n"
-	.string "ancient ruins!\p"
-	.string "No, wait, was that forty years\n"
-	.string "I've searched?\p"
-	.string "Hmm… It could even be fifty…\n"
-	.string "How long have I been at this?$"
+	.string "Por trinta anos procurei\n"
+	.string "ruínas antigas!\p"
+	.string "Não, espera, foram quarenta anos\n"
+	.string "que procurei?\p"
+	.string "Hmm… Pode até ser cinquenta…\n"
+	.string "Há quanto tempo estou nisso?$"
 
 Route111_Text_TravisIntro:
-	.string "I'm full of pep!\n"
-	.string "And my Pokémon is peppy, too!$"
+	.string "Estou cheio de ânimo!\n"
+	.string "E meu Pokémon também está animado!$"
 
 Route111_Text_TravisDefeat:
-	.string "My Pokémon lost its pep…$"
+	.string "Meu Pokémon perdeu o ânimo…$"
 
 Route111_Text_TravisPostBattle:
-	.string "When I see a Trainer with a lot of pep,\n"
-	.string "I can't help looking.$"
+	.string "Quando vejo um Treinador cheio de ânimo,\n"
+	.string "não consigo deixar de olhar.$"
 
 Route111_Text_IreneIntro:
-	.string "I don't know where you're going,\n"
-	.string "but would you like to battle?$"
+	.string "Não sei para onde você está indo,\n"
+	.string "mas quer batalhar?$"
 
 Route111_Text_IreneDefeat:
-	.string "Oh, you're disgustingly good!$"
+	.string "Ah, você é nojentamente bom!$"
 
 Route111_Text_IrenePostBattle:
-	.string "I'm thinking that I should go to\n"
-	.string "MT. CHIMNEY, but the view around\l"
-	.string "here is very nice, too.$"
+	.string "Estou pensando em ir ao MT. CHIMNEY,\n"
+	.string "mas a vista daqui\l"
+	.string "é muito bonita também.$"
 
 Route111_Text_DaisukeIntro:
-	.string "To train myself, I challenge all\n"
-	.string "whom I meet!$"
+	.string "Para me treinar, desafio todos\n"
+	.string "que encontro!$"
 
 Route111_Text_DaisukeDefeat:
-	.string "Uncle! I give up!$"
+	.string "Tá bom! Eu desisto!$"
 
 Route111_Text_DaisukePostBattle:
-	.string "All I can do is keep training until\n"
-	.string "I can defeat strong TrainerS such\l"
-	.string "as yourself.$"
+	.string "Só me resta continuar treinando até\n"
+	.string "conseguir vencer Treinadores fortes\l"
+	.string "como você.$"
 
 Route111_Text_WiltonIntro:
-	.string "Show me how much you've toughened\n"
-	.string "your Pokémon.$"
+	.string "Mostre quanto você fortaleceu\n"
+	.string "seus Pokémon.$"
 
 Route111_Text_WiltonDefeat:
 	.string "I see, you've toughened them\n"
