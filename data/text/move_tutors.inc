@@ -67,101 +67,101 @@ MoveTutor_Text_FuryCutterTaught:
 	.string "continua acertando em sequência!$"
 
 MoveTutor_MimicTeach:
-	.string "Ah, young one!\p"
-	.string "I am also a young one, but I mimic\n"
-	.string "the styles and speech of the elderly\l"
-	.string "folks of this town.\p"
-	.string "What do you say, young one?\n"
-	.string "Would you agree to it if I were to\l"
-	.string "offer to teach the move MIMIC?$"
+	.string "Ah, jovem!\p"
+	.string "Eu também sou jovem, mas imito\n"
+	.string "o jeito e a fala dos idosos\l"
+	.string "desta cidade.\p"
+	.string "E aí, jovem?\n"
+	.string "Você aceitaria se eu oferecesse\l"
+	.string "ensinar o golpe MIMIC?$"
 
 MoveTutor_MimicDeclined:
-	.string "Oh, boo! I wanted to teach MIMIC\n"
-	.string "to your Pokémon!$"
+	.string "Ah, que pena! Eu queria ensinar\n"
+	.string "MIMIC para o seu Pokémon!$"
 
 MoveTutor_Text_MimicWhichMon:
-	.string "Fwofwo! And so I shall!\n"
-	.string "Let me see the Pokémon\l"
-	.string "you wish me to teach.$"
+	.string "Fufu! Então é o que farei!\n"
+	.string "Me mostre o Pokémon que\l"
+	.string "deseja que eu ensine.$"
 
 MoveTutor_Text_MimicTaught:
-	.string "MIMIC is a move of great depth.\p"
-	.string "Could you execute it to perfection\n"
-	.string "as well as me…?$"
+	.string "MIMIC é um golpe muito profundo.\p"
+	.string "Será que você consegue executá-lo\n"
+	.string "com a mesma perfeição que eu…?$"
 
 MoveTutor_Text_MetronomeTeach:
-	.string "I want all sorts of things!\n"
-	.string "But I used up my allowance…\p"
-	.string "Wouldn't it be nice if there were\n"
-	.string "a spell that made money appear when\l"
-	.string "you waggle a finger?\p"
-	.string "If you want, I can teach your Pokémon\n"
-	.string "the move METRONOME.\p"
-	.string "Money won't appear, but your Pokémon\n"
-	.string "will waggle a finger. Yes?$"
+	.string "Quero todo tipo de coisa!\n"
+	.string "Mas já gastei toda a minha mesada…\p"
+	.string "Não seria legal se existisse um feitiço\n"
+	.string "que fizesse dinheiro aparecer quando\l"
+	.string "você balança um dedo?\p"
+	.string "Se quiser, posso ensinar ao seu Pokémon\n"
+	.string "o golpe METRONOME.\p"
+	.string "Dinheiro não vai aparecer, mas seu Pokémon\n"
+	.string "vai balançar um dedo. Topa?$"
 
 MoveTutor_Text_MetronomeDeclined:
-	.string "Okay. I'll be here if you change\n"
-	.string "your mind.$"
+	.string "Tudo bem. Estarei aqui se mudar\n"
+	.string "de ideia.$"
 
 MoveTutor_Text_MetronomeWhichMon:
-	.string "Okay! I'll teach it!\n"
-	.string "Which Pokémon should I teach?$"
+	.string "Certo! Eu vou ensinar!\n"
+	.string "Qual Pokémon devo ensinar?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "When a Pokémon waggles its finger\n"
-	.string "like a METRONOME, all sorts of nice\l"
-	.string "things happen.\p"
-	.string "Wouldn't it be nice if we could\n"
-	.string "use it, too?$"
+	.string "Quando um Pokémon balança o dedo\n"
+	.string "como um METRONOME, coisas legais\l"
+	.string "acontecem.\p"
+	.string "Não seria legal se pudéssemos\n"
+	.string "usar também?$"
 
 MoveTutor_Text_SleepTalkTeach:
-	.string "Humph! My wife relies on HIDDEN\n"
-	.string "POWER to stay awake.\p"
-	.string "She should just take a nap like I do,\n"
-	.string "and SLEEP TALK.\p"
-	.string "I can teach your Pokémon how to\n"
-	.string "SLEEP TALK instead. Interested?$"
+	.string "Hmpf! Minha esposa depende de\n"
+	.string "HIDDEN POWER para ficar acordada.\p"
+	.string "Ela deveria tirar um cochilo como eu,\n"
+	.string "e usar SLEEP TALK.\p"
+	.string "Posso ensinar ao seu Pokémon como\n"
+	.string "usar SLEEP TALK. Tem interesse?$"
 
 MoveTutor_Text_SleepTalkDeclined:
-	.string "Oh, fine, fine. You want to stay awake\n"
-	.string "with HIDDEN POWER, too…$"
+	.string "Ah, tudo bem, tudo bem. Você também\n"
+	.string "quer ficar acordado com HIDDEN POWER…$"
 
 MoveTutor_Text_SleepTalkWhichMon:
-	.string "Ah, an appreciative child!\n"
-	.string "Which Pokémon should I teach?$"
+	.string "Ah, uma criança atenciosa!\n"
+	.string "Qual Pokémon devo ensinar?$"
 
 MoveTutor_Text_SleepTalkTaught:
-	.string "I've never once gotten my wife's\n"
-	.string "coin trick right.\p"
-	.string "I would be happy if I got it right\n"
-	.string "even as I SLEEP TALK…$"
+	.string "Nunca consegui fazer o truque de\n"
+	.string "moedas da minha esposa direito.\p"
+	.string "Ficaria feliz se eu acertasse\n"
+	.string "até enquanto uso SLEEP TALK…$"
 
 MoveTutor_Text_SubstituteTeach:
-	.string "When I see the wide world from up\n"
-	.string "here on the roof…\p"
-	.string "I think about how nice it would be\n"
-	.string "if there were more than just one me\l"
-	.string "so I could enjoy all sorts of lives.\p"
-	.string "Of course it's not possible.\n"
-	.string "Giggle…\p"
-	.string "I know! Would you be interested in\n"
-	.string "having a Pokémon learn SUBSTITUTE?$"
+	.string "Quando vejo o vasto mundo daqui\n"
+	.string "de cima do telhado…\p"
+	.string "Penso como seria bom se existisse\n"
+	.string "mais de um eu\l"
+	.string "para aproveitar todo tipo de vida.\p"
+	.string "Claro que não é possível.\n"
+	.string "Hihi…\p"
+	.string "Já sei! Você teria interesse em\n"
+	.string "fazer um Pokémon aprender SUBSTITUTE?$"
 
 MoveTutor_Text_SubstituteDeclined:
-	.string "Oh, no?\p"
-	.string "A Pokémon can make a copy of\n"
-	.string "itself using it, you know.$"
+	.string "Ah, não?\p"
+	.string "Um Pokémon pode criar uma cópia de\n"
+	.string "si mesmo com ele, sabia?$"
 
 MoveTutor_Text_SubstituteWhichMon:
-	.string "Giggle…\n"
-	.string "Which Pokémon do you want me to\l"
-	.string "teach SUBSTITUTE?$"
+	.string "Hihi…\n"
+	.string "Qual Pokémon devo ensinar\l"
+	.string "SUBSTITUTE?$"
 
 MoveTutor_Text_SubstituteTaught:
-	.string "We human beings should enjoy our\n"
-	.string "own lives to the utmost!\p"
-	.string "I hope you'll get that way, too!$"
+	.string "Nós, seres humanos, devemos aproveitar\n"
+	.string "a nossa vida ao máximo!\p"
+	.string "Espero que você também pense assim!$"
 
 MoveTutor_Text_DynamicPunchTeach:
 	.string "I can't do this anymore!\p"
