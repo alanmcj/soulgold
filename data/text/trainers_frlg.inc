@@ -669,73 +669,73 @@ Route24_Text_ShaneRematchIntro::
 	.string "Eu vi o seu feito da grama!$"
 
 Route24_Text_EthanRematchIntro::
-	.string "Okay!\n"
-	.string "I'll stomp you!$"
+	.string "Certo!\n"
+	.string "Vou pisotear você!$"
 
 Route24_Text_ReliRematchIntro::
-	.string "You always look so busy…\n"
-	.string "Aren't you getting tired?$"
+	.string "Você sempre parece tão ocupado…\n"
+	.string "Não está cansado?$"
 
 Route24_Text_TimmyRematchIntro::
-	.string "You really must love coming to\n"
+	.string "Você realmente deve gostar de vir à\n"
 	.string "NUGGET BRIDGE.$"
 
 Route24_Text_AliRematchIntro::
-	.string "The time we battled…\p"
-	.string "Even though I was the second in\n"
-	.string "line, I was the best, wasn't I?$"
+	.string "A nossa batalha…\p"
+	.string "Mesmo eu sendo o segundo da fila,\n"
+	.string "era o melhor, não era?$"
 
 Route24_Text_CaleRematchIntro::
-	.string "People call this the NUGGET\n"
-	.string "BRIDGE!\p"
-	.string "You've already beaten us, so you're\n"
-	.string "not allowed to take the challenge…\p"
-	.string "…But, you're welcome to battle with\n"
-	.string "us again.$"
+	.string "As pessoas chamam isto de\n"
+	.string "NUGGET BRIDGE!\p"
+	.string "Você já nos venceu, então não\n"
+	.string "pode fazer o desafio…\p"
+	.string "…Mas pode batalhar com\n"
+	.string "a gente de novo.$"
 
 OneIsland_TreasureBeach_Text_AmaraRematchIntro::
-	.string "Lying back, rocked by the waves…\n"
-	.string "I don't notice time slipping by…$"
+	.string "Deitada, embalada pelas ondas…\n"
+	.string "Nem percebo o tempo passar…$"
 
 OneIsland_KindleRoad_Text_MariaRematchIntro::
-	.string "The weather's gorgeous!\n"
-	.string "I'll try not to spoil it.$"
+	.string "O tempo está lindo!\n"
+	.string "Vou tentar não estragar isso.$"
 
 OneIsland_KindleRoad_Text_AbigailRematchIntro::
-	.string "My sunburn is starting to hurt…$"
+	.string "Minha queimadura de sol está doendo…$"
 
 OneIsland_KindleRoad_Text_FinnRematchIntro::
-	.string "The fire bird's mountain casts\n"
-	.string "a huge shadow…$"
+	.string "A montanha do pássaro de fogo lança\n"
+	.string "uma sombra enorme…$"
 
 OneIsland_KindleRoad_Text_GarrettRematchIntro::
-	.string "I have this strong feeling that\n"
-	.string "I can win this time!$"
+	.string "Tenho a forte sensação de que\n"
+	.string "posso vencer desta vez!$"
 
 OneIsland_KindleRoad_Text_TommyRematchIntro::
-	.string "Wait! Wait a second!\n"
-	.string "I'm sure I've hooked a big one!$"
+	.string "Espera! Espera um pouco!\n"
+	.string "Tenho certeza de que fisguei um grande!$"
 
 OneIsland_KindleRoad_Text_SharonRematchIntro::
-	.string "You'll help me out with my\n"
-	.string "training again?$"
+	.string "Você vai me ajudar no meu\n"
+	.string "treino de novo?$"
 
 OneIsland_KindleRoad_Text_TanyaRematchIntro::
-	.string "We haven't missed a single day of\n"
-	.string "training yet!$"
+	.string "Ainda não perdemos um único dia de\n"
+	.string "treino!$"
 
 OneIsland_KindleRoad_Text_SheaRematchIntro::
-	.string "Every morning, before breakfast,\n"
-	.string "I swim around this island…\l"
-	.string "Three times!$"
+	.string "Todo dia de manhã, antes do café,\n"
+	.string "nado ao redor desta ilha…\l"
+	.string "Três vezes!$"
 
 OneIsland_KindleRoad_Text_HughRematchIntro::
-	.string "Dress appropriately for battle!\n"
-	.string "Lose that frivolous outfit, I said!$"
+	.string "Vista-se adequadamente para a batalha!\n"
+	.string "Tire essa roupa frívola, eu disse!$"
 
 OneIsland_KindleRoad_Text_BryceRematchIntro::
-	.string "You know, everything tastes great\n"
-	.string "when you're out in the wild.$"
+	.string "Sabe, tudo tem gosto melhor\n"
+	.string "quando você está ao ar livre.$"
 
 OneIsland_KindleRoad_Text_ClaireRematchIntro::
 	.string "I ate too much again, so will you\n"
