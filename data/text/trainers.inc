@@ -2877,76 +2877,76 @@ Route119_Text_HideoIntro:
 	.string "Para esconder uma árvore, use uma floresta!$"
 
 Route119_Text_HideoDefeat:
-	.string "I bow to your superiority.$"
+	.string "Me curvo à sua superioridade.$"
 
 Route119_Text_HideoPostBattle:
-	.string "To hide a tree, use a forest!\n"
-	.string "To hide a Pokémon, use a Pokémon!\p"
-	.string "There is no deep, hidden meaning\n"
-	.string "to that.$"
+	.string "Para esconder uma árvore, use uma floresta!\n"
+	.string "Para esconder um Pokémon, use um Pokémon!\p"
+	.string "Não há nenhum significado profundo\n"
+	.string "nisso.$"
 
 Route119_Text_ChrisIntro:
-	.string "You spoke to me…\n"
-	.string "So you want to challenge me!\p"
-	.string "Sure! I'll try out the Pokémon I caught\n"
-	.string "while SURFING!$"
+	.string "Você falou comigo…\n"
+	.string "Então quer me desafiar!\p"
+	.string "Claro! Vou testar os Pokémon que capturei\n"
+	.string "usando SURF!$"
 
 Route119_Text_ChrisDefeat:
-	.string "I don't have a clue about what it\n"
-	.string "takes to win.$"
+	.string "Não faço ideia do que é preciso\n"
+	.string "para vencer.$"
 
 Route119_Text_ChrisPostBattle:
-	.string "Go for a SURF on my Pokémon…\p"
-	.string "Then fish off its back…\p"
-	.string "It's an indescribably luxuriant moment!$"
+	.string "Surfar nas costas dos meus Pokémon…\p"
+	.string "Depois pescar lá de cima…\p"
+	.string "Um momento indescritivelmente luxuoso!$"
 
 Route119_Text_FabianIntro:
-	.string "Hit me with a power chord!\n"
-	.string "Victory is mine!\l"
-	.string "It's our time to shine, whoa, yeah!$"
+	.string "Mande um riff de guitarra!\n"
+	.string "A vitória é minha!\l"
+	.string "É a nossa hora de brilhar, uoh, yeah!$"
 
 Route119_Text_FabianDefeat:
-	.string "You showed me who's the boss!\n"
-	.string "We'll have to take the loss, oh, no!$"
+	.string "Você mostrou quem manda!\n"
+	.string "Vamos aceitar a derrota, ah, não!$"
 
 Route119_Text_FabianPostBattle:
-	.string "Hit me with another power chord!\n"
-	.string "Leave me alone!\l"
-	.string "Your win you have to atone!$"
+	.string "Mande outro riff de guitarra!\n"
+	.string "Me deixe em paz!\l"
+	.string "Sua vitória você tem que pagar!$"
 
 Route119_Text_DaytonIntro:
 	.string "Hohoho!\n"
-	.string "I like kid TrainerS!\l"
-	.string "Let's have a good one!$"
+	.string "Gosto de Treinadores mirins!\l"
+	.string "Vamos fazer uma boa batalha!$"
 
 Route119_Text_DaytonDefeat:
-	.string "You're pretty amazing!\n"
+	.string "Você é incrível!\n"
 	.string "Hohoho!$"
 
 Route119_Text_DaytonPostBattle:
 	.string "Hohoho!\n"
-	.string "I'll try emulating the pep of kid\l"
-	.string "TrainerS like you!$"
+	.string "Vou tentar imitar a energia de Treinadores\l"
+	.string "mirins como você!$"
 
 Route119_Text_RachelIntro:
-	.string "Wherever and whenever I may be,\n"
-	.string "I always have my parasol in hand.$"
+	.string "Onde quer que eu esteja e a qualquer hora,\n"
+	.string "eu sempre tenho minha sombrinha na mão.$"
 
 Route119_Text_RachelDefeat:
-	.string "Oh, but…\n"
-	.string "That's not fair.$"
+	.string "Ah, mas…\n"
+	.string "Isso não é justo.$"
 
 Route119_Text_RachelPostBattle:
-	.string "You're asking if my parasol is heavy?\n"
-	.string "Your BAG is filled with more junk than\l"
-	.string "I ever carry around.$"
+	.string "Minha sombrinha é pesada?\n"
+	.string "Sua BAG tem mais tranqueiras do que\l"
+	.string "eu jamais carrego.$"
 
 Route120_Text_ColinIntro:
-	.string "Do you have any moves that can strike\n"
-	.string "a flying Pokémon?$"
+	.string "Você tem algum golpe que possa atingir\n"
+	.string "um Pokémon voador?$"
 
 Route120_Text_ColinDefeat:
-	.string "You soared above me!$"
+	.string "Você voou acima de mim!$"
 
 Route120_Text_ColinPostBattle:
 	.string "The move FLY is convenient,\n"
