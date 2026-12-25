@@ -58,71 +58,71 @@ Route102_Text_RickPostBattle:
 	.string "tem que desafiar! É uma regra!$"
 
 Route102_Text_TianaIntro:
-	.string "I'm going to keep winning and aim\n"
-	.string "to be the best Trainer.\p"
-	.string "Help me further my career!$"
+	.string "Vou continuar vencendo e mirar\n"
+	.string "em ser o melhor TRAINER.\p"
+	.string "Ajude a minha carreira a crescer!$"
 
 Route102_Text_TianaDefeated:
-	.string "I ended up furthering your career…$"
+	.string "Acabei ajudando a sua carreira…$"
 
 Route102_Text_TianaPostBattle:
-	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more Pokémon.$"
+	.string "Para continuar vencendo, percebo que\n"
+	.string "preciso capturar mais Pokémon.$"
 
 Route103_Text_DaisyIntro:
-	.string "Did you feel the tug of our\n"
-	.string "soul-soothing fragrance?$"
+	.string "Você sentiu a atração do nosso\n"
+	.string "perfume relaxante?$"
 
 Route103_Text_DaisyDefeated:
-	.string "You weren't led astray by our aroma…$"
+	.string "Você não se deixou levar pelo nosso aroma…$"
 
 Route103_Text_DaisyPostBattle:
-	.string "Aromatherapy is a form of mental\n"
-	.string "healing that works with fragrances.$"
+	.string "Aromaterapia é uma forma de cura mental\n"
+	.string "que funciona com fragrâncias.$"
 
 Route103_Text_AmyIntro:
-	.string "Amy: I'm Amy.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "Amy: Eu sou a Amy.\n"
+	.string "E esta é a minha irmãzinha LIV.\l"
+	.string "Nós batalhamos juntas!$"
 
 Route103_Text_AmyDefeated:
-	.string "Amy: Uh-oh, we lost.$"
+	.string "Amy: Ah, não, perdemos.$"
 
 Route103_Text_AmyPostBattle:
-	.string "Amy: You have to think about all\n"
-	.string "kinds of things when you're battling\l"
-	.string "against two TrainerS.$"
+	.string "Amy: Você precisa pensar em várias\n"
+	.string "coisas quando batalha\l"
+	.string "contra dois TRAINERS.$"
 
 Route103_Text_AmyNotEnoughPokemon:
-	.string "Amy: Uh-oh, you have only one\n"
-	.string "Pokémon with you.\l"
-	.string "You can't battle us like that.$"
+	.string "Amy: Ah, não, você tem só um\n"
+	.string "Pokémon com você.\l"
+	.string "Não dá para batalhar assim.$"
 
 Route103_Text_LivIntro:
-	.string "LIV: We battle together as one\n"
-	.string "team.$"
+	.string "LIV: Batalhamos juntas como uma\n"
+	.string "equipe só.$"
 
 Route103_Text_LivDefeated:
-	.string "LIV: Oh, we lost, big sister…$"
+	.string "LIV: Ah, perdemos, irmã mais velha…$"
 
 Route103_Text_LivPostBattle:
-	.string "LIV: We work perfectly together,\n"
-	.string "me and my big sister…\p"
-	.string "But we still lost…$"
+	.string "LIV: Trabalhamos perfeitamente juntas,\n"
+	.string "eu e minha irmã mais velha…\p"
+	.string "Mas mesmo assim perdemos…$"
 
 Route103_Text_AmyLivRegister:
-	.string "LIV: Really, we're a lot better…\n"
-	.string "It's true! We'll show you next time!$"
+	.string "LIV: Sério, somos bem melhores…\n"
+	.string "É verdade! Vamos mostrar na próxima vez!$"
 
 Route103_Text_LivNotEnoughPokemon:
-	.string "LIV: If you want to battle us,\n"
-	.string "you have to have two Pokémon!\l"
-	.string "It's not fair if you don't!$"
+	.string "LIV: Se você quer batalhar contra nós,\n"
+	.string "precisa ter dois Pokémon!\l"
+	.string "Não é justo se não tiver!$"
 
 Route103_Text_AmyRematchIntro:
-	.string "Amy: I'm Amy.\n"
-	.string "And this is my little sister LIV.\l"
-	.string "We battle together!$"
+	.string "Amy: Eu sou a Amy.\n"
+	.string "E esta é a minha irmãzinha LIV.\l"
+	.string "Nós batalhamos juntas!$"
 
 Route103_Text_AmyRematchDefeated:
 	.string "Amy: Aww, boo!\n"
