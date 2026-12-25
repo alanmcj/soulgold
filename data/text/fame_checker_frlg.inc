@@ -74,82 +74,82 @@ gFameCheckerFlavorText_Daisy5:: @ 0x81AD69F
 	.string "PALLET TOWN!$"
 
 gFameCheckerFlavorText_Brock0:: @ 0x81AD705
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PEWTER CITY Pokémon GYM\n"
-	.string "LEADER: BROCK\l"
-	.string "The Rock-Solid Pokémon TRAINER!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO Pokémon de PEWTER\n"
+	.string "LÍDER: BROCK\l"
+	.string "O TREINADOR Pokémon de pedra firme!$"
 
 gFameCheckerFlavorText_Brock1:: @ 0x81AD771
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of Pokémon?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My rock-hard willpower is evident\n"
-	.string "in even my Pokémon.\p"
-	.string "My Pokémon are all rock hard and\n"
-	.string "have true-grit determination.\p"
-	.string "That's right - my Pokémon are all\n"
-	.string "the ROCK type!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha força de vontade de pedra está\n"
+	.string "presente até nos meus Pokémon.\p"
+	.string "Meus Pokémon são todos duros como\n"
+	.string "pedra e têm determinação de aço.\p"
+	.string "Isso mesmo: todos os meus Pokémon são\n"
+	.string "do tipo PEDRA!$"
 
 gFameCheckerFlavorText_Brock2:: @ 0x81AD840
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There aren't many serious Pokémon\n"
-	.string "TRAINERS here.\p"
-	.string "They're all like BUG CATCHERS,\n"
-	.string "you know, just hobbyists.\p"
-	.string "But PEWTER GYM's BROCK isn't like\n"
-	.string "that, not one bit.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não tem muitos TREINADORES Pokémon\n"
+	.string "sérios por aqui.\p"
+	.string "São todos como CAÇADORES DE\n"
+	.string "INSETOS, sabe, só amadores.\p"
+	.string "Mas o BROCK do GINÁSIO PEWTER não\n"
+	.string "é nada assim, de jeito nenhum.$"
 
 gFameCheckerFlavorText_Brock3:: @ 0x81AD908
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK is cool. He's not just tough.\n"
-	.string "People like and respect him.\p"
-	.string "I want to become a GYM LEADER\n"
-	.string "like him.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK é legal. Ele não é só forte.\n"
+	.string "As pessoas gostam e o respeitam.\p"
+	.string "Quero me tornar um LÍDER DE GINÁSIO\n"
+	.string "como ele.$"
 
 gFameCheckerFlavorText_Brock4:: @ 0x81AD99A
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hi, I'm excavating for fossils here\n"
-	.string "under MT. MOON.\p"
-	.string "Sometimes, BROCK of PEWTER GYM\n"
-	.string "lends me a hand.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Oi, estou escavando fósseis aqui\n"
+	.string "embaixo do MT. MOON.\p"
+	.string "Às vezes, o BROCK do GINÁSIO PEWTER\n"
+	.string "me dá uma mãozinha.$"
 
 gFameCheckerFlavorText_Brock5:: @ 0x81ADA27
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK rarely laughs, but is said to\n"
-	.string "be unable to stop if he starts.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BROCK raramente ri, mas dizem que\n"
+	.string "não consegue parar quando começa.$"
 
 gFameCheckerFlavorText_Misty0:: @ 0x81ADA91
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CERULEAN CITY Pokémon GYM\n"
-	.string "LEADER: MISTY\l"
-	.string "The Tomboyish Mermaid!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GINÁSIO Pokémon de CERULEAN\n"
+	.string "LÍDER: MISTY\l"
+	.string "A Sereia Moleca!$"
 
 gFameCheckerFlavorText_Misty1:: @ 0x81ADAF6
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of Pokémon?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My policy is an all-out offensive\n"
-	.string "with WATER-type Pokémon!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha política é atacar com tudo\n"
+	.string "com Pokémon do tipo ÁGUA!$"
 
 gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MISTY is a TRAINER who's going to\n"
-	.string "keep improving.\p"
-	.string "She won't lose to someone like you!$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MISTY é uma TREINADORA que vai\n"
+	.string "continuar evoluindo.\p"
+	.string "Ela não vai perder para alguém como você!$"
 
 gFameCheckerFlavorText_Misty3:: @ 0x81ADBD9
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Strong TRAINERS and WATER Pokémon\n"
-	.string "are common sights in these parts.\p"
-	.string "They say that MISTY of the\n"
-	.string "CERULEAN GYM trains here.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e Pokémon do tipo ÁGUA\n"
+	.string "são comuns por aqui.\p"
+	.string "Dizem que a MISTY, do\n"
+	.string "GINÁSIO CERULEAN, treina aqui.$"
 
 gFameCheckerFlavorText_Misty4:: @ 0x81ADC72
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}This cape is a famous date spot.\p"
-	.string "MISTY, the GYM LEADER, has high\n"
-	.string "hopes about this place.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Este cabo é famoso para encontros.\p"
+	.string "A LÍDER de GINÁSIO MISTY tem grandes\n"
+	.string "esperanças neste lugar.$"
 
 gFameCheckerFlavorText_Misty5:: @ 0x81ADCEB
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MISTY is said to worship LORELEI\n"
-	.string "of the ELITE FOUR.$"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que a MISTY venera LORELEI\n"
+	.string "dos QUATRO DA ELITE.$"
 
 gFameCheckerFlavorText_LtSurge0:: @ 0x81ADD3C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
