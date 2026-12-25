@@ -1,121 +1,121 @@
 FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "I welcome you to the BATTLE TENT\n"
-	.string "FALLARBOR SITE!\p"
-	.string "I am your guide to the Set KO Tourney!$"
+	.string "Bem-vindo à TENDA DE BATALHA\n"
+	.string "UNIDADE FALLARBOR!\p"
+	.string "Sou seu guia no Torneio de KO Simples!$"
 
 FallarborTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Now, do you wish to take the challenge\n"
-	.string "of a Set KO Tourney?$"
+	.string "Agora, deseja participar\n"
+	.string "do Torneio de KO Simples?$"
 
 FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+	.string "Aguardamos seu desafio em\n"
+	.string "outra ocasião!$"
 
 FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
-	.string "In the FALLARBOR BATTLE TENT,\n"
-	.string "we undertake the Set KO Tourney.\p"
-	.string "All participants enter with a team of\n"
-	.string "three Pokémon.\p"
-	.string "The three Pokémon must be lined up\n"
-	.string "in the order that they are to appear in.\p"
-	.string "During battle, the Pokémon will appear\n"
-	.string "one at a time in the preset order.\p"
-	.string "Once a Pokémon enters battle, it must\n"
-	.string "remain out until the match is decided.\p"
-	.string "If a match remains undecided in\n"
-	.string "three turns, it goes to judging.\p"
-	.string "If you wish to interrupt your challenge,\n"
-	.string "please save the game.\p"
-	.string "If you don't save, you will not be able\n"
-	.string "to continue with your challenge.\p"
-	.string "If you pull off the feat of beating\n"
-	.string "three TRAINERS in succession,\l"
-	.string "we will present you with a fine prize.$"
+	.string "Na TENDA DE BATALHA DE FALLARBOR,\n"
+	.string "realizamos o Torneio de KO Simples.\p"
+	.string "Todos entram com uma equipe de\n"
+	.string "três Pokémon.\p"
+	.string "Os três Pokémon devem ser organizados\n"
+	.string "na ordem em que vão aparecer.\p"
+	.string "Durante a batalha, os Pokémon entram\n"
+	.string "um de cada vez, na ordem definida.\p"
+	.string "Depois que um Pokémon entra, ele deve\n"
+	.string "permanecer até a partida ser decidida.\p"
+	.string "Se uma partida não for decidida em\n"
+	.string "três turnos, ela vai para a avaliação.\p"
+	.string "Se quiser interromper seu desafio,\n"
+	.string "salve o jogo.\p"
+	.string "Se não salvar, não poderá\n"
+	.string "continuar o desafio.\p"
+	.string "Se conseguir a façanha de vencer\n"
+	.string "três TREINADORES seguidos,\l"
+	.string "receberá um ótimo prêmio.$"
 
 FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before showing you to the BATTLE\n"
-	.string "TENT, I must save. Is that okay?$"
+	.string "Antes de levá-lo à TENDA DE\n"
+	.string "BATALHA, preciso salvar. Pode ser?$"
 
 @ Unused
 FallarborTown_BattleTentLobby_Text_WhichLevelMode:
-	.string "We offer two levels of challenge,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+	.string "Oferecemos dois níveis de desafio:\n"
+	.string "Nível 50 e Nível Aberto.\l"
+	.string "Qual você escolhe?$"
 
 FallarborTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Very well, now select your\n"
-	.string "three Pokémon, please.$"
+	.string "Muito bem, agora escolha seus\n"
+	.string "três Pokémon, por favor.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "My dear challenger!\p"
-	.string "You do not have the three Pokémon\n"
-	.string "required for entry.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "Caro desafiante!\p"
+	.string "Você não tem os três Pokémon\n"
+	.string "necessários para a inscrição.\p"
+	.string "Eles também não podem estar segurando\n"
+	.string "o mesmo tipo de item.\p"
+	.string "OVOS{STR_VAR_1} não são elegíveis.\p"
+	.string "Quando estiver preparado,\n"
+	.string "por favor, volte.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "My dear challenger!\p"
-	.string "You do not have the three Pokémon\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of Pokémon.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "Caro desafiante!\p"
+	.string "Você não tem os três Pokémon\n"
+	.string "necessários para a inscrição.\p"
+	.string "Para se qualificar, precisa trazer três\n"
+	.string "tipos diferentes de Pokémon.\p"
+	.string "Eles também não podem estar segurando\n"
+	.string "o mesmo tipo de item.\p"
+	.string "OVOS{STR_VAR_1} não são elegíveis.\p"
+	.string "Quando estiver preparado,\n"
+	.string "por favor, volte.$"
 
 FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent:
-	.string "I shall now guide you to\n"
-	.string "the BATTLE TENT.$"
+	.string "Agora vou levá-lo\n"
+	.string "até a TENDA DE BATALHA.$"
 
 FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "My dear challenger!\p"
-	.string "You did not save the game before\n"
-	.string "shutting down, did you?\p"
-	.string "It is unfortunate, but that has\n"
-	.string "resulted in your disqualification\l"
-	.string "from your challenge.\p"
-	.string "You may, of course, start with a fresh\n"
-	.string "challenge.$"
+	.string "Caro desafiante!\p"
+	.string "Você não salvou o jogo antes\n"
+	.string "de desligar, não é?\p"
+	.string "É uma pena, mas isso resultou\n"
+	.string "na sua desqualificação\l"
+	.string "do desafio.\p"
+	.string "Claro que você pode começar\n"
+	.string "um novo desafio.$"
 
 FallarborTown_BattleTentLobby_Text_BeatThreeTrainers:
-	.string "How splendid! You have beaten\n"
-	.string "three TRAINERS in succession!$"
+	.string "Que maravilha! Você venceu\n"
+	.string "três TREINADORES seguidos!$"
 
 FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame:
-	.string "Please wait while I save the game.$"
+	.string "Aguarde enquanto eu salvo o jogo.$"
 
 FallarborTown_BattleTentLobby_Text_PresentYouWithPrize:
-	.string "In commemoration of your 3-win streak,\n"
-	.string "we present you with this prize.$"
+	.string "Em comemoração à sua sequência\n"
+	.string "de 3 vitórias, entregamos este prêmio.$"
 
 FallarborTown_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recebeu o prêmio\n"
 	.string "{STR_VAR_1}.$"
 
 FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize:
-	.string "Oh?\n"
-	.string "Your BAG seems to be full.\p"
-	.string "I urge you to clear space and\n"
-	.string "return for your prize.$"
+	.string "Ah?\n"
+	.string "Sua MOCHILA parece estar cheia.\p"
+	.string "Peço que libere espaço e\n"
+	.string "volte para pegar seu prêmio.$"
 
 FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving:
-	.string "Thank you so much for participating!\p"
-	.string "Please wait while I save the game.$"
+	.string "Muito obrigado por participar!\p"
+	.string "Aguarde enquanto eu salvo o jogo.$"
 
 FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+	.string "Aguardamos seu desafio em\n"
+	.string "outra ocasião!$"
 
 FallarborTown_BattleTentLobby_Text_LookingForwardToArrival:
-	.string "We have been looking forward to\n"
-	.string "your arrival.\p"
-	.string "Before I show you to the BATTLE TENT,\n"
-	.string "I must save the game. Please wait.$"
+	.string "Estávamos ansiosos pela\n"
+	.string "sua chegada.\p"
+	.string "Antes de levá-lo à TENDA DE BATALHA,\n"
+	.string "preciso salvar o jogo. Aguarde, por favor.$"
 
 VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
 	.string "I welcome you to the BATTLE TENT\n"
