@@ -4471,63 +4471,63 @@ Route131_Text_TaliaPostBattle:
 	.string "Por que não vai dar uma olhada?$"
 
 Route131_Text_KevinIntro:
-	.string "The people of PACIFIDLOG are\n"
-	.string "a peaceful bunch.\p"
-	.string "They never get angry.\n"
-	.string "That goes for me, too.$"
+	.string "O povo de PACIFIDLOG é\n"
+	.string "muito pacato.\p"
+	.string "Nunca se irrita.\n"
+	.string "Isso vale para mim também.$"
 
 Route131_Text_KevinDefeat:
-	.string "Oops!$"
+	.string "Ops!$"
 
 Route131_Text_KevinPostBattle:
-	.string "Tch! …Oh, wait.\n"
-	.string "I'm not angry. Honestly!\p"
-	.string "But, boy, you're strong!\n"
+	.string "Tch! …Ah, espera.\n"
+	.string "Não estou irritado. Sério!\p"
+	.string "Mas, nossa, você é forte!\n"
 	.string "Hahaha!$"
 
 Route132_Text_GilbertIntro:
-	.string "I used to catch colds all the time as\n"
-	.string "a kid, but I became totally fit after\l"
-	.string "I started swimming.$"
+	.string "Quando criança eu pegava resfriado o tempo\n"
+	.string "todo, mas fiquei totalmente em forma\l"
+	.string "depois que comecei a nadar.$"
 
 Route132_Text_GilbertDefeat:
-	.string "I crave more power…$"
+	.string "Eu anseio por mais poder…$"
 
 Route132_Text_GilbertPostBattle:
-	.string "TrainerS travel the fields and\n"
-	.string "mountains, so they must be fit, too.$"
+	.string "Treinadores percorrem campos e montanhas,\n"
+	.string "então também devem estar em forma.$"
 
 Route132_Text_DanaIntro:
-	.string "I try not to swim where the currents\n"
-	.string "are too strong.$"
+	.string "Tento não nadar onde as correntes\n"
+	.string "são fortes demais.$"
 
 Route132_Text_DanaDefeat:
-	.string "Oh, please, no!$"
+	.string "Ah, por favor, não!$"
 
 Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place…$"
+	.string "Se eu for arrastada, vou perder\n"
+	.string "toda a noção de onde estou…$"
 
 Route132_Text_RonaldIntro:
-	.string "Win or lose, you'll never know until\n"
-	.string "you try!$"
+	.string "Vencendo ou perdendo, você só vai saber\n"
+	.string "se tentar!$"
 
 Route132_Text_RonaldDefeat:
 	.string "Waah!\n"
-	.string "I sank in defeat!$"
+	.string "Afundei na derrota!$"
 
 Route132_Text_RonaldPostBattle:
-	.string "I never battle when I know I'll win.\n"
-	.string "I like to battle at the razor's edge of\l"
-	.string "victory and defeat!$"
+	.string "Nunca batalho quando sei que vou vencer.\n"
+	.string "Gosto de batalhar no fio da navalha\l"
+	.string "entre a vitória e a derrota!$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate Pokémon 24 hours a day.\n"
-	.string "How could you possibly beat me?$"
+	.string "Penso em Pokémon 24 horas por dia.\n"
+	.string "Como você poderia me vencer?$"
 
 Route132_Text_KiyoDefeat:
-	.string "I lose.\n"
-	.string "I will concede defeat.$"
+	.string "Eu perdi.\n"
+	.string "Admito a derrota.$"
 
 Route132_Text_KiyoPostBattle:
 	.string "Urggh…\n"
