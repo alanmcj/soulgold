@@ -162,89 +162,89 @@ RecordCorner_Text_PlayerSentOverOneX:
 	.string "{STR_VAR_2}.$"
 
 CableClub_Text_CantMixWithJapaneseGame:
-	.string "Sorry, there is a transmission error.\p"
-	.string "You may not mix records with  \n"
-	.string "Japanese Ruby or Sapphire games.\p"
-	.string "Also, you can't mix records with\n"
-	.string "Japanese Emerald and overseas Ruby\l"
-	.string "or Sapphire games at the same time.$"
+	.string "Desculpe, houve um erro de transmissão.\p"
+	.string "Não é possível misturar registros com\n"
+	.string "os jogos japoneses Ruby ou Sapphire.\p"
+	.string "Também não é possível misturar registros\n"
+	.string "com o Emerald japonês e os Ruby ou\l"
+	.string "Sapphire internacionais ao mesmo tempo.$"
 
 CableClub_Text_AdapterNotConnected:
-	.string "The Wireless Adapter is not\n"
-	.string "connected properly.$"
+	.string "O Adaptador Sem Fio não está\n"
+	.string "conectado corretamente.$"
 
 CableClub_Text_ParticipantsStepUpToCounter:
-	.string "Participants are asked to step up\n"
-	.string "to the reception counter.$"
+	.string "Os participantes devem se dirigir\n"
+	.string "ao balcão de recepção.$"
 
 @ Unused
 CableClub_Text_Hello:
-	.string "Hello!$"
+	.string "Olá!$"
 
 @ Unused
 CableClub_Text_PleaseWait:
-	.string "Please wait.$"
+	.string "Aguarde, por favor.$"
 
 CableClub_Text_YouMayTradeHere::
-	.string "You may trade your Pokémon here\n"
-	.string "with another TRAINER.$"
+	.string "Você pode trocar seus Pokémon aqui\n"
+	.string "com outro TREINADOR.$"
 
 CableClub_Text_YouMayBattleHere::
-	.string "You may battle with your friends\n"
-	.string "here.$"
+	.string "Você pode batalhar com seus amigos\n"
+	.string "aqui.$"
 
 CableClub_Text_CanMakeBerryPowder::
-	.string "Two to five TRAINERS can make\n"
-	.string "BERRY POWDER together.$"
+	.string "De dois a cinco TREINADORES podem\n"
+	.string "fazer PÓ DE BAYA juntos.$"
 
 CableClub_Text_CanMixRecords::
-	.string "The records of two to four players\n"
-	.string "can be mixed together.$"
+	.string "Os registros de dois a quatro jogadores\n"
+	.string "podem ser misturados.$"
 
 @ Unused
 CableClub_Text_GuideToVariousServices:
-	.string "A guide to the WIRELESS CLUB's\n"
-	.string "various services.$"
+	.string "Um guia dos vários serviços do\n"
+	.string "CLUBE SEM FIO.$"
 
 CableClub_Text_CancelSelectedItem::
-	.string "Cancels the selected MENU item.$"
+	.string "Cancela o item de MENU selecionado.$"
 
 @ Unused
 CableClub_Text_WhichBattleMode:
-	.string "Which battle mode would you like?$"
+	.string "Qual modo de batalha você deseja?$"
 
 @ Unused
 CableClub_Text_ReturnsToPreviousStep:
-	.string "Returns to the previous step.$"
+	.string "Volta à etapa anterior.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
-	.string "To use the BERRY CRUSH service,\n"
-	.string "you must have at least one BERRY.$"
+	.string "Para usar o serviço BERRY CRUSH,\n"
+	.string "é preciso ter pelo menos uma BAYA.$"
 
 CableClub_Text_NeedTwoMonsForUnionRoom:
-	.string "To enter the UNION ROOM, you must\n"
-	.string "have at least two Pokémon.$"
+	.string "Para entrar na SALA UNIÃO, é preciso\n"
+	.string "ter pelo menos dois Pokémon.$"
 
 CableClub_Text_NoEnigmaBerryInUnionRoom:
-	.string "No Pokémon holding the {STR_VAR_1}\n"
-	.string "BERRY may enter the UNION ROOM.$"
+	.string "Nenhum Pokémon segurando a {STR_VAR_1}\n"
+	.string "BAYA pode entrar na SALA UNIÃO.$"
 
 CableClub_Text_UnionRoomAdapterNotConnected:
-	.string "This is the Pokémon WIRELESS CLUB\n"
-	.string "UNION ROOM.\p"
-	.string "Unfortunately, your Wireless\n"
-	.string "Adapter is not connected properly.\p"
-	.string "Please do come again.$"
+	.string "Esta é a SALA UNIÃO do\n"
+	.string "CLUBE SEM FIO Pokémon.\p"
+	.string "Infelizmente, seu Adaptador Sem Fio\n"
+	.string "não está conectado corretamente.\p"
+	.string "Por favor, volte outra hora.$"
 
 @ Unused
 CableClub_Text_OhExcuseMe:
-	.string "Oh…\n"
-	.string "Excuse me!$"
+	.string "Ah…\n"
+	.string "Com licença!$"
 
 CableClub_Text_PlayerIsWaiting:
-	.string "It appears as if {STR_VAR_1} is playing\n"
-	.string "right now.\l"
-	.string "Go for it!$"
+	.string "Parece que {STR_VAR_1} está jogando\n"
+	.string "agora.\l"
+	.string "Pode ir!$"
 
 MossdeepCity_GameCorner_1F_Text_DescribeWhichGame:
 	.string "I can explain game rules to you,\n"
