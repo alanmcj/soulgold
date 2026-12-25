@@ -3086,69 +3086,69 @@ Route120_Text_AngelicaDefeat:
 	.string "Você arruinou minha beleza…$"
 
 Route120_Text_AngelicaPostBattle:
-	.string "A parasol wouldn't suit you at all.\p"
-	.string "Why, something like this would only\n"
-	.string "get in your way.$"
+	.string "Sombrinha não combina nada com você.\p"
+	.string "Algo assim só\n"
+	.string "atrapalharia você.$"
 
 Route120_Text_KeigoIntro:
-	.string "I will adopt the movements of Pokémon\n"
-	.string "and create new ninja techniques.$"
+	.string "Vou adotar os movimentos dos Pokémon\n"
+	.string "e criar novas técnicas ninja.$"
 
 Route120_Text_KeigoDefeat:
-	.string "The creation of new ninja techniques\n"
-	.string "is but a distant dream…$"
+	.string "Criar novas técnicas ninja\n"
+	.string "é só um sonho distante…$"
 
 Route120_Text_KeigoPostBattle:
-	.string "Perhaps I ought to apprentice under\n"
-	.string "a ninja sensei.$"
+	.string "Talvez eu devesse ser aprendiz de\n"
+	.string "um sensei ninja.$"
 
 Route120_Text_RileyIntro:
-	.string "We ninja conceal ourselves under our\n"
-	.string "camouflage cloaks.\l"
-	.string "I bet you didn't know where I was!$"
+	.string "Nós, ninjas, nos escondemos sob nossos\n"
+	.string "mantos de camuflagem.\l"
+	.string "Aposto que você não sabia onde eu estava!$"
 
 Route120_Text_RileyDefeat:
-	.string "I lost!\n"
-	.string "I should camouflage my shame!$"
+	.string "Perdi!\n"
+	.string "Devia camuflar minha vergonha!$"
 
 Route120_Text_RileyPostBattle:
-	.string "Our camouflage cloaks are all\n"
-	.string "handmade.$"
+	.string "Nossos mantos de camuflagem são\n"
+	.string "todos feitos à mão.$"
 
 Route120_Text_CallieIntro:
-	.string "If you don't pay attention,\n"
-	.string "you could get hurt!$"
+	.string "Se não prestar atenção,\n"
+	.string "você pode se machucar!$"
 
 Route120_Text_CallieDefeat:
-	.string "Ouch!\n"
-	.string "I was the one to get hurt.$"
+	.string "Ai!\n"
+	.string "Quem se machucou fui eu.$"
 
 Route120_Text_CalliePostBattle:
-	.string "I wonder… Should I evolve my Pokémon?\n"
-	.string "They're cute the way they are, though.$"
+	.string "Será… Devo fazer meus Pokémon evoluírem?\n"
+	.string "Eles são fofos do jeito que são, porém.$"
 
 Route120_Text_LeonelIntro:
-	.string "Your party Pokémon…\n"
-	.string "Do you have different types?$"
+	.string "Os Pokémon da sua equipe…\n"
+	.string "Você tem tipos diferentes?$"
 
 Route120_Text_LeonelDefeat:
-	.string "I've seen your policy in action!$"
+	.string "Vi sua tática em ação!$"
 
 Route120_Text_LeonelPostBattle:
-	.string "I think it's awesome you're so strong\n"
-	.string "battling with your favorite Pokémon.$"
+	.string "Acho incrível como você é forte\n"
+	.string "batalhando com seus Pokémon favoritos.$"
 
 Route121_Text_VanessaIntro:
-	.string "Will you play with my delightfully\n"
-	.string "pretty Pokémon?$"
+	.string "Você quer brincar com meus Pokémon\n"
+	.string "deliciosamente bonitos?$"
 
 Route121_Text_VanessaDefeat:
-	.string "This isn't what I meant!$"
+	.string "Não era isso que eu queria!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
-	.string "My Pokémon should have no problem\n"
-	.string "sweeping the MASTER CLASS.$"
+	.string "Vou participar de um CONTEST em LILYCOVE.\p"
+	.string "Meus Pokémon não terão problema\n"
+	.string "para varrer a MASTER CLASS.$"
 
 Route121_Text_WalterIntro:
 	.string "With my Pokémon, I have traveled\n"
