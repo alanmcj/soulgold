@@ -4279,68 +4279,68 @@ Route129_Text_ChasePostBattle:
 	.string "conseguir dar o meu melhor.$"
 
 Route129_Text_AllisonIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but, sure, why don't we battle?$"
+	.string "Estou no meio de um triatlo,\n"
+	.string "mas, claro, por que não batalhamos?$"
 
 Route129_Text_AllisonDefeat:
-	.string "I was sure I'd win!$"
+	.string "Eu tinha certeza de que ia vencer!$"
 
 Route129_Text_AllisonPostBattle:
-	.string "Do you know what's the greatest thing\n"
-	.string "about triathlons?\p"
-	.string "Testing the limits of your own\n"
-	.string "strength and endurance against\l"
-	.string "Mother Nature!$"
+	.string "Sabe qual é a melhor coisa\n"
+	.string "do triatlo?\p"
+	.string "Testar os limites da sua\n"
+	.string "força e resistência contra\l"
+	.string "a Mãe Natureza!$"
 
 Route129_Text_ReedIntro:
-	.string "Say hey, hey!\n"
-	.string "Let's get on with it!$"
+	.string "Ei, aí!\n"
+	.string "Vamos logo com isso!$"
 
 Route129_Text_ReedDefeat:
-	.string "Beat, I'm beaten.\n"
-	.string "That's it, done!$"
+	.string "Perdi, estou derrotado.\n"
+	.string "Acabou, pronto!$"
 
 Route129_Text_ReedPostBattle:
-	.string "There's nothing for a loser.\n"
-	.string "Time for me to beat it home.$"
+	.string "Não tem nada para um perdedor.\n"
+	.string "Hora de eu voltar para casa.$"
 
 Route129_Text_TishaIntro:
-	.string "What's the hurry?\n"
-	.string "Let's take it slow and easy.$"
+	.string "Qual é a pressa?\n"
+	.string "Vamos com calma.$"
 
 Route129_Text_TishaDefeat:
-	.string "Oh, my.\n"
-	.string "I wanted to relax a little more…$"
+	.string "Ah, meu Deus.\n"
+	.string "Eu queria relaxar um pouco mais…$"
 
 Route129_Text_TishaPostBattle:
-	.string "Don't you hate making mistakes when\n"
-	.string "you're in a rush?\p"
-	.string "That's why I try to take things\n"
-	.string "slowly.$"
+	.string "Você não odeia cometer erros quando\n"
+	.string "está com pressa?\p"
+	.string "Por isso tento ir\n"
+	.string "devagar.$"
 
 Route129_Text_ClarenceIntro:
-	.string "Surfing isn't as easy as it seems,\n"
-	.string "isn't that right?$"
+	.string "Surfar não é tão fácil quanto parece,\n"
+	.string "não é verdade?$"
 
 Route129_Text_ClarenceDefeat:
-	.string "Winning sure isn't easy.$"
+	.string "Vencer realmente não é fácil.$"
 
 Route129_Text_ClarencePostBattle:
-	.string "You have your sights on the Pokémon\n"
-	.string "LEAGUE? Keep at it!$"
+	.string "Você tem a LIGA Pokémon em mente?\n"
+	.string "Continue assim!$"
 
 Route130_Text_RodneyIntro:
-	.string "What a surprise! I didn't expect to\n"
-	.string "see a Trainer out in the sea.\p"
-	.string "I think we should battle!$"
+	.string "Que surpresa! Não esperava\n"
+	.string "encontrar um Treinador no mar.\p"
+	.string "Acho que devemos batalhar!$"
 
 Route130_Text_RodneyDefeat:
-	.string "This kid's awfully tough…$"
+	.string "Este garoto é muito forte…$"
 
 Route130_Text_RodneyPostBattle:
-	.string "Your eyes have that look of someone\n"
-	.string "who's experienced harsh challenges\l"
-	.string "and won. It suits you well!$"
+	.string "Seus olhos têm aquele brilho de quem já\n"
+	.string "enfrentou desafios difíceis e venceu.\l"
+	.string "Combina com você!$"
 
 Route130_Text_KatieIntro:
 	.string "In the deep blue sea,\n"
