@@ -1520,85 +1520,85 @@ Route112_Text_BriceDefeat:
 	.string "Hahahaha!$"
 
 Route112_Text_BricePostBattle:
-	.string "Hahahahaha! Something flew up my nose!\n"
-	.string "Hahahaha-hatchoo!$"
+	.string "Hahahahaha! Algo voou no meu nariz!\n"
+	.string "Hahahaha-atchim!$"
 
 Route112_Text_TrentIntro:
-	.string "My legs are solid from pounding up\n"
-	.string "and down the mountains.\p"
-	.string "They're not going to buckle easily,\n"
-	.string "friend!$"
+	.string "Minhas pernas são firmes de tanto subir\n"
+	.string "e descer as montanhas.\p"
+	.string "Elas não vão fraquejar fácil,\n"
+	.string "amigo!$"
 
 Route112_Text_TrentDefeat:
-	.string "Ouch! My legs cramped up!$"
+	.string "Ai! Minhas pernas deram câimbra!$"
 
 Route112_Text_TrentPostBattle:
-	.string "Try hiking, and I mean really\n"
-	.string "pounding, on these mountain trails\l"
-	.string "with a heavy pack weighing dozens of\l"
-	.string "pounds.\p"
-	.string "That, my friend, will get your body\n"
-	.string "into serious shape.$"
+	.string "Experimente fazer trilha pra valer,\n"
+	.string "pisando forte nessas trilhas de montanha\l"
+	.string "com uma mochila de dezenas de\l"
+	.string "quilos.\p"
+	.string "Isso, meu amigo, vai deixar seu corpo\n"
+	.string "em forma de verdade.$"
 
 Route112_Text_TrentRegister:
-	.string "Ow, my legs have cramped up.\n"
-	.string "Can you grab me some bandages from\l"
-	.string "my backpack?\p"
-	.string "No, that's my POKéNAV!\n"
-	.string "Oh, fine, I'll register you.$"
+	.string "Ai, minhas pernas deram câimbra.\n"
+	.string "Pode pegar umas bandagens na\l"
+	.string "minha mochila?\p"
+	.string "Não, esse é o meu POKéNAV!\n"
+	.string "Ah, tudo bem, vou cadastrar você.$"
 
 Route112_Text_TrentRematchIntro:
-	.string "I've been keeping fit by hiking.\n"
-	.string "Power, I have in spades!$"
+	.string "Mantenho a forma fazendo trilhas.\n"
+	.string "Força, eu tenho de sobra!$"
 
 Route112_Text_TrentRematchDefeat:
-	.string "I got trumped in power?$"
+	.string "Fui superado em força?$"
 
 Route112_Text_TrentRematchPostBattle:
-	.string "I hear there are some seriously tough\n"
-	.string "TrainerS on top of MT. CHIMNEY.\p"
-	.string "I intend to get up there and give them\n"
-	.string "a challenge!$"
+	.string "Ouvi dizer que há Treinadores bem durões\n"
+	.string "no alto do MT. CHIMNEY.\p"
+	.string "Pretendo subir até lá e dar\n"
+	.string "um desafio a eles!$"
 
 Route112_Text_LarryIntro:
-	.string "I'm strong.\n"
-	.string "I won't cry if I lose.$"
+	.string "Sou forte.\n"
+	.string "Não vou chorar se perder.$"
 
 Route112_Text_LarryDefeat:
 	.string "Waaaah!$"
 
 Route112_Text_LarryPostBattle:
-	.string "I'm not crying because I miss my mommy!\n"
-	.string "Snivel…$"
+	.string "Não estou chorando porque sinto falta\n"
+	.string "da minha mamãe! Snif…$"
 
 Route112_Text_CarolIntro:
-	.string "When you're out on a picnic, why,\n"
-	.string "you simply have to sing!\l"
-	.string "Come on, sing with me!$"
+	.string "Quando você está num piquenique, ora,\n"
+	.string "você simplesmente tem que cantar!\l"
+	.string "Vamos, cante comigo!$"
 
 Route112_Text_CarolDefeat:
-	.string "Oh, you're so strong!$"
+	.string "Ah, você é tão forte!$"
 
 Route112_Text_CarolPostBattle:
-	.string "It doesn't matter if you're good or bad\n"
-	.string "at singing or Pokémon.\p"
-	.string "If you have the most fun, you win!$"
+	.string "Não importa se você canta bem ou mal,\n"
+	.string "nem se batalha bem ou mal com Pokémon.\p"
+	.string "Se você se divertir mais, você ganha!$"
 
 Route112_Text_BryantIntro:
-	.string "I caught hot Pokémon in FIERY PATH!\n"
-	.string "Take a look!$"
+	.string "Capturei Pokémon quentes na FIERY PATH!\n"
+	.string "Dê uma olhada!$"
 
 Route112_Text_BryantDefeat:
-	.string "What a bumpy ride that was!$"
+	.string "Que viagem acidentada!$"
 
 Route112_Text_BryantPostBattle:
-	.string "I like the way you battle.\n"
-	.string "It has a certain flair to it.$"
+	.string "Gosto do seu jeito de batalhar.\n"
+	.string "Tem um certo estilo.$"
 
 Route112_Text_ShaylaIntro:
-	.string "Oh, aren't you an adorable Trainer!\n"
-	.string "Please, I need a romantic battle!\l"
-	.string "I'm somewhat decent!$"
+	.string "Ah, você é um Treinador adorável!\n"
+	.string "Por favor, quero uma batalha romântica!\l"
+	.string "Eu me garanto bem!$"
 
 Route112_Text_ShaylaDefeat:
 	.string "Oh, how strong you are!\n"
