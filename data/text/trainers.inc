@@ -2949,69 +2949,69 @@ Route120_Text_ColinDefeat:
 	.string "Você voou acima de mim!$"
 
 Route120_Text_ColinPostBattle:
-	.string "The move FLY is convenient,\n"
-	.string "don't you think?\p"
-	.string "While the Pokémon is flying,\n"
-	.string "almost no moves can strike it.$"
+	.string "O golpe VOAR é prático,\n"
+	.string "não acha?\p"
+	.string "Enquanto o Pokémon voa,\n"
+	.string "quase nenhum golpe consegue atingi-lo.$"
 
 Route120_Text_RobertIntro:
-	.string "My Pokémon is strong!\n"
-	.string "How about yours?$"
+	.string "Meu Pokémon é forte!\n"
+	.string "E o seu?$"
 
 Route120_Text_RobertDefeat:
-	.string "Your Pokémon were stronger…$"
+	.string "Seus Pokémon foram mais fortes…$"
 
 Route120_Text_RobertPostBattle:
-	.string "A Pokémon that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Um Pokémon que cresce de forma constante\n"
+	.string "é um em que você pode confiar.$"
 
 Route120_Text_RobertRegister:
-	.string "You can be counted on to get better.\n"
-	.string "I'd like to register you in my POKéNAV!$"
+	.string "Dá para contar com você para melhorar.\n"
+	.string "Gostaria de cadastrar você no meu POKéNAV!$"
 
 Route120_Text_RobertRematchIntro:
-	.string "A Pokémon that grows steadily is one\n"
-	.string "you can count on.$"
+	.string "Um Pokémon que cresce de forma constante\n"
+	.string "é um em que você pode confiar.$"
 
 Route120_Text_RobertRematchDefeat:
-	.string "Your Pokémon are seriously strong.$"
+	.string "Seus Pokémon são realmente fortes.$"
 
 Route120_Text_RobertPostRematch:
-	.string "My Pokémon are growing stronger.\n"
-	.string "I have to grow stronger, too.$"
+	.string "Meus Pokémon estão ficando mais fortes.\n"
+	.string "Eu também preciso ficar mais forte.$"
 
 Route120_Text_LorenzoIntro:
-	.string "I'll check your Pokémon and see if\n"
-	.string "they're fit for the outdoors.$"
+	.string "Vou examinar seus Pokémon e ver se\n"
+	.string "eles estão aptos para o ar livre.$"
 
 Route120_Text_LorenzoDefeat:
-	.string "With Pokémon that strong, you're in\n"
-	.string "no danger of needing rescue!$"
+	.string "Com Pokémon tão fortes, você não corre\n"
+	.string "risco de precisar de resgate!$"
 
 Route120_Text_LorenzoPostBattle:
-	.string "To travel wherever your heart desires\n"
-	.string "with Pokémon…\l"
-	.string "That's the joy of being a Trainer.$"
+	.string "Viajar para onde o seu coração desejar\n"
+	.string "com os Pokémon…\l"
+	.string "É essa a alegria de ser Treinador.$"
 
 Route120_Text_JennaIntro:
-	.string "How's your physical fitness?\n"
-	.string "If you're not fit, you could have a\l"
-	.string "rough time in critical situations.$"
+	.string "Como está sua forma física?\n"
+	.string "Se não estiver em forma, pode sofrer\l"
+	.string "em situações críticas.$"
 
 Route120_Text_JennaDefeat:
-	.string "I'm totally fit, but…$"
+	.string "Estou em plena forma, mas…$"
 
 Route120_Text_JennaPostBattle:
-	.string "Fitness training is in my routine.\n"
-	.string "I always run with my Pokémon.$"
+	.string "Treino físico faz parte da minha rotina.\n"
+	.string "Eu sempre corro com meus Pokémon.$"
 
 Route120_Text_JeffreyIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
-	.string "Want to battle?$"
+	.string "Quer batalhar?$"
 
 Route120_Text_JeffreyDefeat:
-	.string "Lost it…$"
+	.string "Perdi…$"
 
 Route120_Text_JeffreyPostBattle:
 	.string "… … … … … …\n"
