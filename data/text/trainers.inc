@@ -4648,56 +4648,56 @@ Route133_Text_BeckPostBattle:
 	.string "mas também passei a gostar deste lugar.$"
 
 Route133_Text_MollieIntro:
-	.string "I must have battled thousands\n"
-	.string "of times. I've lost count.$"
+	.string "Devo ter batalhado milhares de vezes.\n"
+	.string "Perdi a conta.$"
 
 Route133_Text_MollieDefeat:
-	.string "I may have lost thousands of times,\n"
-	.string "but a loss still stings.$"
+	.string "Posso ter perdido milhares de vezes,\n"
+	.string "mas uma derrota ainda dói.$"
 
 Route133_Text_MolliePostBattle:
-	.string "Keep at this, youngster. So you can\n"
-	.string "become like my husband and me.$"
+	.string "Continue assim, garoto. Assim você pode\n"
+	.string "virar como meu marido e eu.$"
 
 Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
+	.string "Os jovens são felizes demais para\n"
+	.string "seguir a correnteza. Não têm rumo.$"
 
 Route133_Text_ConorDefeat:
-	.string "You have a firm sense of purpose.$"
+	.string "Você tem um senso de propósito firme.$"
 
 Route133_Text_ConorPostBattle:
-	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
+	.string "Não deixe que os outros desviem você.\n"
+	.string "Não perca o rumo quando crescer.$"
 
 Route134_Text_JackIntro:
-	.string "Even those Pokémon that can swim are\n"
-	.string "carried along by the rapid currents.$"
+	.string "Até os Pokémon que sabem nadar\n"
+	.string "são levados pelas correntezas rápidas.$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think Pokémon enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "Acho que os Pokémon gostam das\n"
+	.string "correntezas rápidas daqui.$"
 
 Route134_Text_LaurelIntro:
-	.string "My LUVDISC are looking for a fun\n"
-	.string "match. Will you join us?$"
+	.string "Meus LUVDISC estão procurando uma\n"
+	.string "partida divertida. Quer participar?$"
 
 Route134_Text_LaurelDefeat:
-	.string "Oopsie!$"
+	.string "Ops!$"
 
 Route134_Text_LaurelPostBattle:
-	.string "There's a collector who's after\n"
-	.string "the SCALES of LUVDISC.$"
+	.string "Há um colecionador que está atrás das\n"
+	.string "ESCAMAS dos LUVDISC.$"
 
 Route134_Text_AlexIntro:
-	.string "Okeydokey! That's enough rest, gang!\n"
-	.string "It's time for a match!$"
+	.string "Pronto! Descansamos o bastante, pessoal!\n"
+	.string "Hora da partida!$"
 
 Route134_Text_AlexDefeat:
-	.string "Tuckered out again…$"
+	.string "Esgotado de novo…$"
 
 Route134_Text_AlexPostBattle:
 	.string "My BIRD Pokémon get tired quickly after\n"
