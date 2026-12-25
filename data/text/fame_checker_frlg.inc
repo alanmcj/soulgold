@@ -1322,10 +1322,10 @@ gFameCheckerFlavorTextOriginObjectName_Bill0::
 	.string "{RIVAL}$"
 
 gFameCheckerFlavorTextOriginObjectName_Bill1::
-	.string "LITTLE BOY$"
+	.string "MENINO$"
 
 gFameCheckerFlavorTextOriginObjectName_Bill2::
-	.string "OLD MAN$"
+	.string "VELHO$"
 
 gFameCheckerFlavorTextOriginObjectName_Bill3::
 	.string "CELIO$"
@@ -1337,37 +1337,37 @@ gFameCheckerFlavorTextOriginObjectName_Bill5::
 	.string "CELIO$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji0::
-	.string "LITTLE GIRL$"
+	.string "MENINA$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji1::
-	.string "TEAM ROCKET$"
+	.string "EQUIPE ROCKET$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji2::
-	.string "MAGAZINE$"
+	.string "REVISTA$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji3::
-	.string "MAN$"
+	.string "HOMEM$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji4::
-	.string "PHOTO$"
+	.string "FOTO$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji5::
-	.string "Pokémon JOURNAL$"
+	.string "DIÁRIO Pokémon$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni0::
 	.string "GIOVANNI$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni1::
-	.string "SCIENTIST$"
+	.string "CIENTISTA$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni2::
-	.string "SCIENTIST$"
+	.string "CIENTISTA$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni3::
 	.string "GIOVANNI$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni4::
-	.string "MAN$"
+	.string "HOMEM$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni5::
 	.string "GIDEON$"
