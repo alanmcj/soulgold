@@ -2415,77 +2415,77 @@ Route117_Text_DylanRematchIntro:
 	.string "Vamos fazer uma batalha rápida!$"
 
 Route117_Text_DylanRematchDefeat:
-	.string "I ran out of energy again!$"
+	.string "Fiquei sem energia de novo!$"
 
 Route117_Text_DylanPostRematch:
-	.string "I was tops in swimming and cycling,\n"
-	.string "but I'm not quite that confident with\l"
-	.string "Pokémon yet.$"
+	.string "Eu era o melhor em natação e ciclismo,\n"
+	.string "mas ainda não me sinto tão confiante\l"
+	.string "com os Pokémon.$"
 
 Route117_Text_MariaIntro:
-	.string "I do my triathlon training with Pokémon,\n"
-	.string "so I'm pretty confident about my speed.$"
+	.string "Faço meu treino de triatlo com Pokémon,\n"
+	.string "então confio bastante na minha velocidade.$"
 
 Route117_Text_MariaDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Acho que preciso treinar mais,\n"
+	.string "né?$"
 
 Route117_Text_MariaPostBattle:
-	.string "Training is meaningful only if you\n"
-	.string "keep it up regularly.\p"
-	.string "Okay! I'll resume my training!\n"
-	.string "Tomorrow!$"
+	.string "O treino só tem valor se você\n"
+	.string "mantiver com regularidade.\p"
+	.string "Ok! Vou retomar meu treino!\n"
+	.string "Amanhã!$"
 
 Route117_Text_MariaRegister:
-	.string "You appear to be training properly…\n"
-	.string "If you'd like, I'll battle you later!$"
+	.string "Você parece treinar direito…\n"
+	.string "Se quiser, eu batalho com você depois!$"
 
 Route117_Text_MariaRematchIntro:
-	.string "Are you keeping up with your training?\n"
-	.string "I sure am!\l"
-	.string "Let me show you the evidence!$"
+	.string "Você está mantendo o seu treino?\n"
+	.string "Eu estou sim!\l"
+	.string "Deixe-me mostrar a prova!$"
 
 Route117_Text_MariaRematchDefeat:
-	.string "I need to get more practices in,\n"
-	.string "I guess.$"
+	.string "Acho que preciso treinar mais,\n"
+	.string "né?$"
 
 Route117_Text_MariaPostRematch:
-	.string "I'll resume training tomorrow.\n"
-	.string "Let's battle again sometime!$"
+	.string "Vou retomar o treino amanhã.\n"
+	.string "Vamos batalhar de novo qualquer hora!$"
 
 Route117_Text_DerekIntro:
-	.string "Once a BUG CATCHER!\n"
-	.string "And now a BUG MANIAC!\p"
-	.string "But my love for Pokémon remains\n"
-	.string "unchanged!$"
+	.string "Já fui BUG CATCHER!\n"
+	.string "E agora sou um BUG MANIAC!\p"
+	.string "Mas meu amor pelos Pokémon\n"
+	.string "continua o mesmo!$"
 
 Route117_Text_DerekDefeat:
-	.string "My ineptitude also remains\n"
-	.string "unchanged…$"
+	.string "Minha inaptidão também continua\n"
+	.string "a mesma…$"
 
 Route117_Text_DerekPostBattle:
-	.string "All I did was follow my heart, and now\n"
-	.string "they call me a BUG MANIAC…\p"
-	.string "Still, I am an expert on BUG Pokémon,\n"
-	.string "so it's only natural that they call me\l"
-	.string "a BUG MANIAC.$"
+	.string "Eu só segui meu coração, e agora me\n"
+	.string "chamam de BUG MANIAC…\p"
+	.string "Ainda assim, sou especialista em Pokémon\n"
+	.string "do tipo Inseto, então é natural que me\l"
+	.string "chamem de BUG MANIAC.$"
 
 Route117_Text_AnnaIntro:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner. I have to do good!$"
+	.string "ANNA: Estou com minha bonita aprendiz\n"
+	.string "parceira. Tenho que fazer bem!$"
 
 Route117_Text_AnnaDefeat:
-	.string "ANNA: I'm with my pretty junior student\n"
-	.string "partner! Let me win!$"
+	.string "ANNA: Estou com minha bonita aprendiz\n"
+	.string "parceira! Deixe-me vencer!$"
 
 Route117_Text_AnnaPostBattle:
-	.string "ANNA: Your Pokémon have some good\n"
-	.string "combinations.\p"
-	.string "I'd say you're second only to us!$"
+	.string "ANNA: Seus Pokémon têm boas\n"
+	.string "combinações.\p"
+	.string "Eu diria que você só fica atrás de nós!$"
 
 Route117_Text_AnnaAndMegRegister:
-	.string "ANNA: We can't take this lying down!\n"
-	.string "You will come back, won't you?$"
+	.string "ANNA: Não vamos aceitar essa derrota\n"
+	.string "calmamente! Você vai voltar, não vai?$"
 
 Route117_Text_AnnaNotEnoughMons:
 	.string "ANNA: If you want to battle us,\n"
