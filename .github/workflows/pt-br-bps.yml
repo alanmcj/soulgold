@@ -26,6 +26,10 @@ on:
         description: "Commitar patches/pt-br-latest.bps na branch"
         type: boolean
         default: false
+      publish_rom:
+        description: "Publicar a ROM PT-BR (além do .bps) na release pt-br-latest"
+        type: boolean
+        default: true
   push:
     branches:
       - 'arena/**'
@@ -40,6 +44,8 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
+  issues: write
 
 concurrency:
   group: pt-br-bps-${{ github.ref }}
@@ -157,6 +163,71 @@ jobs:
             --base "$BASE_ROM" --out /tmp/roundtrip.gba
           cmp /tmp/roundtrip.gba "$NEW_ROM"
           python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
+
+      # A cada rodada: ROM + patch + checksums numa release rolável, e um
+      # comentário na PR com os links. A ROM é derivada da imagem de varejo
+      # (só instala em hardware/emulador com a Emerald legítima); se preferir
+      # distribuir apenas o .bps, rode o dispatch com publish_rom=false.
+      - name: Publish rolling PT-BR build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH_ROM: ${{ github.event.inputs.publish_rom || 'true' }}
+        run: |
+          set -euo pipefail
+          SHORT=$(git -C ptbr rev-parse --short HEAD)
+          NEW_ROM=$(find ptbr -maxdepth 1 -name "*.gba" | head -1)
+          if [ -z "$NEW_ROM" ]; then echo "sem ROM PT-BR (build falhou?)"; exit 1; fi
+          cp "$NEW_ROM" "/tmp/pt-br-$SHORT.gba"
+          cp ptbr/patches/pt-br-latest.bps "/tmp/pt-br-build-$SHORT.bps"
+          python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps > /tmp/patch-info.txt
+
+          ASSETS=("/tmp/pt-br-build-$SHORT.bps")
+          if [ -f /tmp/pt-br-retail.bps ]; then
+            cp /tmp/pt-br-retail.bps "/tmp/pt-br-retail-$SHORT.bps"
+            ASSETS+=("/tmp/pt-br-retail-$SHORT.bps")
+            python3 ptbr/dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps >> /tmp/patch-info.txt
+          fi
+          if [ "$PUBLISH_ROM" = "true" ]; then
+            ASSETS+=("/tmp/pt-br-$SHORT.gba")
+            TITLE="PT-BR build ($SHORT)"
+          else
+            TITLE="PT-BR patch ($SHORT)"
+          fi
+          (cd /tmp && sha256sum "${ASSETS[@]#/tmp/}" > checksums.txt)
+          ASSETS+=(/tmp/checksums.txt)
+
+          gh release delete pt-br-latest --yes --cleanup-tag || true
+          gh release create pt-br-latest "${ASSETS[@]}" \
+            --target "$GITHUB_SHA" --title "$TITLE" --prerelease \
+            --notes-file /tmp/patch-info.txt
+          echo "RELEASE=https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest" >> "$GITHUB_ENV"
+          ls -l /tmp/pt-br-*"$SHORT"* /tmp/checksums.txt
+
+      - name: Comment the build on the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          SHORT=$(git -C ptbr rev-parse --short HEAD)
+          PR=$(gh api "/repos/$GITHUB_REPOSITORY/pulls?head=$GITHUB_REPOSITORY:$GITHUB_REF_NAME&state=open" \
+               --jq '.[0].number' || true)
+          if [ -z "${PR:-}" ]; then echo "sem PR aberta para $GITHUB_REF_NAME"; exit 0; fi
+          REL="https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest"
+          {
+            echo "### Build PT-BR da rodada \`$SHORT\`"
+            echo
+            echo "Publicado na release rolável **pt-br-latest**: $REL"
+            echo
+            echo "| arquivo | o que é |"
+            echo "|---|---|"
+            echo "| \`pt-br-retail-$SHORT.bps\` | BPS para aplicar na **Emerald USA/Europe de varejo** (16.777.216 B / CRC \`1F1C08FB\`) — é este que o jogador usa |"
+            echo "| \`pt-br-build-$SHORT.bps\` | BPS entre a build de \`$GITHUB_BASE_REF\` e a desta branch (valida o delta de texto) |"
+            echo "| \`pt-br-$SHORT.gba\` | ROM PT-BR já compilada, para testar sem toolchain |"
+            echo "| \`checksums.txt\` | SHA-256 dos três |"
+            echo
+            echo "Validação do job: \`bps.py check\` aplica cada patch na sua base e \`cmp\` confirma que o resultado é byte a byte a ROM desta branch (run \`$GITHUB_RUN_ID\`)."
+          } > /tmp/pr-build-comment.md
+          gh pr comment "$PR" --body-file /tmp/pr-build-comment.md
 
       - name: Upload patch
         uses: actions/upload-artifact@v4
