@@ -48,8 +48,10 @@ permissions:
   issues: write
 
 concurrency:
+  # group por branch, sem cancel: matar um run no meio da publicação deixava
+  # release criada sem assets e o próximo gh release create estourava.
   group: pt-br-bps-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   GAME_VERSION: EMERALD
@@ -174,6 +176,7 @@ jobs:
           PUBLISH_ROM: ${{ github.event.inputs.publish_rom || 'true' }}
         run: |
           set -euo pipefail
+          exec > >(tee /tmp/publish.log) 2>&1
           SHORT=$(git -C ptbr rev-parse --short HEAD)
           NEW_ROM=$(find ptbr -maxdepth 1 -name "*.gba" | head -1)
           if [ -z "$NEW_ROM" ]; then echo "sem ROM PT-BR (build falhou?)"; exit 1; fi
@@ -196,12 +199,46 @@ jobs:
           (cd /tmp && sha256sum "${ASSETS[@]#/tmp/}" > checksums.txt)
           ASSETS+=(/tmp/checksums.txt)
 
-          gh release delete pt-br-latest --yes --cleanup-tag || true
-          gh release create pt-br-latest "${ASSETS[@]}" \
-            --target "$GITHUB_SHA" --title "$TITLE" --prerelease \
-            --notes-file /tmp/patch-info.txt
+          # Idempotente: outro run (push + dispatch na mesma branch) pode ter
+          # criado a release antes, e gh release create nesse caso erro.
+          if gh release view pt-br-latest >/dev/null 2>&1; then
+            gh release edit pt-br-latest --title "$TITLE" --prerelease \
+              --notes-file /tmp/patch-info.txt
+          else
+            gh release create pt-br-latest --target "$GITHUB_SHA" \
+              --title "$TITLE" --prerelease --notes-file /tmp/patch-info.txt
+          fi
+          gh release upload pt-br-latest "${ASSETS[@]}" --clobber
           echo "RELEASE=https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest" >> "$GITHUB_ENV"
           ls -l /tmp/pt-br-*"$SHORT"* /tmp/checksums.txt
+
+      # Qualquer passo que falhar é denunciado no comentário do commit: os logs
+      # do Actions não são alcançáveis a partir do sandbox de tradução.
+      - name: Report failing step to the commit
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          {
+            echo "## pt-br-bps: falha em \`$GITHUB_RUN_ID\` ($GITHUB_SHA)"
+            echo
+            for log in /tmp/publish.log /tmp/retail.log /tmp/flips.log; do
+              if [ -f "$log" ]; then
+                echo "### $log"
+                echo '```'
+                tail -25 "$log"
+                echo '```'
+                echo
+              fi
+            done
+            echo '### arquivos em /tmp'
+            echo '```'
+            ls -l /tmp | tail -14
+            echo '```'
+          } > /tmp/fail.md
+          gh api -X POST "/repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" \
+            -f body="$(cat /tmp/fail.md)" || true
 
       - name: Comment the build on the PR
         env:
