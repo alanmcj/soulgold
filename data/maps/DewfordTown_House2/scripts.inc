@@ -26,31 +26,31 @@ DewfordTown_House2_EventScript_Boy::
 	end
 
 DewfordTown_House2_Text_WantYouToHaveSilkScarf:
-	.string "Gorge your eyes on this!\p"
-	.string "It's a Silk Scarf. It's right at the\n"
-	.string "cutting edge of fashion, yeah!\p"
-	.string "Oh, I can see your eyes twinkling!\n"
-	.string "You appreciate my dazzling style!\p"
-	.string "Oh, you're a delight!\n"
-	.string "Here you go. I want you to have it!$"
+	.string "Encha os olhos com isto!\p"
+	.string "É um SILK SCARF. Está na última\n"
+	.string "moda, viu!\p"
+	.string "Ah, vejo seus olhos brilhando!\n"
+	.string "Você curte meu estilo radiante!\p"
+	.string "Ah, você é um encanto!\n"
+	.string "Toma, quero que fique com ele!$"
 
 DewfordTown_House2_Text_NoRoom:
-	.string "Oh, you don't have room?\p"
-	.string "Now, listen tight, this Scarf is a must-\n"
-	.string "have! Why, I would sell all my items\l"
-	.string "in order to get it!$"
+	.string "Ah, não tem espaço?\p"
+	.string "Escute bem: o SILK SCARF é item\n"
+	.string "obrigatório! Venderia meus pertences\l"
+	.string "para conseguir um!$"
 
 DewfordTown_House2_Text_ExplainSilkScarf:
-	.string "The Silk Scarf raises the power of\n"
-	.string "Normal-type moves.\p"
-	.string "It's a marvelous Scarf that will go\n"
-	.string "with almost all Pokémon!$"
+	.string "O SILK SCARF aumenta a força dos\n"
+	.string "golpes do tipo NORMAL.\p"
+	.string "É um SCARF maravilhoso, que combina\n"
+	.string "com quase todos os Pokémon!$"
 
 DewfordTown_House2_Text_BrawlySoCool:
-	.string "Wow, you bothered to cross the sea\n"
-	.string "to visit Dewford?\p"
-	.string "Did you maybe come here because you\n"
-	.string "heard about Brawly?\p"
-	.string "He's so cool…\n"
-	.string "Everyone idolizes him.$"
+	.string "Uau, você atravessou o mar mesmo\n"
+	.string "para visitar DEWFORD?\p"
+	.string "Será que veio aqui porque ouviu\n"
+	.string "falar do BRAWLY?\p"
+	.string "Ele é tão descolado…\n"
+	.string "Todo mundo o idolatra.$"
 
