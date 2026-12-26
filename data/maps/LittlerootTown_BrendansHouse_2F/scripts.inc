@@ -270,45 +270,45 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it!$"
+	.string "O relógio está parado…\p"
+	.string "Melhor acertar e pôr para andar!$"
 
 PlayersHouse_2F_Text_CurrentTime:
-	.string "It is currently {STR_VAR_1}.\p"
-	.string "Would you like to adjust the time?$"
+	.string "Agora são {STR_VAR_1}.\p"
+	.string "Deseja ajustar a hora?$"
 
 PlayersHouse_2F_Text_CheckTime:
-	.string "Check time$"
+	.string "Ver a hora$"
 
 PlayersHouse_2F_Text_AdjustTime:
-	.string "Adjust time$"
+	.string "Ajustar a hora$"
 
 PlayersHouse_2F_Text_Cancel:
-	.string "Cancel$"
+	.string "Cancelar$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "Mom: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "Pokémon movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "MÃE: {PLAYER}, o que achou do seu\n"
+	.string "quarto novo?\p"
+	.string "Ótimo! Está tudo bem guardado!\p"
+	.string "Lá embaixo, eles também já\n"
+	.string "guardaram tudo.\p"
+	.string "Pokémon carregadores são convenientes!\p"
+	.string "Ah, confira se está tudo mesmo na sua\n"
+	.string "mesa.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "Adventure Rule No. 1\n"
-	.string "Open the Menu with Start.\p"
-	.string "Adventure Rule No. 2\n"
-	.string "Record your progress with Save.\p"
-	.string "The remaining pages are blank…$"
+	.string "{PLAYER} abriu o caderno.\p"
+	.string "Regra de Aventura nº 1:\n"
+	.string "Abra o Menu com Start.\p"
+	.string "Regra de Aventura nº 2:\n"
+	.string "Grave o progresso com Save.\p"
+	.string "As páginas restantes estão em branco…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER} olhou com mais atenção para\n"
+	.string "o mapa da região de {REGION}.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+	.string "É um Nintendo GameCube.\p"
+	.string "Um GAME BOY ADVANCE está conectado a\n"
+	.string "ele para servir de controle.$"
