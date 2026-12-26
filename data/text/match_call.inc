@@ -1268,8 +1268,8 @@ MatchCall_PersonalizedText56::
 	.string "vários bichinhos favoritos.\p"
 	.string "A garota que eu gosto começou a chorar!\n"
 	.string "Pode rir, se quiser.\p"
-	.string "Tenho que tentar mostrar a ela\n"
-	.string "o que torna os Pokémon BUG tão charmosos.\p"
+	.string "Tenho que tentar mostrar a ela o que\n"
+	.string "torna os Pokémon BUG tão charmosos.\p"
 	.string "Snif…\n"
 	.string "Até mais!$"
 
@@ -1396,8 +1396,8 @@ MatchCall_BattleFrontierStreakText1::
 MatchCall_BattleFrontierStreakText2::
 	.string "Olá, aqui é {STR_VAR_1}!\n"
 	.string "Fiquei sabendo de você!\p"
-	.string "Disseram que você venceu {STR_VAR_3} batalhas\n"
-	.string "seguidas em {STR_VAR_2}.\p"
+	.string "Disseram que você venceu {STR_VAR_3}\n"
+	.string "batalhas seguidas em {STR_VAR_2}.\p"
 	.string "Que especial! Eu também deveria\n"
 	.string "me esforçar mais! Até mais!$"
 
@@ -1522,8 +1522,8 @@ MatchCall_BattleFrontierRecordStreakText1::
 MatchCall_BattleFrontierRecordStreakText2::
 	.string "Olá, aqui é {STR_VAR_1}!\n"
 	.string "Fiquei sabendo de você!\p"
-	.string "Disseram que você venceu {STR_VAR_3} batalhas\n"
-	.string "seguidas em {STR_VAR_2}.\p"
+	.string "Disseram que você venceu {STR_VAR_3}\n"
+	.string "batalhas seguidas em {STR_VAR_2}.\p"
 	.string "Que especial! Eu também deveria\n"
 	.string "me esforçar mais! Até mais!$"
 
@@ -1775,8 +1775,8 @@ MatchCall_BattlePikeText1::
 MatchCall_BattlePikeText2::
 	.string "Olá, é {STR_VAR_1}!\n"
 	.string "Fiquei sabendo de você!\p"
-	.string "Disseram que você venceu até passar por\n"
-	.string "{STR_VAR_3} salas em {STR_VAR_2}.\p"
+	.string "Disseram que você venceu até passar\n"
+	.string "por {STR_VAR_3} salas em {STR_VAR_2}.\p"
 	.string "Preciso me esforçar muito mais!\n"
 	.string "Tchau!$"
 
@@ -2104,8 +2104,8 @@ MatchCall_Text_Wattson1::
 	.string "WATTSON: Ah, é você!\p"
 	.string "Depois que você saiu, refaço o\n"
 	.string "meu treino do zero.\p"
-	.string "Acho que preciso de um pouquinho mais de\n"
-	.string "tempo para reabrir meu GINÁSIO.\p"
+	.string "Acho que preciso de um pouquinho mais\n"
+	.string "de tempo para reabrir meu GINÁSIO.\p"
 	.string "Você vai ter que esperar até lá!\n"
 	.string "Uahahahaha!$"
 
@@ -2115,8 +2115,8 @@ MatchCall_Text_Wattson2::
 	.string "Tenho recebido notícias suas!\p"
 	.string "Parece que preciso treinar\n"
 	.string "mais ainda.\p"
-	.string "Acho que preciso de um pouquinho mais de\n"
-	.string "tempo para reabrir meu GINÁSIO.\p"
+	.string "Acho que preciso de um pouquinho mais\n"
+	.string "de tempo para reabrir meu GINÁSIO.\p"
 	.string "Você vai ter que esperar até lá!\n"
 	.string "Uahahahaha!$"
 
@@ -2909,8 +2909,8 @@ MatchCall_Text_MrStone6::
 	.string "Você enfrentou o seu próprio pai e\n"
 	.string "o derrotou?\p"
 	.string "Isso é impressionante!\p"
-	.string "Eu não fazia ideia de ter feito\n"
-	.string "amizade com alguém tão especial! Uahaha!$"
+	.string "Eu não fazia ideia de ter feito amizade\n"
+	.string "com alguém tão especial! Uahaha!$"
 
 MatchCall_Text_MrStone7::
 	.string "Olá!\n"

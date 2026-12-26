@@ -6,8 +6,8 @@ PetalburgCity_Gym_Text_GiveEnigmaBerry:
 Route104_Text_PlantBerriesInSoilTakeThis:
 	.string "Se vir BAYAS crescendo em solo\n"
 	.string "fértil, pode pegá-las à vontade.\p"
-	.string "Mas certifique-se de plantar uma BAYA no\n"
-	.string "mesmo lugar. É cortesia comum.\p"
+	.string "Mas certifique-se de plantar uma BAYA\n"
+	.string "no mesmo lugar. É cortesia comum.\p"
 	.string "Aqui, vou dividir isto com você.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
@@ -172,8 +172,8 @@ Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis:
 	.string "Olá!\p"
 	.string "Quanto mais atenção você dá às flores,\n"
 	.string "mais lindamente elas florescem.\p"
-	.string "Você vai gostar de cuidar de flores. Tenho\n"
-	.string "certeza. Pode ficar com isto.$"
+	.string "Você vai gostar de cuidar de flores.\n"
+	.string "Tenho certeza. Pode ficar com isto.$"
 
 Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
 	.string "Enquanto as plantas de BAYA crescem,\n"

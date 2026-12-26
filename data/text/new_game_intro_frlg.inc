@@ -172,9 +172,9 @@ gPikachuIntro_Text_Page2::
 	.string "Novos caminhos se abrirão para você ao\n"
 	.string "ajudar pessoas em necessidade, superar\n"
 	.string "desafios e resolver mistérios.\n"
-	.string "\n"
 	.string "Às vezes, você será desafiado por\n"
-	.string "outros e atacado por criaturas selvagens.\n"
+	.string "outros e atacado por criaturas\n"
+	.string "selvagens.\n"
 	.string "Seja corajoso e continue em frente.$"
 
 gPikachuIntro_Text_Page3::

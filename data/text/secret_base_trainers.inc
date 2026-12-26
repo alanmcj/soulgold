@@ -132,8 +132,8 @@ SecretBase_Text_Trainer2Defeated::
 SecretBase_Text_Trainer2PostBattle:
 	.string "Bem, de qualquer forma, devo ir comprar\n"
 	.string "alguns enfeites e móveis.\p"
-	.string "Quero que minha BASE SECRETA seja um lugar\n"
-	.string "que outras pessoas possam curtir.$"
+	.string "Quero que minha BASE SECRETA seja um\n"
+	.string "lugar que outras pessoas possam curtir.$"
 
 SecretBase_Text_Trainer2PreChampion:
 	.string "Uma grande mansão é legal, mas eu gosto\n"
@@ -199,8 +199,8 @@ SecretBase_Text_Trainer3PreChampion:
 SecretBase_Text_Trainer8Intro:
 	.string "Disseram-me que dá para conseguir\n"
 	.string "enfeites de várias formas.\p"
-	.string "Deveríamos fazer uma corrida para ver quem\n"
-	.string "consegue os enfeites mais bonitos!\p"
+	.string "Deveríamos fazer uma corrida para ver\n"
+	.string "quem consegue os enfeites mais bonitos!\p"
 	.string "Enquanto isso, quer batalhar?$"
 
 SecretBase_Text_Trainer8AcceptBattle:
@@ -221,8 +221,8 @@ SecretBase_Text_Trainer8PostBattle:
 SecretBase_Text_Trainer8PreChampion:
 	.string "Disseram-me que dá para conseguir\n"
 	.string "enfeites de várias formas.\p"
-	.string "Deveríamos fazer uma corrida para ver quem\n"
-	.string "consegue os enfeites mais bonitos!$"
+	.string "Deveríamos fazer uma corrida para ver\n"
+	.string "quem consegue os enfeites mais bonitos!$"
 
 SecretBase_Text_Trainer4Intro:
 	.string "Achei um lugar que gostei e decorei\n"

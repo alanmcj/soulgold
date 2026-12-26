@@ -70,8 +70,8 @@ LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis:
 LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding:
 	.string "{PLAYER}?\n"
 	.string "Sim, eu estava esperando por você.\p"
-	.string "Este é o prêmio que estávamos guardando\n"
-	.string "para você.$"
+	.string "Este é o prêmio que estávamos\n"
+	.string "guardando para você.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2:
 	.string "Volte sempre.$"

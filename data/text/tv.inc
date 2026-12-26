@@ -111,8 +111,8 @@ gTVBravoTrainerText08::
 BattleFrontier_BattleTowerLobby_Text_InterviewRequest::
 	.string "Olá! Você é o TRAINER que acabou de\n"
 	.string "fazer uma batalha, certo?\p"
-	.string "Estou reunindo entrevistas com TRAINERS\n"
-	.string "de todos os cantos.\p"
+	.string "Estou reunindo entrevistas com\n"
+	.string "TRAINERS de todos os cantos.\p"
 	.string "Posso pegar umas palavras suas sobre\n"
 	.string "suas impressões das batalhas?$"
 
@@ -128,8 +128,8 @@ BattleFrontier_BattleTowerLobby_Text_HowDidBattleTowerTurnOut::
 BattleFrontier_BattleTowerLobby_Text_SorryWeDisturbedYou::
 	.string "Ah…\n"
 	.string "Desculpe por incomodar.\p"
-	.string "Por favor, nos dê uma entrevista na próxima\n"
-	.string "vez que visitar a BATTLE TOWER.$"
+	.string "Por favor, nos dê uma entrevista na\n"
+	.string "próxima vez que visitar a BATTLE TOWER.$"
 
 BattleFrontier_BattleTowerLobby_Text_ObviousYouHadGreatBattle::
 	.string "Ora, claro!\p"
@@ -337,8 +337,8 @@ SlateportCity_PokemonFanClub_Text_InterviewRequest:
 	.string "Sou repórter de TV.\p"
 	.string "Viajo entrevistando pessoas\n"
 	.string "sobre Pokémon.\p"
-	.string "Você se importaria de me contar um pouco\n"
-	.string "sobre o seu {STR_VAR_1}?$"
+	.string "Você se importaria de me contar um\n"
+	.string "pouco sobre o seu {STR_VAR_1}?$"
 
 SlateportCity_PokemonFanClub_Text_TellMeAnythingAboutYourMon:
 	.string "Uau, obrigado!\p"
@@ -738,8 +738,8 @@ gTVNameRaterText03::
 	.string "deste Pokémon vai florescer demais!$"
 
 gTVNameRaterText04::
-	.string "Um apelido que vai nutrir o lado carinhoso\n"
-	.string "e compassivo dos Pokémon.\p"
+	.string "Um apelido que vai nutrir o lado\n"
+	.string "carinhoso e compassivo dos Pokémon.\p"
 	.string "Se for bem criado, este Pokémon vai\n"
 	.string "mostrar um calor humano de verdade!$"
 
@@ -1208,8 +1208,8 @@ gTVTodaysRivalTrainerText02::
 	.string "conquistou nenhuma BADGE!$"
 
 gTVTodaysRivalTrainerText03::
-	.string "Nosso rival ainda não conquistou\n"
-	.string "nenhum SÍMBOLO da FRONTEIRA DE BATALHA.$"
+	.string "Nosso rival ainda não conquistou nenhum\n"
+	.string "SÍMBOLO da FRONTEIRA DE BATALHA.$"
 
 gTVTodaysRivalTrainerText04::
 	.string "Vamos ver quantos SÍMBOLOS da\n"
@@ -1270,8 +1270,8 @@ TrendWatcher_Text_PhraseWasHopeless::
 	.string "que pude, mas…\p"
 	.string "Talvez a parte {STR_VAR_1} simplesmente\n"
 	.string "não tenha dado certo…\p"
-	.string "APRESENTADOR: Com licença, chapa, preciso\n"
-	.string "saber o que está na moda agora…$"
+	.string "APRESENTADOR: Com licença, chapa,\n"
+	.string "preciso saber o que está na moda agora…$"
 
 @ Identical to below, may have been different in other languages
 TrendWatcher_Text_MaleTellMeBigger::
@@ -1311,8 +1311,8 @@ gTVHoennTreasureInvestigatorsText01::
 	.string "O TRAINER encontrou o item\n"
 	.string "{STR_VAR_1}. Fiquei com inveja.\p"
 	.string "…Muito bem, {STR_VAR_2}!\p"
-	.string "Telespectadores, que isso motive vocês a\n"
-	.string "ligar seus ITEMFINDERS e procurar!\p"
+	.string "Telespectadores, que isso motive vocês\n"
+	.string "a ligar seus ITEMFINDERS e procurar!\p"
 	.string "Estou esperando notícias empolgantes\n"
 	.string "de todos vocês!$"
 
@@ -1325,8 +1325,8 @@ gTVHoennTreasureInvestigatorsText02::
 	.string "O TRAINER encontrou o item\n"
 	.string "{STR_VAR_1}. Fiquei com inveja.\p"
 	.string "…Muito bem, {STR_VAR_2}!\p"
-	.string "Telespectadores, que isso motive vocês a\n"
-	.string "ligar seus ITEMFINDERS e procurar!\p"
+	.string "Telespectadores, que isso motive vocês\n"
+	.string "a ligar seus ITEMFINDERS e procurar!\p"
 	.string "Estou esperando notícias empolgantes\n"
 	.string "de todos vocês!$"
 
@@ -2139,8 +2139,8 @@ TVSecretBaseSecrets_Text_UsedChair::
 	.string "O visitante sentou em uma cadeira!\n"
 	.string "O visitante está sentado!\p"
 	.string "Veja aquela cara de deleite!\p"
-	.string "Aquela cadeira deve ser muito confortável\n"
-	.string "para causar essa reação!$"
+	.string "Aquela cadeira deve ser muito\n"
+	.string "confortável para causar essa reação!$"
 
 TVSecretBaseSecrets_Text_UsedBalloon::
 	.string "O visitante correu em direção a um balão!\p"
@@ -2191,8 +2191,8 @@ TVSecretBaseSecrets_Text_UsedMudBall::
 
 TVSecretBaseSecrets_Text_UsedBag::
 	.string "…Ah?\p"
-	.string "O visitante estendeu a mão para a própria\n"
-	.string "BAG e começou a revirar!\p"
+	.string "O visitante estendeu a mão para a\n"
+	.string "própria BAG e começou a revirar!\p"
 	.string "O visitante tirou\n"
 	.string "{STR_VAR_2}!\p"
 	.string "Veja o visitante sorrindo enquanto\n"
@@ -2288,8 +2288,8 @@ TVSecretBaseSecrets_Text_UsedDesk::
 	.string "sobre a superfície de uma mesa!\p"
 	.string "Aparentemente, o visitante não gosta\n"
 	.string "de poeira!\p"
-	.string "O visitante é surpreendentemente zeloso\n"
-	.string "com a organização!$"
+	.string "O visitante é surpreendentemente\n"
+	.string "zeloso com a organização!$"
 
 TVSecretBaseSecrets_Text_UsedBrick::
 	.string "O visitante olha fixamente para um BRICK!\p"
@@ -2524,8 +2524,8 @@ ContestLiveUpdates_Text_WasTough::
 	.string "Você foi durão!$"
 
 ContestLiveUpdates_Text_VeryExcitingAppeal::
-	.string "Espectador: O apelo do {STR_VAR_2}\n"
-	.string "vencedor ainda faz meu coração disparar!$"
+	.string "Espectador: O apelo do {STR_VAR_2} vencedor\n"
+	.string "ainda faz meu coração disparar!$"
 
 ContestLiveUpdates_Text_VeryCool::
 	.string "{STR_VAR_2}!\n"
@@ -2705,8 +2705,8 @@ GabbyAndTy_Text_GabbyPreFirstBattle:
 GabbyAndTy_Text_GabbyIntro:
 	.string "GABBY: Oh! Você é {PLAYER}! Oi!\n"
 	.string "Lembra da gente da última vez?\p"
-	.string "Pode nos mostrar o quanto\n"
-	.string "você ficou mais forte? Certo, entrevista!$"
+	.string "Pode nos mostrar o quanto você ficou\n"
+	.string "mais forte? Certo, entrevista!$"
 
 GabbyAndTy_Text_GabbyDefeatFirstTime:
 	.string "GABBY: Meus olhos não mentiram!\n"
@@ -2738,8 +2738,8 @@ GabbyAndTy_Text_YouStompedUsInterviewAgain:
 GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain:
 	.string "Da última vez que batalhamos, você não\n"
 	.string "jogou uma POKé BALL em nós?\p"
-	.string "Ficamos chocados! Então contamos a todos,\n"
-	.string "absolutamente todos, sobre isso!\p"
+	.string "Ficamos chocados! Então contamos a\n"
+	.string "todos, absolutamente todos, sobre isso!\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 
@@ -2750,8 +2750,8 @@ GabbyAndTy_Text_CleverItemSkillsInterviewAgain:
 	.string "Quer dar outra entrevista?$"
 
 GabbyAndTy_Text_WeLookedRespectableInterviewAgain:
-	.string "Da última vez que batalhamos, conseguimos\n"
-	.string "parecer respeitáveis.\p"
+	.string "Da última vez que batalhamos,\n"
+	.string "conseguimos parecer respeitáveis.\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 

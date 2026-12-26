@@ -79,8 +79,8 @@ Route8_Text_PaigeRematchIntro::
 	.string "Não quero que evoluam, mas…$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "A escola é divertida, mas eu ainda acho que\n"
-	.string "Pokémon também são divertidos.$"
+	.string "A escola é divertida, mas eu ainda acho\n"
+	.string "que Pokémon também são divertidos.$"
 
 Route8_Text_AndreaRematchIntro::
 	.string "MEOWTH e PERSIAN são tão fofos,\n"
@@ -397,8 +397,8 @@ Route15_Text_YazminRematchIntro::
 	.string "de novo?$"
 
 Route15_Text_MyaRematchIntro::
-	.string "MYA: Oi, a gente não para de se encontrar,\n"
-	.string "não é?\p"
+	.string "MYA: Oi, a gente não para de se\n"
+	.string "encontrar, não é?\p"
 	.string "Pode me ajudar a treinar\n"
 	.string "meu irmãozinho de novo?$"
 
@@ -506,8 +506,8 @@ Route19_Text_DouglasRematchIntro::
 	.string "Você já viu?$"
 
 Route19_Text_DavidRematchIntro::
-	.string "Tentei mergulhar atrás de Pokémon de novo,\n"
-	.string "mas não deu certo, como antes.$"
+	.string "Tentei mergulhar atrás de Pokémon de\n"
+	.string "novo, mas não deu certo, como antes.$"
 
 Route19_Text_TonyRematchIntro::
 	.string "Olho para o mar para esquecer\n"

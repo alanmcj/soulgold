@@ -124,8 +124,8 @@ gText_ApprenticeWhichLevelMode1::
 gText_ApprenticeLevelModeThanks1::
 	.string "{STR_VAR_1}, né? Isso é verdade!\n"
 	.string "Vou dar o meu melhor por lá!\p"
-	.string "Se nos encontrarmos aqui de novo, me ensine\n"
-	.string "outra coisa, professor!$"
+	.string "Se nos encontrarmos aqui de novo, me\n"
+	.string "ensine outra coisa, professor!$"
 
 gText_ApprenticePleaseTeach2::
 	.string "Hum… Você é a {PLAYER}?\n"
@@ -500,8 +500,8 @@ gText_ApprenticeRejectTeaching11::
 gText_ApprenticeWhichLevelMode11::
 	.string "Isso mesmo!\n"
 	.string "{PLAYER}, você tem espírito!\p"
-	.string "Então, aqui está a minha primeira pergunta\n"
-	.string "que pede a sua sugestão!\p"
+	.string "Então, aqui está a minha primeira\n"
+	.string "pergunta que pede a sua sugestão!\p"
 	.string "É sobre a BATTLE TOWER,\n"
 	.string "e depende do meu poder!\p"
 	.string "Nível 50 e Nível Aberto há,\n"
@@ -693,8 +693,8 @@ gText_ApprenticeItemAlreadyRecommended0::
 	.string "Waaaah! Por favor, não seja mau!\p"
 	.string "Esse item {STR_VAR_1} já\n"
 	.string "foi recomendado para mim antes, soluço…\p"
-	.string "Ou você quer dizer que eu não devo fazer\n"
-	.string "meu {STR_VAR_2} segurar nada?$"
+	.string "Ou você quer dizer que eu não devo\n"
+	.string "fazer meu {STR_VAR_2} segurar nada?$"
 
 gText_ApprenticeWhatHeldItem1::
 	.string "Iupi! É você, {PLAYER}!\n"
@@ -785,8 +785,8 @@ gText_ApprenticeItemAlreadyRecommended3::
 	.string "Acho que já ouvi falar disso…\p"
 	.string "Será que é porque não cuidei\n"
 	.string "bem do item {STR_VAR_1}?\p"
-	.string "Ou você quer dizer que eu não devo fazer\n"
-	.string "meu {STR_VAR_2} segurar nada?$"
+	.string "Ou você quer dizer que eu não devo\n"
+	.string "fazer meu {STR_VAR_2} segurar nada?$"
 
 gText_ApprenticeWhatHeldItem4::
 	.string "Ah, {PLAYER}{KUN}.\n"
@@ -1275,8 +1275,8 @@ gText_ApprenticeMonFirstThanks1::
 
 gText_ApprenticeWhichMonFirst2::
 	.string "{PLAYER}, oi!\p"
-	.string "Acho que, numa batalha, é muito importante\n"
-	.string "qual Pokémon entra primeiro.\p"
+	.string "Acho que, numa batalha, é muito\n"
+	.string "importante qual Pokémon entra primeiro.\p"
 	.string "Entre os Pokémon que tenho,\n"
 	.string "qual seria bom mandar primeiro?$"
 
@@ -1300,8 +1300,8 @@ gText_ApprenticeWhichMonFirst3::
 gText_ApprenticeMonFirstThanks3::
 	.string "Meu {STR_VAR_1}?\n"
 	.string "Entendido!\p"
-	.string "Não acredito que você se incomode\n"
-	.string "em responder minhas dúvidas tantas vezes!\p"
+	.string "Não acredito que você se incomode em\n"
+	.string "responder minhas dúvidas tantas vezes!\p"
 	.string "Sou tão grato por você até\n"
 	.string "falar comigo… Obrigado!$"
 
@@ -1706,8 +1706,8 @@ gText_ApprenticeMonThanks8::
 gText_ApprenticeWhichMon9::
 	.string "Ei, ei!\n"
 	.string "Meu mentor, {PLAYER}{KUN}!\p"
-	.string "Olá, estava procurando você\n"
-	.string "para mais um pouco do seu sábio conselho!\p"
+	.string "Olá, estava procurando você para mais\n"
+	.string "um pouco do seu sábio conselho!\p"
 	.string "Qual tipo de Pokémon seria certo\n"
 	.string "para mim, um {STR_VAR_1} ou {STR_VAR_2}?\p"
 	.string "Não fique tímido agora.\n"
@@ -2308,8 +2308,8 @@ gText_ApprenticePickWinSpeech7::
 	.string "Quem me preocupa é eu mesmo…\p"
 	.string "Você sabe como um TREINADOR diz\n"
 	.string "algumas coisas ao vencer uma batalha?\p"
-	.string "Com certeza, eu também queria fazer isso,\n"
-	.string "também!\p"
+	.string "Com certeza, eu também queria fazer\n"
+	.string "isso, também!\p"
 	.string "Por favor, o que devo dizer\n"
 	.string "quando eu ganhar uma batalha?$"
 
@@ -2390,8 +2390,8 @@ gText_ApprenticeWinSpeechThanks10::
 	.string "Então vou evitar isso!\p"
 	.string "Brincadeira!\n"
 	.string "Vou obedecer ao seu ensino, mestre!\p"
-	.string "Obrigado por me ensinar todo esse tempo,\n"
-	.string "mestre!\p"
+	.string "Obrigado por me ensinar todo esse\n"
+	.string "tempo, mestre!\p"
 	.string "Estou finalmente entendendo o que é\n"
 	.string "ser um TREINADOR.\p"
 	.string "Vou sair e vencer batalhas\n"
