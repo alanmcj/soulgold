@@ -5,11 +5,14 @@ name: PT-BR BPS
 # dev_scripts/ptbr/bps.py. Sem build não há como atualizar o patch — é isto que
 # fecha o ciclo, já que o sandbox de tradução não tem toolchain ARM.
 #
-#   workflow_dispatch  → roda sob demanda (e pode commitar o patch)
-#   push na master     → valida e sobe artifact, nunca commita
+#   push em arena/* e master → build + validação + artifact (nunca commita)
+#   workflow_dispatch        → roda sob demanda; com commit_patch=true ele
+#                              grava patches/pt-br-latest.bps na branch
 #
-# Nas branches de tradução (arena/*) não há gatilho automático: são duas builds
-# completas de ROM por push. Rode via workflow_dispatch no fim de cada etapa.
+# O dispatch só existe depois que o GitHub registra o arquivo (primeiro run).
+# Por isso o gatilho de push também cobre arena/*: além de o job rodar, é ele
+# que torna a workflow visível/despachável. Para pular o build duplo num push
+# qualquer, commite com [skip ci] na mensagem.
 #
 # commit_patch=true grava patches/pt-br-latest.bps na branch que rodou o job; o
 # guard `github.actor != 'github-actions[bot]'` evita o loop push→workflow.
@@ -27,6 +30,7 @@ on:
         default: false
   push:
     branches:
+      - 'arena/**'
       - master
     paths:
       - 'data/**'
