@@ -1603,7 +1603,7 @@ gTVPokemonLotteryWinnerFlashReportText00::
 	.string "Parabéns!\p"
 	.string "Telespectadores, não fiquem só vendo,\n"
 	.string "entrem na ação!\p"
-	.string "Todos nós da LOJA DE DEPARTAMENTOS\n"
+	.string "A equipe da LOJA DE DEPARTAMENTOS\n"
 	.string "de LILYCOVE espera sua visita!\p"
 	.string "Esta foi uma transmissão ao vivo da\n"
 	.string "LOJA DE DEPARTAMENTOS DE LILYCOVE,\l"
@@ -2745,7 +2745,7 @@ GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain:
 
 GabbyAndTy_Text_CleverItemSkillsInterviewAgain:
 	.string "Da última vez que batalhamos, suas\n"
-	.string "habilidades nos venceram de esperteza.\p"
+	.string "habilidades nos venceram com esperteza.\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 
