@@ -6,16 +6,14 @@ name: PT-BR BPS
 # fecha o ciclo, já que o sandbox de tradução não tem toolchain ARM.
 #
 #   push em arena/* e master → build + validação + artifact (nunca commita)
-#   workflow_dispatch        → roda sob demanda; com commit_patch=true ele
-#                              grava patches/pt-br-latest.bps na branch
+#   workflow_dispatch        → sob demanda; commit_patch=true grava o .bps na branch
 #
-# O dispatch só existe depois que o GitHub registra o arquivo (primeiro run).
-# Por isso o gatilho de push também cobre arena/*: além de o job rodar, é ele
-# que torna a workflow visível/despachável. Para pular o build duplo num push
-# qualquer, commite com [skip ci] na mensagem.
+# O dispatch só existe depois que o GitHub registra a workflow (primeiro run).
+# Para pular o build duplo num push de texto puro, commite com [skip ci].
 #
-# commit_patch=true grava patches/pt-br-latest.bps na branch que rodou o job; o
-# guard `github.actor != 'github-actions[bot]'` evita o loop push→workflow.
+# Diagnóstico: o sandbox não alcança os hosts de log/artifact do Actions, então
+# o job sempre publica o rodapé do log de build como comentário no commit
+# (api.github.com funciona). Assim dá para ler o erro sem abrir a UI.
 
 on:
   workflow_dispatch:
@@ -38,6 +36,7 @@ on:
       - 'charmap.txt'
       - 'Makefile'
       - '*.mk'
+      - '.github/workflows/pt-br-bps.yml'
 
 permissions:
   contents: write
@@ -76,64 +75,99 @@ jobs:
           sudo apt-get install -y --no-install-recommends \
             binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi \
             libpng-dev python3
+          echo "make: $(make --version | head -1)" >> /tmp/env.txt
+          echo "gcc-arm: $(arm-none-eabi-gcc --version | head -1)" >> /tmp/env.txt
+          echo "base HEAD: $(git -C base log -1 --oneline)" >> /tmp/env.txt
+          echo "ptbr HEAD: $(git -C ptbr log -1 --oneline)" >> /tmp/env.txt
 
+      # continue-on-error nos dois builds: assim um único run mostra o que
+      # quebrou em cada um, e a etapa de diagnóstico sempre tem log para publicar.
       - name: Build base ROM
         working-directory: base
-        run: make -j"$(nproc)" -O all
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/base-build.log 2>&1 || echo "BASE_BUILD_FAILED" >> /tmp/base-build.log
 
       - name: Build PT-BR ROM
         working-directory: ptbr
-        run: make -j"$(nproc)" -O all
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/ptbr-build.log 2>&1 || echo "PTBR_BUILD_FAILED" >> /tmp/ptbr-build.log
 
       - name: Build flips
         working-directory: ptbr
-        run: make -j"$(nproc)" -C tools/flips
+        run: make -j"$(nproc)" -C tools/flips > /tmp/flips.log 2>&1 || echo "FLIPS_FAILED" >> /tmp/flips.log
+
+      - name: Publish build diagnostics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        if: always()
+        run: |
+          {
+            echo "## pt-br-bps — logs de build ($GITHUB_SHA)"
+            echo
+            cat /tmp/env.txt 2>/dev/null
+            echo
+            for log in base ptbr flips; do
+              echo "### $log"
+              echo '```'
+              if [ -f "/tmp/$log-build.log" ]; then
+                grep -E "error:|Error|No rule to make target|not found|cannot|undefined|No such file" \
+                  "/tmp/$log-build.log" | sort -u | head -18
+                echo "--- tail ---"
+                tail -22 "/tmp/$log-build.log"
+              elif [ -f "/tmp/$log.log" ]; then
+                tail -12 "/tmp/$log.log"
+              else
+                echo "(sem log)"
+              fi
+              echo '```'
+              echo
+            done
+          } > /tmp/report.md
+          # comentário no commit = legível via api.github.com (logs não)
+          gh api -X POST "/repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" \
+            -f body="$(cat /tmp/report.md)" || true
+          if [ "$GITHUB_STEP_SUMMARY" ]; then cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"; fi
 
       - name: Create and validate the patch
         working-directory: ptbr
         run: |
           set -euo pipefail
-          BASE_ROM=../base/$(ls ../base/*.gba | head -1)
-          NEW_ROM=$(ls ./*.gba | head -1)
+          grep -q BASE_BUILD_FAILED /tmp/base-build.log && { echo "base não compilou"; exit 1; }
+          grep -q PTBR_BUILD_FAILED /tmp/ptbr-build.log && { echo "pt-br não compilou"; exit 1; }
+          BASE_ROM=$(find ../base -maxdepth 1 -name "*.gba" -printf "%p\n" | head -1)
+          NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
+          if [ -z "$BASE_ROM" ] || [ -z "$NEW_ROM" ]; then
+            echo "ROM não encontrada (base='$BASE_ROM' ptbr='$NEW_ROM')"; exit 1
+          fi
+          echo "base=$BASE_ROM  ptbr=$NEW_ROM"
           mkdir -p patches
           tools/flips/flips --create "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
-
-          # round-trip: base + patch tem que dar exatamente a ROM PT-BR
           python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
             --base "$BASE_ROM" --out /tmp/roundtrip.gba
           cmp /tmp/roundtrip.gba "$NEW_ROM"
-          echo "round-trip OK: $(sha256sum "$NEW_ROM" | cut -c1-16)"
-
-          {
-            echo "## patch PT-BR"
-            echo
-            echo '```'
-            echo "base    $(ls -l "$BASE_ROM" | awk '{print $5}') B  sha1 $(sha256sum "$BASE_ROM" | cut -c1-12)"
-            echo "pt-br   $(ls -l "$NEW_ROM"   | awk '{print $5}') B  sha1 $(sha256sum "$NEW_ROM"   | cut -c1-12)"
-            echo '```'
-            echo
-            python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps
-          } >> "$GITHUB_STEP_SUMMARY"
+          python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload patch
         uses: actions/upload-artifact@v4
         with:
           name: pt-br-latest
           path: ptbr/patches/pt-br-latest.bps
-          if-no-files-found: error
+          if-no-files-found: warn
 
       - name: Commit the patch
         if: ${{ github.event.inputs.commit_patch == 'true' }}
         working-directory: ptbr
         run: |
           set -euo pipefail
+          test -f patches/pt-br-latest.bps
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # *.bps é gitignored de propósito: força o add.
           git add -f patches/pt-br-latest.bps
-          if git diff --cached --quiet; then
-            echo "patch inalterado"
-            exit 0
-          fi
-          git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git diff --cached --quiet || {
+            git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          }
