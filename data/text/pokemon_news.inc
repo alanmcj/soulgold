@@ -76,7 +76,7 @@ gPokeNewsTextGameCorner_Ending::
 	.string "finalmente chegou!\p"
 	.string "Você pode ter sorte nos SLOTS\n"
 	.string "e na ROLETA?\p"
-	.string "O tempo é limitado e está quase acabando.\n"
+	.string "O tempo é limitado, quase acabando.\n"
 	.string "O local é MAUVILLE CITY.\p"
 	.string "É isso nas NOTÍCIAS Pokémon.$"
 

@@ -10,15 +10,15 @@ gFameCheckerFlavorText_ProfOak1:: @ 0x81AD145
 
 gFameCheckerFlavorText_ProfOak2:: @ 0x81AD1BB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. OAK pode não parecer grande coisa,\n"
-	.string "mas ele é a autoridade em Pokémon.\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. OAK pode não parecer muito,\n"
+	.string "mas é a autoridade em Pokémon.\p"
 	.string "Muitos TREINADORES Pokémon o têm\n"
 	.string "em alta consideração.$"
 
 gFameCheckerFlavorText_ProfOak3:: @ 0x81AD258
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos\n"
-	.string "DAISY e {RIVAL}.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os\n"
+	.string "netos DAISY e {RIVAL}.$"
 
 gFameCheckerFlavorText_ProfOak4:: @ 0x81AD2B9
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
@@ -57,8 +57,8 @@ gFameCheckerFlavorText_Daisy2:: @ 0x81AD516
 
 gFameCheckerFlavorText_Daisy3:: @ 0x81AD5A7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos\n"
-	.string "DAISY e {RIVAL}.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os\n"
+	.string "netos DAISY e {RIVAL}.$"
 
 gFameCheckerFlavorText_Daisy4:: @ 0x81AD608
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
@@ -131,14 +131,14 @@ gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MISTY é uma TREINADORA que vai\n"
 	.string "continuar evoluindo.\p"
-	.string "Ela não vai perder para alguém como você!$"
+	.string "Ela não perde para alguém como você!$"
 
 gFameCheckerFlavorText_Misty3:: @ 0x81ADBD9
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e Pokémon do tipo ÁGUA\n"
-	.string "são comuns por aqui.\p"
-	.string "Dizem que a MISTY, do\n"
-	.string "GINÁSIO CERULEAN, treina aqui.$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e Pokémon do tipo\n"
+	.string "ÁGUA são comuns por aqui.\p"
+	.string "Dizem que a MISTY, do GINÁSIO\n"
+	.string "CERULEAN, treina aqui.$"
 
 gFameCheckerFlavorText_Misty4:: @ 0x81ADC72
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
@@ -164,8 +164,8 @@ gFameCheckerFlavorText_LtSurge1:: @ 0x81ADDA7
 
 gFameCheckerFlavorText_LtSurge2:: @ 0x81ADE0B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando eu estava no Exército, o LT. SURGE\n"
-	.string "era meu comandante rígido.\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando eu estava no Exército, o LT.\n"
+	.string "SURGE era meu comandante rígido.\p"
 	.string "Ele era um chefe muito exigente.$"
 
 gFameCheckerFlavorText_LtSurge3:: @ 0x81ADE82
@@ -177,7 +177,7 @@ gFameCheckerFlavorText_LtSurge4:: @ 0x81ADEEC
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LT. SURGE montou as armadilhas\n"
 	.string "no GINÁSIO.\p"
-	.string "Ele colocou trancas duplas em todo lugar.$"
+	.string "Ele pôs trancas duplas em todo lugar.$"
 
 gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
@@ -248,14 +248,15 @@ gFameCheckerFlavorText_Koga3:: @ 0x81AE407
 
 gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o KOGA entende profundamente\n"
-	.string "de medicina.\p"
-	.string "Ele até prepara remédios para curar\n"
-	.string "os seus Pokémon.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o KOGA entende\n"
+	.string "profundamente de medicina.\p"
+	.string "Ele até prepara remédios para curar os\n"
+	.string "seus Pokémon.$"
 
 gFameCheckerFlavorText_Koga5:: @ 0x81AE51B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A ZONA SAFARI é enorme, não acha?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A ZONA SAFARI é enorme, você\n"
+	.string "não acha?\p"
 	.string "O LÍDER DE GINÁSIO de FUCHSIA, KOGA,\n"
 	.string "patrulha o local de vez em quando.\p"
 	.string "Graças a ele, podemos brincar aqui\n"
@@ -305,8 +306,8 @@ gFameCheckerFlavorText_Blaine0:: @ 0x81AE89E
 
 gFameCheckerFlavorText_Blaine1:: @ 0x81AE90A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus Pokémon de fogo são todos fortes\n"
-	.string "e prontos para um calor intenso!\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus Pokémon de fogo são fortes e\n"
+	.string "preparados para o calor intenso!\p"
 	.string "Eles incineram todos os desafiantes!$"
 
 gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
@@ -356,8 +357,8 @@ gFameCheckerFlavorText_Lorelei2:: @ 0x81AEC82
 
 gFameCheckerFlavorText_Lorelei3:: @ 0x81AED27
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhecida pelo estilo de batalha lógico,\n"
-	.string "calculado e frio, LORELEI\l"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhecida pelo estilo de batalha\n"
+	.string "lógico, calculado e frio, LORELEI\l"
 	.string "tem um segredo surpreendente!$"
 
 gFameCheckerFlavorText_Lorelei4:: @ 0x81AEDAA
@@ -389,7 +390,7 @@ gFameCheckerFlavorText_Bruno2:: @ 0x81AEFC6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o BRUNO entrou para os\n"
 	.string "QUATRO DA ELITE por ambição ardente\l"
-	.string "de batalhar com os melhores TREINADORES.$"
+	.string "de enfrentar os melhores TREINADORES.$"
 
 gFameCheckerFlavorText_Bruno3:: @ 0x81AF04C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
@@ -402,9 +403,9 @@ gFameCheckerFlavorText_Bruno4:: @ 0x81AF0F0
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí…\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é um dos QUATRO DA ELITE.\n"
 	.string "O nome dele é BRUNO.\p"
-	.string "Ele foi embora decepcionado ao descobrir\n"
-	.string "que todas as BARRINHAS DE RAIVA\l"
-	.string "estavam esgotadas.$"
+	.string "Ele foi embora decepcionado ao\n"
+	.string "descobrir que todas as BARRINHAS\l"
+	.string "DE RAIVA estavam esgotadas.$"
 
 gFameCheckerFlavorText_Bruno5:: @ 0x81AF19A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos?\p"
@@ -418,8 +419,8 @@ gFameCheckerFlavorText_Agatha0:: @ 0x81AF200
 
 gFameCheckerFlavorText_Agatha1:: @ 0x81AF248
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Os Pokémon do tipo FANTASMA da AGATHA são\n"
-	.string "terrivelmente assustadores em resistência.$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Os Pokémon do tipo FANTASMA da AGATHA\n"
+	.string "são assustadoramente resistentes.$"
 
 gFameCheckerFlavorText_Agatha2:: @ 0x81AF2B7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
@@ -492,8 +493,8 @@ gFameCheckerFlavorText_Lance5:: @ 0x81AF7CB
 
 gFameCheckerFlavorText_Bill0:: @ 0x81AF83E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Afinal, o BILL é mundialmente famoso como\n"
-	.string "POKéMANÍACO.\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Afinal, o BILL é mundialmente famoso\n"
+	.string "como POKéMANÍACO.\p"
 	.string "Ele também inventou o Sistema de\n"
 	.string "Armazenamento Pokémon do PC.$"
 
@@ -505,8 +506,8 @@ gFameCheckerFlavorText_Bill1:: @ 0x81AF8CA
 gFameCheckerFlavorText_Bill2:: @ 0x81AF929
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é meu neto!\p"
-	.string "Ele sempre gostou de colecionar coisas,\n"
-	.string "até quando era criança!$"
+	.string "Ele sempre gostou de colecionar\n"
+	.string "coisas, até quando era criança!$"
 
 gFameCheckerFlavorText_Bill3:: @ 0x81AF998
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pokémon favorito?\p"
@@ -586,8 +587,8 @@ gFameCheckerFlavorText_Giovanni1:: @ 0x81AFF23
 
 gFameCheckerFlavorText_Giovanni2:: @ 0x81AFFA8
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa é?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPE ROCKET é terrivelmente\n"
-	.string "cruel!\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPE ROCKET é\n"
+	.string "terrivelmente cruel!\p"
 	.string "Para ele, os Pokémon são apenas\n"
 	.string "ferramentas a serem usadas.$"
 
@@ -616,8 +617,8 @@ gFameCheckerPersonName_ProfOak:: @ 0x81B0188
 gFameCheckerPersonQuote_ProfOak:: @ 0x81B0198
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: PROF. OAK\n"
 	.string "Para: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que os Pokémon competem e batalham\n"
-	.string "tanto por você?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que os Pokémon competem e\n"
+	.string "batalham tanto por você?\p"
 	.string "Eles fazem isso porque veem o amor\n"
 	.string "e a confiança que você tem\l"
 	.string "pelos Pokémon.\p"
@@ -629,9 +630,9 @@ gFameCheckerPersonName_Daisy:: @ 0x81B0251
 gFameCheckerPersonQuote_Daisy:: @ 0x81B025D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: DAISY\n"
 	.string "Para: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu aproveitava\n"
-	.string "tranquila minhas pausas para o chá, você\l"
-	.string "ficou muito hábil e poderoso.\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu aproveitava tranquila\n"
+	.string "minhas pausas para o chá, você ficou\l"
+	.string "muito hábil e poderoso.\p"
 	.string "Espero que continue sendo um bom rival\n"
 	.string "para o meu irmãozinho.$"
 
@@ -676,12 +677,12 @@ gFameCheckerPersonName_Erika:: @ 0x81B0504
 gFameCheckerPersonQuote_Erika:: @ 0x81B0510
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: ERIKA\n"
 	.string "Para: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico muito feliz que existam TREINADORES\n"
-	.string "fortes como você.\p"
-	.string "Só essa consciência já me inspira e\n"
-	.string "me motiva a me esforçar mais.\p"
-	.string "Por favor, visite-me de novo.\n"
-	.string "Zzz…$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico muito feliz que existam\n"
+	.string "TREINADORES fortes como você.\p"
+	.string "Só essa consciência já me inspira e me\n"
+	.string "motiva a me esforçar mais.\p"
+	.string "Por favor, visite-me\n"
+	.string "de novo. Zzz…$"
 
 gFameCheckerPersonName_Koga:: @ 0x81B05C2
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}KOGA$"
@@ -771,7 +772,7 @@ gFameCheckerPersonQuote_Bill:: @ 0x81B0A50
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ei, aí! O CELIO só tinha elogios\n"
 	.string "para você.\p"
 	.string "Ouvir isso me deixa feliz.\p"
-	.string "Quando você capturar algum Pokémon raro,\n"
+	.string "Quando capturar um Pokémon raro,\n"
 	.string "venha me mostrar, combinado? Prometa!$"
 
 gFameCheckerPersonName_MrFuji:: @ 0x81B0AFF
@@ -956,7 +957,7 @@ gFameCheckerFlavorTextOriginLocation_Blaine4::
 	.string "GINÁSIO CINNABAR$"
 
 gFameCheckerFlavorTextOriginLocation_Blaine5::
-	.string "RESORT GORGEOUS$"
+	.string "RESORT LUXUOSO$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei0::
 	.string "LIGA Pokémon$"
@@ -1442,7 +1443,7 @@ PokemonJournal_Text_SpecialFeatureBruno::
 	.string "BRUNO, dos QUATRO DA ELITE!\p"
 	.string "Dizem que BRUNO entrou para os\n"
 	.string "QUATRO DA ELITE por ambição ardente\l"
-	.string "de batalhar com os melhores TREINADORES.$"
+	.string "de enfrentar os melhores TREINADORES.$"
 
 PokemonJournal_Text_SpecialFeatureAgatha::
 	.string "DIÁRIO Pokémon\p"

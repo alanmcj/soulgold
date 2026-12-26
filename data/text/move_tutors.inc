@@ -97,7 +97,7 @@ MoveTutor_Text_MetronomeTeach:
 	.string "você balança um dedo?\p"
 	.string "Se quiser, posso ensinar ao seu Pokémon\n"
 	.string "o golpe METRONOME.\p"
-	.string "Dinheiro não vai aparecer, mas seu Pokémon\n"
+	.string "Dinheiro não aparece, mas seu Pokémon\n"
 	.string "vai balançar um dedo. Topa?$"
 
 MoveTutor_Text_MetronomeDeclined:
@@ -196,8 +196,8 @@ MoveTutor_Text_DoubleEdgeTeach:
 	.string "muitos rivais disputando a atenção dele.\p"
 	.string "Ele se encanta com DOUBLE-EDGE.\n"
 	.string "Eu nem consegui chamar a atenção dele.\p"
-	.string "Por favor, deixe-me ensinar ao seu Pokémon\n"
-	.string "o golpe DOUBLE-EDGE!$"
+	.string "Por favor, deixe-me ensinar ao seu\n"
+	.string "Pokémon o golpe DOUBLE-EDGE!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
 	.string "Ah…\n"

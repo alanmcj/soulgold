@@ -20,16 +20,16 @@ DewfordTown_House1_EventScript_Zigzagoon::
 	end
 
 DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:
-	.string "There's a lot to be said for living on\n"
-	.string "a small island like this in harmony with\l"
-	.string "Pokémon and the family.$"
+	.string "Vale muito a pena viver numa\n"
+	.string "ilha pequena assim, em harmonia com\l"
+	.string "os Pokémon e a família.$"
 
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:
-	.string "I left the major port of Slateport\n"
-	.string "City when I married my husband here.\p"
-	.string "Life goes by slowly on this little\n"
-	.string "island. But being surrounded by the\l"
-	.string "beautiful sea--that's happiness, too.$"
+	.string "Deixei o grande porto de SLATEPORT\n"
+	.string "quando casei, aqui neste lugar.\p"
+	.string "A vida passa devagar nesta ilha\n"
+	.string "pequena. Mas o mar lindo em volta\l"
+	.string "--isso também é felicidade.$"
 
 DewfordTown_House1_Text_Zigzagoon:
 	.string "Zigzagoon: Guguuh!$"

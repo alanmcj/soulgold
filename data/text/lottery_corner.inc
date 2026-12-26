@@ -3,7 +3,7 @@ LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket:
 	.string "Todo cliente da LOJA DE DEPARTAMENTOS\n"
 	.string "podem sortear um BILHETE DE LOTERIA.\p"
 	.string "Se o número do BILHETE DE LOTERIA\n"
-	.string "for igual ao ID de algum dos seus Pokémon,\l"
+	.string "bater com o ID de um dos seus Pokémon,\l"
 	.string "você ganha um presente fabuloso.\p"
 	.string "Quer sortear um\n"
 	.string "BILHETE DE LOTERIA Pokémon?$"
@@ -51,7 +51,7 @@ LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched:
 	.string "Você ganhou {STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched:
-	.string "Quatro dígitos bateram, então você ganha\n"
+	.string "Quatro dígitos bateram: você ganhou\n"
 	.string "o primeiro prêmio!\l"
 	.string "Você ganhou {STR_VAR_1}!$"
 
@@ -63,15 +63,15 @@ LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched:
 
 LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis:
 	.string "Oh?\n"
-	.string "Parece que você não tem espaço para isto.\p"
+	.string "Parece que não há espaço para isto.\p"
 	.string "Por favor, libere espaço na MOCHILA\n"
 	.string "e me avise.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding:
 	.string "{PLAYER}?\n"
 	.string "Sim, eu estava esperando por você.\p"
-	.string "Este é o prêmio que estávamos guardando\n"
-	.string "para você.$"
+	.string "Este é o prêmio que estávamos\n"
+	.string "guardando para você.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2:
 	.string "Volte sempre.$"

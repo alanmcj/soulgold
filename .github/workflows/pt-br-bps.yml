@@ -1,0 +1,180 @@
+name: PT-BR BPS
+
+# Regenera patches/pt-br-latest.bps: compila a base (master, inglês) e esta
+# branch (PT-BR), cria o delta com o Flips do repo e valida com
+# dev_scripts/ptbr/bps.py. Sem build não há como atualizar o patch — é isto que
+# fecha o ciclo, já que o sandbox de tradução não tem toolchain ARM.
+#
+#   push em arena/* e master → build + validação + artifact (nunca commita)
+#   workflow_dispatch        → sob demanda; commit_patch=true grava o .bps na branch
+#
+# O dispatch só existe depois que o GitHub registra a workflow (primeiro run).
+# Para pular o build duplo num push de texto puro, commite com [skip ci].
+#
+# Diagnóstico: o sandbox não alcança os hosts de log/artifact do Actions, então
+# o job sempre publica o rodapé do log de build como comentário no commit
+# (api.github.com funciona). Assim dá para ler o erro sem abrir a UI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_ref:
+        description: "Ref usada como imagem-base (ROM em inglês)"
+        required: false
+        default: master
+      commit_patch:
+        description: "Commitar patches/pt-br-latest.bps na branch"
+        type: boolean
+        default: false
+  push:
+    branches:
+      - 'arena/**'
+      - master
+    paths:
+      - 'data/**'
+      - 'src/**'
+      - 'charmap.txt'
+      - 'Makefile'
+      - '*.mk'
+      - '.github/workflows/pt-br-bps.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pt-br-bps-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GAME_VERSION: EMERALD
+  GAME_REVISION: 0
+  GAME_LANGUAGE: ENGLISH
+  COMPARE: 0
+  # UNUSED_ERROR/DEPRECATED_ERROR ficam desligados AQUI de propósito. O apt do
+  # runner entrega gcc-arm-none-eabi 14.2.1, mais novo que o toolchain com que o
+  # repo é builds: src/comfy_anim.c:273 (variável 'c1' não usada) vira -Werror e
+  # derruba o make — no base e na branch igualmente (run 51909181027, comentário
+  # no commit 9aaa5fa1). Não é problema de tradução, e consertar C está fora do
+  # escopo deste PR. Para o patch, o que importa é a diferença de bytes entre as
+  # duas builds, então o build do patch tolera warning.
+  UNUSED_ERROR: 0
+  DEPRECATED_ERROR: 0
+
+jobs:
+  build-bps:
+    if: github.actor != 'github-actions[bot]' && github.actor != 'allcontributors[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (PT-BR)
+        uses: actions/checkout@v4
+        with:
+          path: ptbr
+
+      - name: Checkout (base em inglês)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.base_ref || 'master' }}
+          path: base
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi \
+            libpng-dev python3
+          echo "make: $(make --version | head -1)" >> /tmp/env.txt
+          echo "gcc-arm: $(arm-none-eabi-gcc --version | head -1)" >> /tmp/env.txt
+          echo "base HEAD: $(git -C base log -1 --oneline)" >> /tmp/env.txt
+          echo "ptbr HEAD: $(git -C ptbr log -1 --oneline)" >> /tmp/env.txt
+
+      # continue-on-error nos dois builds: assim um único run mostra o que
+      # quebrou em cada um, e a etapa de diagnóstico sempre tem log para publicar.
+      - name: Build base ROM
+        working-directory: base
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/base-build.log 2>&1 || echo "BASE_BUILD_FAILED" >> /tmp/base-build.log
+
+      - name: Build PT-BR ROM
+        working-directory: ptbr
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/ptbr-build.log 2>&1 || echo "PTBR_BUILD_FAILED" >> /tmp/ptbr-build.log
+
+      - name: Build flips
+        working-directory: ptbr
+        run: make -j"$(nproc)" -C tools/flips > /tmp/flips.log 2>&1 || echo "FLIPS_FAILED" >> /tmp/flips.log
+
+      - name: Publish build diagnostics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        if: always()
+        run: |
+          {
+            echo "## pt-br-bps — logs de build ($GITHUB_SHA)"
+            echo
+            cat /tmp/env.txt 2>/dev/null
+            echo
+            for log in base ptbr flips; do
+              echo "### $log"
+              echo '```'
+              if [ -f "/tmp/$log-build.log" ]; then
+                grep -E "error:|Error|No rule to make target|not found|cannot|undefined|No such file" \
+                  "/tmp/$log-build.log" | sort -u | head -18
+                echo "--- tail ---"
+                tail -22 "/tmp/$log-build.log"
+              elif [ -f "/tmp/$log.log" ]; then
+                tail -12 "/tmp/$log.log"
+              else
+                echo "(sem log)"
+              fi
+              echo '```'
+              echo
+            done
+          } > /tmp/report.md
+          # comentário no commit = legível via api.github.com (logs não)
+          gh api -X POST "/repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" \
+            -f body="$(cat /tmp/report.md)" || true
+          if [ "$GITHUB_STEP_SUMMARY" ]; then cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Create and validate the patch
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          grep -q BASE_BUILD_FAILED /tmp/base-build.log && { echo "base não compilou"; exit 1; }
+          grep -q PTBR_BUILD_FAILED /tmp/ptbr-build.log && { echo "pt-br não compilou"; exit 1; }
+          BASE_ROM=$(find ../base -maxdepth 1 -name "*.gba" -printf "%p\n" | head -1)
+          NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
+          if [ -z "$BASE_ROM" ] || [ -z "$NEW_ROM" ]; then
+            echo "ROM não encontrada (base='$BASE_ROM' ptbr='$NEW_ROM')"; exit 1
+          fi
+          echo "base=$BASE_ROM  ptbr=$NEW_ROM"
+          mkdir -p patches
+          tools/flips/flips --create "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
+          python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
+            --base "$BASE_ROM" --out /tmp/roundtrip.gba
+          cmp /tmp/roundtrip.gba "$NEW_ROM"
+          python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload patch
+        uses: actions/upload-artifact@v4
+        with:
+          name: pt-br-latest
+          path: ptbr/patches/pt-br-latest.bps
+          if-no-files-found: warn
+
+      - name: Commit the patch
+        if: ${{ github.event.inputs.commit_patch == 'true' }}
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          test -f patches/pt-br-latest.bps
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f patches/pt-br-latest.bps
+          git diff --cached --quiet || {
+            git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          }

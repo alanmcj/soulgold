@@ -79,8 +79,8 @@ Route8_Text_PaigeRematchIntro::
 	.string "Não quero que evoluam, mas…$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "A escola é divertida, mas eu ainda acho que\n"
-	.string "Pokémon também são divertidos.$"
+	.string "A escola é divertida, mas eu ainda acho\n"
+	.string "que Pokémon também são divertidos.$"
 
 Route8_Text_AndreaRematchIntro::
 	.string "MEOWTH e PERSIAN são tão fofos,\n"
@@ -397,8 +397,8 @@ Route15_Text_YazminRematchIntro::
 	.string "de novo?$"
 
 Route15_Text_MyaRematchIntro::
-	.string "MYA: Oi, a gente não para de se encontrar,\n"
-	.string "não é?\p"
+	.string "MYA: Oi, a gente não para de se\n"
+	.string "encontrar, não é?\p"
 	.string "Pode me ajudar a treinar\n"
 	.string "meu irmãozinho de novo?$"
 
@@ -506,8 +506,8 @@ Route19_Text_DouglasRematchIntro::
 	.string "Você já viu?$"
 
 Route19_Text_DavidRematchIntro::
-	.string "Tentei mergulhar atrás de Pokémon de novo,\n"
-	.string "mas não deu certo, como antes.$"
+	.string "Tentei mergulhar atrás de Pokémon de\n"
+	.string "novo, mas não deu certo, como antes.$"
 
 Route19_Text_TonyRematchIntro::
 	.string "Olho para o mar para esquecer\n"
@@ -565,7 +565,7 @@ Route20_Text_DeanRematchIntro::
 	.string "do que antes!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "Por que você está montado em um Pokémon?\n"
+	.string "Por que está montado em um Pokémon?\n"
 	.string "Você ainda não aprendeu a nadar?$"
 
 Route20_Text_RogerRematchIntro::
@@ -576,7 +576,7 @@ Route20_Text_NoraRematchIntro::
 	.string "E elas cresceram!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "Nadei daqui da CINNABAR ISLAND.\n"
+	.string "Nadei daqui da ILHA CINNABAR.\n"
 	.string "Não foi fácil, como eu disse.$"
 
 Route20_Text_MelissaRematchIntro::
@@ -621,7 +621,7 @@ Route21_South_Text_NolanRematchIntro::
 
 Route21_North_Text_LilRematchIntro::
 	.string "LIL: Hã? Batalha de novo?\n"
-	.string "IAN, você não consegue fazer isso sozinho?$"
+	.string "IAN, não consegue fazer isso sozinho?$"
 
 Route21_North_Text_IanRematchIntro::
 	.string "IAN: Minha irmã ainda é uma preguiçosa.\n"
@@ -836,7 +836,7 @@ SixIsland_OutcastIsland_Text_TylorRematchIntro::
 
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
 	.string "Uf… Uf…\p"
-	.string "Nadei daqui do porto de SIX ISLAND\n"
+	.string "Nadei daqui do porto de ILHA SEIS\n"
 	.string "de uma vez só, de novo.$"
 
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
@@ -858,7 +858,7 @@ SixIsland_GreenPath_Text_JaclynRematchIntro::
 
 SixIsland_WaterPath_Text_RoseRematchIntro::
 	.string "Ah, olá.\n"
-	.string "Uma brisa agradável está soprando de novo.$"
+	.string "Que brisa agradável soprando de novo.$"
 
 SixIsland_WaterPath_Text_EdwardRematchIntro::
 	.string "Hehehe, estou treinando escondido\n"

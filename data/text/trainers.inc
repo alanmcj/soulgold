@@ -1,6 +1,6 @@
 Route102_Text_CalvinIntro:
 	.string "Se você tem Pokémon com você, então\n"
-	.string "você é um TRAINER Pokémon oficial!\l"
+	.string "você é um TREINADOR Pokémon oficial!\l"
 	.string "Você não pode recusar meu desafio!$"
 
 Route102_Text_CalvinDefeated:
@@ -14,12 +14,12 @@ Route102_Text_CalvinPostBattle:
 Route102_Text_CalvinRegister:
 	.string "Venho me esforçando muito desde que\n"
 	.string "vi você pela primeira vez.\p"
-	.string "Eu gostaria de batalhar de novo, então pode\n"
-	.string "me cadastrar no seu POKéNAV?$"
+	.string "Eu gostaria de batalhar de novo, então\n"
+	.string "pode me cadastrar no seu POKéNAV?$"
 
 Route102_Text_CalvinRegisterShort:
-	.string "Eu gostaria de batalhar de novo, então pode\n"
-	.string "me cadastrar no seu POKéNAV?$"
+	.string "Eu gostaria de batalhar de novo, então\n"
+	.string "pode me cadastrar no seu POKéNAV?$"
 
 Route102_Text_CalvinRematchIntro:
 	.string "Desde que perdi para você, treinei\n"
@@ -35,7 +35,7 @@ Route102_Text_CalvinRematchPostBattle:
 	.string "eu também vou ficar.$"
 
 Route102_Text_AllenIntro:
-	.string "Você acabou de virar TRAINER?\n"
+	.string "Você acabou de virar TREINADOR?\n"
 	.string "Nós dois somos iniciantes!$"
 
 Route102_Text_AllenDefeated:
@@ -54,12 +54,12 @@ Route102_Text_RickDefeated:
 	.string "Ai! Acabou pra mim!$"
 
 Route102_Text_RickPostBattle:
-	.string "Se você cruzar o olhar com um TRAINER,\n"
+	.string "Se você cruzar o olhar com um TREINADOR,\n"
 	.string "tem que desafiar! É uma regra!$"
 
 Route102_Text_TianaIntro:
 	.string "Vou continuar vencendo e mirar\n"
-	.string "em ser o melhor TRAINER.\p"
+	.string "em ser o melhor TREINADOR.\p"
 	.string "Ajude a minha carreira a crescer!$"
 
 Route102_Text_TianaDefeated:
@@ -74,7 +74,7 @@ Route103_Text_DaisyIntro:
 	.string "perfume relaxante?$"
 
 Route103_Text_DaisyDefeated:
-	.string "Você não se deixou levar pelo nosso aroma…$"
+	.string "Você não cedeu ao nosso aroma…$"
 
 Route103_Text_DaisyPostBattle:
 	.string "Aromaterapia é uma forma de cura mental\n"
@@ -91,7 +91,7 @@ Route103_Text_AmyDefeated:
 Route103_Text_AmyPostBattle:
 	.string "Amy: Você precisa pensar em várias\n"
 	.string "coisas quando batalha\l"
-	.string "contra dois TRAINERS.$"
+	.string "contra dois TREINADORES.$"
 
 Route103_Text_AmyNotEnoughPokemon:
 	.string "Amy: Ah, não, você tem só um\n"
@@ -131,7 +131,7 @@ Route103_Text_AmyRematchDefeated:
 Route103_Text_AmyRematchPostBattle:
 	.string "Amy: Você precisa pensar em várias\n"
 	.string "coisas quando batalha\l"
-	.string "contra dois TRAINERS.$"
+	.string "contra dois TREINADORES.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
 	.string "Amy: Ah, não, você tem só um\n"
@@ -178,8 +178,8 @@ Route103_Text_MiguelDefeated:
 	.string "Meu querido Pokémon!$"
 
 Route103_Text_MiguelPostBattle:
-	.string "Meu Pokémon encantador fica uma gracinha\n"
-	.string "mesmo quando desmaiado!$"
+	.string "Meu Pokémon encantador fica uma\n"
+	.string "gracinha mesmo quando desmaiado!$"
 
 Route103_Text_MiguelRegister:
 	.string "Vou fazer você voltar para ver\n"
@@ -343,7 +343,7 @@ Route104_Text_HaleyRematchDefeat:
 Route104_Text_HaleyPostRematch:
 	.string "Eu decidi batalhar, então\n"
 	.string "aceito esta derrota com elegância.\p"
-	.string "Mas ainda estou chateada por ter perdido!$"
+	.string "Mas continuo chateada por perder!$"
 
 Route104_Text_WinstonIntro:
 	.string "Ah, claro, aceito seu desafio.\n"
@@ -418,7 +418,7 @@ Route104_Text_CindyPostRematch:
 Route104_Text_DarianIntro:
 	.string "Pesquei um Pokémon bem durão!\p"
 	.string "Ele tem uma qualidade mágica!\n"
-	.string "Com certeza parece durão, e parece mesmo!$"
+	.string "Parece durão, e parece mesmo!$"
 
 Route104_Text_DarianDefeat:
 	.string "Mas o quê…$"
@@ -525,7 +525,7 @@ Route105_Text_AndresRematchPostBattle:
 Route105_Text_JosueIntro:
 	.string "Estou exausto de nadar.\n"
 	.string "Não estou acostumado.\p"
-	.string "Preciso de uma batalha para mudar o ritmo!$"
+	.string "Preciso de uma batalha para animar!$"
 
 Route105_Text_JosueDefeated:
 	.string "Perdi porque batalhei no mar.$"
@@ -549,11 +549,11 @@ Route106_Text_ElliotPostBattle:
 
 Route106_Text_ElliotRegister:
 	.string "Pescar é ótimo, mas batalhar também.\n"
-	.string "Se não se importar, a gente se vê de novo?$"
+	.string "Posso te chamar de novo?$"
 
 Route106_Text_ElliotRematchIntro:
 	.string "Peguei um monte de Pokémon pescando.\n"
-	.string "Vou te mostrar uma batalha impressionante!$"
+	.string "Vou te mostrar uma batalha e tanto!$"
 
 Route106_Text_ElliotRematchDefeated:
 	.string "Perdi de novo, de forma espetacular!$"
@@ -637,11 +637,11 @@ Route107_Text_TonyRematchIntro:
 Route107_Text_TonyRematchDefeated:
 	.string "Que choque!\p"
 	.string "Meu Pokémon ficou mais forte, mas\n"
-	.string "eu continuei fraco como Treinador!$"
+	.string "eu continuei fraco como TREINADOR!$"
 
 Route107_Text_TonyRematchPostBattle:
 	.string "O que você aprende na batalha faz de\n"
-	.string "você um Treinador mais forte.\l"
+	.string "você um TREINADOR mais forte.\l"
 	.string "As ondas me ensinaram isso.$"
 
 Route107_Text_DeniseIntro:
@@ -683,8 +683,8 @@ Route107_Text_LisaNotEnoughPokemon:
 	.string "traga mais Pokémon.$"
 
 Route107_Text_RayIntro:
-	.string "RAY: A gente sempre batalha com Pokémon,\n"
-	.string "eu e minha irmã.\p"
+	.string "RAY: A gente sempre batalha com\n"
+	.string "Pokémon, eu e minha irmã.\p"
 	.string "Eu sempre perco, mas juntos\n"
 	.string "podemos vencer você em 2 contra 2!$"
 
@@ -774,11 +774,11 @@ Route108_Text_CoryPostBattle:
 	.string "Me anima!$"
 
 Route108_Text_CoryRegister:
-	.string "Eu também amo Treinadores durões!\n"
+	.string "Eu também amo TREINADORES durões!\n"
 	.string "Cadastre-me no seu POKéNAV!$"
 
 Route108_Text_CoryRematchIntro:
-	.string "Ganhando ou perdendo, amo batalhar no mar!$"
+	.string "Ganhe ou perca, amo batalhar no mar!$"
 
 Route108_Text_CoryRematchDefeated:
 	.string "Waaah! Perdi de novo!\n"
@@ -796,7 +796,7 @@ Route108_Text_CarolinaDefeated:
 	.string "Isso não foi nada fofo.$"
 
 Route108_Text_CarolinaPostBattle:
-	.string "Já que estou no mar assim, não me importaria\n"
+	.string "Estando no mar, não me importaria\n"
 	.string "de usar um maiô rosa com babados…$"
 
 Route109_Text_DavidIntro:
@@ -831,7 +831,7 @@ Route109_Text_HueyDefeated:
 
 Route109_Text_HueyPostBattle:
 	.string "No melhor porto, estava o melhor\n"
-	.string "Treinador…$"
+	.string "TREINADOR…$"
 
 Route109_Text_EdmondIntro:
 	.string "Urrrrppp…\n"
@@ -847,8 +847,8 @@ Route109_Text_EdmondPostBattle:
 	.string "Sou MARINHEIRO, mas…$"
 
 Route109_Text_RickyIntro:
-	.string "Estou com sede… Eu toparia uma SODA POP\n"
-	.string "na SEASHORE HOUSE…$"
+	.string "Estou com sede… Eu toparia uma SODA\n"
+	.string "POP na SEASHORE HOUSE…$"
 
 Route109_Text_RickyDefeated:
 	.string "Ugh…$"
@@ -896,8 +896,8 @@ Route109_Text_LolaRematchDefeated:
 	.string "Mamãe!$"
 
 Route109_Text_LolaRematchPostBattle:
-	.string "Se eu tenho uma boia, a fofura\n"
-	.string "de mim e dos meus Pokémon aumenta muito!$"
+	.string "Se eu tenho uma boia, a fofura de mim e\n"
+	.string "dos meus Pokémon aumenta muito!$"
 
 Route109_Text_AustinaIntro:
 	.string "Não consigo nadar sem minha boia,\n"
@@ -912,7 +912,7 @@ Route109_Text_AustinaPostBattle:
 	.string "Não posso ser vista sem ela.$"
 
 Route109_Text_GwenIntro:
-	.string "Oi, Treinador grandão.\n"
+	.string "Oi, TREINADOR grandão.\n"
 	.string "Quer batalhar comigo?$"
 
 Route109_Text_GwenDefeated:
@@ -933,7 +933,7 @@ Route109_Text_CarterPostBattle:
 	.string "Não, você é um grande em formação!$"
 
 Route109_Text_PaulIntro:
-	.string "PAUL: Nossa, que jeito de estragar o clima.\p"
+	.string "PAUL: Nossa, que estrago no clima.\p"
 	.string "Queria que você não atrapalhasse\n"
 	.string "nosso tempo precioso juntos.$"
 
@@ -1035,11 +1035,11 @@ Route110_Text_BenjaminDefeated:
 	.string "batalhas Pokémon…$"
 
 Route110_Text_BenjaminPostBattle:
-	.string "Não há necessidade de pânico ou estresse.\n"
+	.string "Não precisa de pânico nem estresse.\n"
 	.string "Vá com calma. Há tempo de sobra.$"
 
 Route110_Text_BenjaminRegister:
-	.string "Vou continuar pedalando sem me estressar.\n"
+	.string "Vou seguir pedalando sem estresse.\n"
 	.string "Me chame se estiver a fim.$"
 
 Route110_Text_BenjaminRematchIntro:
@@ -1050,7 +1050,7 @@ Route110_Text_BenjaminRematchDefeated:
 	.string "Não entrei em pânico, mas ainda perdi…$"
 
 Route110_Text_BenjaminRematchPostBattle:
-	.string "Não há necessidade de pânico ou estresse.\n"
+	.string "Não precisa de pânico nem estresse.\n"
 	.string "Vá com calma. Há tempo de sobra.$"
 
 Route110_Text_AbigailIntro:
@@ -1062,12 +1062,12 @@ Route110_Text_AbigailDefeated:
 	.string "Batalhas Pokémon também são difíceis!$"
 
 Route110_Text_AbigailPostBattle:
-	.string "Estou exausta, então preciso de uma pausa.\n"
-	.string "É importante descansar direito.$"
+	.string "Estou exausta, então preciso de uma\n"
+	.string "pausa. É importante descansar direito.$"
 
 Route110_Text_AbigailRegister:
-	.string "Sabe, eu gosto de você!\n"
-	.string "Vamos fazer uma revanche na CYCLING ROAD.$"
+	.string "Sabe, eu gosto de você! Vamos fazer\n"
+	.string "uma revanche na CYCLING ROAD.$"
 
 Route110_Text_AbigailRematchIntro:
 	.string "Não é legal batalhar\n"
@@ -1089,8 +1089,8 @@ Route110_Text_JasmineDefeated:
 	.string "Estou preocupada com as câimbras…$"
 
 Route110_Text_JasminePostBattle:
-	.string "Ah, você tem alguns distintivos de Ginásio?\n"
-	.string "Não é à toa que é tão forte!$"
+	.string "Ah, você tem alguns distintivos de\n"
+	.string "Ginásio? Não é à toa que é tão forte!$"
 
 Route110_Text_EdwardIntro:
 	.string "Eu previ suas intenções!\n"
@@ -1105,8 +1105,8 @@ Route110_Text_EdwardPostBattle:
 	.string "Vejo uma luz brilhante…$"
 
 Route110_Text_JaclynIntro:
-	.string "Ahahahaha!\n"
-	.string "Vou deslumbrar você com minhas maravilhas!$"
+	.string "Ahahahaha! Vou deslumbrar você com\n"
+	.string "minhas maravilhas!$"
 
 Route110_Text_JaclynDefeated:
 	.string "Perdi de um jeito maravilhoso!$"
@@ -1146,8 +1146,8 @@ Route110_Text_EdwinRematchPostBattle:
 	.string "Pokémon raros meus!$"
 
 Route110_Text_DaleIntro:
-	.string "Ei!\n"
-	.string "Não chegue de fininho assim por trás de mim!$"
+	.string "Ei! Não chegue de fininho assim por\n"
+	.string "trás de mim!$"
 
 Route110_Text_DaleDefeated:
 	.string "Perdi!\n"
@@ -1249,7 +1249,7 @@ Route111_Text_DrewPostBattle:
 
 Route111_Text_HeidiIntro:
 	.string "Estou fazendo um piquenique no deserto.\p"
-	.string "Sempre dá para achar um Treinador,\n"
+	.string "Sempre dá para achar um TREINADOR,\n"
 	.string "posso curtir uma batalha aqui também!$"
 
 Route111_Text_HeidiDefeat:
@@ -1332,7 +1332,7 @@ Route111_Text_TravisDefeat:
 	.string "Meu Pokémon perdeu o ânimo…$"
 
 Route111_Text_TravisPostBattle:
-	.string "Quando vejo um Treinador cheio de ânimo,\n"
+	.string "Quando vejo um TREINADOR cheio de ânimo,\n"
 	.string "não consigo deixar de olhar.$"
 
 Route111_Text_IreneIntro:
@@ -1356,7 +1356,7 @@ Route111_Text_DaisukeDefeat:
 
 Route111_Text_DaisukePostBattle:
 	.string "Só me resta continuar treinando até\n"
-	.string "conseguir vencer Treinadores fortes\l"
+	.string "conseguir vencer TREINADORES fortes\l"
 	.string "como você.$"
 
 Route111_Text_WiltonIntro:
@@ -1368,7 +1368,7 @@ Route111_Text_WiltonDefeat:
 	.string "bem mais fortes.$"
 
 Route111_Text_WiltonPostBattle:
-	.string "Pokémon e Treinadores aprendem muito\n"
+	.string "Pokémon e TREINADORES aprendem muito\n"
 	.string "batalhando.\p"
 	.string "O importante é nunca desistir,\n"
 	.string "mesmo quando perde.$"
@@ -1410,8 +1410,8 @@ Route111_Text_BrookeRegister:
 	.string "mais pessoas fortes como você!$"
 
 Route111_Text_BrookeRematchIntro:
-	.string "Você pode deixar os Pokémon mais fortes ou\n"
-	.string "mais fracos dependendo dos golpes que\l"
+	.string "Você pode deixar os Pokémon mais fortes\n"
+	.string "ou mais fracos, conforme os golpes que\l"
 	.string "ensina a eles.\p"
 	.string "Que golpes seus Pokémon\n"
 	.string "conhecem?$"
@@ -1475,8 +1475,8 @@ Route111_Text_TyronPostBattle:
 	.string "quando entra numa batalha!$"
 
 Route111_Text_CelinaIntro:
-	.string "Me mostre como colocar um pouco de emoção\n"
-	.string "na minha vida.$"
+	.string "Me mostre como colocar um pouco de\n"
+	.string "emoção na minha vida.$"
 
 Route111_Text_CelinaDefeat:
 	.string "Ah… Meu…\n"
@@ -1484,11 +1484,11 @@ Route111_Text_CelinaDefeat:
 
 Route111_Text_CelinaPostBattle:
 	.string "Meu coração ainda está acelerado.\n"
-	.string "Você é um Treinador fabuloso.$"
+	.string "Você é um TREINADOR fabuloso.$"
 
 Route111_Text_HaydenIntro:
-	.string "Quando você está tão faminto quanto eu,\n"
-	.string "não há espaço para pena!$"
+	.string "Quando você está tão faminto quanto\n"
+	.string "eu, não há espaço para pena!$"
 
 Route111_Text_HaydenDefeat:
 	.string "Urgh…$"
@@ -1507,7 +1507,7 @@ Route111_Text_BiancaDefeat:
 
 Route111_Text_BiancaPostBattle:
 	.string "Esta estrada aqui…\n"
-	.string "Você ainda tem um bom caminho pela frente.$"
+	.string "Você ainda tem caminho a percorrer.$"
 
 Route112_Text_BriceIntro:
 	.string "Hahahaha!\n"
@@ -1555,8 +1555,8 @@ Route112_Text_TrentRematchDefeat:
 	.string "Fui superado em força?$"
 
 Route112_Text_TrentRematchPostBattle:
-	.string "Ouvi dizer que há Treinadores bem durões\n"
-	.string "no alto do MT. CHIMNEY.\p"
+	.string "Ouvi dizer que há TREINADORES bem\n"
+	.string "durões no alto do MT. CHIMNEY.\p"
 	.string "Pretendo subir até lá e dar\n"
 	.string "um desafio a eles!$"
 
@@ -1596,7 +1596,7 @@ Route112_Text_BryantPostBattle:
 	.string "Tem um certo estilo.$"
 
 Route112_Text_ShaylaIntro:
-	.string "Ah, você é um Treinador adorável!\n"
+	.string "Ah, você é um TREINADOR adorável!\n"
 	.string "Por favor, quero uma batalha romântica!\l"
 	.string "Eu me garanto bem!$"
 
@@ -1687,8 +1687,8 @@ Route113_Text_LaoRematchDefeat:
 	.string "Com honra, admito a derrota!$"
 
 Route113_Text_LaoPostRematch:
-	.string "Minha invisibilidade perfeita foi estragada\n"
-	.string "pela minha falta de habilidade em batalha…\p"
+	.string "Minha invisibilidade perfeita caiu\n"
+	.string "por falta de habilidade em batalha…\p"
 	.string "Adeus.$"
 
 Route113_Text_LungIntro:
@@ -1730,8 +1730,8 @@ Route113_Text_TiaDefeat:
 	.string "então vou pegar mais cinzas.$"
 
 Route113_Text_TiaPostBattle:
-	.string "TIA: Temos muitas cinzas!\n"
-	.string "Acho que o bastante para uma WHITE FLUTE!$"
+	.string "TIA: Temos muitas cinzas! Acho que\n"
+	.string "dá para uma WHITE FLUTE!$"
 
 Route113_Text_TiaNotEnoughMons:
 	.string "TIA: Queremos batalhar em 2 contra 2.\n"
@@ -1813,8 +1813,8 @@ Route114_Text_LucasPostBattle:
 	.string "com nevascas e avalanches.$"
 
 Route114_Text_ShaneIntro:
-	.string "Acampar é divertido! Dá para pescar, assar\n"
-	.string "marshmallows e contar histórias de terror!\p"
+	.string "Acampar é divertido! Tem pesca,\n"
+	.string "marshmallow assado e casos de terror!\p"
 	.string "Mas o melhor de tudo são as\n"
 	.string "batalhas Pokémon!$"
 
@@ -1929,14 +1929,14 @@ Route114_Text_NolanPostBattle:
 Route114_Text_TyraIntro:
 	.string "TYRA: Claro.\n"
 	.string "Estou com vontade.\l"
-	.string "Vou ensinar um pouco sobre Pokémon a você.$"
+	.string "Vou te ensinar um pouco de Pokémon.$"
 
 Route114_Text_TyraDefeat:
 	.string "TYRA: Que estilo de batalha incrível!$"
 
 Route114_Text_TyraPostBattle:
-	.string "TYRA: Eu estava ensinando sobre Pokémon\n"
-	.string "para minha caçula IVY.$"
+	.string "TYRA: Eu estava ensinando sobre\n"
+	.string "Pokémon para minha caçula IVY.$"
 
 Route114_Text_TyraNotEnoughMons:
 	.string "TYRA: Hihi…\n"
@@ -2050,7 +2050,7 @@ Route115_Text_NobDefeat:
 	.string "Minha cabeça quebrou!$"
 
 Route115_Text_NobPostBattle:
-	.string "Estou ensinando karatê aos meus Pokémon.\p"
+	.string "Dou aulas de karatê aos meus Pokémon.\p"
 	.string "Parece que eles vão ficar bem melhores\n"
 	.string "do que eu. Estou animado com isso.$"
 
@@ -2059,7 +2059,7 @@ Route115_Text_NobRegister:
 	.string "depois que eu refizer meu treino!$"
 
 Route115_Text_NobRematchIntro:
-	.string "Depois que você me venceu, treinamos muito\n"
+	.string "Depois que me venceu, treinamos muito\n"
 	.string "para melhorar.\l"
 	.string "Vamos, nos dê uma revanche!$"
 
@@ -2079,13 +2079,13 @@ Route115_Text_CyndyDefeat:
 	.string "Ainda não treinei o bastante!$"
 
 Route115_Text_CyndyPostBattle:
-	.string "A areia funciona como um amortecedor para\n"
+	.string "A areia serve de amortecedor para\n"
 	.string "reduzir o impacto e evitar lesões.\l"
 	.string "Este é o lugar perfeito para treinar.$"
 
 Route115_Text_CyndyRegister:
 	.string "Tudo bem, você pode vir aqui.\n"
-	.string "Em troca, quero batalhar com você de novo.$"
+	.string "Em troca, batalhe comigo de novo!$"
 
 Route115_Text_CyndyRematchIntro:
 	.string "Certo, vamos começar a batalha!$"
@@ -2233,13 +2233,13 @@ Route116_Text_JerryPostBattle:
 
 Route116_Text_JerryRegister1:
 	.string "Aprendi na Trainer'S SCHOOL que um\n"
-	.string "POKéNAV pode cadastrar Treinadores.\p"
+	.string "POKéNAV pode cadastrar TREINADORES.\p"
 	.string "Não entendo bem o que isso significa,\n"
 	.string "então posso só tentar?$"
 
 Route116_Text_JerryRegister2:
 	.string "Aprendi na Trainer'S SCHOOL que um\n"
-	.string "POKéNAV pode cadastrar Treinadores.\p"
+	.string "POKéNAV pode cadastrar TREINADORES.\p"
 	.string "Não entendo bem o que isso significa,\n"
 	.string "então posso só tentar?$"
 
@@ -2266,15 +2266,15 @@ Route116_Text_KarenDefeat:
 
 Route116_Text_KarenPostBattle:
 	.string "Ah, desse jeito nunca vou ser uma\n"
-	.string "Treinadora elegante como a ROXANNE!$"
+	.string "TREINADORA elegante como a ROXANNE!$"
 
 Route116_Text_KarenRegister1:
-	.string "Nossa! Isso é um POKéNAV?\n"
-	.string "Eu também tenho um! Por favor, me cadastre!$"
+	.string "Nossa! Isso é um POKéNAV? Eu também\n"
+	.string "tenho um! Por favor, me cadastre!$"
 
 Route116_Text_KarenRegister2:
-	.string "Nossa! Isso é um POKéNAV?\n"
-	.string "Eu também tenho um! Por favor, me cadastre!$"
+	.string "Nossa! Isso é um POKéNAV? Eu também\n"
+	.string "tenho um! Por favor, me cadastre!$"
 
 Route116_Text_KarenRematchIntro:
 	.string "Estudei muito desde que vi você.\n"
@@ -2286,7 +2286,7 @@ Route116_Text_KarenRematchDefeat:
 
 Route116_Text_KarenPostRematch:
 	.string "Você venceu a ROXANNE?\n"
-	.string "Então não consigo vencer você. Ainda não.$"
+	.string "Então não te venço. Ainda não.$"
 
 Route116_Text_SarahIntro:
 	.string "Só para saber, nunca ninguém\n"
@@ -2329,7 +2329,7 @@ Route116_Text_DevanPostBattle:
 
 Route116_Text_JohnsonIntro:
 	.string "Aqui em cima é beco sem saída.\n"
-	.string "Estou entediado, então podemos batalhar?$"
+	.string "Estou entediado, vamos batalhar?$"
 
 Route116_Text_JohnsonDefeat:
 	.string "Foi divertido, mesmo tendo perdido.$"
@@ -2348,8 +2348,8 @@ Route117_Text_IsaacDefeat:
 Route117_Text_IsaacPostBattle:
 	.string "Pokémon não é só sobre força.\p"
 	.string "Aprimorar um aspecto único do\n"
-	.string "caráter de cada um é outra forma de curtir\l"
-	.string "Pokémon.$"
+	.string "caráter de cada um é um jeito de\l"
+	.string "curtir Pokémon.$"
 
 Route117_Text_IsaacRegister:
 	.string "Vou redobrar meu treino.\n"
@@ -2379,8 +2379,8 @@ Route117_Text_LydiaPostBattle:
 	.string "atenção aos traços de personalidade.$"
 
 Route117_Text_LydiaRegister:
-	.string "Fico feliz em ter conhecido um Treinador\n"
-	.string "excelente em você. Espero ver você de novo.$"
+	.string "Que alegria conhecer um TREINADOR\n"
+	.string "tão excelente! Até a próxima!$"
 
 Route117_Text_LydiaRematchIntro:
 	.string "Deixe-me reavaliar se você\n"
@@ -2424,7 +2424,7 @@ Route117_Text_DylanPostRematch:
 
 Route117_Text_MariaIntro:
 	.string "Faço meu treino de triatlo com Pokémon,\n"
-	.string "então confio bastante na minha velocidade.$"
+	.string "então confio na minha velocidade.$"
 
 Route117_Text_MariaDefeat:
 	.string "Acho que preciso treinar mais,\n"
@@ -2509,8 +2509,8 @@ Route117_Text_MegNotEnoughMons:
 	.string "Queremos uma batalha em 2 contra 2.$"
 
 Route117_Text_AnnaRematchIntro:
-	.string "ANNA: Não posso perder de novo na frente\n"
-	.string "da minha parceira júnior, né?$"
+	.string "ANNA: Não posso perder de novo na\n"
+	.string "frente da minha parceira júnior, né?$"
 
 Route117_Text_AnnaRematchDefeat:
 	.string "ANNA: Não consegui entrar no ritmo.$"
@@ -2568,12 +2568,12 @@ Route117_Text_AishaIntro:
 	.string "É assim que eu batalho!$"
 
 Route117_Text_AishaDefeat:
-	.string "Não perco tempo irritada com uma derrota,\n"
-	.string "prefiro treinar.$"
+	.string "Não perco tempo irritada com uma\n"
+	.string "derrota, prefiro treinar.$"
 
 Route117_Text_AishaPostBattle:
-	.string "Acho que, se você se preocupa em perder,\n"
-	.string "tem mais chance de perder.$"
+	.string "Acho que, se você se preocupa em\n"
+	.string "perder, tem mais chance de perder.$"
 
 Route118_Text_RoseIntro:
 	.string "O aroma das flores tem um poder mágico.\n"
@@ -2629,7 +2629,7 @@ Route118_Text_ChesterPostBattle:
 	.string "voar com mais liberdade…$"
 
 Route118_Text_BarnyIntro:
-	.string "Sou FISHERMAN, mas também Treinador.\n"
+	.string "Sou FISHERMAN, mas também TREINADOR.\n"
 	.string "Estou criando os Pokémon que capturei.$"
 
 Route118_Text_BarnyDefeat:
@@ -2643,7 +2643,7 @@ Route118_Text_BarnyPostBattle:
 
 Route118_Text_WadeIntro:
 	.string "Para FISHERMAN, o equipamento é a chave.\p"
-	.string "Mas para Treinadores, os ingredientes\n"
+	.string "Mas para TREINADORES, os ingredientes\n"
 	.string "principais são Pokémon e coração, claro!$"
 
 Route118_Text_WadeDefeat:
@@ -2718,7 +2718,7 @@ Route119_Text_DonaldPostBattle:
 	.string "Pode se apressar e andar?$"
 
 Route119_Text_TaylorIntro:
-	.string "Você dá um passo à frente, a gente também.\p"
+	.string "Você dá um passo, a gente também dá.\p"
 	.string "Se virar à direita, a gente vira também…$"
 
 Route119_Text_TaylorDefeat:
@@ -2761,7 +2761,7 @@ Route119_Text_KentDefeat:
 	.string "Desisto!$"
 
 Route119_Text_KentPostBattle:
-	.string "Não quer entrar para o nosso MIMIC CIRCLE?$"
+	.string "Não quer entrar no MIMIC CIRCLE?$"
 
 Route119_Text_JacksonIntro:
 	.string "Quem tem o conhecimento e a técnica\n"
@@ -2810,7 +2810,7 @@ Route119_Text_CatherinePostBattle:
 
 Route119_Text_CatherineRegister:
 	.string "Você tem um POKéNAV?\n"
-	.string "Ferramenta essencial para Treinadores.\p"
+	.string "Ferramenta essencial para TREINADORES.\p"
 	.string "Ah, você tem um!\n"
 	.string "Então vamos nos cadastrar!$"
 
@@ -2822,7 +2822,7 @@ Route119_Text_CatherineRematchDefeat:
 	.string "Ainda sinto que falta algo…$"
 
 Route119_Text_CatherinePostRematch:
-	.string "Assim como você, como Treinador, depende\n"
+	.string "Assim como você, como TREINADOR, depende\n"
 	.string "dos seus Pokémon, eles dependem\l"
 	.string "de você.$"
 
@@ -2850,7 +2850,7 @@ Route119_Text_PhilPostBattle:
 	.string "os Pokémon do tipo VOADOR…$"
 
 Route119_Text_YasuIntro:
-	.string "Espreitar nas sombras, viver na escuridão…\n"
+	.string "Espreitar nas sombras, viver no escuro…\n"
 	.string "Esse é o meu destino.\p"
 	.string "Saio para desafiar você!$"
 
@@ -2874,22 +2874,22 @@ Route119_Text_TakashiPostBattle:
 	.string "em fracasso…$"
 
 Route119_Text_HideoIntro:
-	.string "Para esconder uma árvore, use uma floresta!$"
+	.string "Esconda uma árvore numa floresta!$"
 
 Route119_Text_HideoDefeat:
 	.string "Me curvo à sua superioridade.$"
 
 Route119_Text_HideoPostBattle:
-	.string "Para esconder uma árvore, use uma floresta!\n"
-	.string "Para esconder um Pokémon, use um Pokémon!\p"
+	.string "Esconda uma árvore numa floresta!\n"
+	.string "Esconda um Pokémon com outro Pokémon!\p"
 	.string "Não há nenhum significado profundo\n"
 	.string "nisso.$"
 
 Route119_Text_ChrisIntro:
 	.string "Você falou comigo…\n"
 	.string "Então quer me desafiar!\p"
-	.string "Claro! Vou testar os Pokémon que capturei\n"
-	.string "usando SURF!$"
+	.string "Claro! Vou testar os Pokémon que\n"
+	.string "capturei usando SURF!$"
 
 Route119_Text_ChrisDefeat:
 	.string "Não faço ideia do que é preciso\n"
@@ -2916,7 +2916,7 @@ Route119_Text_FabianPostBattle:
 
 Route119_Text_DaytonIntro:
 	.string "Hohoho!\n"
-	.string "Gosto de Treinadores mirins!\l"
+	.string "Gosto de TREINADORES mirins!\l"
 	.string "Vamos fazer uma boa batalha!$"
 
 Route119_Text_DaytonDefeat:
@@ -2925,11 +2925,11 @@ Route119_Text_DaytonDefeat:
 
 Route119_Text_DaytonPostBattle:
 	.string "Hohoho!\n"
-	.string "Vou tentar imitar a energia de Treinadores\l"
+	.string "Vou imitar a energia de TREINADORES\l"
 	.string "mirins como você!$"
 
 Route119_Text_RachelIntro:
-	.string "Onde quer que eu esteja e a qualquer hora,\n"
+	.string "Onde eu estiver, a qualquer hora,\n"
 	.string "eu sempre tenho minha sombrinha na mão.$"
 
 Route119_Text_RachelDefeat:
@@ -2962,15 +2962,15 @@ Route120_Text_RobertDefeat:
 	.string "Seus Pokémon foram mais fortes…$"
 
 Route120_Text_RobertPostBattle:
-	.string "Um Pokémon que cresce de forma constante\n"
+	.string "Um Pokémon que cresce sem parar\n"
 	.string "é um em que você pode confiar.$"
 
 Route120_Text_RobertRegister:
 	.string "Dá para contar com você para melhorar.\n"
-	.string "Gostaria de cadastrar você no meu POKéNAV!$"
+	.string "Quero cadastrar você no meu POKéNAV!$"
 
 Route120_Text_RobertRematchIntro:
-	.string "Um Pokémon que cresce de forma constante\n"
+	.string "Um Pokémon que cresce sem parar\n"
 	.string "é um em que você pode confiar.$"
 
 Route120_Text_RobertRematchDefeat:
@@ -2991,7 +2991,7 @@ Route120_Text_LorenzoDefeat:
 Route120_Text_LorenzoPostBattle:
 	.string "Viajar para onde o seu coração desejar\n"
 	.string "com os Pokémon…\l"
-	.string "É essa a alegria de ser Treinador.$"
+	.string "É essa a alegria de ser TREINADOR.$"
 
 Route120_Text_JennaIntro:
 	.string "Como está sua forma física?\n"
@@ -3039,8 +3039,8 @@ Route120_Text_JeffreyPostRematch:
 	.string "Pelos meus queridos Pokémon Inseto…$"
 
 Route120_Text_JenniferIntro:
-	.string "Pokémon têm muitas habilidades especiais.\n"
-	.string "Se quiser se tornar um Treinador de primeira\l"
+	.string "Todo Pokémon tem habilidades especiais.\n"
+	.string "Para virar um TREINADOR de primeira\l"
 	.string "linha, aprenda sobre elas.$"
 
 Route120_Text_JenniferDefeat:
@@ -3065,7 +3065,7 @@ Route120_Text_ChipPostBattle:
 	.string "Mas não vejo entrada.$"
 
 Route120_Text_ClarissaIntro:
-	.string "Por que estou carregando esta sombrinha?\p"
+	.string "Por que carrego esta sombrinha?\p"
 	.string "Eu conto se você vencer de mim.$"
 
 Route120_Text_ClarissaDefeat:
@@ -3075,7 +3075,7 @@ Route120_Text_ClarissaDefeat:
 Route120_Text_ClarissaPostBattle:
 	.string "Acho que o sol forte não faz bem para\n"
 	.string "os meus Pokémon.\l"
-	.string "Então eu os protejo com a minha sombrinha.$"
+	.string "Então os protejo com minha sombrinha.$"
 
 Route120_Text_AngelicaIntro:
 	.string "Eu, os Pokémon e minha sombrinha…\p"
@@ -3105,7 +3105,7 @@ Route120_Text_KeigoPostBattle:
 Route120_Text_RileyIntro:
 	.string "Nós, ninjas, nos escondemos sob nossos\n"
 	.string "mantos de camuflagem.\l"
-	.string "Aposto que você não sabia onde eu estava!$"
+	.string "Aposto que não sabia onde eu estava!$"
 
 Route120_Text_RileyDefeat:
 	.string "Perdi!\n"
@@ -3124,7 +3124,7 @@ Route120_Text_CallieDefeat:
 	.string "Quem se machucou fui eu.$"
 
 Route120_Text_CalliePostBattle:
-	.string "Será… Devo fazer meus Pokémon evoluírem?\n"
+	.string "Será… devo evoluir meus Pokémon?\n"
 	.string "Eles são fofos do jeito que são, porém.$"
 
 Route120_Text_LeonelIntro:
@@ -3146,15 +3146,15 @@ Route121_Text_VanessaDefeat:
 	.string "Não era isso que eu queria!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "Vou participar de um CONTEST em LILYCOVE.\p"
+	.string "Vou competir num CONTEST em LILYCOVE.\p"
 	.string "Meus Pokémon não terão problema\n"
 	.string "para varrer a MASTER CLASS.$"
 
 Route121_Text_WalterIntro:
 	.string "Com meus Pokémon, viajei\n"
 	.string "pelos quatro cantos do mundo.\p"
-	.string "Pode-se dizer que tenho certa confiança\n"
-	.string "nas minhas habilidades.$"
+	.string "Pode-se dizer que tenho certa\n"
+	.string "confiança nas minhas habilidades.$"
 
 Route121_Text_WalterDefeat:
 	.string "Ah, muito bem jogado.$"
@@ -3170,8 +3170,8 @@ Route121_Text_WalterRegister:
 Route121_Text_WalterRematchIntro:
 	.string "Com meus Pokémon, viajei\n"
 	.string "pelos quatro cantos do mundo.\p"
-	.string "Pode-se dizer que tenho certa confiança\n"
-	.string "nas minhas habilidades.$"
+	.string "Pode-se dizer que tenho certa\n"
+	.string "confiança nas minhas habilidades.$"
 
 Route121_Text_WalterRematchDefeat:
 	.string "Ah, muito bem jogado.$"
@@ -3219,8 +3219,8 @@ Route121_Text_JoyDefeat:
 	.string "JOY: Por favor, me perdoe, KATE!$"
 
 Route121_Text_JoyPostBattle:
-	.string "JOY: Ehehe, vou ter que treinar com a KATE,\n"
-	.string "minha parceira veterana, de novo.$"
+	.string "JOY: Ehehe, vou ter que treinar com a\n"
+	.string "KATE, minha parceira veterana, de novo.$"
 
 Route121_Text_JoyNotEnoughMons:
 	.string "JOY: Precisa de ao menos dois Pokémon\n"
@@ -3256,7 +3256,7 @@ Route121_Text_JessicaPostRematch:
 
 Route121_Text_CristinIntro:
 	.string "Eu tenho uma rotina.\n"
-	.string "Derrotar cinco Treinadores por dia.\l"
+	.string "Derrotar cinco TREINADORES por dia.\l"
 	.string "Adivinha? Você é o número cinco!$"
 
 Route121_Text_CristinDefeat:
@@ -3274,7 +3274,7 @@ Route121_Text_CristinRegister:
 
 Route121_Text_CristinRematchIntro:
 	.string "Eu tenho uma nova rotina.\n"
-	.string "Derrotar dez Treinadores por dia.\l"
+	.string "Derrotar dez TREINADORES por dia.\l"
 	.string "Adivinha? Você é o número dez!$"
 
 Route121_Text_CristinRematchDefeat:
@@ -3327,14 +3327,14 @@ Route121_Text_PatPostBattle:
 
 Route121_Text_MarcelIntro:
 	.string "Meus Pokémon nunca provaram a derrota!\n"
-	.string "Na próxima vitória deles, vou inscrevê-los\l"
+	.string "Na próxima vitória, vou inscrevê-los\l"
 	.string "em CONTESTS.$"
 
 Route121_Text_MarcelDefeat:
 	.string "Ah, o que aconteceu aqui?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "Talvez eu precise treinar mais minha turma\n"
+	.string "Talvez eu tenha que treinar minha turma\n"
 	.string "antes de inscrever alguém em CONTESTS.$"
 
 Route123_Text_WendyIntro:
@@ -3431,14 +3431,14 @@ Route123_Text_JackiPostRematch:
 	.string "Isso também pode ser um poder psíquico.$"
 
 Route123_Text_MiuIntro:
-	.string "MIU: Olá, Treinador. Espero que seus\n"
+	.string "MIU: Olá, TREINADOR. Espero que seus\n"
 	.string "Pokémon não chorem quando perderem.$"
 
 Route123_Text_MiuDefeat:
 	.string "MIU: Ops, perdemos.$"
 
 Route123_Text_MiuPostBattle:
-	.string "MIU: Treinador, seus Pokémon são\n"
+	.string "MIU: TREINADOR, seus Pokémon são\n"
 	.string "fortes porque são amigos.$"
 
 Route123_Text_MiuNotEnoughMons:
@@ -3447,7 +3447,7 @@ Route123_Text_MiuNotEnoughMons:
 
 Route123_Text_YukiIntro:
 	.string "YUKI: Certo!\n"
-	.string "Vamos vencer os Pokémon do Treinador!$"
+	.string "Vamos vencer os Pokémon do TREINADOR!$"
 
 Route123_Text_YukiDefeat:
 	.string "YUKI: Ops, perdemos.$"
@@ -3484,7 +3484,7 @@ Route123_Text_FernandoDefeat:
 
 Route123_Text_FernandoPostBattle:
 	.string "Você é firme como uma rocha.\n"
-	.string "Gostaria de compor uma música sobre você.$"
+	.string "Quero compor uma música sobre você.$"
 
 Route123_Text_FernandoRegister:
 	.string "Da próxima vez, ouça a música\n"
@@ -3525,7 +3525,7 @@ Route123_Text_JazmynDefeat:
 Route123_Text_JazmynPostBattle:
 	.string "Dizem que não se deve julgar uma pessoa\n"
 	.string "pela aparência.\p"
-	.string "Mas, muitas vezes, a aparência não mente…$"
+	.string "Mas muitas vezes a aparência não mente…$"
 
 Route123_Text_FrederickIntro:
 	.string "Olá, criança!\n"
@@ -3549,13 +3549,13 @@ Route123_Text_AlbertoDefeat:
 	.string "Mesmo perdendo, Pokémon VOADOR é legal!$"
 
 Route123_Text_AlbertoPostBattle:
-	.string "Recolho as penas dos Pokémon VOADOR que\n"
-	.string "se espalham nas batalhas.\p"
+	.string "Recolho as penas dos Pokémon VOADOR\n"
+	.string "que se espalham nas batalhas.\p"
 	.string "Vou fazer um chapéu com penas\n"
 	.string "de Pokémon VOADOR.$"
 
 Route123_Text_EdIntro:
-	.string "Quando não há Treinadores por perto,\n"
+	.string "Quando não há TREINADORES por perto,\n"
 	.string "deixo meus Pokémon batalharem entre si.\l"
 	.string "Eu assisto.$"
 
@@ -3567,7 +3567,7 @@ Route123_Text_EdPostBattle:
 	.string "Acho que elas vão me deixar melhor.$"
 
 Route123_Text_JonasIntro:
-	.string "Fico de tocaia, e um Treinador caiu\n"
+	.string "Fico de tocaia, e um TREINADOR caiu\n"
 	.string "na minha armadilha!$"
 
 Route123_Text_JonasDefeat:
@@ -3576,7 +3576,7 @@ Route123_Text_JonasDefeat:
 
 Route123_Text_JonasPostBattle:
 	.string "Da próxima vez, vou fazer tocaia\n"
-	.string "num Treinador com cara de mais fraco.$"
+	.string "num TREINADOR com cara de mais fraco.$"
 
 Route123_Text_KayleyIntro:
 	.string "Acabei de comprar esta sombrinha.\n"
@@ -3604,8 +3604,8 @@ Route124_Text_SpencerPostBattle:
 	.string "MAPA do POKéNAV.$"
 
 Route124_Text_RolandIntro:
-	.string "Hm! Você está montado em um Pokémon em vez\n"
-	.string "de nadar sozinho…\p"
+	.string "Hm! Você está montado em um Pokémon em\n"
+	.string "vez de nadar sozinho…\p"
 	.string "Estou com inveja!$"
 
 Route124_Text_RolandDefeat:
@@ -3637,7 +3637,7 @@ Route124_Text_JennyRegister:
 
 Route124_Text_JennyRematchIntro:
 	.string "Se você ficar boiando no mar assim,\n"
-	.string "Treinadores vão desafiar você!$"
+	.string "TREINADORES vão desafiar você!$"
 
 Route124_Text_JennyRematchDefeat:
 	.string "Que estranho…\n"
@@ -3676,7 +3676,7 @@ Route124_Text_ChadPostBattle:
 
 Route124_Text_LilaIntro:
 	.string "LILA: Suspiro…\p"
-	.string "Aqui estou eu no mar, mas quem está comigo?\n"
+	.string "Estou no mar, mas quem está comigo?\n"
 	.string "Meu irmãozinho!\p"
 	.string "Vamos batalhar para eu não ficar\n"
 	.string "pensando nisso!$"
@@ -3695,12 +3695,12 @@ Route124_Text_LilaNotEnoughMons:
 	.string "Só se tiver dois Pokémon.$"
 
 Route124_Text_RoyIntro:
-	.string "ROY: Minha irmã mais velha é boa em Pokémon!\p"
+	.string "ROY: Minha irmã é boa em Pokémon!\p"
 	.string "Não chore quando perder!$"
 
 Route124_Text_RoyDefeat:
-	.string "ROY: Ops…\n"
-	.string "Minha irmã mais velha vai me dar uma bronca…$"
+	.string "ROY: Ops… Minha irmã mais velha vai\n"
+	.string "me dar uma bronca…$"
 
 Route124_Text_RoyPostBattle:
 	.string "ROY: Minha irmã mais velha é assustadora\n"
@@ -3718,7 +3718,7 @@ Route124_Text_RoyNotEnoughMons:
 
 Route124_Text_LilaRematchIntro:
 	.string "LILA: Suspiro…\p"
-	.string "Aqui estou eu no mar, mas quem está comigo?\n"
+	.string "Estou no mar, mas quem está comigo?\n"
 	.string "Meu irmãozinho!\p"
 	.string "Ah, oi, faz tempo. Vamos batalhar\n"
 	.string "para eu não ficar pensando nisso!$"
@@ -3771,7 +3771,7 @@ Route124_Text_DeclanPostBattle:
 
 Route124_Text_IsabellaIntro:
 	.string "Não vou perder para um\n"
-	.string "Treinador surfista.$"
+	.string "TREINADOR surfista.$"
 
 Route124_Text_IsabellaDefeat:
 	.string "Foi só suor nos meus olhos!\n"
@@ -3800,8 +3800,8 @@ Route125_Text_StanDefeat:
 	.string "Me atrapalhei…$"
 
 Route125_Text_StanPostBattle:
-	.string "Fiquei encantado com o charme do HORSEA,\n"
-	.string "então comecei a nadar também.$"
+	.string "Fiquei encantado com o charme do\n"
+	.string "HORSEA, então comecei a nadar também.$"
 
 Route125_Text_TanyaIntro:
 	.string "Estou cansada de nadar.\n"
@@ -3826,8 +3826,8 @@ Route125_Text_SharonPostBattle:
 	.string "Estou impressionada!$"
 
 Route125_Text_ErnestIntro:
-	.string "Ahoy! Sou um MARINHEIRO forte e musculoso!\n"
-	.string "Já enfrentei os mares do mundo!$"
+	.string "Ahoy! Sou um MARINHEIRO robusto!\n"
+	.string "Enfrentei os mares do mundo!$"
 
 Route125_Text_ErnestDefeat:
 	.string "Grrrrr!\n"
@@ -3873,8 +3873,8 @@ Route125_Text_KimPostBattle:
 	.string "Vamos lá ver ele, IRIS!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "KIM: Não, não, não! Precisa de dois Pokémon,\n"
-	.string "senão não vale nada!$"
+	.string "KIM: Não, não, não! Precisa de dois\n"
+	.string "Pokémon, senão não vale nada!$"
 
 Route125_Text_IrisIntro:
 	.string "IRIS: KIM, você sabe me dizer o que\n"
@@ -3933,8 +3933,8 @@ Route126_Text_BarryPostBattle:
 	.string "Olhe! Admire este físico!$"
 
 Route126_Text_DeanIntro:
-	.string "Esta imponente montanha branca de pedra\n"
-	.string "é a SOOTOPOLIS CITY.$"
+	.string "Esta imponente montanha branca de\n"
+	.string "pedra é a SOOTOPOLIS CITY.$"
 
 Route126_Text_DeanDefeat:
 	.string "Fui derrotado?$"
@@ -3975,8 +3975,8 @@ Route126_Text_PabloDefeat:
 	.string "Nada mal! Nada mal mesmo!$"
 
 Route126_Text_PabloPostBattle:
-	.string "Perder para você estimulou meus sentidos!\n"
-	.string "Vou treinar a mim e aos Pokémon ainda mais!$"
+	.string "Perder estimulou meus sentidos!\n"
+	.string "Vou treinar mais a mim e aos Pokémon!$"
 
 Route126_Text_PabloRegister:
 	.string "Pois é, você não é nada mal!\n"
@@ -3998,7 +3998,7 @@ Route126_Text_PabloPostRematch:
 Route126_Text_LeonardoIntro:
 	.string "No ano passado eu nem sabia nadar,\n"
 	.string "mas agora sou um NADADOR razoável.\p"
-	.string "Acho que sou capaz de qualquer coisa agora.$"
+	.string "Acho que sou capaz de tudo agora.$"
 
 Route126_Text_LeonardoDefeat:
 	.string "Puxa, ser ganancioso não\n"
@@ -4082,8 +4082,8 @@ Route127_Text_HenryPostBattle:
 	.string "seus Pokémon mais fortes!$"
 
 Route127_Text_RogerIntro:
-	.string "Bem, olá! Esta é uma partida entre\n"
-	.string "um fã de Pokémon e um entusiasta da pesca!$"
+	.string "Bem, olá! Esta é uma partida entre um fã\n"
+	.string "de Pokémon e um entusiasta da pesca!$"
 
 Route127_Text_RogerDefeat:
 	.string "Não! Minha linha embolou toda!\n"
@@ -4143,8 +4143,8 @@ Route127_Text_AthenaDefeat:
 	.string "montar uma estratégia.$"
 
 Route127_Text_AthenaPostBattle:
-	.string "Quando estou cercada pelo mar azul\n"
-	.string "e pelo céu, parece que o tempo desacelera.$"
+	.string "Quando estou cercada pelo mar azul e\n"
+	.string "pelo céu, parece que o tempo desacelera.$"
 
 Route128_Text_IsaiahIntro:
 	.string "A EVER GRANDE CITY ainda está\n"
@@ -4165,7 +4165,7 @@ Route128_Text_IsaiahRegister:
 
 Route128_Text_IsaiahRematchIntro:
 	.string "Ainda estou me sentindo bem. Vou\n"
-	.string "continuar nadando até a EVER GRANDE CITY.$"
+	.string "seguir nadando até EVER GRANDE CITY.$"
 
 Route128_Text_IsaiahRematchDefeat:
 	.string "Ainda não provei minha primeira vitória…$"
@@ -4188,12 +4188,12 @@ Route128_Text_KatelynPostBattle:
 	.string "estou prestes a desistir…$"
 
 Route128_Text_KatelynRegister:
-	.string "Bem, posso aproveitar ao máximo\n"
-	.string "isso. Gostaria de uma revanche algum dia.$"
+	.string "Bem, posso aproveitar ao máximo isso.\n"
+	.string "Gostaria de uma revanche algum dia.$"
 
 Route128_Text_KatelynRematchIntro:
 	.string "Um triatlo é longo. Mas acho que o\n"
-	.string "caminho para se tornar o CAMPEÃO Pokémon\l"
+	.string "caminho para virar o CAMPEÃO Pokémon\l"
 	.string "também é longo e exaustivo.$"
 
 Route128_Text_KatelynRematchDefeat:
@@ -4214,17 +4214,17 @@ Route128_Text_AlexaDefeat:
 	.string "Como isso pôde acontecer?!$"
 
 Route128_Text_AlexaPostBattle:
-	.string "Depois de tudo o que fiz para chegar aqui,\n"
-	.string "não vou desistir por um revés.$"
+	.string "Depois de tudo o que fiz para chegar\n"
+	.string "aqui, não vou desistir por um revés.$"
 
 Route128_Text_RubenIntro:
-	.string "Não existe Treinador mais forte que eu!$"
+	.string "Não existe TREINADOR mais forte que eu!$"
 
 Route128_Text_RubenDefeat:
 	.string "Não pode ser!$"
 
 Route128_Text_RubenPostBattle:
-	.string "Provavelmente não existe Treinador\n"
+	.string "Provavelmente não existe TREINADOR\n"
 	.string "mais forte que você!$"
 
 Route128_Text_WayneIntro:
@@ -4249,7 +4249,7 @@ Route128_Text_HarrisonDefeat:
 	.string "Acho que vencer era impossível.$"
 
 Route128_Text_HarrisonPostBattle:
-	.string "Há muitos Treinadores fortes\n"
+	.string "Há muitos TREINADORES fortes\n"
 	.string "por toda a EVER GRANDE.\p"
 	.string "Você acha que estou fora\n"
 	.string "da minha liga?$"
@@ -4267,7 +4267,7 @@ Route128_Text_CarleePostBattle:
 	.string "Preciso passar protetor solar de novo.$"
 
 Route129_Text_ChaseIntro:
-	.string "Esta é a minha primeira partida de triatlo.\n"
+	.string "É minha primeira partida de triatlo.\n"
 	.string "Estou todo tenso e nervoso!$"
 
 Route129_Text_ChaseDefeat:
@@ -4331,7 +4331,7 @@ Route129_Text_ClarencePostBattle:
 
 Route130_Text_RodneyIntro:
 	.string "Que surpresa! Não esperava\n"
-	.string "encontrar um Treinador no mar.\p"
+	.string "encontrar um TREINADOR no mar.\p"
 	.string "Acho que devemos batalhar!$"
 
 Route130_Text_RodneyDefeat:
@@ -4362,7 +4362,7 @@ Route130_Text_SantiagoIntro:
 	.string "É tranquilo.$"
 
 Route130_Text_SantiagoDefeat:
-	.string "Eu precisava ser um pouco menos tranquilo!$"
+	.string "Eu precisava ser menos tranquilo!$"
 
 Route130_Text_SantiagoPostBattle:
 	.string "Nadando e batalhando assim…\n"
@@ -4373,7 +4373,7 @@ Route131_Text_RichardIntro:
 	.string "Não é fácil nadar, eu te digo.$"
 
 Route131_Text_RichardDefeat:
-	.string "Os Pokémon criados por Treinadores\n"
+	.string "Os Pokémon criados por TREINADORES\n"
 	.string "são realmente fortes…$"
 
 Route131_Text_RichardPostBattle:
@@ -4419,12 +4419,12 @@ Route131_Text_KaraDefeat:
 	.string "Estou fora do meu alcance!$"
 
 Route131_Text_KaraPostBattle:
-	.string "Talvez não seja o maiô que\n"
-	.string "faz os homens olharem. Deve ser a beleza!$"
+	.string "Talvez não seja o maiô que faz os\n"
+	.string "homens olharem. Deve ser a beleza!$"
 
 Route131_Text_ReliIntro:
-	.string "RELI: Vamos trabalhar juntos, como irmãos,\n"
-	.string "para enfrentar você!$"
+	.string "RELI: Vamos trabalhar juntos, como\n"
+	.string "irmãos, para enfrentar você!$"
 
 Route131_Text_ReliDefeat:
 	.string "RELI: Não conseguimos vencer, mesmo\n"
@@ -4486,15 +4486,15 @@ Route131_Text_KevinPostBattle:
 	.string "Hahaha!$"
 
 Route132_Text_GilbertIntro:
-	.string "Quando criança eu pegava resfriado o tempo\n"
-	.string "todo, mas fiquei totalmente em forma\l"
+	.string "Quando criança eu vivia resfriado,\n"
+	.string "mas fiquei totalmente em forma\l"
 	.string "depois que comecei a nadar.$"
 
 Route132_Text_GilbertDefeat:
 	.string "Eu anseio por mais poder…$"
 
 Route132_Text_GilbertPostBattle:
-	.string "Treinadores percorrem campos e montanhas,\n"
+	.string "TREINADORES cruzam campos e montanhas,\n"
 	.string "então também devem estar em forma.$"
 
 Route132_Text_DanaIntro:
@@ -4556,8 +4556,8 @@ Route132_Text_JonathanDefeat:
 	.string "Isso é bem forte, sim!$"
 
 Route132_Text_JonathanPostBattle:
-	.string "Não consigo me livrar da sensação de que\n"
-	.string "alguém está me observando.\p"
+	.string "Não consigo me livrar da sensação de\n"
+	.string "que alguém está me observando.\p"
 	.string "Não consigo me concentrar!$"
 
 Route132_Text_PaxtonIntro:
@@ -4586,7 +4586,7 @@ Route132_Text_DarcyPostBattle:
 	.string "velhinho e desafiar aquela outra equipe.$"
 
 Route133_Text_FranklinIntro:
-	.string "A correnteza trouxe você até aqui também?\n"
+	.string "A correnteza trouxe você aqui também?\n"
 	.string "Deve ser o destino.\l"
 	.string "Vamos batalhar!$"
 
@@ -4595,7 +4595,7 @@ Route133_Text_FranklinDefeat:
 	.string "Forte demais!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "É só a minha sorte: um Treinador forte\n"
+	.string "É só a minha sorte: um TREINADOR forte\n"
 	.string "como você foi parar aqui…\l"
 	.string "Devo estar amaldiçoado…$"
 
@@ -4619,7 +4619,7 @@ Route133_Text_LindaDefeat:
 	.string "Não! Por favor!$"
 
 Route133_Text_LindaPostBattle:
-	.string "Uma criança Treinadora forte…\n"
+	.string "Uma criança TREINADORA forte…\n"
 	.string "Que irritante!$"
 
 Route133_Text_WarrenIntro:
@@ -4704,7 +4704,7 @@ Route134_Text_AlexPostBattle:
 	.string "depois de um longo voo…$"
 
 Route134_Text_HitoshiIntro:
-	.string "Você é um Treinador Pokémon.\n"
+	.string "Você é um TREINADOR Pokémon.\n"
 	.string "Não precisamos de palavras. Vamos lutar.$"
 
 Route134_Text_HitoshiDefeat:
@@ -4766,7 +4766,7 @@ Route134_Text_ReynaPostBattle:
 	.string "Haha!\n"
 	.string "Você venceu, sem dúvida!\p"
 	.string "Vou subir de novo enfrentando\n"
-	.string "Treinadores que encontrar pelo caminho!$"
+	.string "TREINADORES que encontrar pelo caminho!$"
 
 Route134_Text_HudsonIntro:
 	.string "Ei, você viu outro MARINHEIRO\n"
@@ -4781,12 +4781,12 @@ Route134_Text_HudsonPostBattle:
 	.string "estou preocupado com ele.$"
 
 VSSeeker_Text_BatteryNotChargedNeedXSteps::
-	.string "A bateria não está carregada o suficiente.\p"
+	.string "A bateria não está bem carregada.\p"
 	.string "Passos necessários para carregar\n"
 	.string "totalmente a bateria: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "Não há Treinadores comuns derrotados\n"
+	.string "Não há TREINADORES comuns derrotados\n"
 	.string "para redefinir nesta rota.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_OnlyWorksOnRoutes::
@@ -4794,6 +4794,6 @@ VSSeeker_Text_OnlyWorksOnRoutes::
 	.string "enquanto você viaja por uma rota.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersReset::
-	.string "Cada Treinador comum derrotado nesta\n"
+	.string "Cada TREINADOR comum derrotado nesta\n"
 	.string "rota está pronto para batalhar de novo!\p"
 	.string "Fale com eles para iniciar a batalha.{PAUSE_UNTIL_PRESS}$"

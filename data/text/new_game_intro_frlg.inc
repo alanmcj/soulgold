@@ -134,8 +134,8 @@ gControlsGuide_Text_DPad::
 	.string "títulos de dados.$"
 
 gControlsGuide_Text_AButton::
-	.string "Usado para confirmar uma escolha, verificar\n"
-	.string "coisas, conversar e rolar o texto.$"
+	.string "Confirma uma escolha, verifica coisas,\n"
+	.string "conversa e rola o texto.$"
 
 gControlsGuide_Text_BButton::
 	.string "Usado para sair, cancelar uma escolha\n"
@@ -172,9 +172,9 @@ gPikachuIntro_Text_Page2::
 	.string "Novos caminhos se abrirão para você ao\n"
 	.string "ajudar pessoas em necessidade, superar\n"
 	.string "desafios e resolver mistérios.\n"
-	.string "\n"
 	.string "Às vezes, você será desafiado por\n"
-	.string "outros e atacado por criaturas selvagens.\n"
+	.string "outros e atacado por criaturas\n"
+	.string "selvagens.\n"
 	.string "Seja corajoso e continue em frente.$"
 
 gPikachuIntro_Text_Page3::
@@ -202,8 +202,8 @@ gOakSpeech_Text_IsInhabitedFarAndWide::
 	.string "criaturas chamadas Pokémon.\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-	.string "Para algumas pessoas, Pokémon são animais\n"
-	.string "de estimação. Outras os usam para batalhar.\p"
+	.string "Para alguns, Pokémon são animais de\n"
+	.string "estimação. Outros os usam em batalhas.\p"
 	.string "Quanto a mim…\p"
 	.string "Eu estudo os Pokémon como profissão.\p$"
 
