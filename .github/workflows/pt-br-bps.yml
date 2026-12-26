@@ -169,6 +169,23 @@ jobs:
           cmp /tmp/roundtrip.gba "$NEW_ROM"
           python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
 
+          # Segundo patch: contra a Emerald de varejo versionada no zip da raiz,
+          # para quem patcheia a própria cópia sem buildar nada.
+          ZIP="$(cd ../base && pwd)/$(git -C ../base ls-files | grep -i '\.zip$' | head -1)"
+          {
+            echo "zip candidato: $ZIP"
+            if [ -f "$ZIP" ]; then echo "existe: sim ($(stat -c%s "$ZIP") bytes)"; else echo "existe: NAO"; fi
+          } > /tmp/retail.log
+          if [ -f "$ZIP" ]; then
+            rm -rf /tmp/retail && unzip -o -q -d /tmp/retail "$ZIP"
+            RETAIL=$(find /tmp/retail -iname "*.gba" | head -1)
+            echo "retail rom: $RETAIL ($(stat -c%s "$RETAIL") bytes)" >> /tmp/retail.log
+            tools/flips/flips --create "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
+            python3 dev_scripts/ptbr/bps.py check /tmp/pt-br-retail.bps --base "$RETAIL" --out /tmp/retail-rt.gba >> /tmp/retail.log 2>&1
+            cmp /tmp/retail-rt.gba "$NEW_ROM" && echo "patch retail validado OK" >> /tmp/retail.log
+            echo "tamanho do patch: $(stat -c%s /tmp/pt-br-retail.bps) bytes" >> /tmp/retail.log
+          fi
+
       # A cada rodada: ROM + patch + checksums numa release rolável, e um
       # comentário na PR com os links. A ROM é derivada da imagem de varejo
       # (só instala em hardware/emulador com a Emerald legítima); se preferir
@@ -176,6 +193,7 @@ jobs:
       - name: Publish rolling PT-BR build
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           PUBLISH_ROM: ${{ github.event.inputs.publish_rom || 'true' }}
         run: |
           set -euo pipefail
@@ -246,6 +264,7 @@ jobs:
       - name: Comment the build on the PR
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           SHORT=$(git -C ptbr rev-parse --short HEAD)
