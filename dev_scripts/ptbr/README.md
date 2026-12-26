@@ -109,9 +109,59 @@ Etapa 3 — comparar contra uma ref anterior gera `CODE DIFF` falso. Rótulos
 ## `.bps`
 
 `*.bps` está no `.gitignore`; para versionar um patch use `git add -f`.
-A regeneração fica para o fim da etapa e exige: (a) a imagem-base real usada
-pelo patch publicado (o `.bps` commitado declara source 28 247 936 B /
-target 28 258 176 B, que não batem com o `data/` deste workspace), e (b) o
-`bps.py`/`apply_bps` do fluxo de publicação, que ainda não está no repo.
-Para referência determinística do conteúdo: `tar` de `data/` ordenado por nome,
-`--owner=0 --group=0 --mtime=@0 --mode=u+rw`,crc32 do tar atual documentado no PR.
+
+### Ferramenta
+
+`bps.py` cria, aplica e verifica patches BPS sem dependência de rede nem de
+binário externo, e foi validado **contra o Flips** (`make -C tools/flips`, que
+clona o Flips do GitHub): patch criado por `bps.py` é aceito pelo Flips e vice-
+versa, ambos reproduzindo o arquivo-alvo byte a byte.
+
+```sh
+python3 dev_scripts/ptbr/bps.py info  patches/pt-br-latest.bps
+python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps --base <rom-base> --out <rom-patcheada>
+python3 dev_scripts/ptbr/bps.py create <rom-base> <rom-alvo> patches/pt-br-latest.bps
+python3 dev_scripts/ptbr/bps.py selftest
+```
+
+### O patch commitado NÃO se aplica à ROM do zip da raiz
+
+Medido com `bps.py` e conferido com `flips --info`:
+
+| arquivo | tamanho | CRC32 |
+|---|---|---|
+| `Pokemon - Emerald Version (USA, Europe).gba` (do zip) | 16 777 216 | `1F1C08FB` |
+| **source** declarada por `patches/pt-br-latest.bps` | **30 361 600** | **`56E379D5`** |
+| **target** declarada | 30 371 840 | `A0C079A7` |
+
+Ou seja: o patch atual é o delta entre **duas builds deste repositório** (base
+em inglês → build com PT-BR), não um patch sobre a Emerald de varejo. Aplicá-lo
+no `.gba` do zip falha com `base errada: CRC32 1F1C08FB, patch espera 56E379D5`.
+O patch em si está íntegro (CRC do próprio patch confere).
+
+> Correção de registro: notas anteriores desta sessão citavam source
+> 28 247 936 / target 28 258 176. Esses números vieram de um decodificador de
+> varint com bug (faltou o viés `data += shift` do formato). Os valores
+> corretos são os da tabela acima, conferidos contra o Flips.
+
+### Como regenerar quando houver build
+
+O sandbox onde a Etapa 3/4 rodou não tem `arm-none-eabi-*` nem `libpng-dev`
+(e o `apt`/assets de release são bloqueados), então `make` não fecha aqui.
+Onde houver toolchain:
+
+```sh
+git worktree add /tmp/base master
+make -C /tmp/base -j$(nproc) all               # -> /tmp/base/pokeemerald.rom  (nova base, 115eefe3+)
+make -j$(nproc) all                            # -> pokeemerald.rom da branch PT-BR
+python3 dev_scripts/ptbr/bps.py create /tmp/base/pokeemerald.rom pokeemerald.rom patches/pt-br-latest.bps
+python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps --base /tmp/base/pokeemerald.rom --out /tmp/valida.rom
+cmp /tmp/valida.rom pokeemerald.rom            # deve ser idêntico
+git add -f patches/pt-br-latest.bps
+```
+
+Se preferir manter um patch **para o jogador** (aplicável na ROM de varejo do
+zip), basta trocar o primeiro argumento por
+`unzip -p "Pokemon - Emerald Version (USA, Europe).zip" > /tmp/varejo.gba`
+e gerar `create /tmp/varejo.gba pokeemerald.rom …` — mas isso muda a base do
+artefato publicado e precisa de decisão do mantenedor.
