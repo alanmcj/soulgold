@@ -1,0 +1,133 @@
+name: PT-BR BPS
+
+# Regenera patches/pt-br-latest.bps: compila a base (master, inglês) e esta
+# branch (PT-BR), cria o delta com o Flips do repo e valida com
+# dev_scripts/ptbr/bps.py. Sem build não há como atualizar o patch — é isto que
+# fecha o ciclo, já que o sandbox de tradução não tem toolchain ARM.
+#
+#   workflow_dispatch  → roda sob demanda (e pode commitar o patch)
+#   push em arena/*    → só valida e sobe artifact, nunca commita
+#
+# commit_patch=true grava patches/pt-br-latest.bps na branch que rodou o job; o
+# guard `github.actor != 'github-actions[bot]'` evita o loop push→workflow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_ref:
+        description: "Ref usada como imagem-base (ROM em inglês)"
+        required: false
+        default: master
+      commit_patch:
+        description: "Commitar patches/pt-br-latest.bps na branch"
+        type: boolean
+        default: false
+  push:
+    branches:
+      - 'arena/**'
+      - master
+    paths:
+      - 'data/**'
+      - 'src/**'
+      - 'charmap.txt'
+      - 'Makefile'
+      - '*.mk'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pt-br-bps-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GAME_VERSION: EMERALD
+  GAME_REVISION: 0
+  GAME_LANGUAGE: ENGLISH
+  COMPARE: 0
+  UNUSED_ERROR: 1
+  DEPRECATED_ERROR: 1
+
+jobs:
+  build-bps:
+    if: github.actor != 'github-actions[bot]' && github.actor != 'allcontributors[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (PT-BR)
+        uses: actions/checkout@v4
+        with:
+          path: ptbr
+
+      - name: Checkout (base em inglês)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.base_ref || 'master' }}
+          path: base
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi \
+            libpng-dev python3
+
+      - name: Build base ROM
+        working-directory: base
+        run: make -j"$(nproc)" -O all
+
+      - name: Build PT-BR ROM
+        working-directory: ptbr
+        run: make -j"$(nproc)" -O all
+
+      - name: Build flips
+        working-directory: ptbr
+        run: make -j"$(nproc)" -C tools/flips
+
+      - name: Create and validate the patch
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          BASE_ROM=../base/$(ls ../base/*.gba | head -1)
+          NEW_ROM=$(ls ./*.gba | head -1)
+          mkdir -p patches
+          tools/flips/flips --create "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
+
+          # round-trip: base + patch tem que dar exatamente a ROM PT-BR
+          python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
+            --base "$BASE_ROM" --out /tmp/roundtrip.gba
+          cmp /tmp/roundtrip.gba "$NEW_ROM"
+          echo "round-trip OK: $(sha256sum "$NEW_ROM" | cut -c1-16)"
+
+          {
+            echo "## patch PT-BR"
+            echo
+            echo '```'
+            echo "base    $(ls -l "$BASE_ROM" | awk '{print $5}') B  sha1 $(sha256sum "$BASE_ROM" | cut -c1-12)"
+            echo "pt-br   $(ls -l "$NEW_ROM"   | awk '{print $5}') B  sha1 $(sha256sum "$NEW_ROM"   | cut -c1-12)"
+            echo '```'
+            echo
+            python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload patch
+        uses: actions/upload-artifact@v4
+        with:
+          name: pt-br-latest
+          path: ptbr/patches/pt-br-latest.bps
+          if-no-files-found: error
+
+      - name: Commit the patch
+        if: ${{ github.event.inputs.commit_patch == 'true' }}
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # *.bps é gitignored de propósito: força o add.
+          git add -f patches/pt-br-latest.bps
+          if git diff --cached --quiet; then
+            echo "patch inalterado"
+            exit 0
+          fi
+          git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
