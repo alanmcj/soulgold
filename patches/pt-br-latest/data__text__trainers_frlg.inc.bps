@@ -1,0 +1,964 @@
+BPS1sa€h€€(€ÉEi!\n"
+	.string "Eu€¡vi vocÃª €Ía VIRIDIAN FOREST!$"€í
+Route3_Text_BenRematchIntro€ƒ:
+	.string "Oi! Eu gosto de shorts!\n"
+	.string "Eles sÃ£o confortÃ¡veis e fÃ¡ceis de usar!\p"
+	.string "VocÃª tambÃ©m deveria usar shor€½s!$"
+
+Route3_Tex€‚_JaniceRematchIntro::
+	.string "Com licenÃ§a!\n"
+	.string "VocÃª fica me olhando, nÃ£o Ã©?$"
+
+Rou€)e3_Text_GregRematchIntro::
+	.string "VocÃª Ã© um TREINADOR, nÃ£o Ã©?\n"
+	.s€ring€€"Vamos comeÃ§ar logo!$"
+
+Route3_T€åxt_SallyRematchIntro::
+	.s€	ring "Esse olhar que vocÃª me dÃ¡â€¦\n"
+	.string "Me deixa muito in€érigada!$"
+
+Route3_Text_Calv„%€RematchIntro::
+	.string "Ei! Qual Ã© o seu€…pr€±blema?\n"
+	.s€Ñring "VocÃª ainda nÃ£€İ estÃ¡ de shorts!$"
+
+Rou€Õe3_Text_JamesRematchIn€I€ro::
+	.string "Vou batalhar com o PokÃ©mon\n"
+	.str€±ng "que comec€Ii a criar.$"
+
+Route3_Text_RobinRematchIntro::
+	.string "Eek!\n"
+	.string "VocÃª me €mpur€M€ou?$"
+
+Route4_Text_CrissyRematchIntro::
+	.string "Eu€)sempre capturo PokÃ©mon-cogumelo\n"
+	.string "no MT. MOON.$"
+
+Route6_Text_R€5€ckyRematchIntro::
+	.string "Ah! VocÃª Ã© aquel€• garot€… x€reta€•que\n"€‰	.s€)€ring "escutou a nossa conversa!$"
+
+Route6_T€åxt_NancyRematchIntro::
+	.s€€ring "Com licenÃ§a! Eu nÃ£o disse qu€á\n"
+	.string "esta Ã© uma€5conversa particular?\p"
+	.string "VocÃª nÃ£o devia ficar escutando,\n"
+	.strin€õ "seu grosseiro!$"
+
+Route6_Tex€_Kei€áoRematchIntro::
+	.string €i‚Estou tentando achar algo bom\n"
+	.string "que nÃ£o seja um PokÃ©mon INSETO, masâ€¦$"
+
+Route6_Text_JeffRematchIntro::
+	.str€…ng€Ñ"HÃ£?\n"
+	.string "Qu€5r ir comigo de novo?$"
+
+Route6_Text_IsabelleRematchIntro::
+	.string "Eu?\n"
+	.€Åtring "Bem, tudo b€]€m. Vou jogar sÃ³ uma vez.$"
+
+Route6_Text_ElijahRematchIn„ùo::
+	.string "Ei, faz tempo!\n"€‰	.s€aring "VocÃª melhorou?$"
+
+Route8_Text_AidanRematchIntro::
+	.string "VocÃª Ã© bom em PokÃ©m€…n,€5mas como\n"
+	.string "estÃ¡ sua nota de quÃ­mica?$"
+
+Route8_Text_StanRematchIn„™o::
+	.s€¥ring "Cert€€!\n"
+	.string "Vamos jogar outra p€ártida!$"
+
+Route8_Text_Gle€‘nRema€Y€chIntro::
+	.string "VocÃª precisa de estratÃ©gia para v€y€ncer\n"
+	.string "nas batalhas.\p"
+	.string "EstÃ¡ seguindo meu€‰ co€µselhos?$"
+
+Rou„€8_Text_PaigeRematchIntro::
+	.stri€±g "Eu jÃ¡ cap€…ur€Yi muitos NIDORAN.\n"
+	.string "NÃ£o quero que evoluam, masâ€¦$"
+
+Route8_Text_LeslieRema€échIntro::
+	.string "A escol€	€ Ã© divertida, mas eu ainda acho qu€™\n"
+	.s„M€ing "PokÃ©mon tambÃ©m sÃ£o divertidos.$"
+
+Route8_Tex€…_A€adreaRematchIntro::
+	.string "MEOWTH e PERSIAN sÃ£o tÃ£o fofos,\n"
+	.string "miau, miau, m€-€au!$"
+
+Route8_Text_MeganRematchIntro::
+	.str€…ng€5ƒ"Podemos parecer bobos parados aqui\n"
+	.string "desse jeito, mas ainda consigo batalhar.$"
+
+Route8_Text_RichRematchIntro::
+	.string "Sou um c€½ra falante e vic€áado em jogos!\n"
+	.string€Õ"Estou numa sequÃªncia€I„de vitÃ³rias!$"
+
+Route8_Text_JuliaRematchIntro::
+	.string "Qual PokÃ©mon Ã© fofo, redondo\n"
+	.string "e fofinho?\p"
+	.string "VocÃª jÃ¡ sabe, nÃ£o sabe?$"
+
+Route8_Text_RicardoRem€¥tchIntro::¨…Mi€…ha€bici€±leta ainda es€€Ã¡ com defeito.$"
+
+Route8_Text_Ja€¥enRematchI€¥tro::
+	.st€©ing "Certo,€ågaroto!\n"
+	.string "NÃ£o €…sp„%e misericÃ³rdia desta vez!$"
+
+Route8_Text_EliRematchIntro::
+	.string "ELI:€UƒNosso poder gÃªmeo ficou\n"
+	.string "ainda melhor!$"
+
+Route8_Text_AnneRematchIntro::
+	.string "ANNE: Nosso poder gÃªmeo aumentou!$"
+
+Route9_Text_Alic€ÉaRematchIntro::
+	.s€…ri€u€g "Vamos batalhar de novo?\n"
+	.string "Desta vez, vocÃª Ã© me€ù!$"
+
+Route9_Text_ChrisRematchIn„õo::
+	.string "NÃ£o esqueci que€v€½cÃª estava com\n€Á
+	.string "aquele€é PokÃ©mon bonitÃµes.$"
+
+Rou€e€e9_Text_DrewRematchIntro::
+	.string "Estou indo pelo ROCK €a€UNNEL para\n"
+	.string "LAVENDERâ€¦\p"
+	.string "Mas cont€5€nuo sendo parado por\n"
+	.string "todo mundo p€m€lo caminhoâ€¦$"
+
+Route9_Text_CaitlinRematchIntro::
+	.string €¡NÃ£o ouse€©me subestim€r€h€j€Y!\n"
+	.string "Estamos jogando para valer!$"
+
+Route9_Text_JeremyRematchIntro::
+	.string€"Bwa€€aha!\n"
+	.string "Ã“timo! Eu estava €ñntediado de novo, hein!$"
+
+Ro€Åte9_Text_BriceRema€1chIntro::
+	.string "Hahaha!\n"
+	.string "Um pouco difÃ­cil, como sempre!$"
+
+R€Åute9_Text_BrentRem€tchI€ñtro::
+	.string "Eu acordava c€•do tod€%€ dia para treinar\n"
+	.string "meus PokÃ©m€‘n dos€€casulos!$"
+
+Route9_Text_AlanRematchIn€=€ro::
+	.string "Hahahaha!\n"
+	.string "Vou vencer€édesta vez!$"
+
+Route9_Text_C€%€nnerRematchIntro::
+	.string "VÃ¡ e venÃ§a,€¡meu super€P€ÕkÃ©mon INSETO!$"
+
+Rout€…10€a€Text_MarkRematchIntro::
+	.string "Uau, vocÃª veio aqui de€¹novo?\n"
+	.stri€ág "Talvez vocÃª tambÃ©m s€ıja um POKÃ©MANÃACO?\l"
+	.string€M€"Quer ver minha coleÃ§Ã£o?$"
+
+Route10_Text_ClarkRema€	chIntro::
+	.string "Ha-hahah-ah-ha!\n"
+	.string "NÃ£o consigo parar€]de espirrar!$"
+
+Route10_Text_HermanRematchIntro::
+	.string "Oi, garoto!\n"
+	.string "JÃ¡€]€mostrei a vocÃª meus PokÃ©mon?$"
+
+Route10_Text_HeidiRema€M‚chIntro::
+	.string "Fui de novo a um GINÃSIO PokÃ©mon.\p"
+	.string "â€¦Mas perdi, como sempre.$"
+
+Route10_Text_Tren€yRematchIntro::
+	.string "Ah!\n"
+	.string "Este ar da montanha Ã© delicioso!\l"
+	.string "Ã‰ tÃ£€İ bom que nÃ£o consigo ir€embora!$"
+
+Route10_Text_CarolRematchIntro::
+	.string "Minha cabeÃ§a €stÃ¡€€comeÃ§ando a girar.\n"
+	.string "Estou€½caminhando hÃ¡ t€Qmpo demaisâ€¦$"
+
+Route11_Text_HugoRematchIntro::
+	.string "Ganhando, perdendo ou empa€9€ando!\n"
+	.string "Agora, a nossa revanche!$"
+
+€I€oute11_Text_JasperRematchIntro::
+	.string "Competir€…Ã©€Ña emoÃ§Ã£o mÃ¡xima.\n€•
+	.str€…ng€•"Ainda€nÃ£o€€me canso disso!$"
+
+Route11_Text_Eddi€éRematchIntro::
+	.string "Vo€Ãª s€!€be, nÃ©?\n"
+	.string "Vamos lÃ¡, mas nÃ£o„ñrapaceie!$"
+
+Route11_Text_Bra„‚onRematchIntro::
+	.string "Oi, aÃ­!\p"
+	.string "Mas tome cuidado!\n"
+	.string "Ainda estou passan€o€€alguns cabos!$"
+
+Route11_Text_Dill€õnRematchIntro::
+	.string "Eu m€Ñ tornei TREINADOR faz€…um€1‚tempo.\n"
+	.string "Mas acho que consigo vencer.$"
+
+Route11_Text_DirkRematchIntro::
+	.string "Uhahaha!\n"
+	.s€€ring "Eu nunca perdi!\p"
+	.string€Q€"â€¦E, se perdi, jÃ¡ esqueci\n"
+	.string "tudo sobre €©sso!$"
+
+Rou€€e11_Text_DarianRematchIntro::
+	.s„¥ing "Eu nu€ca v€nci antesâ€¦\p"
+	.string "Talvez eu esteja destinado a\n"
+	.string "con€Éinuar assimâ€¦$"
+
+R€İute11_Text_YasuRematchIn„Éo::
+	.string "Sou o€m€Ñlhor da minha turma.\€Å"
+	.string "Treino€©toda manhÃ£€íe toda noite!$"
+
+Route11_Tex€€_BernieRematchIntro::
+	.string "Fique€…de€Ùolho nos fios elÃ©trico€i!$"
+
+Route11_Text_DaveRematchIntro::
+	.string "Criei meus PokÃ©mon com cuidado.\n"
+	.string€©"JÃ¡ devem €ástar prontos.\l"
+	.string€í"Desta vez, eles tambÃ©m dev€M€m vencer.$"
+
+Route12_Text_NedRematchIntro::
+	.string€9€"Sim!\n"
+	.string "Fisguei alguma coisa aqui!\l„É	.string "Po-pode s€Õr o peixe de verdade!$€€
+
+Route12_Text_ChipRematchIntro::¨€VocÃª finalmente chegou.\n"
+	.string€™"Pescar€‰Ã© €m€j€U€go de espera.$"
+
+Route12_Text_JustinRematchIntro::
+	.s€e€ring "Ainda nÃ£o consigo achar uma MOON STONEâ€¦\n"
+	.stri€=€g "VocÃª encontrou alguma?$"
+
+Route12_Text_LucaR€m€matchIntro::
+	.string "Eletricidade sempre foi a\n"
+	.string€•"minha€åespecialidade.\p"
+	.string€"Mas€-€nÃ£o sei nada sobre\n"
+	.string "PokÃ©mon do€€mar.$"
+
+Route12_Text_HankRematchIn€1ro::
+	.string "O PESCADOR MALUCO vs. GAROTA POKÃ‰MON!\n"
+	.string "Mais uma r€!dada, luta!$"
+
+Route12_Text_ElliotRematchIntro::
+	.string "Eu adoro pesca€¡, nÃ£o me€áentenda mal.\n"
+	.string €‚Mas queria ter mais trabalhoâ€¦\l"
+	.string "â€¦Ã‰ difÃ­cil desistir da pesca!$"
+
+Route12_Text_And€€ewRematchIntro::
+	.string "O que €]€stÃ¡ mordendo?\p"
+	.string "VocÃª nunca vai saber, a men€=s\n"
+	.string "que me venÃ§a!$"
+
+Route12_Text_JesRematchIntro::
+	.string "JES: V„½ vencer aqui hoj€Ñ e\n"
+	.string "pedir€minh€€ GIA em casamento.$"
+
+Route12_Tex€U€_GiaRematchIntro::
+	.string "GIA: Ei, JESâ€¦\n"
+	.stri€Ág "Estou esperand€€ hÃ¡ muito tempo.\p"
+	.string "Se€5€vencermos hoje, caso com vocÃª!$"
+
+Route13_Tex€%‚_SebastianRematchIntro::
+	.string "Meus PokÃ©mon VOADORES lembram de vocÃª!$"
+
+Route13_Text_SusieRematchIn€€ro::
+	.string "Quero ser o melhor€İTREINADOR\n"
+	.string "e€­quanto sou c€éianÃ§a!$"
+
+Route13_Text_Val„…ieà½Uau!\n"
+	.string€y€"VocÃª conseguiu mais distintivos legais!$"
+
+Route13_Text_GwenR€¡matchIntr€•::
+	.s€ıring "Meus PokÃ©mon, que crescer€¥m lindamen€åe,\n"
+	.string "querem ree€‰con€Ùrar vocÃª.$"
+
+Route13_T€©xt_AlmaRema€1€chIntro::
+	.string "Esvaziei minhas economias€)e\n"
+	.string "comprei mais CARBOS.$"
+
+Route13_Text_PerryRematchIntro::
+	.s€éring "NÃ£o vou perder desta€€vez.\n"
+	.string "O vento estÃ¡ s€™prando €Q€ meu favor!$"
+
+Route13_Text_LolaRematchIntro::
+	.stri€mg "Ah, vocÃª voltou?\p"
+	.string "Claro, jogo de novo com vocÃª,\n"
+	.string "querido.$"
+
+Ro€t€•13_Tex€‰_Sh€ÁilaRematchIntro::¨1€NÃ£o consegue esquecer que batalhou\n"
+	.stri€m€g "comigo?$"
+
+Route13_Text_JaredRematchIntro::
+	.string "Que€foi,€©tÃ¡ olhando€éo quÃª?$"
+
+Route13_Text_Rob€€rtRematchIntro::
+	.string "Eu sempre€ıescolho PokÃ©mon VOADORES.\n"
+	.„ring "Me€İdediquei totalmente a el€¹s.$"
+
+Route14_T€xt_Carte€ñRematchIntro::
+	.string "Usei€ÉMTs para ensinar bo€ñs golpes\n"
+	.string "aos meu€€ PokÃ©mon.$"
+
+Route14_Text_MitchRema€ÑchIntro::
+	.string "M€u€ PokÃ©mon VOADORES devem estar\n"
+	.string "prontos para a batalha d€M€sta vez.$"
+
+Route14_Text_BeckRematchIntro::
+	.string€	€"VocÃª estÃ¡ usando MTs nos PokÃ©mo€É?\n"
+	.string "SÃ³ €¥egurÃ¡-las€€nÃ£o adianta nada.$"
+
+Route14_Text_Ma€™lonRema€¡chIntro::€‰	.s€ùring "VocÃª jÃ¡ ensinou FLY ao €‰eu\€"
+	.stri€€g "PokÃ©mon VOADOR?\p"
+	.string "Ass€±m vocÃªs pode€Õ voar pelo\n"
+	.string€±"cÃ©u juntos!€	Experimente.$"
+
+Route14_Text_DonaldRematchIntro::
+	.string "A lenda€İdas miragens aladasâ€¦\n€á
+	.string "VocÃª jÃ¡ ouvi€½ falar, nÃ©?$"
+
+€5€oute14_Text_BennyRematchIntro::
+	.string "NÃ£o€ÕÃ© bem o meu tipo, mas€tudo€¥bem.\n"
+	.€ıtring "Vamos lÃ¡!$"
+
+Route14_Tex€é_LukasRematchIntro::
+	.stri€±g "Ei!\n"
+	.s€…ri€µg "Eu me lembr€¡ de vocÃª€‰\p"€‰	.s€¹ring "Vamos, va€éos.\n"
+	.string "Vamos lÃ¡,€=vamos lÃ¡, vamos lÃ¡!$"
+
+Route14_Text_IsaacRematchIntro::
+	.string "VocÃª voltou€d€¥ novo, hei€Ñ?\n"
+	.string "Cala a€b€™ca e ba€ùalha.$"
+
+Route14_Text_GeraldRem€ítchIntro::
+	.string "Estamos€	pedalando aqui por causa dos\n"
+	.string "espaÃ§os abertos.$"
+
+Rout€Á14_Text_MalikRema€=€chIntro::
+	.string "Batalha PokÃ©mon, nÃ©?\n"
+	.€‚tring "Legal! Vamos nessa!$"
+
+Route14_Text_KiriRematchIntro::
+	.string "KIRI: JAN, espero que a ge€t€¡ venÃ§a h€u€je.$"
+
+Route14_Text_JanRematchIntro::
+	.string "JAN: KIRI, lÃ¡€a€vamos nÃ³s!\n"
+	.string "Vamos vencer com certeza desta v€=€z!$"
+
+Route15_Text_KindraRematchIntro::
+	.string€€"Vou continuar batalhando com os\n"
+	.s€ring€!€"PokÃ©mon que consegui nas trocas.$"
+
+Rou€áe15_Text_BeckyRematchIntr€::
+	.str€E€ng "VocÃª parece gentil, entÃ£o acho que\n"
+	.stri€€g "consigo vencer vocÃª.\p"
+	.string "V„¹ tentar mais um€Y€ vez!$"
+
+Route15_Text_EdwinRematchIntro::
+	.string "Qua€	€do eu assobio, os PokÃ©mon VOADORES€n¬ise reÃºnem ao meu redor.\p"
+	.string "SÃ£o incrivelmente fofos!$"
+
+Route15_Text_ChesterRema€y€chIntro::
+	.string "Hmm? Meus pÃ¡ssaros estÃ£o tremendo!\n"
+	.s„•ing "E€‘pere,€‘vocÃª€nÃ£o€áÃ© aquele TREINADORâ€¦$"
+€‰Rou€¹e15_Text_GraceR€i€matchIntro::
+	.string "Ah, vocÃª Ã© um fofinho!\n"
+	.string€€"Parece um PokÃ©mon querido!\l"
+	.strŒ¡"Agora me€lembro d€I€ vocÃª!$"
+
+Route15_Text_OliviaRematchIntro::
+	.stri€g€Õ"Crio PokÃ©mon para pr€}€teÃ§Ã£o\n"
+	.string "porque moro sozinha.\p"
+	.string "Isso nÃ£o€µmudou.$"
+
+Rout€15_T€x€©_ErnestRema€€chIntro::
+	.string "Ei, garoto! Va€­os!\n"
+	.str€ıng "Peguei estes do um perdedor!À½AlexRematchIntro€¹:
+	.string "Vai€Íter que entregar tod€í o seu dinheiro\n"
+	.string €©quando perd€Ár para mim, garot€½!$"
+
+Route15_Tex€¡_CeliaRem€átchIntro::
+	.string "O qu€Í estÃ¡ rolando de le€±al?\n"
+	.stri€Ég "Trocar PokÃ©mon,€‰cla€¹o.$"
+
+Route15_T€…xt€-YazminRematchIntro::
+	.string "Quer jogar com meus PokÃ©mon\n"
+	.string "de €)ovo?$"
+
+Route15_Text_MyaRematchIntro::
+	.string "MYA: Oi, a gente nÃ£o para€õde se encontrar,\n"
+	.string "€ÉÃ£o Ã©?\p"
+	.string€m"Pode me ajudar a treinar\n"
+	.string "meu irmÃ£ozinho de novo?$"
+
+Route15_Text_RonRematchIn„Åo::
+	.string "RON:€yMinha irmÃ£ ficou\n"
+	.string "mais forteâ€¦$"
+
+Route16_Text_LaoRematchIntro::
+	.string "O que €¹ocÃª quer?$"
+
+R€½ute16_Text_KojiR€ÉmatchIntro::
+	.stri€¹g "Belo BIKE!\n€
+	.string "Passa logo pra cÃ¡!$"
+
+Route16_Text_LukeRematchIntro::
+	.€ıtring "Saia para brincar, ratinh€Õ.\n"
+	.string "Vou tra€ùar vocÃª bem!$"
+
+Route16_Text_H€)deoRematchIntro::
+	.string "Ei, espera um pouco!\n"
+	.string "NÃ£o me chama€­e depois sai€c€…rr€€ndo!$"
+
+Route16_Text_CamronRematchIn€Áro::
+	.string "Es€Áou com fome e de „…u €‰umo€É!\n"
+	.string "Prec€™so muit€ €e um sac€å de pancadas!$"
+
+Route16_T€xt_Ruben€ematchIntro::
+	.string "Ei, aÃ­!\n"
+	.string "Vamos nos divertir bastan„µ!$"
+
+Route16_T€ıxt_JedRematchIntro::
+	.string "J€ÉD: VocÃª veio ver o€ånosso\n"
+	.string "amor, q€íe nÃ£o conhece limites?$"
+
+R€i€ute16_Text_LeaRematchIntro::
+	.string "LEA: Ã€s vezes, a in€ensidade€d€å\n"
+	.string "nosso amor m€ €¥ssusta.$"
+€‰Rou€­e17_Text_Rau€%€RematchIntro::
+	.string "Eu jÃ¡ disse, nÃ£€Å dÃ¡ para enriquec€İr\n"
+	.string "rÃ¡pido b€t„hando coˆ±a crianÃ§as.$€
+
+Route17_Text_IsaiahRematchIntro::
+	.string "Tenho muito orgulho do€!€meu corpo, garoto.\n"
+	.string "Vamos!$"
+€‰Rou€©e17_Text_Vi€­gilRematchIn€I‚ro::
+	.string "EstÃ¡ passeando?$"
+
+Route17_Text_BillyRematchIntro::
+	.string "Somos BIKERS!\n"
+	.string "Dominamos €…s €€stradas, cara!$"
+
+Route17_Text_Ni€IolasRematchIntro::
+	.string "O VOLTORB vai eletrificar vocÃª\n"
+	.string "seriament€ hoj€!$"
+
+Route17_Text_ZeekRematchIntro::
+	.string "Subi de nÃ­vel meus€¡PokÃ©mon,€‰mas€e€!€es\n"
+	.string "nÃ£o evoluem de jeito nen€]um. Por quÃª?$"
+
+Route17_Text_JamalRematchIntro::
+	.string "Caramba! Preciso mesmo me ex€rcit€©r\n"
+	.stri€¥g "e perde€	€ essa gordura!$"
+
+Route17_Text_Core€ƒRematchIntro::
+	.string "Seja um rebelde!$"
+
+Route17_Text_JaxonRematchIntro::
+	.string "Pois Ã©, que BIKE legal!\n"
+	.string "Como€€ele se comporta?$"
+
+Route17_Text_W€¡lliamRema€€chIntro::
+	.string "Sai daqui, ga€oto!\n"
+	.string "Estou exausto!$"
+
+Route18_Text_WiltonRematchIntro::€M€	.string "Tenho verificado cada Ã¡rea de\n"
+	.string€m‚"mato em busca de novos PokÃ©mon.\p"
+	.string "Mas nem sempre Ã© fÃ¡cilâ€¦$"
+
+Route18_Text_RamiroRematchIntro::
+	.string "Ku€Ùuuukukukoo!\n"
+	.string€™"Meu ca€%‚to de pÃ¡ssaro estÃ¡ melhorando?$"
+
+Route18_Text_JacobRematchIntro::
+	.string "JÃ¡ avisei antes, este Ã© o€Åmeu\n"
+	.string "t€ÍrritÃ³rio!\p"
+	.stri€©g "NÃ£o que„Ù vocÃª por aqui.$"
+
+Rou€™e19_Tex€å_RichardRematchIntro::
+	.s€A€ring "Estou quase aquecido para\n"
+	.string "sair€Mpara nadar.$"
+
+Route19_Text_ReeceRematchIntro::
+	.string "Espera! Calma!\n"
+	.string€©"E se vocÃª€İtiver um ataque cardÃ­ac€e€?$"
+
+Route19_Text_MatthewRematchIntro::
+	.string "Eu adoro€n€Q€dar!\n"
+	.string "Acho que vocÃª Ã© do tipo que surfa€Õ$"
+
+Route19_Text_Dougl€ÕsRematchIntro::
+	.stri€g€€"O que tem alÃ©m do horizonte?\n"
+	.s„E€ing "VocÃª jÃ¡ viu?$"
+
+Route19_Text_DavidRematchIn„Áo::
+	.string "Ten€‰ei „õrgulhar atrÃ¡s de PokÃ©mon de €Íovo,\n"
+	.string "ma€‘ nÃ£o€!€deu certo, como antes.$"
+
+Route19_Text_To€€yRematchIntro::
+	.string "Olho para o m€‘r par€M€ esquecer\n"
+	.string "todas as coisas ruins que aco€A€teceram.\p"
+	.string "â€¦Como perder para vocÃª d€€ Ãºltima vez!$"
+
+Route19_Text_AnyaRem€mtchIntro::
+	.string "VocÃª sempre pode andar no seu\n"
+	.string "PokÃ©monâ€¦\p"
+	.string "Pa€Y€ece tÃ£o relaxante.\n"
+	.string "Posso ficar com ele se€I€eu vencer?$"
+
+Route19_Text_AliceRematchIntro::
+	.st€½ing "Nadar Ã© Ã³€µimo!\n"
+	.stri€µg "Queimaduras€­de sol nÃ£o €­Ã£o!$"
+
+Rout€Õ19_Text_AxleRematchInt€Y€o::
+	.string "Essas Ã¡guas sÃ£o traiÃ§oeiras!\n"
+	.stri€åg "VocÃª nÃ£o deveria volt€e€r aqui!$"
+
+Route19_Text_ConnieRematchIntro::
+	.string "Nad€Ái aqui com meus a€E‚igosâ€¦\n"
+	.string "Estou cansadaâ€¦\l"
+	.string "Precisamos mesmo batalhar de novo?$"
+
+Route19_Text_LiaRematchIn€-€ro::
+	.string "LIA: VocÃª sabe que meu irmÃ£€õ acabou\n"
+	.string "de se tor€a€!‚ TREINADOR, nÃ©?\p"
+	.string "Quero ajudÃ¡-lo a melhorar, entÃ£o\n"
+	.string "preciso da sua ajuda de nov€a€.$"
+
+Route19_Text_LucRematchIntro::
+	.string "LUC: Minha €rmÃ£€1€mais velha me ensinou\n"
+	.string "tudo sobre€­PokÃ©mon.\p"€‰	.s€Åring "SerÃ¡ que es€=€ou melhor?$"
+
+Route20_Text_BarryRematchIntro::
+	€Éstring "A Ã¡gua Ã© „‰sa €€qui.\n"
+	.string "HÃ¡ muita gente€n€M€dando.$"
+
+Route20_Text_ShirleyRematchIntro::
+	.strin€¡ "EstÃ¡ c€)€m inveja de eu estar\n"
+	.string "de fÃ©ria€… e„!€SEAFOAM?$"
+
+Route20_Text_TiffanyRematchIn€±ro::
+	.string€•"Adoro€…bo€ar aqui com os peixes\n"
+	.string "entre as ondas.$"
+
+Route20_Text_Ir€‘neRem€¥tchIntro::¨V€	€cÃª tambÃ©m estava de fÃ©rias?$"
+
+R€!ute20_Text_DeanRematchIntro::
+	.string "Olhe meu fÃ­sico!\p"
+	.string "Es€±Ã¡ ainda mais„	orte\n"
+	.string "do que antes!$"
+
+Route20_Text_DarrinRematchIntro:€€
+	.string "Por que vocÃª estÃ¡ mo€Åtado em um PokÃ©mo€]€?\n"
+	.string "VocÃª ainda nÃ£o aprendeu a nadar?$"
+
+Rou€e20_Text_RogerRematchIntro::
+	.string "Vim montado no meu PokÃ©mon€€VOADOR.$"
+
+Route20_Text_NoraRematchIŒ)€::
+	.string "Meu namorado me deu pÃ©rolas g€‘andes€i\n"
+	.string "E elas cresceram!$"
+
+Route20_Text_MissyRematchIntro::
+	.string "Nadei daqui d€	€ CINNABAR ISLAND.\n"
+	.string "NÃ£o€©foi fÃ¡cil,€‚como eu disse.$"
+
+Route20_Text_MelissaRematchIntro::
+	.string "CINNABAR, no oeste, tem um LABORATÃ“RIO\n€
+	.s€u€ring "para PokÃ©mon.\p"
+	.string "Meu papai trabalha lÃ¡.$"
+
+Rˆe21_North_Text_RonaldRematchIntro::
+	.string "VocÃª quer saber se os€I€peixes\n"
+	.string "estÃ£o mordendo?$"
+
+Route21_Nor€ñh_Text_WadeRematchIntro::
+	.s€Åring "Eu peguei mu€…ta€åcoisa de novo!\n"
+	.string€€"Quer tentar mais uma vez?$"
+
+Rout€ı21_North_Text_SpencerRematchIntr€•::
+	.s€©ring "O mar€Ápurifica meu corp€-€ e minha alma!$"
+
+@ Unused trainer from RB t€Åat had a rematch i€Ñtro added
+Route21_Nor€©h_Text_CueB„…lR€½matchIntro::
+	.s€e‚ring "Hoje tambÃ©m vim nadar,\n"
+	.string "cara!$"
+
+Route21_South_Text_JackRematchIntro::
+	.string "Peguei meus PokÃ©mon n€á mar.\n"
+	.string "Ã‰ ali€­que eu os tr€­ino.$"
+
+Rout€A€21_South_Text_JeromeRematchIntro::
+	.string "Agor€ est€u€…em€outro encontro\n"
+	.string "de triatlo!$"
+
+Route21_South_Text_RolandRema€±chIntro::
+	.s€€ring "Ahh!\n"
+	.string "Sinta o sˆáe o vento!$"
+
+Route21_Sou€!€h_Text_ClaudeRematchIntro::
+	.string "Ei,€•para c€m€ùisso!\n"
+	.string "VocÃª sempre€åassusta os peixes!$"
+
+Rout€™21_Sout€%_Text_NolanRematchIntro::
+	.string "Fique comigo atÃ© eu fisgar algo!$"
+
+R€ute21_North_Text_LilRematchIntro::
+	.string "LIL: HÃ£? Batalha de €M€ovo?\n"
+	.string "IAN, vocÃª nÃ£o consegue fazer iss„)€sozinho?$"
+
+Route21_North_Text_IanRematchIn€Íro::
+	.string "IAN: €M€inha irmÃ£ ainda Ã© uma preguiÃ§osa.\n"
+	.string "Me€%€ajude a deixÃ¡-la em forma!$"
+
+Route25_Tex€á_JoeyRematchIntro::
+	.str„•g "NÃ£€Å vou perder enquan€¡o estiver€€aqui!$"
+
+Route25_Text_DanRematchIntr€á::
+	.string "Papai me lev€Åu a uma festa incr€-€­vel no\n"
+	.string "S.S. ANNE, em VERMILION€ùCITY.$"
+
+Route25_Text_FlintRema€%‚chIntro::
+	.string "Sou um cara legal.\n"
+	.string "Tenho uma namorada!\p"
+	.string "Vou mostrar para ela €i€ quanto\n"
+	.string "sou legal, com certeza desta vez!$"
+
+R€=€ute25_Text_KelseyRematchIntro::
+	.string "Oi!\n"¨	€Meu namorado Ã© legal!\l"
+	.string €ÍMeu condicionamento €™stÃ¡ Ã³€-€imo hoje!$"
+
+Route25_Text_ChadRematchIntro::¨íEu tive uma sensaÃ§Ã£oâ€¦\n"€‰	.s€€ring "Eu sabia que devia batalhar com€I€vocÃª!$"
+
+Route25_Text_HaleyRematchIntro::
+	.string€ñ"Minha amiga tem muitos PokÃ©€€on fofos.\n"
+	.string "Estou morrendo d€Ù inveja!$"
+
+Route25_Tex€%€_FranklinRematchIntro::
+	.string "Acabei d€© treinar no€m‚MT. MOON,\n"
+	.string "mas ainda tenho energia de sobra!$"
+
+Route25_Text_NobRematchIntro::
+	.string "Um POKÃ©MANÃACO mora n€1€ cabo.\n"
+	.string "VocÃª jÃ¡ viu a coleÃ§Ã£o€dele?$"
+
+Route25_Text_WayneRematchIntro::
+	.string "VocÃª vai ver€õo BILL de novo?\n"
+	.string "P„•meiro,€Ébatalha!$"
+
+Route24„ext_Shan€ÅRematchIntro::
+	.s€-ring "Eu vi o seu feito da grama!$"
+
+Route24_Text_EthanRematchIntro::
+	.stri€g "C€r€ƒo!\n"
+	.string "Vou pisotear vocÃª!$"
+
+Route24_Text_ReliRematchIntro::
+	.string "VocÃª sempre parece tÃ£o ocupadoâ€¦\n"
+	.string "NÃ£€€ estÃ¡ cansado?$"
+
+Route24_Text_TimmyRem€1€tchIntro::
+	.string "VocÃª realmente deve gos€€ar de vir Ã \n"
+	.string "NUGGET B€-€IDGE.$"
+
+Route24_Text_AliRematchIntro::
+	.st€µing "A nossa b€talh€‰â€¦€p¬ÑMesmo eu sendo o segu€do d€Ñ fila,\n"
+	.string "e€‘a o m€•lhor, €…Ã£€Å era?$"
+
+Route24_T€x€1_CaleRematchIntro::
+	.string "As pessoas chamam isto de\n"
+	.string "NUGGET B€ùIDGE!\p"
+	.string "VocÃª jÃ¡ no€‰ ve€€ceu, entÃ£o nÃ£o\n"
+	.string "pode fazer€‰o d€-€safioâ€¦\p"
+	.string "â€¦Mas pode batalhar c€õm\n"
+	.string "a gente de novo€½$"
+
+OneIsland_Tr€asur€m€Beach_Text_AmaraRematchIntro::
+	.string "Deitada, embalada p€Élas ondasâ€¦\n"
+	.s€Ñring "Nem percebo o t€Õmpo passarâ€¦$"
+
+OneIs€…an€Ñ_KindleRoad_Text_Mari€ÑRematchIntro::
+	.stri€¡g "O temp€€ estÃ¡ lindo!\n"
+	.string "Vou te€tar nÃ£o€estragar€‰iss€}€.$"
+
+OneIsland_KindleRoad_Text_AbigailRematchIntro::
+	.string "M„Ñha queimadura de sol €‘stÃ¡ €oendoâ€¦$"
+
+OneIsland_KindleRoad_Text_FinnRematchIntro::
+	.string€•"A mon€½anha do pÃ¡ssaro€e€de fogo lanÃ§a\n"
+	.string "uma sombra enormeâ€¦$"
+
+OneIsl€Õnd_KindleRoad_Text_Gar€™ettRema€€chIntro::
+	.string "Tenho a forte€!sensaÃ§Ã£o de que\n"
+	.string "posso vencer desta vez!$"
+
+OneIsland_Kindl€uRoad_Text_TommyRematchIntro::
+	.string "Espera! Espera um pouco!\n"
+	.string "Tenho certeza de€¥que fisgue€¡ um grand€é!$"
+
+OneIsland_KindleRoad_T€xt_S€!€aronRematchIntro::
+	.string "VocÃª vai me€™ajudar €Ño meu\n"
+	.string "tr€…in€™ de nov€­?$"
+
+OneIsla€Y…d_KindleRoad_Text_TanyaRematchIntro::
+	.string "Ainda nÃ£o perdemos um Ãºnico dia de\n"
+	.string "treino!$"
+
+OneIsland_KindleRoad_Text_SheaRematchIntro::
+	.string "Todo dia de manhÃ£, antes do cafÃ©,\n"
+	.string "na€Éo ao redor desta il€™aâ€¦\l"¨T€ñÃªs vezes!$"
+
+OneIsland_Kindl€áRoad_Text_HughRematchIntr€::
+	.string "Vista-se adequadamente para a batalha!\n"
+	.string "T€…re€¥essa roupa€‘frÃ­v€©la, eu diss€Í!$"
+
+OneIsland_Kindl€±Road_Text_Bry€UeRematchIntro::
+	.string "Sabe, tudo tem gosto melhor\n"
+	.string "quando vocÃª estÃ¡ €o ar liv€©e.$"
+
+OneIs€iand_KindleRoad_Text_ClaireRematchIntro::
+	.string "Comi demais de novo, entÃ£o vocÃª\n"
+	.s€€ring "quer batalhar comigo para se€‘exerc€Ñtar?$"
+
+OneIsland_Kin€€leRoad_Text_KiaRematchIntro::
+	.string€í"KIA: Meu irmÃ£o mais velho €Y eu formamos\n"
+	.string "uma combinaÃ§Ã£o incrÃ­vel!\p"
+	.string "NÃ£o vamos perder de€İta vez!$"
+
+OneIsland_Kin€l€%€Road_Text_MikRematchIntro::
+	.string "MIK:€…Ju€™tos com€1a KIA, nÃ£o temos\n"
+	.string "medo de nada!\p"
+	.string "Vamos provar isso a€%vocÃª desta vez!$"
+
+ThreeIsland_BondBridge_Text_NikkiRematchIntro::
+	.stri€‘g "Va€1€os batalhar de novo?$"
+
+ThreeIsland_BondBridg€½_Text_VioletRema€9€chIntro::
+	.string "De onde vocÃª veio e para o€¡de\n"
+	.s€éring "estÃ¡ indo?$"
+
+ThreeI€Y€land_BondBridge_Text_AmiraRematchIntro::
+	.string "Em b„v€€ quero nadar\n"
+	.string "sem a minha€…bo€€a.$"
+
+ThreeIsland_BondBridge_Text_Alexi€i€RematchIntro::
+	.string "Oba, oba!\n"
+	.string "PokÃ©mon!$"€
+ThreeIsland_BondBridge_Text_TishaRematchIntro::
+	.string "Ah, nÃ£o, €u€‰jÃ¡€ınÃ£o disse?\n"
+	.string "Por fav„å, fique longe de mim!$"
+
+T€e€reeIsland_BondBridge_Text_JoyRematchIntro::
+	.string "JOY:€­NÃ³s ficamos€ímais fortes!\n"
+	.string "Mu€1€to, muito mais!$"
+
+ThreeIsland_BondBridge_Tex€_MegRema€€chIntro::
+	.string "MEG: VocÃª nÃ£o pod€€ vencer a gente hoje!$"
+
+FiveIsla€)€d_WaterLabyrinth_Text_AlizeRematchIntro::
+	€}€string "Ah, olÃ¡!\p"
+	.string "VocÃª estÃ¡ criando seus PokÃ©mon€¹em um\n"
+	.stri€€g "ambiente bom?$"
+
+FiveIsland_ResortGo€­geous_Text_D€‰isy„¡matchIntr€•::
+	.s€Q€ring "Com estas mÃ£os, vou criar\n"
+	.string "minha v€]€tÃ³ria hoje.$"
+
+FiveIsland_ResortGorgeous_Text_CelinaRem€•tchInt€ùo::
+	.string "Preciso repetir?\€¥"
+	.string€•"Estou€‰ten€M€ando pintar.\l"
+	.string "Por favor, saia da minha v€åsta!$"
+
+FiveIsland_ResortG€rgeous_Text_RaynaRematchIntro::
+	.string "NÃ£o fiz nenhum progress€)€â€¦\n"
+	.string "Ainda nÃ£o consigo achar o€€Ã¢ngulo certoâ€¦$"
+
+FiveIsland_ResortGo€İgeous_Text_JackiRematchI€­tro::
+	.stri€g€"Ah,€v€‰cÃª€±vai me dar ou„!€a chance de\n"
+	.string "medir forÃ§as co€Å vocÃª?$"
+
+FiveIsl€nd_Resor€¹Gorgeous_Text_G€]€llianRematchIntro::
+	.string "EstÃ£o quase terminando a €Åiscina\n"
+	.string€‘"para€=€os meus PokÃ©mon.\p"
+	.string "VocÃª precisa pas€…ar€…aq€‰i p€ra uma v€ásita.$"
+
+FiveIsland_Resor€İGorgeous_Text_DestinRema€õchIntro::
+	.string "Sou um bom€‚corredor.\n"
+	.string "Fiquei ainda mais rÃ¡pido!$"
+
+FiveIsland_ResortGorgeous_Text_TobyRematchIntro:€%€
+	.string "Digo, amigo!\n"
+	.string "Vamos€­aproveitar n€ñsso tempo juntos!$"
+
+FiveIsla€ñd_MemorialPillar_Text_MiloRem€‘tchIn€Éro::
+	.string "Sou €± mais velho d€)€s IRMÃƒOS PÃSSARO.\n"
+	.string "Lembra de €u€im?\p"
+	.string "Isso mesmo, sou quem adora\n"
+	.string "pÃ¡ss€™ros pel€ñs bicos!$"
+
+FiveIsland_Memori€álPillar_Text_ChazRematchI€Ítro::
+	.string "Sou €Å do meio dos IRMÃƒ€™S\n"
+	.€±tring "PÃSSA€U€O.\p"
+	.string "Sou quem adora as asas.\n"
+	.string "V€M€mos batalhar de novo!$"
+
+FiveIsland_MemorialPillar_T€­xt_HaroldRem€a€tchIntro::
+	.string "Sou o mais novo dos IRMÃƒOS\n"
+	.str€…ng€)"PÃSSARO.\p"
+	.string "Adoro pÃ¡ssaros pela penugem.\n"
+	.string "NÃ£o ach€™i que v€Ñria vocÃª de novo!$"
+€¥SixIsland_€¥utcastIsla€‘d_Tex€µ_TylorRematchI„€ro::
+	.string "Continuo sem sorte ne€‰hum€Õ.\n"
+	.string "Uma bat€•lha se€Áia uma mudanÃ§a d€İ ritmo!$"
+
+SixIsland_Out€…as€u€Island_Text_MymoRematchIntro::
+	.string "Ufâ€¦ Ufâ€¦\p"
+	.stri€µg "Nadei daqui€q€do porto de SIX ISLAND\n"
+	.string "de uma vez sÃ³, de novo.$„U€
+SixIsland_OutcastIsland_Text_NicoleRematchIntro::
+	.s€ring€½"VocÃª sempre ap€¡rece enqu€õnto\n"
+	.string "estou nadando€á$"
+
+SixIsland_OutcastIsla€!€d_Text_AvaRematchIntro::
+	.string "AVA: V€¥mos ter ou€‘ra ba€±alha marinha\€µ"
+	.string "de€€2 contra 2 hoje!$"
+
+SixIsland_OutcastI€Ñland_Text_GebRematchI€¥tro::
+	.st€ing €ÅGEB: Minha irmÃ£ m€is v€€lha e eu estamos\n"
+	.string "bem mais f€ártes do que antes!$"
+
+Six€9‚sland_GreenPath_Text_JaclynRematchIntro::
+	.string "â€¦HÃ£?\p"
+	.string "Eu imagino minha casa, mas o TELEPORT\€a€"
+	.string "sempre me traz para cÃ¡!$"
+
+SixIsland_WaterPa€™h_Text_€y€oseRematchIntro::
+	.string "Ah, olÃ¡.\n"
+	.string "Uma brisa ag€ÕadÃ¡vel estÃ¡ soprando€•de nov€å.$"
+
+SixIsland_WaterPath_T€€xt_EdwardRematchIntro::
+	.string "Hehehe„estou tr€™inando €Iscondido\n"
+	.string "de novo.$"
+
+SixIsland_WaterPath_Text_SamirRematchIntro::
+	.st€€ing "O quÃª, vocÃª estÃ¡ cansado d€U€ ver\n"
+	.string "NADADORES como eu?\p"
+	.string "Ah, €±Ã£o me odeie!€n¬B€©talha comig€)€ de novo.$"
+
+SixIsland_WaterPath_Text_Denis€1€RematchIntro::
+	.string "Suspiroâ€¦\n"
+	.stri€Ùg "Meu namorado estÃ¡ o€uupado de novoâ€¦$"
+
+SixIsland_WaterPath_Text_EarlRematchIntro::
+	.string "Vamos, me diga, onde„‘icam €ñs\n"
+	.string "montanhas por €Yqui?$"
+
+SixIsland_WaterPath_Text_MiuRematchIntro::
+	.string "MIU: OlÃ¡, PokÃ©mon!\n"
+	.€Õtring "Hora de jogar d€ù novo!$"
+
+SixIsland_WaterPath_T€x€u€_MiaRematchIntro::
+	.string "MIA: OlÃ¡, PokÃ©mon!\n"
+	.string €ÉHora de batalhar de€€novo!$"
+
+SixIsland_RuinValley_Text_St„•lyRema€€chIntro::
+	.string "Parecem existi€I€ muitos segredos\n"
+	.string "ainda nÃ£o resolvidos€Áneste mundo.$"
+
+S€ùxIsland_RuinValley_Text_FosterR€¹matchIntro::
+	.€€tring "Oi, a gente nÃ£o se conheceu a€t€Ñs?\n"
+	.string "O que€‚fez vocÃª voltar?$"
+
+SixIsland_RuinValley_Text_LarryRematchIntro::
+	.string "Dizem que hÃ¡ pedras miste€iosas\n"
+	.string "nesta ilha.\p"
+	.string "VocÃª descobriu algum€… c€m€isa desde\n"
+	.string "a nossa Ãºltima vez?$"
+
+SixIsland_Rui€…Va€‰ley€T€xt_DarylRematchIntro::
+	.string "Uma revanche com vocÃª, tÃ£o alto€Ñassim!$"
+
+SixIsland_R€M€inValley_Text_HectorRematchIntro::
+	.string "ConheÃ§€u€ bem a regiÃ£o\n"
+	.string "por aqui.$"
+
+SevenIsland_TrainerTo€Ñer_Text_DarioRematchI€]€tro::
+	.string "Senti vocÃª se aproximando.$"
+
+SevenIsla€½d_TrainerTower_T€™xt_Rode€ÙteRematchIntro::
+	.stri€Ág "Em algum lugar€d€õsta ilha, PokÃ©mon\n"
+	.string€¡"peculiar€s€…es€áÃ£o dormindo.$"
+
+SevenIsl€ñnd_SevaultCanyon_Entrance_Tex€%_MiahRematchIntro::
+	.string "Kyahaha!\p"
+	.string "Voltar nÃ£o vai mudar €íada.\n"
+	.string "Vou jogar €‚ocÃª para longe sem esforÃ§o!$"
+
+SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro::
+	.string€±"OlÃ¡! VocÃª „Ñ membro do meu\n"
+	.s€Ñring "fÃ£-clube, nÃ£o€	€Ã©?$"
+
+SevenIsland_SevaultCanyon_En€ranc€u_Text_NicolasRematchIntro::
+	.string "Esta ilha Ã© espalhada demaisâ€¦\n"
+	.string "Patrulhar €]€ lugar Ã© um sacoâ€¦$"
+
+SevenIsland_SevaultCanyon_Entran€Åe_Text_MadelineRem€…tchIntro::
+	.string "NÃ£o perdoo quem maltrata\n"
+	.string "PokÃ©mon!$"
+
+SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro::
+	.string "EVE: Vou fazer dupla com JON e\n"
+	.string "batalhar junt€… d€½ novo.$"
+
+SevenI€‚land_SevaultCanyon_Entrance_Text_JonRematchIntro::
+	.string "JON: Quando estou com EVE, parece que\n€q€
+	.string "nunca poderÃ­amos perder, jamais.$"
+
+SevenIsland_S€¡vaultCany„ñ_Text_CyndyRematchIntro::
+	.s€r€Éng "Vamos ter outra€Ùbatalha.\n"
+	.string "M€©u condicion€	mento estÃ¡ em plena forma!$"
+
+SevenIsland_SevaultCanyon_Text_EvanR€ùmatchIntro::
+	.string "NÃ£o imp„ata se vocÃª tem o PokÃ©mon\n"
+	.string "mais forteâ€¦\p"
+	.string "NÃ£o significa nada se€v€€cÃª nÃ£o\n"
+	.string "souber usÃ¡-los d€‰rei„y!$"
+
+SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
+	.string "Trabalho para proteger o me€o am€Ùiente.\n"
+	.string "Em €•roca, €ù natureza me protege!$"
+
+SevenI€land_SevaultCanyon_Text_KatelynRematchIntro::
+	.string "Sempre que nos €åncontramos, vocÃª usa\n"
+	€¥string "es€€es tÃªnis chamativos.$"
+
+SevenIsla€Éd_SevaultCanyon_Tex€u€_LeroyRematchIntro::
+	.string "VocÃª deve ter ficado mais fort€….\€á"
+	.string "Deixe-me bata€Uhar com vocÃª, por favor!$"
+
+SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
+	.s€œring "Recebi a melhor educaÃ§Ã£o possÃ­vel\n"
+	.string "para me tornar tÃ£o forte.\p"
+	.string "NÃ£o vou perder desta vez.\n"
+	.string "Com certeza, nÃ£o!$"
+
+SevenIsland_SevaultCanyon_Text_LexRematchIntro::
+	.string "LEX: Minha querida NYA, juntos\n"
+	.string "vamos vencer com certeza!$"
+
+SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
+	.string "NYA: NÃ£o vou atrapalhar meu mentor\n"
+	.string "LEX! Vamos vencer!$"
+
+SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
+	.string "VocÃª descobriu algo sobre\n"
+	.string "esta cÃ¢mara de pedra?$"
+
+SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
+	.string "Diz-se que um PokÃ©mon mÃ­stico dorme\n"
+	.string "aqui dentro.$"
+
+SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
+	.string "Minha professora estÃ¡ me ensinando\n"
+	.string "a pintar mais.$"
+
+SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
+	.string "Hoje, alÃ©m da nossa aula,\n"
+	.string "viemos ver a cÃ¢mara de novo.$"
+ü$ëczp'Ä1åK

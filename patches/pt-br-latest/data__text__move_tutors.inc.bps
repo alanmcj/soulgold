@@ -1,0 +1,229 @@
+BPS1h»#¼€X€Este€g€©lpe sÃ³ pod€ ser aprendido\n"
+	.string "uma vez. Tudo bem?$"
+
+MoveTutor_Text_Swagg€ñrTeach:
+	.string "Hehe! Meu P€¡kÃ©mon Ã©€demais!\n"
+	.string "Ã‰ mais legal que qualquer PokÃ©mon!\p"
+	.string€é"Eu estava me exibindo, che€yo de\n"
+	.string "marra, quando o PRESIDENTE\l"
+	.string "me deu uma bronca.\p"
+	.string "Isso €…ir€•u toda€™a minha€marra.\p"
+	.string "Se quiser, posso ensinar o golpe\n"
+	.string €¡SWAGGER a€©um dos seus€E€PokÃ©mon.$"
+
+MoveTutor_Text_SwaggerDeclined:
+	.str„ıg "Como assim, nÃ£o? NÃ£o conseg€Ñe\n"
+	.string "entrar€‰no €spÃ­ˆ¥o da coisa8€ÅCerto, qual PokÃ©m€±n quer\n"
+	.s€…ri€Ug "aprender a SWAGGER?$"
+
+MoveTutor_Text_SwaggerTaught:
+	.string "Daqui em diante, vou€Íelogiar meus\n"
+	.st€m€ing "PokÃ©mon sem marra.$"
+
+MoveTutor_Text_RolloutTeach:
+	.s€¥ring "Sabi€Í que dÃ¡ para ir daq€…i\€¹"
+	.string "bem€l€€nge nessa direÃ§Ã£o\l"
+	.string "sem mud€r„1€e direÃ§Ã£o?\p"
+	.string "Talvez eu atÃ© cons€5ƒga rolar\n"
+	.string "por esse caminho.\p"
+	.string "SerÃ¡ que seu PokÃ©mon tambÃ©m\n"
+	.string "vai querer rolar?\p"
+	.string "Posso ensinar €µ golpe ROLLOUT€‘a um\€"
+	.stri€g€…"d€€les, se quiser.$"
+
+MoveTutor_Text_Ro€éloutDeclined:
+	.string "NÃ£€‰ pr„±isa ter vergo€±ha.\n"
+	.stri€E€g "Vamos rolar!$"
+
+MoveTutor_Text_RolloutWhichMon:€­	.string "Eh€‘he, c€U€aro! Seria Ã³timo se o\n"
+	.string "PokÃ©mon ficasse p€E„recido comigo.$"
+
+MoveTutor_Text_RolloutTaught:
+	.string "Rolar na grama me deixa\n"
+	.string "feliz. Vamos, vamos rolar!$"
+
+MoveTutor_Text_FuryCutterTeach:
+	.string "Existe um g€)€lpe que fica mais forte\n"
+	.string "quando€v€ÉcÃª o usa vÃ¡rias v€€zes seguidas.\p"
+	.string "Ã‰ um €M€olpe do tipo INSETO, e Ã©\n"
+	.string "incrivelmente€y€legal.\p"
+	.string "Ele se chama FURY CUTTER.\n"
+	.string "Quer€que eu e€!sine a um PokÃ©mon?$"
+
+MoveTutor_Text_FuryCutterDeclined:
+	.string "NÃ£o €I€stamos na mesma sintonia.$"
+
+MoveTutor_Text_FuryCut€5‚erWhichMon:
+	.string "Oba!\n"
+	.string "Mostre qual PokÃ©mon devo ensinar.$"
+
+MoveTutor_Text_FuryCutterTaught:€	.string "Fico animado vendo se o golpe\n"
+	.string "continua acertando €‚m sequÃªncia!$"
+
+MoveTutor_MimicTeach:
+	.string "Ah, jovem!\p"
+	.string "Eu tambÃ©m sou jovem, mas imito€n¬o€™jeito eˆ•fala d€és idosos\l"
+	.string "desta€Õcidade.\p"
+	.string "E€}€aÃ­, jovem?\n"
+	.string "VocÃª aceitaria se eu oferecesse\l"
+	.s€ring "en€‘inar € golpe MIMIC?$"
+
+MoveTutor_MimicDeclined:
+	.string "Ah, que pena! Eu€•queria€‘ensin€5r\n"
+	.string "MIMIC para o seu PokÃ©mon!$"
+
+MoveTutor_Text_MimicWhichMon:
+	.s€ring€á"Fufu! EntÃ£o Ã© o que fa€Ñei!\n"
+	.string "Me m€‰str€	€ o PokÃ©mon que\l"
+	.string "deseja€‰que€…eu€…en€Ñine.$"
+
+MoveTutor_Tex€ı_MimicTaught:
+	.string "MIMIC Ã©€u€um golpe muito profundo.\p"
+	.string "SerÃ¡ que vocÃª consegue€9€executÃ¡-lo\n"
+	.string "com a mesma perfeiÃ§Ã£€• que e€Éâ€¦?$"
+
+MoveTutor_T€x€ñ_MetronomeTeach:
+	.string "Qu€E€ro todo tipo de coisa!\n"
+	.string "Mas jÃ¡ gastei€toda„5€ minha mesadaâ€¦\p"
+	.string "NÃ£o seria legal€…se€existiss€± um feitiÃ§o\€"
+	.stri€Åg "que fizesse din„€iro aparecer quando\l"
+	.string "vocÃª€ÁbalanÃ§a um dedo?€p¬¥Se quiser,€•posso €Ínsinar ao seu PokÃ©m€±n\n"
+	.string€É"o golpe METRONOME.€p¬Dinheiro€ÕnÃ£o vai aparecer, mas€İseu PokÃ©mon\n"
+	.string€"vai€balanÃ§ar um dedo. Topa?$"
+
+MoveTutor_Text_MetronomeDeclined:
+	.s€íring "Tudo bem. Estarei aqui€ñse mudar\n"
+	.string "de idei€.$"
+
+MoveTutor_Text_MetronomeWhichMon:
+	.string "Certo! Eu vou ensina€	€!\n"
+	.string "Qual PokÃ©mon devo e€ésinar?$"
+
+MoveTutor_Text_Me€9€ronomeTaught:
+	.string "Quando um PokÃ©mon bala€ÑÃ§a o dedo\n"
+	.strin€é "como um METRONOME, coisas€Ålegais\l"
+	.string€ñ"acontecem.\p"
+	.string "NÃ£o€‰ser€‘a leg€©l se pudÃ©s€•emos\n€„
+	.string "usar tambÃ©m?$"
+
+MoveTutor_Text_SleepTalkTeach:
+	.string "Hmpf! Minha esposa depende de\n"
+	.string "HIDDEN POWER para ficar acordada.\p"
+	.string "El€± deveria tira€‰ um€Ecochilo como eu,\n"
+	.string "e usar SLEEP TALK.\p"
+	.string "Posso ensinar ao seu€iƒPokÃ©mon como\n"
+	.string "usar SLEEP TALK. Tem interesse?$"
+
+MoveTutor_Text_SleepTalkDeclined:
+	.string "Ah, tudo bem, tudo bem. VocÃª tambÃ©m\n"
+	.string€é"quer ficar acordado com HI€	DEN POWERâ€¦$"
+
+MoveTutor_Text_SleepTalkWhichMon:
+	.string "Ah, uma€‰cri€	nÃ§a atenciosa!\n"
+	.string "Qual PokÃ©mon devo ensinar?$"
+
+MoveTut€…r_€•ext_Sl€epTa€­kTaught:
+	.s€ring "Nu€‚ca consegui fazer o truque de\n"
+	.string "moedas da minha esposa direito.\p"
+	.string "Ficaria feliz€€se eu acertasse\n"
+	.string "atÃ©€	€enquanto uso SLEEP TALKâ€¦$"
+
+MoveT€5€tor_Text_SubstituteTeach:
+	.string "Quando vej€ o vasto€­mundo daqui\€¥"
+	.string€…"d„Ícima do telhadoâ€¦\p€¹
+	.string "Pens€¹ como seria bom€s€Á existisse\n"
+	.s€ring€]€"mais de um eu\l"
+	.string "para aproveitar todo tipo de€µvida.\p"
+	.str€µng "Claro que €¥Ã£o Ã© pos€™Ã­vel.\€™"
+	.str€€ng "Hihiâ€¦\p"
+	.string "JÃ¡ sei! VocÃª€återia interesse em\n"
+	.st€Ùing "fazer um PokÃ©mon €A‚prender SUBSTITUTE?$"
+
+MoveTutor_Text_SubstituteDeclined:
+	.string "Ah, nÃ£o?\p"
+	.string "Um PokÃ©mon pode criar€‰uma€‘cÃ³pi„€de\n"
+	.string "si mesmo com ele,€Ùsabia?$"
+
+MoveTutor_Tex€±_SubstituteWh€€chMon:
+	.string "Hihiâ€¦\n"
+	.stri€!€g "Qual PokÃ©mon devo ensinar\l"
+	.string€å"SUBSTITUTE?$"
+
+MoveTutor_€±ext_Substitut„€aught:
+	.string "NÃ³s, seres humanos, d€€vemos aproveitar\n"
+	.string "a nossa v€…da€a€M€ mÃ¡ximo!\p"
+	.string "Espero que vocÃª tambÃ©m pens€!€ assim!$"
+
+MoveTutor_Text_DynamicPunchTea€Éh:
+	.string "NÃ£o a€€uento mais!\p"
+	.string "Ã‰ totalmente€½sem esperanÃ§a!\€"
+	.€±tring "Sou um€‚TREINADOR do tipo LUTA,\n"
+	.string "entÃ£o nÃ£o consigo vencer o GINÃSIO\l"
+	.string "de MOSSDEEP,€p€r€m€…is€Ñque eu tente!\p"
+	.st€‰ing€"Arg€‘t! So€o„i€Soco! Soco!\n"
+	.string "Soco! Soco! Soco!\p"
+	.string "Que€f€•i, nÃ£€9€ me olhe desse jeito!\n"
+	.string "Eu sÃ³ estou€•socand€€ o chÃ£o!\p"
+	.string "Ou vocÃª qu€Y€r que eu ensine\n"
+	.string "DYNAMICPUNCH ao seu PokÃ©m€¡n?$"
+
+Mov€ÁTutor_Text_Dynami€…Pu€½chDeclined:
+	.st€íing "Droga! AtÃ© vocÃª estÃ¡€åzombando de mim?\n"
+	.stri€=€g "Soco! Soco! Soco!$"
+
+MoveTutor_Text_DynamicPu€¹chWhichMon:
+	.s€Ùring "QuÃª? VocÃª quer?€€VocÃª Ã© uma boa pessoa!\n"
+	.stri€g "Q€…al€ÍPokÃ©mon devo ensina€	‡?$"
+
+MoveTutor_Text_DynamicPunchTaught:
+	.string "Quero que vocÃª venÃ§a o GINÃSIO\n"
+	.string "de MOSSDEEP com esse DYNAMICPUNCH!$"
+
+MoveTutor_Text_DoubleEdgeTeach:
+	.string "Suspiroâ€¦\p"
+	.string "O LÃDER DO GINÃSIO de SOOTOPOLIS Ã©\n"
+	.string "realmen€=€e admirÃ¡vel e encantador.\p"
+	.string "Mas isso€™tambÃ©m€•quer d€ázer que tenho\n"
+	.string€Y€"muitos rivais disputando a atenÃ§Ã£o dele.\p"
+	.string€=€"Ele se encanta com DOUBLE-EDGE.\n"
+	.string "Eu€y€nem consegui chamar a atenÃ§Ã£o dele.\p"
+	.string "Por favor, d€Éixe-me ensinar ao s€¡u PokÃ©mo€…\n€€
+	.string "o golpe DOUBLE-EDGE!$"
+
+Mov€éTutor_Text_DoubleEdgeDeclin€I‚d:
+	.string "Ahâ€¦\n"
+	.string "AtÃ© vocÃª me rejeitouâ€¦$"
+
+MoveTutor_Text_DoubleEdgeWhichMon:
+	.string "Certo, qu€Íl PokÃ©mon devo ensi€¥ar\n"
+	.st€e€ing "DOUBLE-EDGE?$"
+
+MoveTutor_Text_DoubleEdgeTaught:
+	.st€-€ing "NÃ£o vou mais viver por amor!\n"
+	.stri€g€Á"Vou me tornar fo€éte!$"
+
+MoveTutor_Text_Explo€áionTeach:
+	.string "NÃ£o €Áretendo ficar par€Ñdo no\n"
+	.string "in€‘erior€õassim para sempre.\p"
+	.string€1‚"VocÃª vai ver, vou para a cidade\n"
+	.string "e vou fazer um sucesso enorme.\p"
+	.string "SÃ©rio, vou causar€©uma\n"
+	.st€Íing "EXPLOSÃƒO de po€u€¹aridade!\p"
+	.s€ring€¡"Se vocÃª€¡ouviu iss€u€, terei prazer\n"
+	.string "em ensinar EXPLOSION ao seu PokÃ©m€ån!$"
+
+MoveTutor_Text_Explo€…io€¹Declined:
+	.str€…ng€u€"Ah! EstÃ¡ recusando porque\n"
+	.string "eu moro no interior?$€!€
+
+MoveTutor_Text_ExplosionWhichMon:
+	.str€…ng€½"Tudo bem! EntÃ£„ávai ser EXPLOSION!\n"
+	.s€ñring "Qual PokÃ©mon quer expl€i€dir?$"
+
+MoveTutor_Text_ExplosionTaught:
+	.string "Por muito€µtempo, ensinei€)PokÃ©mon a\n"
+	.string "usar EXPLOSION, mas ainda nÃ£o consegui\l"
+	.string€™"causar€€a minha prÃ³pria EXPLOSIONâ€¦\p"
+	.st€¡ing "Talv€z seja porque, no fundo,\n"
+	.string "eu prefiro ficar aquiâ€¦$"
+Ê½so¹‡úµ;ğ

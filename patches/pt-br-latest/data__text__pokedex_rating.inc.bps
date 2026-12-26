@@ -1,0 +1,227 @@
+BPS1k·R¸€h±VocÃª estÃ¡ c€rios€• sobre€c€Emo anda\n"
+	.string "a sua POKÃ©DEX?$"
+
+gBirchDexRatingText_Cancel::
+	.string "Hm?€½Ah, vocÃª nÃ£o p€‰gou€€PokÃ©mon\n"
+	.string "suficientes para€v€l€‰r a€‚pena.$"
+
+gBirchDexRatingText_SoYouveSeenAndCaught::
+	.string "Hmhmâ€¦\p"
+	.string "EntÃ£o, vocÃª €¥iu {STR_VA„A‚1} PokÃ©mon,\n"
+	.string "e capturou {STR_VAR_2} PokÃ©monâ€¦$"
+
+gBirchDexRatingText_LessThan10::
+	.string "VÃ¡ ma€És Ã s Ã¡reas com gr€ma e€‚procure\n"
+	.string "PokÃ©mon com mais atenÃ§Ã£o.$"
+
+gBirchDexRatingText_LessThan20::
+	.string "Acho€¹que vocÃª estÃ¡€p€‘gando€o jeito.´Mas, daq€Ái em diante, fica€mais€‚difÃ­cil.$"
+
+gBirchDexRatingText_LessThan30::
+	.string "Alguns PokÃ©mon sÃ³ aparecem em\n"
+	.string "ce€t„ñ Ã¡reas.\l"
+	.string "VocÃª p€µecisa ser pers€©stente.$"
+
+€•BirchD€‘xRati€ÕgText_LessThan40::
+	.s€¥ring "Bem,€p€d€Ária ter mais quan€¹idade,\n"
+	.str€‚ng "mas jÃ¡ estÃ¡ parecendo mais\l"
+	.string "uma PokÃ©dex.$"
+
+gBirchDexRatingText_LessThan50::
+	.€µtring "EstÃ¡ i€•do mui€o€İbem.\n"
+	.string "Contin€e€‘se es€a€orÃ§ando.$"
+
+gBirchDexRatingText_LessThan60::
+	.string "V€µcÃª estÃ¡ usan€-‚o alguma vara?\n"
+	.string "HÃ¡ muitos PokÃ©mon no mar.$"
+
+gBirchDexRatingText_LessThan70::
+	.string "Em vez€Íde apenas capturar P€ÉkÃ©mon,\n"
+	.string€Y€"que tal fazÃª-los evoluir tambÃ©m?$"
+
+gBirchDexRatingT€éxt_LessThan80::
+	.string "E€•ta vai€•ser um„åPokÃ©dex\n"
+	.string "fant€ı¡stica.\l"
+	.string "Ã‰ essa a s€nsaÃ§Ã£o€	que tenho.$"
+
+gBirchDexRatingText_LessThan90::
+	.string "VocÃª jÃ¡ €±oletou tantosÀ…Se€ talento€…Ã©€=‚notÃ¡vel!$"
+
+gBirchDexRatingText_LessThan100::
+	.string "VocÃª jÃ¡ visitou a ZONA SAFARI?\p"
+	.string "Dizem que€€hÃ¡ alguns PokÃ©mon que\n"
+	.string "sÃ³€¡podem ser€Åcapturados lÃ¡.$"
+€ÙgBirchDexRatingText_Les€‘Than1€…0:€€
+	.string "VocÃª finalmente chegou´EÃ  metade do caminho.\p"
+	.string "Esta Ã© uma PokÃ©dex impressionante!$"
+
+gBirchD„•Rating€Õext_LessThan120::
+	.st€Áing "Pode haver P€•kÃ©mon€‰que€Épodem ser\n"
+	.stri€g€µ"encontrados u€Íando Rock Smash.$"
+
+€•BirchD€‘xRati€gText_Le€ÅsThan130::
+	.strin€™ "VocÃª€‰dev€a‚ria conseguir mais PokÃ©mon\n"
+	.string "trocando com outras pessoas.$"
+
+gBirchDexRatingText_LessThan140::
+	.string "Ouvi€½falar de PokÃ©mo€‘ que €volu€€m\n"
+	.string "quando passam a ama€¥ totalment€¡\l"
+	.str€Ång "seus treinador„)€.$"
+
+gBirchDexRatingText_LessThan150::
+	.st€éing "Eu nÃ£o fazia ideia de€¹que havia tanta€\n"
+	.string "espÃ©cies de PokÃ©mon nesta\l"
+	.string "regiÃ£o.$"
+€ÙgBirchDexRatingText_Les€Q€Than160::
+	.string "Ã€s vezes, alguns PokÃ©mon aparec€Ém\n"
+	.string "em g€a€ade nÃºmero, como surtos.\p"
+	.string "NÃ£o perca oportunidades\n"
+	.string "como essas.$"€
+gBi€]€chDexRatingText_LessThan170::
+	.string "DÃ¡ para ter uma€©ideia muito€	€boa dos\n"
+	.string "PokÃ©mon desta€‚regiÃ£o\l"
+	.string "olhando a sua PokÃ©dex.$"
+
+gBirchDexRatingText_LessThan180::
+	.string "Eu dir€Ía que vocÃª jÃ¡ pode€Éser\n"
+	.string "um€™profess€]r PokÃ©mon, e um bom\l"
+	.string "tambÃ©m!$"
+
+gBirchDexRatingText_LessThan190::
+	.string€"Com€A€uma PokÃ©dex tÃ£o completa,\n"
+	.string "vocÃª Ã©€…um€­verdadeiro p€€ofissional!$"
+
+gBirchDexRatingTex€Ù_LessThan200::
+	.string€‰"Vo€‘Ãª es€©Ã¡ muito pe€€to de completar\n"
+	.string "esta PokÃ©d€	€x.\l"
+	.string "Eu sinto isso no fu€€do do coraÃ§Ã£o!$"
+
+gBirchDexRati„Q€Text_DexCompleted::
+	.string "ParabÃ©ns!\n"
+	.string €åSua PokÃ©dex estÃ¡ complet€M€!$"
+
+gBirchDexRatingText_OnANationwideBasis::
+	.stri€]ƒg "Hmhmâ€¦\n"
+	.string "Em termos nacionaisâ€¦\p"
+	.string "VocÃª viu {STR_VAR_1} PokÃ©mon,\n"
+	.string "e capturou {STR_VAR_2} PokÃ©monâ€¦$"
+
+@ FRLG
+
+P€ÅkedexRating_Text_H€½wIsPokedexComing€Y€long::
+	.string "OAK: Que bom ver vocÃª!\n"
+	.string "C„U€o estÃ¡ a sua POKÃ©DEX?\p"
+	.string "Deixe-me dar uma €±lhada.$"
+
+Pok€©dexRating_T€Ùxt_SeenXOwnedY::
+	.stri€g€…"A€Équantidade de progr€5€sso que vocÃª fez\n"
+	.string "na sua POKÃ©DEX€€Ã©:\p"
+	.string "{STR_VAR_1} PokÃ©mon v€U‚stos e\n"
+	.string "{STR_VAR_2} PokÃ©mon capturados.\p"
+	.string "{FONT_NORMAL}AvaliaÃ§Ã£o do PROF. OAK:$"
+
+PokedexRatˆÕ_Text_LessThan10::
+	.s€Áring "VocÃª ainda€‰tem€	‚muito a fazer.\p"
+	.string "VÃ¡ a cada trecho de grama que\n"
+	.string "encontrar e procure PokÃ©mo€!$"
+€	€PokedexRating_Text_LessThan20::
+	.s€!ring "Parece que vocÃª estÃ¡ no\n"
+	.string "caminho certo!\p"
+	.string "€…ei€áum dos meus AJUDANTES a H€É FLASH.\n"
+	.string€¥"NÃ£o deix€q€ de ir buscÃ¡-la!$"
+
+PokedexRating_Text_LessThan30::
+	.string€ñ"Sua POKÃ©DEX ainda precisa d„åum pouco\n"
+	.string "mais€i‚de volume!\p"
+	.string "Tente capturar outras espÃ©cies de\n"
+	.string "PokÃ©mon!$"
+
+PokedexRating_Text_LessThan40::
+	.stri€=€g "Bom, dÃ¡ para ver que vocÃª estÃ¡\n"
+	.string€…"s„©esforÃ§ando€õmuito!\p"
+	.string "Dei um dos€meus€AJUDANTES um\n"
+	.string "ITEMFINDER. NÃ£o deixe de pegÃ¡-lo!$"
+
+€okedexRating_Text_LessThan50::
+	.string "Sua POKÃ©DEX estÃ¡ indo muito\€¥"
+	.string€€"bem!\p"
+	.string "Dei um dos meus€YAJUDANTES uma\n"
+	.string "AMULET COIN. NÃ£o deixe de pegÃ¡-la!$"
+
+PokedexRating_Text_L€‘ssTha€m€60::
+	.string "Ah, vocÃª finalmente passou de 50\n"
+	.string€	€"espÃ©cies!\p"
+	.string "Dei um dos€Imeus AJUDANTES um EXP.\n"
+	.string "SHARE. NÃ£o deixe de ir buscÃ¡-lo!$"
+
+PokedexRa€¥ing_Text_L€)€ssThan70::
+	.string "Hoho! Isto estÃ¡ viran€•o uma\€‘"
+	.s€%ring "POKÃ©DEX bem respeitÃ¡vel!$"
+
+PokedexRating_Text_LessThan80::
+	.stri€g "Muito bem!\p"
+	.string "Acho que vocÃª vai capturar ainda mais\n"
+	.€‰tri€Ág "PokÃ©mon pesca„Y‚o!$"
+
+PokedexRating_Text_LessThan90::
+	.string "Maravilha! Deixe-me adivinharâ€¦ VocÃª\n"
+	.string "gosta de colecionar€Ácoisas, nÃ£o Ã©?$„Ñ
+PokedexRating_Text_L€€ssThan100::
+	.string "Estou impressio€¥ado!\n"
+	.€‰tri€¥g "Deve te€€ sido difÃ­cil de fazer!$"
+
+Poked€ÉxRating_Text_LessTh„µ110::
+	.string€…"V€ÁcÃª finalmente ch€gou €± 100 espÃ©cie€í!\n"
+	.string "NÃ£o acredito€como€vocÃª Ã© bom!$"
+
+PokedexRating_Text_LessThan120::
+	.string "VocÃª atÃ© €em a€õ formas evoluÃ­das\n"
+	.string€€"dos PokÃ©mon! Superbom!$"
+
+PokedexRa€y€ing_Text_LessThan130::
+	.string "Excelente! Troque com amigos p€‰ra\€Å"
+	.string "conseg€}ir mais!$"
+
+PokedexRating_Text_LessThan140::
+	.string "Excepcional!\n"
+	.string "VocÃª se tornou€…um€­verdadeiro p€•ofissi€5€nal!$"
+
+PokedexRating_Text_LessThan150::
+	.strˆ)€ "NÃ£o tenho mais nada a dizer!\n"
+	.string€"Ago€a vo€5€Ãª Ã© o PROFESSOR PokÃ©mon!$"
+
+PokedexRating_T€Áxt_Complete::
+	.s€…ri€Õg "Sua POKÃ©DEX estÃ¡ €¡otalmente€c€A…mpleta!\n"
+	.string "ParabÃ©ns!!$"
+
+PokedexRating_Text_NationalDexSeenXOwnedY::
+	.string "E a sua POKÃ©DEX NACIONAL Ã©:\p"
+	.string "{STR_VAR_1} PokÃ©mon vistos e\n"
+	.string "{STR_VAR_2} PokÃ©mon capturados.$„=€
+PokedexRating_Text_LookForwardToFilledNationalD€Éx::
+	.string "Estar€)€i ansioso para vÃª-lo\n"
+	.string "completa€© a POKÃ©DEX€NACIONAL!$"
+
+PokedexRating_Text_YouveCompletedDex::
+	.string "Finalment€‰â€¦€p¬½VocÃª finalmente€•comple€…ou€aƒa\n"
+	.string "POKÃ©DEX!\p"
+	.string "Ã‰ magnÃ­fico!\n"
+	.string "Realmente, isto Ã© uma faÃ§anha fantÃ¡stica!$"
+
+PokedexRating_Text_Wroooaaarrr::
+	.stri€Y€g "Wroooooooaaaaaarrrr!$"
+
+PokedexRating_Text_ThankYouMˆ•DreamR„U€lity::
+	.string "Obrigado, {PLAYER}!\n"
+	.string "Sinc€€ramente, obrigado!\l"
+	.string "VocÃª €…or€­ou o meu son„%€ realidade!$"
+
+PokedexRating_Text_LoveSeei„i€YourPokedex::
+	.string "OAK: Ah, bem-vindo!\p"
+	.string "Me€A„conte, como estÃ¡ a sua\n"
+	.string "POKÃ©DEX?\p"
+	.string "Wahaha!\p"
+	.string "Na verdade, eu sei como Ã©, mas\n"
+	.string "adoro ver mesmo assim!\p"
+	.string "Vamos verâ€¦$"
+´áË€cš¿§?

@@ -1,0 +1,1454 @@
+BPS1WÇ#ÇÄXÅùO que esÄça peÄqÄsoa faz?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LABÄÕRAT√ìRIO Pok√©mon doÄÅOÄÅKhÅçComoÄÅeÄÉsa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fazer um guia completo sobre\n"
+	.string "todos os Pok√©mon doÄUÉmundo‚Ä¶\p"
+	.string "Esse era o meu sonho!$"
+
+gFameCheckerFlavorText_ProfOak2:: @ 0x81AD1BB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoaÄeÄ√©?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGÄ%ÄT_GRAY}O PROF. OAK pode n√£o parecer grandÑ›coisa,\n"
+	.string "mas ÄÖleÄù√© a autà	Ädade em Pok√©mon.\p"
+	.string "MuitÄ›s TREINADORES Pok√©mon oÄÕt√™m\n"
+	.string "emÄâaltÄ° considerÄ—√ß√£o.$"
+
+gFameCheckeÄ=ÄFlavorText_ProfOak3:: @ 0x81AD258
+	.string "{COLÄÅRÄ}ÄBLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{COLOR DÄ	ÅRK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos\Äï"
+	.stÄÅiÄÅgÄÕ"DAISY e {RIVAL}.$"
+Ä˝gFameCheckerFlavorText_ProfOak4:ÄiÄ @ 0x81AD2B9
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠Ä)Äia e amigos?\p"
+	.string "{FONT_FEMALE}{COLÄ1ÄR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer queÄëo OAKÄëest√°ÄÒmuito\n"
+	.string "interessadÄ’ em voc√™, crian√ßa.\pÄ¡
+	.string "AqueleÄëvelhoÄ≈e j√° foi forte e\ÄaÄ"
+	.string "bonito.\p"
+	.string "Mas isso foi h√° d√©cadaÄ±.\n"
+	.stringÄ±"Ele √© s√≥ aÄÅsÄçmbraÄ…do que foi.$"
+
+gFamÄïCheckeÄEÅFlavorText_ProfOak5:: @ 0x81AD377
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que eÄ1Åsa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}EmÄïbreve,ÄÅo PROF. OAK ter√°\n"
+	.string "o pr√≥prio programa de r√°dio.\p"
+	.strinÄâ "OÄ·programa se chamar√° PROFÄUÄ\n"
+	.string "OAK'S SEMIN√ÅRIO Pok√©mon.$"
+
+gFameCheckÄaÄrFlavorText_Daisy0:: @ 0x81AD40C
+	.string "{COLOR BLUE}{SÄ—ADOW LIGHT_BLUE}O queÄÄessa pessoa faz?\p"
+	.string "{FONT_MAÄ•E}{COLOR DÄëRK_GRÄÄY}{SHADOW LIGHT_GRAY}Se voc√™ mostraÑïseus PÄÌk√©mon √† DAISY,\n"
+	.stringÄ©"ela sabe oÄ9Äquanto eles gostam de voc√™.\p"
+	.string "√Äs vÄÅzÄıs, ela at√© cuida da\n"
+	.striÄ’g "apar√™ncia de um PoÄÄ√©mon para voc√™.$"
+
+gFameCheckerFlavoÄÕText_Daisy1:: @ 0x81ÑÄ4AE
+	.string "{COLOR BLUE}{SHADOWÄEÅLIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOWÄÄLIGHT_GRAY}Mas a pessoa mais querida pelÄ±s\n"
+	.stringÄuÄ"Pok√©mon √© a DAISY, acho.$"
+
+gFameCheckerFlavorText_Daisy2::ÄÕ@ 0x81AD516
+	.stringÄ=Ä"{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoaÄÇ√©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ela cuidava dos Pok√©mon com carinÄ©o‚Ä¶\n"
+	.sÄôring "EÄ	Ça era um anjinho.\p"
+	.string "O nome daquela menininha‚Ä¶\n"
+	.string "Acho que era DAISY.$"
+
+gFamÄπCheckerFlavorTeÄ	Ät_Daisy3:: @ 0x81AD5A7
+	.string "{CÄ!ÄLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amÄ·gos?\p"
+	.string "{COLOR Ä1ÄARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF.ÄπOAK mora com osÄÄnetos\n"
+	.string "DAISY e {RIVAL}.$"Äı
+gFameCheckerFlavorText_Daisy4ÄÇ: @ 0x81AD608
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_FEMALÄ•}{COLOR DAÄâK_GÄ¡AY}{SHADOW LIGHT_ÄÂRAY}Garota de PALLET TOWN,ÄÄa DAISY\n"
+	.string "adora CH√Å tÄïdos osÄ’dias.\p"
+	.string "ElaÄ·visita a LOJA DE DEPARTAMÄÅNÄŸOS\n"
+	.string "CELADONÄ9Åpara comprar ch√°.$"
+
+gFameCheckerFlavorText_Daisy5:: @ 0x81AD69F
+	.string "{COÄ}ÅOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A gÄÅaÄ•de campe√£Äïdo CONÄ˘EST Pok√©mon\n"
+	.string "da PrÄyÄmavera √© DAISY OAK, de\l"
+	.string "PALLET TOWN!$"
+
+gFameCheckÄërFlavÄIÄrText_Brock0:: @ 0x81AD705
+	.string "{COLOR BLUE}{SÄ—ADOW LIGHT_BLUE}O queÄÄessa pessoa faz?\p"
+	.string "{COLOR DÄëRK_GRÄAÄY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon de PEWTER\Ä•"
+	.stringÄuÄ"L√çDER: BROCK\l"
+	.string "O TREINADOR Pok√©mon de pedra firmÄΩ!$"
+
+gFameCheckeÄ5ÄFlavorText_Brock1:: @ 0x81AD771
+	.string "{COLÄÅRÄ1ÄBLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favoÑ…to?\p"
+	.string "{FÄÌNT_MALE}{COLOR DARK_GRAY}{SHÄΩDOW LIGHT_GRAY}MÄïnha foÄâ√ßaÄëde voÑ≠ade de pedraÄAÇest√°\n"
+	.string "presente at√© nos meus Pok√©mon.\p"
+	.string "Meus Pok√©mon s√£o todos duros como\n"
+	.string Ä…pedra e t√™m determÄ≠na√ß√£o de aÄ±ßo.\p"
+	.striÄçg "IÄπso mesmo: todosÄ%Äos meus Pok√©mon s√£o\n"
+	.string "do tipoÄçPEDRÄç!$"
+ÄmÄgFameCheckerFlavorText_Brock2:: @ 0x81AD840
+	.string "{COLORÄaÉBLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}N√£o tem muitos TREINADORES Pok√©mon\n"
+	.stringÄù"s√©riosÄ°por aqui.ÄÅp¨ïS√£o tÄUÄdos como CA√áADORES DE\n"
+	.string "INSETOS, sabe, s√≥ÄÄamadores.\p"
+	.string "Mas o BROCK doÄ!ÄGIN√ÅSIO PEWTER n√£o\n"
+	.string "√© nadaÄ±assim, de jeiÄÖo Ä!Äenhum.$"
+
+gFameCheckerFlavorText_Brock3::Ä5É@ 0x81AD908
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK √©ÄÅlÄÌgal. Ele n√£o √© s√≥ forte.\ÄÄ"
+	.string "As pessoas gostam e o respeÄuÉtam.\p"
+	.string "Quero me tornar um L√çDER DE GIN√ÅSIO\n"
+	.string "como ele.$"
+
+gFameCheckerFlavorText_Brock4:: @ 0x81AD99A
+	.string "{COLOR BLUE}{SHADOW LIÄÄHT_BLUE}O que essa pessoa faz?\p"
+	.sÄiÑring "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Oi, estou escavando f√≥sseis aqui\n"
+	.string "embaixo do MT. MOON.\p"
+	.string "√Äs vezes, o BROCK do GIN√ÅSIO PEWTER\n"
+	.string "meÄÄd√° uma m√£ozinha.$"
+
+gFameCheckerFlavoÄÅText_Brock5:: @ 0x81ADA27
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ComoÄ©essa pessoaÄ!Ä√©?\p"
+	.string "{COLOR DARK_GRAY}{SHADOWÄ›LIGHT_GRAY}O BROCK raramÄÖntÄÄ ri, mas dizem que\n"
+	.string "n√£o coÄ!Äsegue parar quando come√ßa.$"
+
+gFameCheckÄùrFlavorTÄyÄxt_Misty0:: @ 0x81ADA91
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUÄÖ}OÄ-Çque essa pessoa faz?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon de CERULEAN\n"
+	.strÄ9Üng "L√çDER: MISTY\l"
+	.string "A Sereia Moleca!$"
+
+gFameCheckerFlavorText_Misty1:: @ 0x81ADAF6
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha pol√≠ticÄ1Ä √© atacar com tudo\n"
+	.string "com Pok√©monÄ-Ådo tipo √ÅGUA!$"
+
+gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
+	.string "{COLÄ’R BLUE}{SHADOW LIGHT_BÄUÅUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MIÄÖTYÄÕ√© uma TREINADORA quÑÌvai\n"
+	.string "continuar eÑ˝luindo.\p"
+	.string "Ela n√£o vaÄ%Å perder para algu√©m como voc√™!$"
+
+gFameCheckerFlavorText_Misty3:: @ 0x81ÄÅDBD9
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.striÄÖg Ä5Å{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e Pok√©mon dÄ!É tipo √ÅGUA\n"
+	.string "s√£o comuns por aqui.\p"
+	.string "Dizem que a MISTY, do\n"
+	.string "GIN√ÅSIO CERULEAN, treina aqui.$"
+
+gFameChÄùckerFlavÑπText_Misty4:: @ÄMÄ0x81ADC72
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}DÄçzem ÄΩor a√≠‚Ä¶\p"
+	.sÄ)Äring "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOWÄÕLIGHT_GRAY}Este caboÄiÄ√© famoso para encontros.\p"
+	.string "A L√çDER de GIN√ÅSIOÄ≈MISTY tem grandes\Ä%Ä"
+	.string "esperan√ßas neste lugar.$"
+
+gFÄaÇmeCheckerFlavorText_Misty5:: @ 0x81ADCEB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{COLOR DAÄÄK_GRAY}{SHADOW LIGHT_GRAY}Dizem quÄ· a MISTY venera LORELEI\nÄÒ
+	.string "dos QUATRO DA ELITÄÄ.$"
+
+gFameCheckerFlavorText_LtSurge0::Äù@ 0x81ADÄÄ3C
+	.string "{COLOR BLUE}{SHADOW ÑÄGHT_BLUE}O que essa pessoa faz?\pÄqÄ
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©ÄŸon de VERMILION\n"
+	.stÄÄing "L√çDER: LT. SURGE\l"
+	.stringÄ≠"O AmericanoÄ]Çdo Raio!$"
+
+gFameCheckerFlavorText_LtSurge1:: @ 0x81ADDA7
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favoÑÇto?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Te digo, garoto, os Pok√©mon el√©tricos\ÄÅ"
+	.string "me salvaram durante a guerra!$"
+
+gFameCheckerFlavorTexÄÄ_LtSurge2:: @ 0x81ADE0B
+	.string "ÄôCOLOR BÄ5ÇUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando ÄyÅu estava no Ex√©rcito, o LT. SURGE\n"
+	.string "era meu comandante r√≠gido.\p"
+	.string "Ele erÄ° um chefeÄçmuitÄâ exÄÅgÄeÇnte.$"
+
+gFameCheckerFlavorText_LtSurge3:: @ 0x81ADE82
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.sÄyÄring "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LT. SURGÄ≈ era sempre famosoÄ)Äpela\n"
+	.string "sua natureza cautelosa noÄaÅEx√©rcito.$"
+
+gFameCheckerFlavorText_LtSurge4:: @ 0x81ADEEC
+	.string "{COLOR BLUE}{SHADOWÄÕLIGHT_BLUE}Como essaÄyÇpessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LT. SURGE montou as armadilhas\n"
+	.string "no GIN√ÅSIÄUÄ.\p"
+	.string "Ele colocou trancas duplas em todo lugaÄÇ.$"
+
+gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem porÄ}Åa√≠‚Ä¶\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o LT. SURGE foi piloto\n"
+	.stÄôing "quÑùdo moravÄù na Am√©ÄÖicÄ°.\p"
+	.stÑông "EleÄπusava a eletricÄŸdade gerada\n"
+	.stringÄπ"pelos Pok√©monÄçparaÄÖalÄùmentar oÄmÅavi√£o.$"
+
+gFameCheckerFlavorText_Erika0:: @ 0x81AE009
+	.string "{COLOR BLUE}{SHADOW LIGHT_BÄ˝UE}O que essa pessoa faz?\p"
+	.sÄ]Åring "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon de CELADON\n"
+	.string "L√çDÄqÉR: ERIKA\l"
+	.string "A Princesa Amante da Natureza!$"
+
+gFameCheckerFlavorText_Erika1:: @ 0x81AE072
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©monÄ	Åfavorito?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_àïY}Sou Äπstudante da artÄ• de\n"
+	.sÄ5Åring "arranjos florais.\p"
+	.string "Meus Pok√©mon s√£o exclusivamente\n"
+	.stÄâingÄï"do tiÄUÅo PLANTA.$"
+
+gFameCheckerFlavorText_Erika2:: @ 0x81AE0F3
+	.string "{COLOR BLUE}{SHADOWÄ›LIGHT_BLUE}Como essa pesÄΩoa √©?\p"
+	.striÄÅgÄ9Ä"{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRÄuÄY}Nossa L√çDER ERIKA pode ser calada,\n"
+	.string "mas √© famoÄaÉa por aqui.$"
+
+gFameCheckerFlavorText_Erika3:: @ 0x81AE15B
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_FEMALE}{COLORÄÄDARK_GRAY}{SHADOW LIGHT_GRAY}S√≥ usamosÄÄPok√©mon do tipo PLANTA no\n"
+	.stÄÅing "nosso GIN√ÅSIO.\p"
+	.string "Por qu√™? Tamb√©m os usamos para fÄÖzeÄÄ\n"
+	.string "arranjos florais!$"
+
+gÄ!ÜameCheckerFlavorText_Erika4:: @ 0x81AE1E5
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu nunca colecionaria Pok√©mon se\n"
+	.string "eles fossem feÄmÅos.$"
+
+gFameCheckerFlavorText_Erika5:: @ 0x81AE247
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Ä)Äizem por a√≠‚Ä¶\p"
+	.string "{COLOR DARK_GRÄ›Y}{SHADOW LIGHT_GRAY}DizÄùm que, sÄ%Å voc√™ espiar pelo\n"
+	.string "GIN√ÅSIO CELADON, pode muitas vezes\l"
+	.sÄÅrÄÅng "ver a ERIKA cochilando.$"
+
+gFameCheckerFlavorText_Koga0:: @ 0x81Ä]ÄE2B6
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essaÄYÜpessoa faz?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon de FUCHSIA\n"
+	.string "L√çDER: KOGA\l"
+	.string "O Mestre Ninja Venenoso$"
+
+gFameCheckerFlavorText_Koga1:: @ 0x81AE31D
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo deÄyÄPok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHÄÄDOW LIGHT_GRAY}Desespero ao horrorÄÇrastejante dos\n"
+	.string "Pok√©mon do tipo VENENO!$"
+
+gFameCheckerFlavorText_Koga2:: @ 0x81AE37D
+	.sÄârinÄmÄ "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.sÄÅring "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mesmo tendo perdidÄô, vou cÄ—ntinuar\n"
+	.string "Ñ1Äeinando segundo os ensinamentos\l"
+	.string "Ä…o KOGA, meu mestre ÄÅinja.$"
+
+gFameCheckerFlavorText_Koga3:: @ 0x81AE407
+	.string "{COLORÄUÄBLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.stringÄ5É"{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meu pai √© o L√çDER DE GIN√ÅSIO desta\n"
+	.string "cidade.\p"
+	.string "Estou treinando paraÄ—usar Pok√©mon\n"
+	.stÄaÖing "do tipo VENENO, assim como meu pai.$"
+
+gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o KOGA entendÄÄ profundamente\n"
+	.string "de medicinaÄaÄ\p"
+	.string "Ele at√© prepara rem√©dios para curar\n"
+	.ÄIÇtring "os seus Pok√©mon.$"
+
+gFameCheckerFlavorText_Koga5:: @ 0x81AE51B
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O qÄ=Åe essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}AÄÈZONA SAFARI √© enorme, n√£oÄÖacÑŸ?\p"
+	.string "O L√çDERÄÇDE GIN√ÅSIO de FUCHSIA, KOGA,\n"
+	.string "patrulha o local de vez em quando.\p"
+	.string "Gra√ßas aÄÕele, podemos brincarÄ·aqui\n"
+	.string "sabendoÄMÉque estamos seguros.$"
+
+gFameCheckerFlavorText_Sabrina0:: @ 0x81AE5E8
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{ÄEÇOLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon de AZAFR√ÉO\n"
+	.string "L√çDER: SABRINA\l"
+	.string "A MestraÄ·dos Pok√©mon PS√çQUICOS!$Ä	Ä
+
+gFameCheckerFlavorText_Sabrina1::Ä]É@ 0x81AE656
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Voc√™ conhecÄ}Ä a L√çDER DE GIN√ÅSIO\n"
+	.string "de AZAFR√ÉO?\p"
+	.string "ElaÄπusa Pok√©mon doÄÉtipo PS√çQUICO,\n"
+	.string "n√©?$"
+
+gFameCheckerFlavorText_Sabrina2:: @ 0x81AE6D7
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essaÄ	Çpessoa √©?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tenho poderes ps√≠quicos dÄ•sde\n"
+	.sÄÇring "crian√ßa.\p"
+	.string "Come√ßou quando uma colher que eu\n"
+	.string "joguei sem cuidado enÄ)Äortou.$"
+
+gFameCheckerFlavorText_Sabrina3::Ä¡@ 0x81AE762
+	.strÄÖngÄÕ"{COLOR BLUE}{SHADOWÄÕLIGHT_BLUE}Como essaÄqÄpessoa √©?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOWÄuÄLIGHT_GRAY}N√£o gosto de batalhar, mas, se quiser,\n"
+	.stringÄµ"eu mostro meuÄ!Ñ poderes!$"
+
+gFameCheckerFlavorText_Sabrina4:: @ 0x81AE7CB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}DizÄïm que Ä9Ä SABRINA consegue\n"
+	.string "se comunicar comÄ)Äos Pok√©mon\l"
+	.string "durante a batalha,Ä}Ösem falar.$"
+
+gFameCheckerFlavorText_Sabrina5:: @ 0x81AE841
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A SABRINA acabou de derrotar o\n"
+	.stringÄ]Ç"MESTRE DE KARAT√ä da casa ao lado.$"
+
+gFameCheckerFlavorText_Blaine0:: @ 0x81AE89E
+	.string "{COLOR BLUE}{SHADOW LIGHT_Ñ•UE}O que eÄŸsa pessoa faz?\p"
+	.strÄ!Ång "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GIN√ÅSIO Pok√©mon da ILHA CINNABAÄµ\n"
+	.string "ÄmÑ√çDER: BLAINE\l"
+	.string "O Mestre dos Quiz de pavio curto!$"
+
+gFameCheckerFlavorText_Blaine1:: @ 0x81AE90A
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.stringÄ	É"{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus Pok√©mon de fogo s√£o todos fortes\n"
+	.string "e prontos para um calor intensÄÕ!\p"
+	.string "Eles ÑeÉcineram todos os desafiantes!$"
+
+gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.strÄ}Ång "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nosso L√çDER, BLAINE, se perdeu\n"
+	.string "ÄΩas montanhas, maÄÖ sÄ≈ saiu bem.\p"
+	.stÄÇing "A noite caiu quando apareceu um\n"
+	.string "Pok√©mon p√°ssaro de fogo.\p"
+	.string "A luz dÄùle permiÄAÉiu que o BLAINE\n"
+	.string "voltasse s√£o e salvo.$"
+
+gFameCheckerFlavorText_Blaine3:: @ 0x81AEA59
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ComoÄÅeÄÅsÄâ peÄÄsoa √©?\p"
+	.string "{FONT_FEMALE}{COLORÄyÄDARK_GRAY}{SHADOW LIGHT_GRAY}O BLAINE, do GIN√ÅSIO CINNABAR, √©ÄqÄum\n"
+	.string "sujeito bem esquisito.\p"
+	.string "Ele vive ÄÅaÄ%Åilha desde muito antes\n"
+	.string "de o LABORAT√ìRIO ser constru√≠do.$"
+
+ÄÈFameCheckerFlavorText_BlainÄ9É4:: @ 0x81AEAEE
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}√â uma foto do BLAÄuÅNE e do\n"
+	.string "MR. FUJI.\p"
+	.string "Eles est√£o lado a lado,\n"
+	.string "com sorrisosÄëenormÄ¡s.$"
+
+gFameCheckeÄÇFlavorText_Blaine5:: @ 0x81AEB69
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.sÄQÄring "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que oÄπBLAINE s√≥ tiraÄÌos √≥culos\n"
+	.string "escuÄÜos quando est√° pensando\l"
+	.string "em novas perguntas de quiz.$"
+
+gFameCheckerFlavorText_Lorelei0:: @ 0x81AEBDF
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHÄÈDOW LIGHT_GRAY}Sou LORELEI,Ä±dos QUATRO DAÄ±ELITE.$"
+
+gFaÑıCheckerFlavorText_Lorelei1:: @Ä¡0x81AEC28
+	.strinÄ’ "{COLOR BLUE}{SHADOW ÄqÄIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_FEMALÑ1É{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ningu√©m me supera quando o assunto\n"
+	.string "s√£o Pok√©mon do tipo GELO.$"
+
+gFameCheckerFlavorText_LoÄÄelei2:: @ 0x81AEC82
+	.string "{COLORÄ·BLUE}{SHADOW LIGHT_BLUE}OÄçde eÄmÉsa pessoa nasceu?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Uma grande e poderosa TREINADORA\n"
+	.string "cresceu nesta ilha.\p"
+	.string ÄâApoÑyÅo que voc√™ at√© a conhece.\n"
+	.string "√â a LORELEI, dos QUATRO DA ELITE!$"
+
+gFameCheckerFlavÄ≈rText_Lorelei3:: @Äë0x81AÄÕD27
+	.string "{COLORÄÒBLUE}{SHADOW LIGHT_BLUE}Como Äùssa pessÄÈa √©?\p"
+	.string "{COLOR DÄ±RK_GRAY}{SHADÄ9ÑW LIGHT_GRAY}Conhecida pelo estilo de batalha l√≥gico,\n"
+	.string "calculado e frio, LORELEI\l"
+	.string "tem um segredo surpreendente!$"
+
+gFameCheckerFlavorText_Lorelei4:: @Ä≠0x81AEDAA
+	.Ä±tring "{COLORÄ5ÇBLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}SabÄëa queÄëa LORÄÅLEI tem muitos\n"
+	.string "e muitos bichinhos de pel√∫cia?\p"
+	.striÄuÉg "Toda vez que ela volta para a\n"
+	.string "ILHA QUATRO, a cole√ß√£o aumenta!$"
+
+gFameCheckerFlavorText_Lorelei5:: @ 0x81AEE51
+	.string "{COLOR BLUE}{SHADOWÄ-ÄLIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.sÄÇring "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LAPRAS dela, imagino que seja\n"
+	.string "o quÄ}Å ela conheceu quando crian√ßa.\p"
+	.string "Acredito que foi na CAVERNA GELADA\n"
+	.string "que Äçla oÄùcapturouÄ·\p"
+	.string "Talvez esseÄ%ÄPok√©mon esteja com\n"
+	.string "ela desdeÄÅent√£o.$"
+
+gFameCheckerFlavorText_Bruno0:: @ 0x81AEF25
+	.string "{COLORÄÄBLUE}{SHADOW LIGHT_BLUE}O que essÄ’ pessoa faz?\p"
+	.striÄ’g "{FONT_MALE}{COLOR DÄ©RK_GRAY}{SHÄ˘DOW LIGHT_GRAY}Sou o BRUNO, dosÄ°QUATRO DAÄ±ELITE!$"
+
+gFaÄÇeCheckerFlavorText_Bruno1:: @ 0x81AEF6C
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©monÄYÅfavorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu vivi e treineiÄÄcom meus\n"
+	.string "Pok√©mon do tipoÄÌLUTADOR!$"
+
+gFameCheckerFlavÄ°rText_BruÄ=Äo2:: @ 0x81AEFC6
+	.string "{COLOR BLUE}{SHADOW LÄÅGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{COLOR DARK_GRAY}{SHADÄ±W LIGHT_GRAY}Äıizem que o BRUNO entrou para oÄÅ\Ä≈"
+	.string "QUATROÄaÄDA ELITE por ambi√ß√£o ardente\l"
+	.string "de batalhar cÄçm osÄÅmÄÖlhÑ9Åes TREINADORES.$"
+
+gFameCheckerFlavorText_Bruno3:: @ 0x81AF04C
+	.string "{COLORÄÄBLUE}{SHADOW LIGHT_BLUE}Como essa peÄÅsÄ˘a √©?\p"
+	.string "{FONT_MALE}{ÄUÄOLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BRUNO, um veteranoÄÄ√† minha frente,\n"
+	.string "visita Ä5Ç SPA de vez em quando.\p"
+	.string "Ele vai se recuperar de les√µes, tanto\n"
+	.string "as dele quanto as dos ÄeÅeus Pok√©mon.$"
+
+gFameCheckerFlavorText_Bruno4:: @ 0x81AF0F0
+	.string "{COLOR BLUE}{SHADOWÄÄLIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.sÄ)Åring "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele √© um dos QUATROÄçDA EÄ1ÇITE.\n"
+	.string "O nome dele √© BRUNO.\p"
+	.string "Ele foi embora decepcionado ao descobrir\n"
+	.string "quÄ’ todas as BARRINHAS DEÄÅRAIVA\l"
+	.string "estavam esgotadas.$"
+
+gFameCheckerFlavorText_BÄŸuno5:: @ 0x81AF19A
+	.stÄMàing "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}At√© o BRUNO‚Ä¶\n"
+	.string "Ele treinou antes com um colega\l"
+	.string "chamado BRAWLY.$"
+
+gFameCheckerFlavorText_Agatha0:: @ 0x81AF200
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pesÄUÄoa faz?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHÄ≈DOW LIGHT_GRAY}SouÄ9Öa AGATHA, dos QUATRO DA ELITE.$"
+
+gFameCheckerFlavorText_Agatha1:: @ 0x81AF248
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}ÄÅsÄ]ÄPok√©mon do tipo FANTASMA da AGATHA s√£o\n"
+	.string "teÄÌrivelmente assustadores em rÄ·sist√™ncia.$"
+
+gFameCheckÄùrFlavorTÄ≠xt_Agatha2::ÄqÄ@ 0x81AF2B7
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essÄ1Ä pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DAÄÒK_GRAY}{SHADOW LIGHT_GRAY}AquÄÖlaÄuÄvelha tamb√©m tem um pavio\n"
+	.string "bem curto.\p"
+	.stringÄ≈"N√£o √© preciso nÄÖdaÄaÄpara deixar\n"
+	.string "aquela senhora assustadora gritaÄ°do.$"
+
+gFÄ1ÄmeCheckerFlavorText_Agatha3:: @ 0x81AF34E
+	.sÄΩring "{COLOR BLUÄ1Ä}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.strÄÖngÄı"{COLOR DARK_GRAY}{SHADOW LIGHÑ—GRAY}Na juventude, a Ä°GATHA e oÄ¡PROF.\n"
+	.stringÄ¡"OAK foram rivaisÄ°que dispuÄeÉavam\l"
+	.string "a supremacia como TREINADORES.$"
+
+gFameCheckerFlavorText_Agatha4:: @ 0x81AF3BE
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigoÄ	É?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o OAK est√° muito\n"
+	.string "interessado em voc√™,Ä1Äcrian√ßa.\p"
+	.string "Aquele velhote j√° foiÄ1Äforte e\n"
+	.string "bonito.\p"
+	.string "MasÄ%Äisso foi h√° d√©cadas.\n"
+	.string "Ele √©Äës√≥ aÄÂsombra do que foi.$"
+
+gFamÄµCheckerFlavorTÄIÄxt_Agatha5:: @ 0x81AF47C
+	.string "{COLOR BLUE}{SHAÄıOW LIGHT_BLUE}Como essa pessoaÄπ√©?\p"
+	.stringÄÄ"{FONT_FEMALE}{COLOR DARK_GRAY}{SHADÄ’W LIGHT_GRAY}Veja a AGÄyÄTHA, por exemplo.\p"
+	.string "Ela bateu o recorde de\n"
+	.striÄµg "membro maisÄÄvelho dos QUATRO DA ELITE.$"
+
+gFameCheckÄïrFlavoÄÖText_Lance0:: @ 0x81AF4FD
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu lidero os QUATRO DA ELITE.\p"
+	.string "PodeÄçme cÄÖamÄÅrÄÄde LANCE, o\n"
+	.string "TREINADOR dosÄ›drag√µes.$"
+
+gFameCheckeÄ°FlavorTexÄ©_Lance1:: @Ä9É0x81AF567
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Voc√™ÄÕsabe que os drag√µesÄyÄs√£o\n"
+	.string "Pok√©mon m√≠ticos.\p"
+	.string "S√£o dif√≠ceiÄEÇ de capturar e criar,\n"
+	.string "mas seus poderes s√£o superiores.\p"
+	.string "S√£o praticamente indestrut√≠veiÄÖ.\ÄΩ"
+	.string "N√£oÄ©h√° como seÄmÄ esperto com eles.$"
+
+gFameCheckerFlavorText_Lance2:: @ 0x81ÄeÅF641
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_FEMAÄ•E}{COLOR DÄëRK_GRÄ›Y}{SHADOW LIGHT_GRAY}EleÄïdefendÄÖ aÄeÇjusti√ßa!\n"
+	.string "√â legal, e ao mesmo tempo apaixonado!\l"
+	.string "√â o maior, LANCE!$"
+
+gFameCheckerFlavorText_LaÄ)Éce3:: @ 0x81AF6BA
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TÄÖmoÄ— um cliente, o LANCE,ÄiÄque\n"
+	.string "aparece de vez em quando.\p"
+	.string "EleÄYÄsempre compra capas.\p"
+	.string "Ser√° que ele tem muiÄÄas capas\n"
+	.string "id√™nticas em casÄ≠?$"
+
+gFameChÄ)ÇckerFlavorText_Lance4:: @ 0x81AF758
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.stringÄï"{COLOÄÅ DARK_GRAY}{SHADOW LIGHT_GRAY}Acredita-se que o av√¥ do LANCE seja\n"
+	.Äùtring "oÄ›l√≠der de um famoso cl√£Äµde\l"
+	.stringÄ©"mestres drÄŸg√µes.$"
+
+gFameCheckerFÄÈavorText_Lance5:: @ 0x81AF7ÄMÉB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pelo que ouvi, o LANCE temÄuÄum\n"
+	.string "primo que √© L√çDER DE GIN√ÅSIO\l"
+	.string "eÄŸ algum lugar distante.$Äë
+
+gFaÄIÉeCheckerFlavorText_Bill0:: @ 0x81AF83E
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHÄÌDOW LIGHT_GRAY}Afinal, o BILÄÕ √© mundialmente famÄÖsoÄÄcomo\n"
+	.string "POK√©MAN√çACO.\p"
+	.stÄÕing "Ele tamb√©m invÄyÇntou o Sistema de\n"
+	.string "Armazenamento Pok√©mon do PC.$"
+
+gFameCheckerFlavorText_Bill1:: @ 0x81AF8CA
+	.string "{COLOR BLUà)ÅSHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLORÄÅDARK_GRAY}{SHADOW LIGHT_GRAY}O BILL tem muitos Pok√©mon!\n"
+	.string "EÄ≠e tamb√©m coÄEÉeciona os raros!$"
+
+gFameCheckerFlavorText_Bill2:: @ 0x81AF929
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MAÄΩE}{COLOR DARK_GRÄÅY}{SHADOW LIGHT_GRAY}Ele √© meu neto!\p"
+	.string "Ele sempre gosÄÖouÄÄde colecionar coisas,\n"
+	.string "at√©ÄÌquando era crian√ßa!$"
+
+gFamÄEÄCheckerFlavorText_Bill3:: @ 0x81AF998
+	.string "{CÄ-ÄLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©monÄÄfavorito?\p"
+	.string "{FONT_MALE}{COÄÄOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BILLÄ¡√© POK√©MAN√çACO,Äïent√£oÄ≠ama\n"
+	.strÄÖngÄ≈"todos os tipos.\pÄÕ
+	.string "Dizem queÄ…o primeiro que ele\Äô"
+	.strÄông "capÄçurouÄaÅfoi um ABRA.$"
+
+gFameCheckerFlavorText_Bill4:: @ 0x81AFA20
+	.string "{COLOR BLUE}{SHADOW ÄâIGHÄô_BLUE}FÄqÅm√≠lia e amigos?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A terra natal doÄÅBILL √© GOLDENROD,\n"
+	.string "onde os pais dele ainda moram.\p"
+	.strÄ˝ng "Ouvi dizer que √© uma cidadeÄYÉbem\n"
+	.string "animada e agitada.$"
+
+gFameCheckerFlavorText_Bill5:: @ 0x81AFAB9
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.stringÄ!Ç"{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o BILL simplesmente n√£o\n"
+	.string "tolera leÄÖteÄÄde jeito nenhum.$"
+
+gFameCheckerFlÄYÄvorText_MrFuji0:: @ 0x81AFB0C
+	.string "{COLOR BLUE}{SHÄyÇDOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele √© muito gentil.\p"
+	.sÄ9Äring "Cuida de Pok√©mon abandonados e\n"
+	.striÄÕg "√≥rf√£os.$"
+
+gFamÄÖChÄ5ÄckerFlavorText_MrFuji1:: @ 0x81AFB76
+	.string ÄyÄ{COLOR BLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.stringÄù"{FONT_MÄÈLE}{COLOR DARK_GRAY}{SHADOWÄQÅLIGHT_GRAY}Este velhote entrou direto no\n"
+	.string "nosso ESCONDERIJO.\p"
+	.string Ä—A√≠ come√ßou a reclamÄÄr que o\n"
+	.string "EQUIPE ROCKETÄÄmaltrata Pok√©mon.\p"
+	.string "Ent√£Ä≠, estamos coÄùversandoÄÂsobre isso\n"
+	.string "coÄÄo adultos.$"
+
+gFameCheckerFlavorTÄÕxt_MrFuji2:: @ 0x81AÄπC38
+	.string "{ÄπOLOR BLUE}{SHADÄ	ÅW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{COLOR DARK_GRAY}{SHÄ5ÄDOW LIGHT_GRAY}REVISTA DE F√ÉS Pok√©mon\n"
+	.sÄ5Äring "Sorteio do grande pr√™mio mensal!\p"
+	.sÄ	Äring "O formul√°rio de inscri√ß√£o ÄÄst√°‚Ä¶\p"
+	.string "Sumiu! Foi recorÄ·ado.\n"
+	.string "Algu√©mÄMÅdeve ter se inscrito antes.$"
+
+gFameCheckerFlavorText_MrFuji3:: @ 0x81AFCE9
+	.stringÄô"{COLORÄ!ÇBLUE}{SHADOW LIGHT_BLUE}Dizem por a√≠‚Ä¶\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}OuviÄÅdÄ5Äzer que o MR. FUJI tamb√©m n√£o √©\n"
+	.stringÄ-Ä"daqui, originalmente.$"
+
+gFameCheckerFlavorÄ±ext_MrFuji4::ÄÄ@ 0x81AFD49
+	.string "{COLOR BLUE}{SHAÄMÄOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{COLORÄ	ÅDARK_GRAY}{SHADOW LIGHT_GRAY}√â uma foto do BLAINE e do\n"
+	.stringÄÅ"MR. FUJI.\p"
+	.string "Eles est√£o lado a lado,\n"
+	.string "comÄŸsorrisos enormes.$"
+
+gFÄçmeChÄEÅckerFlavorText_MrFuji5:: @ 0x81AFDC4
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ComoÄ˝essa pessoa √©?\p"
+	.string "{COÄ•OR DARK_GRÄëY}{SHÄ˝DOW LIGHT_GRAY}Editor: O t√≠midoÄùMR. FUJIÄ˝recusou\n"
+	.string "nossos pediÄΩos de entrevistaÄmÄ\p"
+	.string "Ele √© um homem gentil, adorado\n"
+	.string "eÄQÄrespeitado em CIDADE LAVENDER.$"
+
+gFameCheckerFlavorTÄâxt_ÄIÉiovanni0:: @ 0x81AFE68
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}ÄÅ ÄïQUIPE ÄyÅOCKET captura Pok√©mon de\n"
+	.string "todo o mundo.\p"
+	.string "Eles s√£o ferramentas importaÄµtes para\n"
+	.Äùtring "mÄônter a ÄÄossa empresa criminosa.\p"
+	.striÄÖg ÄUÄEu sou o l√≠der, GIOVANNI!$"
+
+gFameCheckerFlavorText_GÄÉovanni1:: @ 0x81AFF23
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Tipo de Pok√©mon favorito?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADÄ-ÄW LIGHT_GRAY}Aqueles bandidos que tomaram o Ä	Äosso\n"
+	.string "pr√©dio‚Ä¶\p"
+	.sÄÖriÄ•g "O CHEFEÄ9Ädeles disse que procurava\n"
+	.string "Pok√©monÄ%Åfortes.$"
+
+gFameCheckerFlavorText_Giovanni2:: @ 0x81AFFA8
+	.string "{COLORÄeÇBLUE}{SHADOW LIGHT_BLUE}Como essa pessoa √©?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPEÄ]ÅROCKET √© terrivelmente\n"
+	.string "cruel!\p"
+	.string "Para ele, os Pok√©mon s√£o apenÄUÇs\n"
+	.string "ferramentas a serem usadas.$"
+
+gFameCheckerFlavorText_Giovanni3:: @ 0x81B0022
+	.string "{COLOR BLUE}{SHÄAÄDOW LIGHT_BLUE}O que essa pessoa faz?\p"
+	.stringÄÄ"{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LÄqÄGHT_GRAY}Bem-vindo ao meu esconderijo!\p"
+	.string "Ser√° assÄ!Äm at√© eu devolver √†\n"
+	.string "EQUIPEÄqÅROCKET a sua antiga gl√≥ria.$"
+
+gFameCheckerFlavorText_Giovanni4:: @ 0x81B00A6
+	.string "{COLÄÄR BLUE}{SHADOW LIGHT_BLUE}O que essa pesÄµoa faz?\p"
+	.sÄMÇring "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}N√£o acredito! O GIOVANNI era o\n"
+	.string "L√çDER DE GIN√ÅSIOÄÅde VIRIDIAN?$"
+
+gFameCheckerFlavorText_Giovanni5:: @ 0x81B0106
+	.sÄuáring "{COLOR BLUE}{SHADOW LIGHT_BLUE}Fam√≠lia e amigos?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Voc√™‚Ä¶ Voc√™ n√£o √© filho do GIOVANNI,\n"
+	.string "√©?\p"
+	.string "N√£o, isso n√£o pode ser.\n"
+	.string "O filho do GIOVANNI tem cabelo ruivo.$"
+
+
+gFameCheckerPersoÄ!ÅName_ProfOak:: @ 0x81B0188
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}PROF.Ä©OAK$"
+
+gFamÄÅCheckerPersonQuote_ProfOak:: @ 0x81B0198
+	.string "{COLOR BLUE}{SHADÄÅWÄ1ÄLIGHT_BLUE}De: PROF. OAK\n"
+	.string "Para: {Ä≈LAYER}\p"
+	.stringÄeÄ"{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que osÄ¡Pok√©mon competemÄ}Äe batalham\n"
+	.string "tanto por voc√™?\p"
+	.string "Eles fazemÄΩisso porque veemÄÅoÄÄamor\n"
+	.string "e a confian√ßa queÄÌvoc√™ tem\l"
+	.string "pelosÄeÄPok√©mon.\p"
+	.string "Nunca se esque√ßa disso.$"
+
+gFameChÄ©ckerPersonNÄ˘me_Daisy:: @ 0x81B0251
+	.stringÄ9Ñ"{COLOR BLUE}{SHADOW LIGHT_BLUE}DAISY$"
+
+gFameCheckerPersonQuote_Daisy:: @ 0x81B025D
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: DAISY\n"
+	.string "Para: {PLAYER}\p"
+	.stringÄ5Ç"{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu aproveitava\n"
+	.string "tranquila minhas pausasÄÄpara o ch√°, voc√™\l"
+	.string "ficouÄ—muito h√°bil e poderoÄ±o.\p"
+	.strinÄı "Espero que continue sendo umàÄm rival\n"
+	.string "para o meu irÄ	Ç√£ozinho.$"
+
+gFameCheckerPersonName_Brock:: @ 0x81B030F
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BRÄ-ÇCK$"
+
+gFameCheckerPersonQuote_Brock:: @ 0x81B031B
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BROCK\n"
+	.stÄâingÄUÄ"Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRÄôY}{SHADÄÅWÄ-ÄLIGHT_GRAY}Neste mundo t√£o grande, deve havÄÄr\n"
+	.string "muitos TREINADORES fortes∏°Vamos conÄµinuar treinandÄÅ ÄEÇ\n"
+	.string "ficando mais fortes!$"
+
+gFameCheckerPersonName_Misty:: @ 0x81B03B3
+	.string "{COLOR BLUE}{SHADOW LIGÄYÅT_BLUE}MISTY$"
+
+gFameCheckerPersonQuote_Misty:: @ 0x81B03BF
+	.string "{COLOR BLUE}{SHADÄ±W LIGHT_BLUE}ÄÖe:ÄÅMÄÅSTY\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARKÄçGRAYÑEÄSHADOW LIGHT_GRAY}Vou continuar treinando aqui, neÑÖe\ÄyÄ"
+	.string "GIN√ÅSIO.\p"
+	.string "Quando eu melhorar, adorariaÄ¡cair\n"
+	.string Ä]Äna estrada e viajar.$"
+
+gFameCheckerPersonName_LtSurge::ÄiÅ@ 0x81B0446
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}LT. SURGE$"
+
+gFameCheckerPersonQuote_LÄâSurÄÒe:: @ 0x81B0456
+	.string "{COÄ)ÇOR BLUE}{SHADOW LIGHT_BLUE}De: LT. SURGE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRÄµY}{SHADOW LIGHÄ—_GRAY}E a√≠, garoto!\Ä}Ä"
+	.string "Voc√™ me eletrizou na nossa batalha!\p"
+	.string "EuÄçn√£oÄësabiaÄÖquÑÄexistiam\n"
+	.string "TREINADORESÄÅcÄ)Ärajosos como voc√™.\p"
+	.string "Voc√™ me fÄÅzÄÖmuÄ°ar de ideÄâa\nÄ°
+	.stringÄÖ"sobre voc√™!$"
+
+gFameCheckerPersonName_Erika:: @ 0x81B0504
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ERIKA$"
+
+gFameCheckerPersonQuote_Erika:: @ 0x81B0510
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}DeÑQÄERIKA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_ÄÇEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico muito feliz que existam TREINADORES\n"
+	.string "fÄ’rtes como voc√™.\p"
+	.Ä≠tring "S√≥ eÄùsa conscÄmÑ√™ncia j√° me inspira e\n"
+	.string "me motiva a me esfor√ßar mais.\p"
+	.string "Por favor, visite-me de novo.\n"
+	.string "Zzz‚Ä¶$"
+
+gFameCheckerPersonName_Koga:: @ 0x81B05C2
+	.string "{CÄ5ÄLOR BLUE}{SHADOW LIGHT_BLUE}KOGA$"
+
+gFameCheckÄïrPersoÄAÄQuote_Koga:: @ 0x81B05CD
+	.string "{COLOR BLUE}{SÄEÅADOW LIGHT_BLUE}De: KOGA\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOÄâ DAÄ¡K_GRAY}{SHADOW LIÄ°HT_GRAY}VÄπc√™ e eu precisÄÖmoÑ¡mirar mais alto\nÄô
+	.striÄ…g "e trabalhar paraÄáenfrentar\l"
+	.string "os nossos desafios.\p"
+	.string "Agora, preciso ir treinar a minha filha.$"
+
+gFameCheckerPersonName_Sabrina:: @ 0x81B0667
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}SABRINA$"
+
+gFameCheckerPersonQuote_Sabrina:: @ 0x81B0675
+	.string "{COLOR BLUÄIÄ}{SHADOW LIGHT_BLUE}De: SABRINA\n"
+	.string "Para: Ä9ÅPLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O amor quÑ°voc√™ temÑiÅelos seus\n"
+	.string "Pok√©mon‚Ä¶\p"
+	.string "Foi um poder que nunca foi\n"
+	.string "supÄ=árado pelo meu poder ps√≠quico.$"
+
+gFameCheckerPersonName_Blaine:: @ 0x81B06FB
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BLAINE$"
+
+gFameCheckerPersonQuote_Blaine:: @ 0x81B0708
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}De: BLAINE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONTÄçMALEÑÄCOLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MeusÄÅPÄΩk√©mon de fogo!\ÄÌ"
+	.string "Eles v√£o ficar ÄâindÄ© mais poderÄ	Åsos!\p"
+	.string "E agora, um quiz. Quantos tipos de\n"
+	.string "PÄeÅk√©mon do tipo FOGO existem?$"
+
+gFameCheckerPersonName_Lorelei:: @ 0x81B079F
+	.string "{COÄÅOR BLUE}{SHADOW LIGHT_BLUE}LORELEI$"
+
+gFameCheckerPersonQuote_LoreleÄÖ::ÄÕ@ 0x81B07AD
+	.stringÄ%Ç"{COLOR BLUE}{SHADOW LIGHT_BLUE}De: LORELEI\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DÄ%ÄRK_GRAY}{SHADOW LIGHT_GRAY}Eu precisava agÄ9Åadecer pela\n"
+	.string "sua ajuda.\p"
+	.string "Mas isso n√£o tem nada a ver cÄπm\n"
+	.string "Ä≠ossas batalhÄ…s.\p"
+	.string "√â ÑÅlÄ›or se cuidar da pr√≥ximaÄmÄvez!$"
+
+gFameCheckerPersonName_Bruno:: @ 0x81B0845
+	.string Ä·{COLOR BLUE}{SHADOW LIGHTÄ·BLUE}BRUNO$"
+
+gFameCheckeÄ≠PersonQuote_ÄeÄruno:: @ 0x81B0851
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUÄ˝}De: BRUNO\n"
+	.string "Para: {PÄÄAYER}\p"
+	.string "{FONT_MALE}{COLORÄ˘DARK_GRAY}{SHADOW LIGHT_GRAY}O Äôuper poÄÅeÄç dosÑâeusÄÖPoÄ≈√©mon\n"
+	.string Ä≠e o seu eu mÄπsmo j√° experimÄÕntei.\p"
+	.string "DÄΩ pr√≥xima vez, tÄMÄlvez eu deva\n"
+	.string "mostrar como treinar voc√™Ä}Åmesmo.$"
+
+gFameCheckerPersonName_Agatha:: @ 0x81B08EE
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}AÄÅAÄ°HA$"
+
+gFaÄÅeCheckerPersonQuote_Agatha:: @ 0x81B08FB
+	.string "{COLOR BLUE}{SHÄ›DOW LIGHT_BLUE}De: AGATHÄIÇ\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando voc√™ envelhecer,Ä=Än√£o se atreva\n"
+	.string "a amolecer como aqueÄ5Ée velho do OAK!\p"
+	.string "Seja como eu e continue batalhando!$"
+
+gFameCheckerPersonName_Lance:: @ 0x81B097F
+	.string "{COLOR BLUE}{SHADOW LÄÌGHT_BLUE}LANCE$"
+
+gFameCheckÄ9ÄrPersonQuote_Lance:: @ 0x81B098B
+	.string "{COLÄÅRÄÕBLUE}{SHADOW LIGHT_BÄÅUE}De: LANCE\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR ÄÄARK_GRAY}{SHADOW LIGHT_GRAY}Estou peÄ≈sando em voltar paÄ°a a\n"
+	.ÄëtringÄµ"minha cidade Ä›atal.\p"
+	.string "QueroÄ	Ätreinar de novo meus Pok√©mon\n"
+	.Ä˝tring "do tipo DRAG√ÉO e fortaleÄAÅ√™-los.\p"
+	.string "Gostaria de convidar voc√™ para a\n"
+	.string "minha cidade ÄÉatal um dia.$"
+
+gFameCheckerPersonName_Bill:: @ 0x81B0A45
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}BILL$"
+
+gFameCheckerPersonQuote_Bill:Ñ©@ 0x81B0A50®©{COLOR BLUEÄUÅ{SHADOW LIGHT_BLUE}De: BILL\n"
+	.string "Para: {PLAYER}\p"
+	.string "{FONT_MALE}{COLORÄ]ÇDARK_GRAY}{SHADOW LIGHT_GRAY}Ei, a√≠! O CELIO s√≥ tinha elogios\n"
+	.string "para voc√™.\p"
+	.string "Ouvir isso me deixÄ	Ä feliz.\p"
+	.string "Quando voc√™ cÄôpturar Ä5Ålgum Pok√©mon raro,\n"
+	.string "venha me mostrar, combinado? Prometa!$"
+
+gFamÄÖChÄÖckÑΩPersonName_MrFuj¨âAFF$ÄôMR. FUJÄqÄ$"
+
+gFameCheckerPersonQuote_MrFuji:: @ 0x81B0B0E
+	.string "{CÄMÄLOR BLUE}{SHADOW LIGHT_BLUE}De: MR. FUJI\n"
+	.stringÄï"Para:ÄÄ{PLAYER}\p"
+	.string "{FONT_MALE}{COLORÄ%ÇDARK_GRAY}{SHADOW LIGHT_GRAY}Em vez de desejar a felicidade\n"
+	.string "s√≥ dos seus Pok√©mon‚Ä¶\p"
+	.strÑ—g "‚Ä¶Posso pedir queÄ˝deseje a felicidade\n"
+	.string Ä≈de todos os Pok√©mÄ’n?$"
+
+gFameCheckerPersÄÖnNÄ•me_GiovannÄÖ::ÄÄ@ 0x81B0BA6
+	.string "{COLOR BLUE}{SHADÄ›W LIGHT_BLUE}GIOVANNI$"
+ÄÌgFameCheckerPersonQuote_GiovÄŸnni:: @ 0x81B0BB5
+	.strÑÄg "{COLOR BLUE}{SHADOW LIGHT_BLUE}ÄÂe: GIOVANNI\n"
+	.string "PÄIÇra: {PLAYER}\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}N√£o h√° nada que eu queira\n"
+	.string "dÄYÄzer a voc√™.\p"
+	.string "Vou me concentrar somente em\Äç"
+	.ÄŸtring "me aperfei√ßoar,ÄÅe em mais ningu√©m.$"
+
+gFameCheckerFlavorTextOriginLocation_ProfOak0:: @ÄÄ0x81B0C45
+	.string "CIDADE PALLET$"
+
+gFÄqÄmeCheckerFlavorTextOriginLocation_ProfOak1::
+	.string "LABORAÄı√ìRIO$"
+
+gFameCheckerFlavorTexÄâOriÄEÄinLocation_ProfOak2::
+	.string "LABORAT√ìRIO$"
+
+gFÄMÇmeCheckerFlavorTextOriginLocation_ProfOak3::
+	.string "CIDADE VIRIDIAN$"
+
+gFameCheckerFlavorTextOriginLocation_ProfOÄÂk4::
+	.string "LIGA Pok√©mÄán$"
+
+gFameCheckerFlavorTextOriginLocation_ProfOak5::
+	.string "LABORAT√ìRIO$"
+
+gFameCheckerFlavorTextOriginLocation_Daisy0::
+	.string "LABORAT√ìRIO$"
+
+gFameCheckerFlavorTextOriginLocation_Daisy1::
+	.string "CIDADE VERMILION$"
+
+gFameCheckerFlavorTextOriginLoÄmÄation_Daisy2::
+	.string "LABIRINTO AQU√ÅTICO$"
+
+gFameCheckerÄ…lavorTextOriginLocaÄqÄion_Daisy3::
+	.string "CIDADE VIRIDIAN$"
+
+gFameCheckerFlavorTÄ±xtOriginLocatÄµon_Daisy4::
+	.Ñ±ring "MANS√ÉOÄ-ÄCELADON$"
+
+gFameCheckerFlavorTextOriginLocatÄçon_DÄÂisy5::
+	.string "ILHA QUATÄÄO$"
+
+gFameCheckerFlavorTextOriginLocatioÄÂ_Brock0::
+	.string "CIDADEÄ)ÄPEWTER$"
+
+gFameCheckerFlavorTextOriginLocatÄ%Åon_Brock1::
+	.string "GIN√ÅSIO PEWTER$"
+
+gFameCheckerFlavorTextOriginLocatÄıon_Brock2::
+	.string "CIDADE PÄ!ÄWTER$"
+
+gFameCheckerFlavorTextOriginLocatÄÉon_Brock3::
+	.string "ROTA 4$"
+
+gFameCheckerFlavorTextOriginLocation_Brock4::
+	.string "MT. MOON$"
+
+gFameCheckerFlavorTextOriginLoÄÅation_Brock5::
+	.string "MUSEU PEWTER$"
+
+gFameCheckerFlavorTextOriÄ·inLocation_Misty0::
+	.strÑ9Äg "CIDADE CERULEAN$"
+
+gFameCheckerFlavorTextOriÄ·inLocation_Misty1::
+	.strÑÑg "GIN√ÅSIO CERULEAN$"
+
+gFameCheckerFlavorTextOriginLocation_Misty2::
+	.string "GIN√ÅSIO CERULEAN$"
+
+gFameCheckerFlavorTextOriginLocation_Misty3::
+	.string "ILHAÄÄ ESPUMA$"
+
+gFameCheckerFlavorTextOriÄ·inLocation_Misty4::
+	.strÑ°g "CABO CÄÌRULEAN$"
+
+gFameCheckerFlavorÄ%ÄextOriginLocation_Misty5::
+	.string "CIDADÄ≈ CERULEAN$"
+
+gFameÄ9ÄheckerFlavorTextOriginLocation_LtSurge0::
+	.strÄ—ng "CIDADE VERMILION$Ä˘
+
+gFameCheckerFlavorTextOriginLÄ-Äcation_LtSurge1::
+	.string "GIN√ÅSIO VERMILIÑÅ$"
+
+gFameCheckerFlavorTextOriginLocation_LtSurge2::
+	.string "GIN√ÅSIÄç VERÄÄILION$"
+
+gFameCheckerFlavorTextOriginLÄ]Åcation_LtSurge3::
+	.string "GIN√ÅSIO VERMILION$"
+
+gFameCheckerFlavorTextOriginLocation_LÄâSurÄÉe4::
+	.string "GIN√ÅSIO VERMILION$"
+
+gFameCheckerFlavorTextOriginLocation_LtSurge5::
+	.string "CIDADE VERMILION$"
+
+gFameCheckerFlavorTexÄâOriÄuÖinLocation_Erika0::
+	.string "CIDADE CELADON$"
+
+gFameCheckerFlavorTextOriginLocation_Erika1::
+	.string "GIN√ÅSIO CELADON$"
+
+gFameCheckerFlavorTextOriginLocation_Erika2::
+	.string "GIN√ÅSIO CELADON$"
+
+gFameCheckerFlavorTextÄùriginLocÄEÅtion_Erika3::
+	.string "GIN√ÅSIO CELADON$"
+
+gFameCheckerFlavorTextOriginLocation_EÄÖikÄù4::
+	.stÑ’ng "GIN√ÅSIO CELADON$"ÄÂ
+gFameCheckerFlavorTextOriÄ·inLocation_Erika5::
+	.strÑiÉg "MANS√ÉO CELADON$"
+
+gFameCheckerFlavorTextOriginLocation_Koga0::
+	.string "CIDADE FUCHSIA$"
+
+gFameCheckerFlavorTextOriginLocation_Koga1::
+	.string "GIN√ÅÄ-ÄIO FUCHSIA$"
+
+gFameCheckerFlavorTextOriginLoÄôation_KÄiÜga2::
+	.string "GIN√ÅSIO FUCHSIA$"
+
+gFameCheckerFlavorTextOriginLocation_Koga3::
+	.string "CIDADE FUCHSIA$"
+
+gFameCheckerFlavorTextOriginLocation_Koga4::
+	.string "CIDADE FUCHSIA$"
+
+gFameCheckerFlavorTextOriginLocation_Koga5::
+	.string "ZONA SAFARI$"
+ÄÇgFameCheckerFlavorTextOriginLocation_Sabrina0::
+	.string "CIDADE AZAFR√ÉO$"
+
+gFameCheckerFlavorTextOriÄ1ÄinLocation_Sabrina1::
+	.string "ILHA TR√äS$"
+ÄYÇgFameCheckerFlavorTextOriginLocation_Sabrina2::
+	.string "GIN√ÅSIO AZAFR√ÉO$"
+
+gFameCheckerFlavorTextOriginLocation_SabÄQÖina3::
+	.string "GIN√ÅSIO AZAFR√ÉO$"
+
+gFameCheckerFlavorTextOriginLocation_Sabrina4::
+	.string "CIDADE AZAFR√ÉO$"
+
+gFameCheckerFlavorTextOriginLocation_Sabrina5::
+	.string "GIN√ÅSIO AZAFR√ÉO$"
+
+gFameCheckerFlavorTÄuÅxtOriginLocation_Blaine0::
+	.string "ILHA CINNABAR$"
+
+gFameCheckerFlavorTextOriginLocation_BlaÑYÄe1::
+	.string "GIN√ÅSIO CINNABAR$"
+
+gFameCheckerFlavorTÄ±xtOriginLocatÄ≈on_Blaine2::
+	.strÄ≠ng "GIN√ÅSIOÄ]ÇCINNABAR$"
+
+gFameCheckerFlavorTextOriginLocation_Blaine3::
+	.string "ILHA CINNABAR$"
+
+gFameCheckerFlavorTextOriginLocatiÄÄn_Blaine4::
+	.string "GIN√ÅSIO CINNABÄ˘R$"
+
+gFameCheckerFlavorTextOrigÄ≈nLocation_Blaine5:ÄUÄ
+	.string "RESORT GORGEOUS$"
+
+gFameCheckerFlavorTextOrÄ1ÅginLocation_Lorelei0::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavorTextOrigiÄπLocation_LoreleÄ9Ä1::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavÄ•rTextOrigiÄ9ÄLocation_Lorelei2::
+	.string "ILHA QUATRO$"
+
+gFÄçmeChÄâckeÄÈFlavorTextOriginLocation_LoÄiÄelei3::
+	.string "ILHA CINCO$"
+
+gFameCheckerFlavorTextOrigiÄâLocÑÌion_Lorelei4::
+	.string "ILHÄπ QUATRO$"
+
+gFamÄïCheckeÄëFlavoÄ!ÄTextOriginLocation_Lorelei5::
+	.string "IÄçHA QÄ]ÉATRO$"
+
+gFameCheckerFlavorTextOriginLocation_Bruno0::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavorTextOriginLocation_Bruno1::
+	.string "LIGA Pok√©mon$"Ä-Ä
+gFameCheckerFlavorTextOriginLocation_Bruno2∞ÅCÄëDADE ÄÄZAFR√ÉO$"
+
+gFameCheckerFlavorTextOriginLÄÒcation_Bruno3::
+	.string "SPAÄùEMBER$"
+ÄÄgFameCheckerFlavorTextOriginLocation_BruÄâo4:ÄaÄ
+	.string "ILHA DOIS$"
+
+gFameCheckerFlavorTextOriginLocatÄôon_BrunÄ—5::
+	.string "CANYON Ä-ÄEVAULT$"
+
+gFameCheckerFlavorTextOriginLocatiÄAÅn_Agatha0::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavorTextOriginLocation_AgathÄÄ1::
+	.string "PLANALTO √çNDIGO$"
+ÄÄgFameCheckerFlavorTextOriginLocation_AgÄçtha2∞-ÄPLANALTO √çNDIGO$"
+
+gFameCheckerFlavorTextOrÄÄginLocation_Agatha3::
+	.string "ILHAÄÖSEÄÅE ÄqÄAgatha4::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavorTextOrÄ)ÄginLocation_Agatha5::
+	.string "ILHA SEIS$"ÄÇ
+gFameCheckerFlavorTextOriginLocation_Lance0::
+	.string "LIGA Pok√©mon$"
+
+gFameCheckerFlavorTextOriginLÄâcatÄ’on_Lance1::
+	.string "ÄÂIGA Pok√©mon$"
+
+gFameCheckÄ±rFlavorTextOrÄUÄginLocation_Lance2::
+	.string "CIDADE AZAFR√ÉO$"
+
+gFamÄ≈CheckerFlavorTextOÄ}ÄiginLocation_Lance3::
+	.string "LOJA CELADON$"
+
+gFameCheckerFlavÄÇrTextOriginLocation_Lance4::
+	.string "PLANALTO √çNDIGO$"
+
+gFameCheckerFlavorTextOriginLocation_LaÄuÄce5::
+	.string "PLANALTO √çNDIGO$"
+
+gFameCheckerFlavorTextOrigÄ!ÅnLocation_Bill0::
+	.string "CIDADE CERULEAN$"
+
+gFameCheckerFlavorTextOrigÄÈnLocation_Bill1::
+	.string ÄôCIDADE Ä·ERULEAN$"
+
+gFameCheckerFlÄAÄvorTextOriginLocation_Bill2::
+	.string "CIDADE FUÄ˝HSIA$"
+
+gFameCheckerFlavorTextOrÄ1ÄginLocation_Bill3::
+	.string "ILHA UM$"
+
+gFamÄÖChÄ	ÄckerFlavorTextOriginLocation_Bill4:ÄÒ
+	.string "ILHA UM$"
+
+gFameChÄÖckÄ%ÅrFlavorTextOriginLocation_Bill5::
+	.string "ILHA UM$"
+
+gFameCheckerFlavorTÄ±xtOriginLocatÄùon_MrFujÄÅ0::
+	.string "CIDADE LAVENDER$"
+
+gFameCheckerFlavorTextOriginLocatioÄΩ_MrFuji1::
+	.strÄaÄng "TORRE Pok√©mon$"
+
+gFameCheckerFlavorTextOriginLocatioÄΩ_MrFuji2::
+	.strÄ	Äng "CIDADE LAVENDER$"
+
+gFameCheckerÄ…lavorTextOriginLocaÄùion_MrFuÄ°i3::
+	.stÄ˘ing "CIDADE LAVENDER$"
+
+gFameChÄÖckÄiÄrFlavorTextOriginLocation_MrFuji4::
+	.string "GIN√ÅSIO CINNÄ˘BAR$"
+
+gFameCheckerFlavorTextOrÄëginLoÄëationÄÅMÄïFuji5:ÄeÅ
+	.string "ILHA CINNABAR$"
+
+gFameCheckerFlavorTextOriginLocation_Giovanni0::
+	.string "ESCÄÌNDERIJO ROCKET$"
+
+gFameCheckÄ9ÄrFlavorTextOriginLocation_Giovanni1::
+	.string ÄµSILPH CO.$"
+
+gÄ%ÄameCheckerFlavorTextOriginLocation_GiovannÄ˘2::
+	.string "SILPH CO.$"
+
+gFamÄ—CheckerFlavorTextOrigÄ©nLocation_GÄ}Äovanni3::
+	.string "GIN√ÅSIO VIRIDIAN$"
+
+gFameCheckerFlavorTextOÑ!ÄginLocation_Giovanni4::
+	.string "GIN√ÅSIÄMÄ VIRIDIAN$"
+
+gFameCheckerFlavorTextOriginLocation_GiÄMÉvanni5::
+	.string "DEP√ìSITO ROCKET$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak0::
+	.string "PLACA$"
+
+gFameCheckerFlavorTextOriginObjectName_PÄ)ÖofOak1::
+	.string "PROF. OAK$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak2::
+	.string "AJUDANTE$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak3::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTÄ›xtOriginObjectName_ProfOÄÇk4::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_ProfOak5::
+	.string "AJUDANTE$"
+
+gFameChÄÖckÄIÄrFlavorTextOriginObjectName_Daisy0::
+	.string "AJUDÑıTE$"
+
+gFameCheckerFlavorTextOrÄåginObjectName_Daisy1::
+	.string "MULHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy2::
+	.string "HOMEM$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy3::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy4::
+	.string "SENHORA IDOSA$"
+
+gFameCheckerFlavorTextOriginObjectName_Daisy5::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock0::
+	.string "PLACA$"
+
+gFameCheckÄârFlÄïvorTexÄeÇOriginObjectName_Brock1::
+	.string "BROCK$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock2::
+	.string "JOVEM$"
+
+gFameCheckÄ=ÄrFlavorTextOriginObjectName_Brock3::
+	.string "MÄ!ÅNINO$"
+
+gFameCheckerFlavorTextOriginObjectName_Brock4::
+	.string "HOMEM$"Ä9Ä
+gFameCheckerFlavorTextOriginObjectName_Brock5:Ä!Ä
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckÄmÄrFlavorTextOriginObjectName_Misty0::
+	.string "PLACA$"
+
+gFamÄïCheckeÄëFlavoÄçTextÄùriginObjÄÑctName_Misty1::
+	.string "MISTY$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty2::
+	.string "LUIS$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty3::
+	.string "JOVEM$ÄÜ
+
+gFameCheckerFlavorTextOriginObjectName_Misty4::
+	.string "SENHORA$"
+
+gFameCheckerFlavorTextOriginObjectName_Misty5::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge0::
+	.string "PLACA$"
+
+gFameCheckÄ˝rFlavorTextOriginObjectName_LtSuÄ≠ge1::
+	.striÄ}Åg "LT. SURGE$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge2::
+	.string "TUCKER$"
+
+gFameCheckÄ-ÇrFlavorTextOriginObjectName_LtSurge3::
+	.string "TUCKER$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge4::ÄAÑ	.string "DWAYNE$"
+
+gFameCheckerFlavorTextOriginObjectName_LtSurge5::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika0::
+	.string "PLACA$"
+
+gFameCheckÄârFlÄiÄvorTextOriginObjectName_Erika1::
+	.string "ERIKA$"
+
+gFameChÑIÑkerFlavorTextOriginObjectName_Erika2::
+	.string "LOLA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika3::
+	.string "TAMIA$"
+
+gFameCheckerFlavorTextOriginObjectName_Erika4::
+	.strinÄ± "ERIKA$"
+
+gFÄçmeChÄâckeÄôFlavorTÄÅxÄôOriginOÄÄjectName_Erika5::
+	.string "DI√ÅRIO PoÄ˝√©mon$"
+
+gFameCheckerFlavorTextOÑ-ÅginObjectName_Koga0::
+	.string "PLACA$"
+
+gFameCheckerFlavorTextOriginObjectNÄ’me_Koga1::
+	.string "KÄçGA$"Ä5Ä
+gFameCheckerFlavorTextOriginObjectName_Koga2:Ä≈
+	.string "KIRK$"
+Ä%ÄgFameCheckerFlavorTextOriginObjectName_KogÄIÄ3::
+	.string "CHARINE$"
+
+gFameCheckerFlavorTextOrigÄYÅnObjectName_Koga4::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectNamÄÇ_Koga5::
+	.string "HOMEM$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina0::
+	.string "PLACA$"
+
+gFamÄïCheckeÄëFlavoÄçTextÄùriginObjÄâctNÄEÜme_Sabrina1::
+	.string "JOVEM$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina2::
+	.string "SABRINA$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina3::
+	.string "SABRINA$"
+
+gFameCheckerFlavorTextOriginObjectName_Sabrina4::
+	.string "DI√ÅRIOÄAÄPok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectNamÄ!Ä_Sabrina5::
+	.string "TYRON$"
+
+gFameCheckÄïrFlavoÄëTextOÄçiginÄùbjectNamÄâ_BlÄŸine0::
+	.string "PLACA$Ä5Ä
+
+gFameCheckerFlavorTextOriginObjectName_BlainÄÅ1::
+	.string "BLAINE$"
+
+gFameCheckerFlavorTextOriginObjectName_BlaÑ)Äe2::
+	.string "DEREK$"
+
+gFameCheckerFlavorTÄqÅxtOriginObjectName_Blaine3::
+	.string "MULHER$"
+
+gFameCheckerFlavorTextOriginObjectName_BlainÄù4::
+	.stÄÅiÄ%Äg "FOTO$"
+
+gFameCheckerFlavorTextOriginObjÑ5ÄtName_Blaine5::
+	.string "DI√ÅRIO Pok√©mon$"
+
+ÄQÄFameCheckerFlavorTextOriginObjectName_Lorelei0::
+	.stÄÅiÄYÉg "LORELEI$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei1::
+	.string "LORELEI$"
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei2::
+	.string "VELHO$Ä%Ç
+
+gFameCheckerFlavorTextOriginObjectName_Lorelei3::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOrÄÅginObjectName_Lorelei4::
+	.string "MENINA$"
+
+gFameCheckerFlavorTextOrÄ=ÄginObjectName_Lorelei5::
+	.string "SENHORA IDOSA(ÄôBruno0:Ä5Ä
+	.string "BRUNO$"
+
+gFameCheckerFlavorTextOrigÄEÄnObjectName_Bruno1::
+	.string "BRUNO$"
+
+gFameCheckÄïrFlavoÄëTextOÄçiginÄùbjectNamÄ)Å_Bruno2::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectNÄeÅme_Bruno3::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno4::
+	.string ÄÅMULHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Bruno5::
+	.stringÄÖ"CÄuÉUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha0::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha1::
+	.string "CRUSHER$"
+
+gFameCheckÄïrFlavoÄëTextOÄçiginÄùbjectNamÄâ_AgÄ%Ütha2::
+	.string "CRUSHER$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha3::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha4::
+	.string "AGATHA$"
+
+gFameCheckerFlavorTextOriginObjectName_Agatha5::
+	.string Ä—SENHORA IDOSA$"
+
+gFamÄUÅCheckerFlavorTextOriginObjectName_Lance0::
+	.string "LANCE$"
+
+gFameCheckerFlavorTextOrÄÅginObjectName_Lance1::
+	.string "LANCE$"
+
+gFameCheckerFlavorTextOÄ1ÄiginObjectName_Lance2::
+	.string "MULHER$"
+
+gÄqÇameCheckerFlavorTextOriginObjectName_Lance3::
+	.string "MENINA$"
+
+gFameCheckerFlavorTextOriginObjectName_Lance4::
+	.string "DÄÕ√ÅRIO Pok√©mon$"
+
+gFÄçmeChÄâckeÄôFlavorTÄÅxÄ)ÅOriginObjectName_Lance5::
+	.string "JOVEM$"
+
+gFameCheckerFlavorTextOriginObÄ	ÅectName_Bill0::
+	.string "{RIVAL}$"
+
+gFameCheckerFlavorTextOriginObÄ’ectName_Bill1::
+	.striÄëg "MEÄëINO$"Ä1Å
+gFameCheckerFlavorTextOriginObjectName_Bill2::
+	.string "VELHO$"
+
+gFameCheckÄïrFlavoÄëTextOÄçiginÄùbjectNamÄµ_Bill3::
+	.strÄQÄng "CELIO$"
+
+gFameCheckerFlavorTextOriginObjectName_BÄŸll4::
+	.string "CELIO$"Ä5Å
+gFameCheckerFlavorTextOriginObjectName_Bill5::
+	.string "CELIO$"
+
+gFameCheckeÄÌFlavorTextOriginObjectName_MÑ—uji0::
+	.string "MENIÄiÄA$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji1::
+	.strÑYÄg "EQUIPE ROCKET$"
+
+gFameCheckerFlavorTextOriginObjectNÄÅme_MrFuji2::
+	.string "REVISTA$"
+
+gFameCheckerFlavorTextOriginObjectNamÄŸ_MrFuji3::
+	.string "HOÄMÅEM$"
+
+gFameCheckerFlavorTextOriginObjectName_MrFuji4::
+	.string "FOTO$"
+
+gFameCheckeÄÅFlavorTextOriginObjectName_MrFuji5::
+	.string "DI√ÅRIO Pok√©mon$"
+
+gFÄ!ÖmeCheckerFlavorTextOriginObjectName_Giovanni0::
+	.string "GIOVANNI$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni1::
+	.string "CIENTISTA$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni2::
+	.striÄÑg "CIENTISTA$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni3::
+	.string "GIOVANNI$"
+
+gFameCheckerFlavorTextOriginObjectName_Giovanni4::
+	.string "HOMEM$"
+
+gFaÄπeCheckerFlavorTÄπxtOriginObjectNÄaÄme_Giovanni5::
+	.string "GIDEON$"
+
+PokemonJournal_Text_SpÑ°ialFeaturÄ)ÄBrock::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.strÄ5Ñng "Destaque: GIN√ÅSIO PEWTER\n"
+	.string "L√çDER BROCK!\p"
+	.string "BROCK raramente ri, mas dizem que\n"
+	.string "n√£o consegue parar quando come√ßa.$"
+
+PokemonJournal_TexÄµ_SpecialFeaturÄ	ÇMisty::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.string "Destaque: GIN√ÅSIO CERULEAN\n"
+	.string "L√çDER MISÄyÄY!\p"
+	.string "Dizem que MISTY venera LORELEI\n"
+	.string "dosÄAÅQUATRO DA ELITE.$"
+
+PokemonJournal_Text_SpecialFeatureLtSurge::
+	.string "DI√ÅRIOÄÅPÄ’k√©mon\p"
+	.string "DeÑ·aque: GIN√ÅSIO VERMILION\Ä≈"
+	.string "L√çDERÄ…LT. SURGE!\p"
+	.strÑÅgÄ±"Dizem que LTÄï SURGEÄÖfoÄÂ piloto\n"
+	.string "quandÄÇ morava na Am√©rica.\p"
+	.string "Ele usava a eletricidade gerada\n"
+	.string "pelos Pok√©mon paraÄÅalimentar o avi√£o.$"
+
+PokemonJournal_Text_SpecialFeatureErika::
+	.sÄEÅring "DI√ÅRIO Pok√©mon\p"
+	.string "Destaque: GIN√ÅSIO CELADON\n"
+	.string "L√çDERÄ%ÄERIKA!\p"
+	.string "Dizem que, se voc√™ esÄÄiar pelo\n"
+	.string "GIN√ÅSIO CELADON,ÄIÄpode\l"
+	.string "ver a ERIKA cochilando.$"
+
+PokemoÄ%ÉJournal_Text_SpecialFeatureKoga::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.string "Destaque: GIN√ÅSIO FUCHSIA\n"
+	.string "L√çDER KOGA!\p"
+	.stringÄÖ"DÑ≈em que KOGA entendÄô muito\ÄΩ"
+	.string "de mÄMÑdicina.\p"
+	.string "Ele at√© prepara rem√©dios para curar\n"
+	.string "os seus Pok√©mon.$"
+
+PokemonJournal_Text_SpecialFeatureSabrina::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.string "DesÄ±aque: GIN√ÅSIÄÅ AZAFR√ÉO\n"
+	.string "L√çDER SABRINA!\p"
+	.string "Dizem que SABRINA ÄEÇonsegue\n"
+	.string "se comunicar com os Pok√©mon\l"
+	.string "durante a batalha, sem falar.$"
+
+PokemonJournal_TexÄAÄ_SpecialFeatureBlaine::
+	.string "DI√ÅRIO Pok√©moÄÖ\pÄ¡
+	.string "DestaqÄÅe: GIN√ÅSIO CINNABAR\n"
+	.string "L√çDER BLAINE!\p"
+	.string "Dizem qÄµe BLAINE s√≥ tÄMÅra os √≥culos\n"
+	.string "escuros quando est√° pensando\l"
+	.string "em novas perguÄÅtas de quiz.$"
+
+PokemonJournal_Text_SpecialFeatureLorelei::
+	.string ÄÄDI√ÅRIO Pok√©mon\p"
+	.string "Destaque:ÄÅn¨©LORELEI, doÑÖQUÄ	ÄTRO DA ELITE!\p"
+	.string "ConhecidÄÖ pÄ’lo estilo de batalha\nÄô
+	.striÄÂg "l√≥gico, calculado e frÄÖo,ÄÈLORELEI\l"
+	.string "tem umÄÄsegredo surpreendente!$"
+
+PokemonJouÄ…nal_Text_SpecialFeaÄ…ureBruno::
+	.stringÄ•"DI√ÅRIO PÄ˘k√©mon\p"
+	.string "Destaque:\nÄÅ
+	.string "BRUNO, dos QUATRO DA ELITE!\p"
+	.string "Dizem que BRUNO eÄYÄtrou para os\n"
+	.string "QUATRO DA ELITE por ambi√ß√£oÄaÄardente\l"
+	.string "de batalhar com os melhores TREINADOÄÖESÄÌ$"
+
+PokemonJournal_Text_SpecÄ%ÇalFeatureAgatha::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.string "Destaque:\n"
+	.string "AGATHA, dos QUATRO DA ELIÄ}ÄE!\p"
+	.string "Na juventude, AGATHA e PROF.\n"
+	.string "OAK foÄ±am rivais queÄyÄdisputavam\l"
+	.string "a supremacia como TREINADORES.$"
+
+PokemÄënJourÄ	Äal_Text_SpecialFeatureLance::
+	.strÄÖngÄù"DI√ÅRIOÄÄPok√©mon\p"
+	.string "Destaque:\nÑuÄ	.string "LANCE, dos QUATRO DA ELITE!\p"
+	.string "Acredita-seÄ…que o av√¥ de LANCEÄ·seja\n"
+	.string "o l√≠deÄâ deÄ°um famosoÄÕcl√£ de\l"
+	.string ÄaÄmestres drag√µes.$"
+
+PokemonJournal_Text_SpecialFeaturePrÄ©fOak::
+	.stÄÄing "DI√ÅRIO Pok√©mon\p"
+	.stringÄΩ"Destaque: PROF.ÄñOAK,\n"
+	.string "o Pesquisador Pok√©mon!\p"
+	.string "Dizem que PROF. OAK mora com os netos\n"
+	.string "DAISY e {RIVAL}.$"
+
+PokemonJournal_Text_SpecialFeatureDaisyOak::
+	.string "Esta √© uma revista Pok√©mon de\n"
+	.string "anos atr√°s‚Ä¶\p"
+	.string "DI√ÅRIO Pok√©mon\n"
+	.string "CONTEST Especial!\p"
+	.string "O Grande Campe√£o do CONTEST Pok√©mon\n"
+	.string "da Primavera √© DAISY OAK, de\l"
+	.string "PALLET TOWN!$"
+
+PokemonJournal_Text_SpecialFeatureMrFuji::
+	.string "DI√ÅRIO Pok√©mon\p"
+	.string "Destaque:\n"
+	.string "MR. FUJI, da CASA Pok√©mon!\p"
+	.string "Editor: O t√≠mido MR. FUJI recusou\n"
+	.string "nossos pedidos de entrevista.\p"
+	.string "Ele √© um homem gentil, adorado\n"
+	.string "e respeitado em CIDADE LAVENDER.$"
+mib.ùWé#≤C

@@ -1,0 +1,73 @@
+BPS1<••€Este€…Ã©€éo CANTO DA LOTERIA PokÃ©mon¸­Todo cliente€…da€±LOJA DE DEPAR€åAMENTOS\n"
+	.string "podem€‘sorte€Ér um BILHETE DE LOT€ÕRIA.\p"
+	.string "Se o€Y€nÃºmero do BILHETE DE LOTERIA\n"
+	.string "for igual ao€…ID€de algum dos seus PokÃ©mon,\l"
+	.string "vocÃª ganha um presente €™abuloso€Q€\p"
+	.string "Quer sortear um\n"
+	.string "BILHETE DE€€LOTERIA PokÃ©mon?$"
+
+LilycoveCity_Depar€u€mentStore_1F_Text_ComeBackTomorrow:
+	.string "Volte amanhÃ£, p„€ favor.$"
+
+LilycoveCity_DepartmentStore€¥1F_Text_Pl€u€aseVisitAgain:
+	.string "Volte sempre.$"
+
+LilycoveCity_Departm€‰ntS€ore_1F_T€‘xt_Pl€‰ase€µickTicket:
+	.s€ñring "Escolha um BILHETE DE L€ýTERIA.\n"
+	.string "â€¦{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€µF}â€¦{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€µF}â€¦{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€©F}{PAUSE 0x€õF}$"
+
+LilycoveCity_DepartmentS€y‚ore_1F_Text_TicketNumberIsXPleaseWait:
+	.string "O nÃºmero do BILHETE DE LOTERIA Ã© {STR_VAR_1}.\p"
+	.string "Preciso verificar€este„‰Ãºm„Ùo\n"
+	.string "para ver€…se€b„©e com algum€d€ås\l"
+	.string "nÃºmeros deŒdos seus„	€okÃ©mon. Aguarde.$"
+
+LilycoveCity_D€‰par€mentStor€€_1F_Text_TicketMatchesPartyMon:
+	.stri„‘ "Par€‰bÃ©À©O nÃºmero d€ ID do {STR_VAR_1}\n"
+	.string "da sua equipe Ã© igual ao do\l"
+	.string€ñ"seu BILHETE DE LOTERIA!$"
+
+L€l€•coveCi€Áy_DepartmentStore€1F_T€€xt_TicketMatchesPCMon:
+	.string "P€ÙrabÃ©ns!\p"
+	.string "O€i€nÃºmero de ID do {STR_VAR_1}\n"
+	.string "guardado no PC Ã©€…ig€al ao do\l"
+	.string "seu BILHETE DE LOTERIA!$"
+
+LilycoveCity_Depa€A€tmentStore_1F_Text_NoNumbersMatched:
+	.string "Si€©to muito.\n€e€
+	.string "Nenhum dos nÃºmeros bateu.$"
+
+LilycoveCity_Depa€ÁtmentStore_1F_Tex€å_TwoDigitsMatched:
+	.strin€¹ "Dois dÃ­gitos€Õbateram, entÃ£o vocÃª €Õanha\n"
+	.string "o te€1ceiro prÃªmio!\l"
+	.string "VocÃª ganhou {STR_VAR_1}!$"
+
+LilycoveCity_Departm€ntStore_1F_Text_ThreeDigitsMatched:
+	.string "TrÃªs dÃ­gitos bateram, e€•tÃ£o v€¡cÃª ganha€n¬o segund€u prÃªmio!\l"
+	.string "VocÃª ganhou {STR_VAR_1}!$"
+
+LilycoveCity_DepartmentStore_1F_Text_FourDùMatched:
+	.string "Quatro dÃ­gi€©os bateram,€õentÃ£o vocÃª ganha\n"
+	.string€ñ"o primeiro prÃªmio!\l"
+	.str€Ñng "VocÃª ganhou {STR€uƒVAR_1}!$"
+
+LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched:
+	.string "Ai, meu Deus, todos os cinco dÃ­gitos\n"
+	.string "bateram!\p"
+	.string "VocÃª€Ñganhou o prÃªmio mÃ¡x€€mo!\n"
+	.string "VocÃª ganhou {STR€…VA€Á_1}!$"
+
+LilycoveC€µty_DepartmentS€½ore_1F_Text_NoRo€ÙmForThis:
+	.string "Oh?€n°arec„¡que vocÃª€­nÃ£o tem esp€ÝÃ§o para isto.\p"
+	.stri€Ñg "Por favor, libere €spaÃ§o na MOCHILA\n"
+	.string "e me avise.$"
+
+LilycoveCity_DepartmentS€Åore_1F_Text_PrizeW€]€veBeenHolding:
+	.string "{PLAYER}?\n"
+	.string "Sim, eu €E€stava esperando por vocÃª.\p"
+	.string "Este Ã© o €‰rÃª€™io que €­stÃ¡vamos gu€€rdando\n"
+	.string "para vocÃª.$"
+
+L€™lycoveC€ty_DepartmentStore_1F_Text_PleaseVisitAgain2:
+	.string "Volte sempre.$"
+×½$ä  y×ï¼g

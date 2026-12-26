@@ -1,0 +1,116 @@
+BPS1œ*œ€`ƒ‰Sou€¡o HOMEM D€ı CRECHE.\p"
+	.string "Eu ajudo a„Åuidar dos preciosoÜídos TREINADORES.\p"
+	.string€¥"Se quiser€¥que eu cri„…se€\n"
+	.string "PokÃ©mon, fale com a minha esposa.$"
+
+DayCare_Text_DoY€y€uWantEgg::
+	.string "Ah, Ã© vocÃª!\p"
+	.string "EstÃ¡vamos cria€‰do €½ seu PokÃ©mon, e´¹nossa, que surp„½sa!\p"
+	.string €M€Seu PokÃ©mon tinha um OVO!\p"
+	.string "NÃ£o sabemos€c€=€mo ele chegou lÃ¡,\n"
+	.string "mas seu PokÃ©mon€€tinha.\p"
+	.string "VocÃª quer ficar€™com ele„ånÃ£o Ã©?$"
+
+DayCare_Text_Y€¡urMonIsDo„	€gFine::
+	.string "Ah, Ã© vocÃª! Que€‰bom€¡ver vocÃª€­\n"
+	.string€"€%ƒeu {STR_VAR_1} estÃ¡ bem.$"
+
+DayCare_Text_IllKeepIt::
+	.string "EntÃ£o, eu fico com ele.\n"
+	.string "Obrigado!$"
+
+DayCare_Text_YouHaveNoR€ñomForIt::
+	.string "VocÃª nÃ£€M‚ tem espaÃ§o para eleâ€¦\n"
+	.string "Volte quando liberar espaÃ§o.$"
+
+DayCare_Text_ReceivedEgg::
+	.string "{PLAYER}€™recebeu€õo OVO do\n"
+	.string "HOMEM DA€­CRECHE.$"
+
+D€yCar€e€_Text_TakeGoodCareOfIt::
+	.string "Cuide bem dele.$"
+
+DayC€re_T€©xt_SeeWifeI€€YouWantToPickUpMon::
+	.string "ãƒ€…‚±€…ƒ¢„³€…‚’€…€€€…²„„¨€…‚Š€…Ÿ„„€…€€€…¨„„Å¯\n"
+	.string "ã°„•€…‚“€…«€…€€€…„„£„¦€…€€€…Š„€¥‚Œ$"
+
+DayC€re_T€%€xt_YourMonsAreDoingFine::
+	.string "Ah, Ã©€ÅvocÃª! Seu {STR_VA„€1} e\n"
+	.string "{STR_VAR_2} estÃ£o b€ám.$"
+
+DayCare_Text_IWillK€MepDoYouWantIt::
+	.string "Eu realmente vou ficar com ele.\n"
+	.string "VocÃª quer es€e, nÃ£o Ã©?$"
+
+DayCare_Text_WouldYouLikeUsToRaiseMon::
+	.string "Sou aˆ9MA DA CRECHE.\p"
+	.string "Podemos criar PokÃ©mon para vocÃª.\p"
+	.string "Quer€¡que criem€¥s um delesL€ÑQual PokÃ©mon devemos€ñcriar\n"
+	.string "para vocÃª8€ÕCerto, vamos criar seuäpˆ9‚um tempo.\p"
+	.string "Volte para buscÃ¡-lo depois.$"
+
+DayCare_Text_WeCanRaiseOneMore::
+	.string "Podemos criar€d€…is€d€€s seus PokÃ©mon.\p"
+	.string "Quer q€e€•criemo€-€ mais um\n"
+	.string "PokÃ©mon para vocÃª?$"€á
+DayCare_Text_HusbandWasL€©okingForYou€Í:
+	.string "Meu mari€‰o e€µtava procurand€Ù por vocÃª.$"
+
+DayCare_€©ext_FineThe€uComeAgain::
+	.string "Ah, tudo bem, entÃ£o.\n"
+	.string "Volte sempre.$"
+
+DayCare_Text_NotEnou€M€hMoney::
+	.string "VocÃª nÃ£o tem dinheiro suficient€E€â€¦$"
+
+DayCare_Text_TakeOtherOneBackToo::
+	.string€I‚"VocÃª vai levar o outro de volta\n"
+	.string "tambÃ©m?$"
+
+DayCare_Text_ComeAgain::
+	.string "Certo.\n"
+	.string "V€‘lte s€émpre.$"
+
+DayCare_Text_GoodT€ıSeeYou::
+	.string "Ah, Ã© vocÃª!€n¬µQue bom ver vo€ƒÃª.\p"
+	.string "Seu PokÃ©mon sÃ³ pode estar\n"
+	.string "bem!$"
+
+DayCare_Text_YourMonHasGrownXLevels::
+	.string "Seu {STR_VAR_1}€ısubiu\n"
+	.string "{STR_VAR_2} d€µ nÃ­vel.$"
+
+Da€±Care_Text_You€éPartyIsFull::
+	.string "Sua€)€equipe de PokÃ©mon estÃ¡ cheia.\n"
+	.string€á"Abra espaÃ§o e volte par€Á me ver.$"
+
+DayCa€iƒe_Text_TakeBackWhichMon::
+	.string "ã©ã£ã¡ã®ã€€ãƒã‚±ãƒ¢ãƒ³ã‚’ã€€ã²ãã¨ã‚‹ã‹ã„ï¼Ÿ$"
+
+DayCare_Text_ItWillCostX::
+	.string "Se quiser de volta o seu€u€{STR_VAR_1},\n"
+	.string "custarÃ¡ Â¥{STR_VAR_2}.$"
+
+DayCare_T€Õxt_HeresYourMon::
+	.st€‰ing€‰"Pe€ƒfeito!\n"
+	.string "Aqui estÃ¡ o seu PokÃ©mon.$"
+
+DayCare_Text_TookBackMon::
+	.string "{PLAYER} pegou de volta {STR_VAR_1} com\n"
+	.s€Õring "a DAMA DA CRECHE€Ñ$"
+
+DayCare_Text_YouHˆ­JustOneMon::¨=‚Oh? Mas vocÃª tem apenas um\n"
+	.string "PokÃ©mon.\p"
+	.string "Volte outra hora.$"
+
+DayCare_Text_TakeYourMonBac€­::
+	.string €©VocÃª vai p€Y€gar seu PokÃ©mon de volta?$"
+
+DayCare_Text_WhatWillYouB„ÕtleWith::
+	.string "Se€‘vocÃª€ƒme deixar esse PokÃ©mon,\n"
+	.string "com o que vai batalhar?\p"
+	.string "Volte outra hora.$"
+
+DayCare_Text_Huh::
+	.string "HÃ£?$"
+ÖÉ)9ú©i	ƒ¿¨

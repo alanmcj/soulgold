@@ -1,0 +1,81 @@
+BPS1t”.•€P€ÕMESTRE DA MISTURA: Com€±certeza sou!\€Å"
+	.string "O MEST€E DA MISTURA sou eu!\p"
+	.string "Misture comigo, e vocÃª verÃ¡\n"
+	.s€€ring "a maestria que trago para mistu€Áar!$"
+
+BerryBlend€‘r_Tex€Å_SeeMyMasteryInAct€Ùon:
+	.string "MESTRE DA€½MISTURA: Hmmm! E€¥tÃ£o vocÃª€…qu€™r\n"
+	.„=€ring "ver a minha maestria em aÃ§Ã£o?$"
+
+BerryBl€Ander_Text_TooBusyNowIsee:
+	.string "Hmmm!\p"
+	.string "EntÃ£o vocÃª estÃ¡ ocupado€‰ago€Ía, vejo!\p"
+	.string€…"M€Ås nÃ£o se preocupe„n¬±Estarei aqui €í dia todo!\l"
+	.string "Volt€É logo depois de res€‰lve€… i€A€so!$"
+
+BerryBlender_Text_BlendMasterNoBerries:
+	.€‘tring€‘"Hmmm¸¥VocÃª nÃ£o€t€m nenhum€Ù BAYA!\p"
+	.string "Est€¡rei aqui €­ dia todo!\n„	.st€Íing "Volte com algum„%€ BAYAS!$"
+
+BerryBlender_Text_BlendMasterKn€ùwHowToMakePokeblocks:
+	.string €™Claro!\€±"
+	.string "C€aro!€p¬UA propÃ³sitoâ€¦\n"
+	.string "VocÃª sabe fazer {POKEBLOCK}s\l"
+	.string "com BAYAS?$"
+
+€ÁerryBlender_Text_€)lendMasterExplainBerryBlending:
+	.string "Hmmm!\p"
+	.string "Ah, mas Ã© um €roce€ùso simples!\p"
+	.string "Quando€‰a s€íta do BLENDER chegar\n"
+	.st€5€ing "Ã  sua marcaÃ§Ã£o, basta apertar o BotÃ£o€áA.\p"
+	.string "Ã‰ sÃ³ is€‘o que€‘vocÃª€™precisa€ñfazer.\p"
+	.string "Quando vi€ como eu€aper€…o\€™"
+	.str€…ng€Á"o BotÃ£o A com p€éecisÃ£o, vai entender.$"
+
+B€­rryBlender_T€xt_BlendMasterLetsBerryBlender:
+	.string "Certo!\p"
+	.string "EntÃ£o€€vamos comeÃ§ar!\p"
+	.string "Todos ju€y‚tos com o MESTRE DA MISTURA,\n"
+	.string "vamos usar o BERRY BLENDER!$"
+
+BerryBlender_Text_BlendMasterNoPokeblockCase:
+	.string€Õ"Hmmm!\p"
+	.string "Pa€‰ece€„que vocÃª nÃ£o pegou\n"
+	.string "a CAIXA de {POKEBLOCK}!\p"
+	.string "Estarei aqui o dia todo!\n"
+	.string "Pegue a CAIXA de {POKEBLOCK} e volte logo!$"
+
+BerryBl€	nder_Text_BlendMasterPokeblockCaseFull:
+	.string "Hmmm!\p"
+	.string€ù"Sua CAIXA de {POKEBLOCK} parec„¥estar chei€5‚!\p"
+	.string "Estarei aqui o dia todo!\n"
+	.string "Use alguns {POKEBLOCK}s e volte logo!$"
+
+BerryBlender_Tex€€_WhoaAwesome:
+	.string "Uau!\n"
+	.str€éng "IncrÃ­vel!$"
+
+BerryBlen€•er_Tex€%€_WickedlyFast:
+	.string "Absurdamente rÃ¡p€9‚do!$"
+
+BerryBlender_Text_WhatAnExpert:
+	.string "Que especialista!$"
+
+BerryBlender_Text_MadeAmazingPokeblocksWi€ÑhMaster:
+	.string "Qu€ndo €ùisturei com o Mestre,\n"
+	.stri€Åg "fizemos {POKEBL€!‚CK}s incrÃ­veis!$"
+
+BerryBlender_Text_QualitiesOfBlendMaster:
+	.string "Olhos que acompanham a seta com\n€Õ
+	.string "intensidade€ede mÃ¡quinaâ€¦\p"
+	.string "Uma mÃ£o que aperta o BotÃ£o A\n"
+	.string "com precisÃ£o de r€õlÃ³gioâ€¦\p"
+	.string "Possuir€…es€µas qualidades €I€orna\n"
+	.string "o MESTRE DA MISTURA realmente gra€A€de.$"
+
+BerryBlender_Text_MasterWorksOnSkillsInMou€tain€:
+	.stri€g "O€•MESTRE€ÁDA MISTURA deveri€9€ treinar\n"
+	.string "suas habilidades no fundo€İdas montanhas.\p"
+	.stri€g€©"Ã€s vezes,€‰ele€vai Ã  ZONA SAFARI\n"
+	.string "para misturar BAYAS o dia todo.$"
+Îa)X¹2@5E

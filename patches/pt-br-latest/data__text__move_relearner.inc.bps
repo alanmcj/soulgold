@@ -1,0 +1,58 @@
+BPS1R‰‰€@€Oˆ‰sou€™o Reapr€…nd€‘dor d€™ Golpes€-€\n"
+	.string "Quer aprender novos golpes?$"
+€9€MoveRelearner_Text_LevelUpMoves:
+	.string "Golp€s€Ápor NÃ­vel$"
+
+Mov€R€1€learner_Text_EggMoves:
+	.string "Golpes de Ov€¡$"
+
+MoveR€Q€learner_Text_TMMoves:
+	.string "Golpes de MT$"
+
+MoveR€€learner_Text_TutormoveMoves:
+	.st€±ing "Golpes d€‘ Tuto€©$"
+
+MoveRel€]arner_Text_SeeYa:
+	.string "AtÃ© mais!$"
+
+MoveRelearner_Text_AnythingElse:
+	.string "Pos€o€‘fazer€€mais alguma coisa por vocÃª?$"
+
+MoveRel€¡arner_Tex€å_ChoosePkmn:
+	.string "Esc€lha €Ñ seu PokÃ©mon.$"
+
+Mov€Rele€€rner_Text_HaveNoPkmn:
+	.string "V€c€Qª nÃ£o tem PokÃ©mon.$"
+
+MoveRelearner_Text_CantTeachMoveToEgg:
+	.string "Desculpeâ€¦\€¥"
+	.string€…"M€‰s u€É OVO nÃ£o pode apre€Íder golpes.$"
+
+MoveR€©learner_Tex€õ_CantTeachMoveToPkmn:
+	.string€…"D„ùculpeâ€¦\p"
+	.string "Parece qu€ €A€Ã£o tenho nenhum golpe\n"
+	.string "que eu possa €­nsinar a ess€5€ PokÃ©mon.$"
+
+MoveRelearner_Text_LevelUpMoveLW€™::
+	.st€€ing "golpe por nÃ­vel$"
+
+MoveRelearn€5€r_Text_EggMoveLWR::
+	.string "golpe de ovo$"
+
+€oveR€¡learner_T€€xt_TMMoveLWR::
+	.string "golpe de MT$€‰
+
+M€‘veRel€™arner_T€©xt_TutorMov€ÑLWR::
+	.string "golpe€Ñde tutor$"
+
+MoveRelea€e€ner_Text_MoveLWR::
+	.string "golpe$"
+
+MoveRelearner_Text_W€éichXmoveShouldTeach:
+	.stri€ùg "Qual {STR_VAR_3} devo ensina€Á?$"
+
+MoveRelearne€Á_Text_ThankYouCom€İAgain:
+	.string "Obrigad€a€ por usar nossos serviÃ§os.\n"
+	.string "Volte sempre!$"
+Ç%|–
+@÷§û¼©

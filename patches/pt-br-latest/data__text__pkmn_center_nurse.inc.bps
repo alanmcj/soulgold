@@ -1,0 +1,52 @@
+BPS1‹‹€0€%OlÃ¡, e bem-vindo ao\n"
+	.string "CENTRO PokÃ©mon.\p"
+	.string "Restauramo€€ seus PokÃ©mon cansados\n"
+	.string "a€ÉÃ© a saÃºde mÃ¡xima€á\p"
+	.string "Quer deixar€s€…us€P€kÃ©m€ñn descansarem?$"
+
+gText_IllTa€ÍeYourPkmn::
+	.string€€"Certo, vou pegar seus PokÃ©mon\n"
+	.st€ùing "por alguns segundos.$"
+
+gT€%€xt_RestoredPkmnToFullHealth::
+	.string "Ob€…ig€}do por esperar.\p"
+	.string "Restauramos seus PokÃ©mon\n"
+	.string "atÃ© a saÃºde mÃ¡xima.$"
+
+gT€Q€xt_WeHopeToSeeYouAgain::
+	.string "Esperamos vÃª-lo d€A€ novo!$"
+
+gText_WelcomeCutShort::
+	.string "OlÃ¡,€i€e bem-vindo ao\n"
+	.string "CENTRO PokÃ©mon.\p"
+	.string "R€‰sta„	„amos seus PokÃ©mon cansados\n"
+	.string "atÃ© a saÃºde mÃ¡xima.\p"
+	.string "Querâ€¦$"
+
+gText_NoticesGoldCard::
+	.string "Es-essa carteirinhaâ€¦\n"
+	.string "SerÃ¡€)€que Ã©â€¦ o CARTÃƒO OURO?!\p"
+	.string "Ah,€a co€Å dourada Ã© brilha€Åte!\n"
+	.string "A€ qua€€ro estrelas parecem brilhar!\p"
+	.€1€tring "JÃ¡ vi vÃ¡rios TREINADORES com\n"
+	.st€½ing "um CARTÃƒO €R€ıTA antes, mas, {PLAYER},\l"
+	.st€¥ing "vocÃª€Ã© o€Õprimeiro TREINADOR que€ùvejo\l"
+	.string "com um CARTÃƒ€5€ OURO!\p"
+	.string "Certo, {PLAYER}, permita-m€õ\n"
+	.string "a honra de desca€½sar seus PokÃ©mo€ı!$"
+
+gText_YouWantTheUsual::
+	.s€ring "Qu„éalegria vÃª-lo, {PLAYER}!\n€á
+	.string "Quer o de semp€U€e, certo?$"
+
+gText_IllTakeYourPkmn2::
+	.string "Certo,€vou pega„•seus P€ÅkÃ©mon\n"
+	.string€­"por alguns €1€egundos.$"
+
+gText_ThankYouForWaiting::
+	.stri€g€u"Obrigado por esperar.$"
+
+gText_WeHopeToSeeYouAgain2::
+	.string "Esperamos vÃª-lo de novo!$"
+
+1#PFIµ/‚;õ

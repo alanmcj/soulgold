@@ -1,0 +1,58 @@
+BPS1fŠtŠ€P€-Estou procurando o PokÃ©mon\n"
+	.string "{STR_VAR_1}!\p"
+	.string "Quer troc€‰r c€ƒm o meu\n"
+	.string "{STR_VAR_2}?$"
+
+Trade_Text_AwwOhWell::
+	.string "Aaah!\n"
+	.string "Ah, tudo bemâ€¦$"
+
+Trade_Text_WhatThatsN€€Mon::
+	.string "QuÃª?\n"
+	.string "Isso„õÃ£o Ã© um {STR_VAR_1}!$"
+
+Trad€_€]€ext_HeyThanks::
+	.string "Ei, obrigado!$"
+
+Trade_Text_Is€ÉtMyOldMonGreat::
+	.€€tring "NÃ£o Ã© incrÃ­vel o meu velho {S€m‚R_VAR_2}?$"
+
+Trade_Text_DoYouHaveMonWouldYouTradeForMon::
+	.string "OlÃ¡! Por acaso vocÃª tem\n"
+	.string "um {STR_VAR_1}?\p€¡
+	.string€‰"Ac€‘itariŒÙocar por\n"
+	.string "o€™meu {ST„€VAR_2}?$"
+
+Trade_Text_WellIfYouDo„ÙWantTo::
+	.string "Bem,€íse nÃ£o quiserâ€¦$"
+
+Trade_T€q€xt_ThisIsntMon::
+	.string "Hmmm?\n"
+	.string "Isto nÃ£o Ã© umè‘Pense€…em„¥im se cons€	guir um.$"
+
+Trade_Text_Thanks::
+	.string "Obrigado!$"
+
+Trade_Text_H€sTradedM€1nGrownStronger::
+	.string "O {STR_VAR_2} que eu troquei com vocÃª\n"
+	.string€å"ficou mais forte?$"
+
+Trad€Á_Text_DoYouHaveMo€­WantToTradeF€	€rMon::
+	.string "Oi!\n"
+	.string "V€‘cÃª t€%€m um {STR_VAR_1}?\p"
+	.string "Quer trocar€€pelo meu\n"
+	.string "{STR_VAR_2}?$"
+€ÅTrade_Text_ThatsTo€Bad:€M‚
+	.string "Que pena.$"
+
+Trade_Text_ThisIsNoMon::
+	.string "â€¦Isto nÃ£o Ã© um {STR_VAR_1}.\p"
+	.string "Se conseguir€¡um, troqu„comigo.$"
+
+Trade_Text_ThanksYoureAPal::
+	.string "Obrigado, vocÃª Ã©€‰um €±migo!$"
+
+Trad€%€_Text_HowIsMyOldMon::
+	.string "Como estÃ¡€!o meu velho {STR_VAR_2}?\n"
+	.string "Meu {STR_VAR_1} estÃ¡ muito bem!$"
+miÒëcØj-Æ

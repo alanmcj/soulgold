@@ -1,0 +1,196 @@
+BPS1.§G¨€ü¥OVO NOME$"€¹
+gNameChoice_Gr€…en€µ:
+	.string "GR€EN$"€½
+gNameChoice_Red€Á:
+	.string "RED$"€Á
+gNameChoice_Leaf€Å:
+	.string "LEAF$"€Á
+gNameChoice_Fire€Å:
+	.string "FIRE$"€Á
+gNameChoice_Gary€Å:
+	.string "GARY$"€½
+gNameChoice_Kaz€Á:
+	.string "KAZ$"€Á
+gNameChoice_Toru€Å:
+	.string "TORU$"€½
+gNameChoice_Ash€Á:
+	.string "ASH$"€Á
+gNameChoice_Kene€Å:
+	.string "KENE$"€Á
+gNameChoice_Geki€Å:
+	.string "GEKI$"€½
+gNameChoice_Jak€Á:
+	.string "JAK$"€¹
+gNameChoice_Ja€…ne€µ:
+	.string "JA€NE$"€¹
+gNameChoice_Jo€n€µ:
+	.string "JO€‰N$"€Å
+gNameChoice_Kamon€É:
+	.string "KAMON$"€Á
+gNameChoice_Karl€Å:
+	.string "KARL$"€É
+gNameChoice_Taylor€Í:
+	.string "TAYLOR$"€Å
+gNameChoice_Oscar€É:
+	.string "OSCAR$"€Á
+gNameChoice_Hiro€Å:
+	.string "HIRO$"€½
+gNameChoice_Max€Á:
+	.string "MAX$"€½
+gNameChoice_Jon€Á:
+	.string "JON$"€Å
+gNameChoice_Ralph€É:
+	.string "RALPH$"€½
+gNameChoice_Kay€Á:
+	.string "KAY$"€Á
+gNameChoice_Tosh€Å:
+	.string "TOSH$"€Á
+gNameChoice_Roak€Å:
+	.string "ROAK$"€½
+gNameChoice_Omi€Á:
+	.string "OMI$"€Á
+gNameChoice_Jodi€Å:
+	.string "JODI$"€É
+gNameChoice_Amanda€Í:
+	.string "AMANDA$"€¹
+gNameChoice_Hi€lary€µ:
+	.string "HI€•LARY$"€Å
+gNameChoice_Makey€É:
+	.string "MAKEY$"€Å
+gNameChoice_Michi€É:
+	.string "MICHI$"€Å
+gNameChoice_Paula€É:
+	.string "PAULA$"€Á
+gNameChoice_June€Å:
+	.string "JUNE$"€¹
+gNameChoice_Ca€‰sie€µ:
+	.string "CA€‘SIE$"€½
+gNameChoice_Rey€Á:
+	.string "REY$"€Á
+gNameChoice_Seda€Å:
+	.string "SEDA$"€Á
+gNameChoice_Kiko€Å:
+	.string "KIKO$"€Á
+gNameChoice_Mina€Å:
+	.string "MINA$"€Å
+gNameChoice_Norie€É:
+	.string "NORIE$"€½
+gNameChoice_Sai€Á:
+	.string "SAI$"€Á
+gNameChoice_Momo€Å:
+	.string "MOMO$"€Á
+gNameChoice_Suzi€Å:
+	.string "SUZI$"€å
+gControlsGuide_Text_Intro€µ:
+	.string "Os„‘Ã¡rioˆo€‰Ãµe„ÁserÃ£o explicados€…na´•ordem „© importÃ¢nc€A€a.$"
+
+gControlsGuide_Text_DPad::
+	.string "Move o€¥personagem€…pr„‰cip€-ƒl.\n"
+	.string "TambÃ©m usado para escolher diversos\n"
+	.string "tÃ­tulos de dados.$"
+
+gControlsGuide_Text_AButton::
+	.string "Usado para c€ånfirmar uma escolha, verif€Åcar\n"
+	.string "c€-€isas, conversar e rolar o texto.$"
+
+gControl€…Gu€åde_Text_BButton::
+	.string€¹"Usado para sai€İ, cancelar uma escolha\n„I€	.string "e cancelar um modo.$"
+
+gControlsGuide_Tex€İ_StartButton::
+	.string €‰Pre€‰sio€e€‚este botÃ£o para abrir o\n"
+	.string "MENU.$"
+
+gControlsGuide_Text_SelectButton::
+	.string "Usado€p€ra troca€1€ itens e usar um\n"
+	.string "item registrado€Á$"
+
+gControlsGuid€õ_Text_LRButtons::
+	.string "Se€Õprecisar de ajuda para€™jogar o´õjogo ou para saber como fazer €©lgo,\n"
+	.s€ring "pr€‘ssion€i€ o BotÃ£o L ou R.$"
+
+gOakSpeech_Text_AskPlayerGender::
+	.st€Õing "Agora me diga. Vo€UÃª Ã© um menino?\n"
+	.string "Ou Ã© uma menina?$"
+
+gPikachuIntro_Text_Page1::
+	.string€‰"No€ímundo em que vocÃª estÃ¡ pre„©es a\n"
+	.s€Éring "entrar, vocÃª€ÁembarcarÃ¡ em uma€ıgrande\n"
+	.string "aventura, te„o vo€!€Ãª como herÃ³i.\n"
+	.string "\n"
+	.string€¡"Fale com€éas pessoas e examine as coi€Ías\n"
+	.string "onde€ùquer que vÃ¡, seja em cidades, €otas\n"
+	.string "ou cavernas. ReÃºna informaÃ§Ãµes e\n"
+	.string "dicas€}€de todas as fontes.$"
+
+gPikachuIntro_Text_Page2::
+	.string "Novo€Í caminhos se abrirÃ£€‘ para€€vocÃª ao\n"
+	.string "ajudar pessoas€em neces€9€idade, superar\n"
+	.string "desafios e resolver€õmistÃ©rios.\n"
+	.string "\n"
+	€¹string "Ã€s vez€Ís, vocÃª serÃ¡ desaf€õado por\n"
+	.string "outros e €5€tacado por criaturas selvagens.\n"
+	.string "S€Ája corajoso e con€inue€•em freˆ½.$"
+
+gPikachuInt€o_Text_Page3::
+	.string "Ao longo da sua aventura, esperamos\n"
+	.string€±"que vocÃª in€‰era€Ía com todo tipo de\n€Á
+	.string "pessoa€I„ e alcance crescimento pessoal.\n"
+	.string "Esse Ã© o nosso maior objetivo.\n"
+	.string "\n"
+	.string "Pressione o BotÃ£o A e deixe sua\n"
+	.string "aventura comeÃ§ar!$"
+
+gOakSpe€½ch_Text_WelcomeT€åTheWorld::
+	.string "OlÃ¡,€ácomo vai?\n"
+	.string "Pr€1€zer em conhecÃª-lo!\p"
+	.string "Bem-vindo ao€q€mundo PokÃ©mon!\p"
+	.string "Meu nome Ã© OAK.\p"
+	.string "As€épessoas me chamam com carin€±o de\n"
+	.str€!‚ng "PROFESSOR PokÃ©mon.\p$"
+
+gOakSpeech_Text_ThisWorld::
+	.string "Este mundoâ€¦$"
+
+gOakSpeech_Text_IsInh€‰bit€€dFarAndWide::
+	.string "â€¦Ã© habitado€em toda €Iarte por\n"
+	.string "criaturas chamadas PokÃ©mon.\p$"
+
+gOakSpeech_Text_IStudyPokem€±n::
+	.string €­Para algumas€Ápessoas, PokÃ©mon€-€sÃ£o animais\n"
+	.string "de estimaÃ§Ã£o. Ou€íras os usam para batalhar.\p€=€
+	.string "Quanto a mimâ€¦\p"
+	.string "Eu estud€… o€¹ PokÃ©mon como €€rofissÃ£o.\p$"
+
+gOakSpeech_Text_TellMeA€i€átleAboutYourself::
+	.stri€g "Mas a€™tes, me€ñconte um pouco\n"
+	.string "s€bre vocÃª.\p$"
+
+gOakSpeech_Text_YourNameWhatIsIt::
+	.string "Vamo„EcomeÃ§ar pelo seu nome.\n"
+	.string "Qual Ã© ele?\p$"
+
+gOakSpeech_Text_SoYourNameI€¹Player::
+	.stri€ıg "Certoâ€¦\n"
+	.string "EntÃ£o €‰eu €Áome Ã© {PLAYER}.$„e€
+gOakSpeech_Text_WhatWasHisName::
+	.string "Este Ã© meu ne€=€o.\p"
+	.string "Ele Ã© seu rival desde que vocÃª€\€½"
+	.string "eram€qbebÃªs.\p"
+	.string "â€¦Hum, qual era o nome dele mesmo?$"
+
+gOakSpeech_Text_YourRivalsNameWha€q‚WasIt::
+	.string "Qual era mesmo o nome do seu rival?$"
+
+gOakSpeech_Text_ConfirmRivalName::
+	.string "â€¦Hum, era {RIVAL}?$"
+€½gOakSpeech_Text_€	€ememberRivalsName::
+	.string "Isso €€esmo! Agora me lembro!\n"
+	.string€=€"O nome dele Ã© {RIVAL}!\p$"
+
+gOakSpeech_Text_Le€1…sGo::
+	.string "{PLAYER}!\p"
+	.string "Sua prÃ³pria lenda PokÃ©mon estÃ¡\n"
+	.string "prestes a se desenrolar!\p"
+	.string "Um mundo de sonhos e aventuras\n"
+	.string "com PokÃ©mon o aguarda! Vamos lÃ¡!$"
+¨ÑDW\H›/ùoÆ]

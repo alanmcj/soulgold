@@ -1,0 +1,2444 @@
+BPS1
+9„0D„€€!„Hum, sou o aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}.\n"
+	.string "Aiâ€¦ Essa tensÃ£o estÃ¡ me deixando nervosoâ€¦$"
+
+gText_ApprenticeChallenge1::
+	.string "Sou o aprendiz€™nÂº {ST„õVAR_2} de {STR_VAR_1}!\n"
+	.st€	€ing "AÃ­ vou eu!$"
+
+gText_Apprentic€íChallenge2::
+	.string "Sou o€)aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}!\n"
+	.string "Aceite meu desafio!$"€
+gText_A€©prenticeCha€•lenge3€E:
+	.string "Humâ€¦ Sou o aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}â€¦\n"
+	.string "V€©cÃª acha qu€ alguÃ©m€Ácomo eu pode venc€Ñr?$"
+
+gText_Apprentic€AChallenge4::
+	.string "Sou o aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}!\n"
+	.string€€"Vou deixar vocÃª me desafiar!$"
+
+gT€Éxt_ApprenticeChalle„¡e5::
+	.st„¡ng "Estou€m€‰ito€=€ocupado, mas tambÃ©m sou\n"
+	.string "o aprendiz€™nÂº {ST„íVAR_2} de {STR_VAR_1}.$"
+
+gT€x€-€_ApprenticeChallenge6::
+	.string "Sou o apre€€diz nÂº {STR_VAR_2} de {STR_VAR_1}.\€¥"
+	.string€¹"Prazer em conh€1€cer vocÃª!$"
+
+gText_ApprenticeChallenge7::
+	.€½tring "Sirvo com€± aprendiz nÂº€©{STR_VAR_2}´€de {STR_VAR_1}. Posso comeÃ§ar?$"
+
+gT€Åxt_ApprenticeChall€€nge8::
+	.string "Eek! Sou o aprendiz€m€nÂº {STR_VAR_2} de {STR_VAR_1}!\n"
+	.string "Vou dar o meu m€l€Õor!$"
+
+gText_Apprentic€C„ållenge9::
+	.string "Iupi! €9€ou o aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}!\n„É	.string "MÃ£os ao „1€to!$"
+
+gText_ApprenticeChallenge10::
+	.string€i€"Sou o aprendiz nÂº 1.000 de {STR_VAR_1}!\n"
+	.string "Na v€-rdade, sou o nÂº {STR_VAR_2}! LÃ¡ vou eu!$"
+
+gText_ApprenticeChallenge11::
+	€9€string "Isso, sou o aprendiz nÂº {STR_VAR_2} de€Y€{STR_VAR_1}!\n"
+	.string "Vamos agitar e mandar ver!$"
+€¹gText_Apprentic€…Ch€Ullenge12::
+	.string "Iupi-iupi! Sou o que chamam de\n"
+	.string "aprendiz nÂº {STR_VAR€2} d€ {STR_VAR_1}!$"
+
+gText_ApprenticeChallenge13::
+	.string "Tosse! Sou oˆrendiz nÂº {STR_VAR_2} de {STR_VAR_1}.\n"
+	.string "Prazer em conh€Ñcer vocÃª! Tosse!$"
+
+€¥Text_Appre€‰tic€…Ch€‰lle„Íe14::
+	.string "Isso€õÃ© nervosoâ€¦\n"
+	.string "Sou„%„ aprendiz nÂº {STR_VAR_2} de {STR_VAR_1}.$"
+
+gText_ApprenticeChallenge15::
+	.string "Sou o aprendiz nÂº {STR_VAR_2} de {STR_VAR_1},\n"
+	.string "e nÃ£o estou mentindo.$"
+€u€gText_ApprenticePleaseTeach0::
+	.string "VocÃª Ã©â€¦ {PLAYER}?€n¬Aˆ™Fungadoˆ± soluÃ§oâ€¦\p€™
+	.stri€=g "Ah! D-desculpeâ€¦\n"
+	.string "Estou tÃ£o nervoso que nÃ£o consigo chorarâ€¦\€á"
+	.string "Eu sou {STR_V€‰R_1€€, e admiro muito\n"
+	.string "vocÃª,€É{PLAYER}.\p"
+	.stri€½g "Euâ€¦ Eu tinh€… o€¡sonho de €Åm dia\n"
+	.string €¡encontrar€•vocÃª €U€ perguntar sobre PokÃ©mon.\p"
+	.string "Por favor, por€9favor, {PLAYER}!\n"
+	.string "Por favor, me ensine sobre PokÃ©mon!$"
+
+gText_App€e€™ticeRej€ctTeaching0::
+	.string "Ahâ€¦ M-masâ€¦\n"
+	.string "Fungadoâ€¦ Waaaaaa€h!\p„I€	.string "Por favor!\n"
+	.string "Eu imploro, por f€õvor!$"
+
+gText_ApprenticeWhichL€5‚velMode0::
+	.string "Ah, sÃ©rio? VocÃª vai?\n"
+	.string "IncrÃ­vel! Demais! Auuuh!\p"
+	.string "Ahâ€¦ Desculpeˆ­\n"
+	.string€M€"Estou tÃ£o feliz que estou chorandoâ€¦\p"
+	.string €áHumâ€¦ EntÃ£o, por favor,€m€Å diga!\n"
+	.string€Å"Ã‰ sobre a BATTLE€)‚TOWER.\p"
+	.string "Qual seria melhor para mim: NÃ­vel 50\n"
+	.string "ou o NÃ­vel Aberto?$"
+
+gText_Apprent€Y€ceLevelModeThanks0::
+	.string "{STR_VAR_1}?\n"
+	.string€€"Waaaaah!\p"
+	.string "Ah! Me desculpe„1€uito!\n"
+	.string "VocÃª me deixou feliz esco€!€hendo o\l"
+	.string "nÃ­vel para mim, e i€‘so me€5fez chorarâ€¦\p"
+	.string "Fungadoâ€¦\n"
+	.string "Muito obrigado!\l"
+	.string€É"Por favor, convers€	€ comigo de novo!$"
+
+gText_Apprentic€İPleaseTeach1::
+	.string €U€Uau! VocÃª Ã© {PLAYER}, nÃ£o Ã©?\n"
+	.string "VocÃª Ã©€Áincrivelmente for€I€e, nÃ£o Ã©?\p"
+	.string "Eu sou {STR_VAR_1}!\n"
+	.s€¹ring "Acabei deˆé tornar TREINADOR!\p"
+	.strŒƒ"Por favor, {PLAYER}!\n"
+	.string "VocÃª pode ser meu professor e me contar\l"
+	.string "muitas coisas sobre ser TREINADOR?$"
+
+gT€a€xt_ApprenticeRejectTeaching1::
+	.string "Ah, por quÃª?\n"¨•Ah, po€	€ favor? Por favorzinho?\l"
+	.string€¡"Seja meu€M‚professor, por favor!$"
+
+gText_ApprenticeWhichLevelMode1::
+	.string "Iupi! Ã“timo!\p"
+	.string "A primeira coisa que€‚eu queria perguntar\n"
+	.string "Ã© sobre a BATTLE TOWER!\p"
+	.string "As salas de NÃ­vel 50 e de€ÅNÃ­vel Abertoâ€¦\n€¹
+	.string "Qual€1€seria perfeita para mim?$"
+
+gText_ApprenticeL€velModeT€a€µks1::
+	.string€M‚"{STR_VAR_1}, nÃ©? Isso Ã© verdade!\n"
+	.string "Vou dar o meu melhor por lÃ¡!\p"
+	.string "Se nos encontrarmos aqui€€de novo, me ensine\n"
+	.string "outra „isa,€e€professor!$"
+
+gText_ApprenticePleaseTeach2::
+	.string "Humˆ€ VocÃª Ã© a {PLAYER}?\n"
+	.string "Me€i nome Ã© {STR_VAR_1}.\p"
+	.string "Quero me tornar TREINADOR PokÃ©mon,\n"
+	.string "mas nÃ£€‰ se€… o€€que fazerâ€¦\p"
+	.string "EntÃ£o pens€„i em pedir conselhos a vocÃª,\n"
+	.string "porque Ã© tÃ£o famoso.\p"
+	.string "{PLAYER}, vocÃª poderia me dar conselhos?$"
+
+gText_ApprenticeRejectTeaching2::
+	.s€€ring "Ah, masâ€¦\p"
+	.string "Eu €Ùealmente quero me torna€\€y€"
+	.string "TREINADOR PokÃ©mon!\p"
+	.string "Pode responder Ã s€€minhas perguntas?$"
+
+gText_Apprentic€±WhichLevelMod€©2::
+	.strin€	€ "Obrigado!\n"
+	.string "Aqui vai a€‘minha€‰pri€½eira pergunta!\p€­
+	.string "A€áBATTLE TOWER tem dois nÃ­„Ùis,\n"
+	.string "NÃ­vel€50 e€=€NÃ­vel Aberto, certo?\p"
+	.string "Qual nÃ­vel v€©cÃª acha ma€‰s\n€¡
+	.string€€"adequado para mim?$"
+
+gText_Apprent€¥ceLevelMod€¹Thanks2::
+	.str€Ing "Ah, o desafio {STR_VAR_1}?\n"
+	.string "Entendi!\p"
+	.string "Se eu tiver outra€€pergunta, volto aqui\n"
+	.string "pa€a€‘pedir€±seus conselho€µ!$"
+
+gText_App€e€•ticePl€…as€€Teach3::
+	.string "Ah? HÃ£? VocÃª€)€Ã©â€¦\n"
+	.string "NÃ£o, isso nÃ£o pode ser€1€verdade.\p"
+	.string "NÃ£o hÃ¡ nenhuma chance€Ñde alguÃ©m\n"
+	.strin€!… "como eu conhecer {PLAYER}.\p"
+	.string "â€¦VocÃª Ã© mesmo {PLAYER}?\n"
+	.string "NÃ£o acredito que estou falando com vocÃª!\p"
+	.string "Quando algo tÃ£o bom acontece,\n"
+	.string "sÃ³ coisas terrÃ­v€ùis acontecem comigo\l"
+	.string€A€"agora, eu seiâ€¦\p"
+	.string "â€¦Me desculpeâ€¦\€½"
+	.string "Eu s„€â€¦ {STR_VAR_1}â€¦\p"
+	.string "NÃ£o€9€hÃ¡ nada de especial em\n"
+	.string "mim de que€)€eu possa me orgulharâ€¦\p"
+	.string "Eu nem€™deveria€‘falar€€sobre\n"
+	.string "mim, porque vocÃª€évai esquecerâ€¦\p"
+	.string€"Eu €…in€‰a o€s€Õnho de que, se algum d€‰a\n€¥
+	.string €íencontrasse vocÃª, {PLAYER},€5‚talvez pudesse\l"
+	.string "pedir conselhos a vocÃª como TREINADOR.\p"
+	.string "Mas nÃ£o acho que vocÃª conco€­daria\n"
+	.s€Ñring "com isso.\p"
+	.€Åtring "â€¦Ou serÃ¡€¹que vai ser tÃ£€™ gentil€n¬±a ponto de me€¹dar conselhos?$„	
+gText_ApprenticeRejectTeaching3::
+	.string "Eu sabiaâ€¦\p"
+	.strin€© "Tinha que€õacontecer, porque eu sou\n"
+	.€‘tring€1€"um zÃ©-ninguÃ©m muito entedianteâ€¦\p"
+	.str€…ng€á"Mas pensei que talvezâ€¦´éVocÃª nÃ£o vai mudar de ide€5a, vai?\p"
+	.string "Mas nÃ£o posso desistir assim.\n"
+	.string "Vou perguntar€µenquanto tenho€sorte!\p"
+	.string "Por favor, serÃ¡ que vai ser tÃ£o gentil\n"
+	.string€õ"a ponto de me dar conselhos?$€å
+
+gText_ApprenticeWhichLev€€lMode3::
+	.string "SÃ©rio? NÃ£o acredi€­o!\n"
+	.stri€¹g "NÃ£o acredit€‘ que €ocÃª vai€me acons„áhar!\l"
+	.string "Euâ€¦ E€tou tÃ£o€)€felizâ€¦\p"
+	.string "O que quero perguntar€ÉÃ© realmente\n"
+	.s€µring "banal, m€Y€s nÃ£o consigo decidirâ€¦\p"
+	.string "Na BATTLE TOWER,€åeles deixam vocÃª\n"
+	.str€µng "escolher o€¡NÃ­vel 50€ou o€]€NÃ­vel Aberto.\p"
+	.string "Qual vocÃª acha que atÃ© eu\€	‚"
+	.string "poderia ter alguma chance?$"
+
+gText_ApprenticeLevelModeThanks3::
+	.string "{STR_VAR_1}?€	€Certo!\n"
+	.string "Mas vocÃª realmˆ©e acha que €álguÃ©m como\l"
+	.string "€€u teria alguma chance?\p"
+	.string "Vou€‘dar o€m€‘u mel€¡or, mesmo€!€que\n"
+	.string "nÃ£o acredite que vÃ¡ fu€!‚cionar.\p"
+	.string "Muito obrigado por passar o tempo\n"
+	.string "com alguÃ©m como eu.$"
+
+gText_Apprent€™cePleas€ÅTeach4::
+	.string €¡Ah! VocÃª€E€Ã© {PLAYER}{KUN}, nÃ£o Ã©?\p"
+	.string "Ouvi dizer€m€que vocÃª Ã© forte em\n"
+	.string "PokÃ©mon!\p"
+	.string "Eu€s„q {STR_VAR_1}!\n"
+	.string "Vou ser seu amigo!\p"
+	.string "VocÃª sabia?\p"
+	.string "NÃ£o dÃ¡€õpara vencer na BATTLE FRONTIER´µse vocÃª sÃ³ s€Ybe o que ensinam na\l"
+	.string "TRAINER'S SCHOOL.\p"
+	.string "Estou disposto a ouvir €eus conselhos.\n"
+	.string "VocÃª concorda, claro?$"
+
+gText_Apprentic€‰Rej€íctTeaching4::
+	.string "HÃ£?€¥Por que es€…Ã¡€€recusando?\n"
+	.string "Sou eu qu€m€¥estÃ¡ pedi€€do!\l"
+	.string "VocÃª precisa rec€-ƒnsiderar!$"
+
+gText_ApprenticeWhichLevelMode4::
+	.string "Certo, tenho uma coisa.\n"
+	.string "Quero que vocÃª decida por mim.\p"
+	.string "V€E€cÃª sabe que a BATTLE TOWER tem\n"
+	.string "salas€½de NÃ­vel 50 e d„)NÃ­vel Aberto?\p"
+	.string "Qual vocÃª acha que seria bom\n"
+	.string "para€	€mim, {PLAYER}{KUN}?$"
+
+gText_Appren€}€iceLevelModeThanks4::
+	.string "Certo, {STR_VAR_1} Ã© adequado p€¥ra mim?\n"¬)€brigado!\p"
+	.string "Sabendo que foi vocÃª€quem€½decidiu,\n"
+	.st€Y€ing "{PLAYER}{KUN}, nÃ£o vou ficar tÃ£o chateado\l"
+	.s€€ring "se eu perder.\p"
+	.string "Certo,€€vou pedir seus conselhos de novo.\€"
+	.string "Tchau!$"
+
+gText_ApprenticePleaseTeach5::
+	.string "Oi,€éaÃ­! {PLAYER}{KUN}!\n"
+	.st€Aing "ConheÃ§o vocÃª porque Ã© famoso!\l"
+	.string "Me chame de {STR_VAR_1}! Praze€í em te conhecer!\p"
+	.string€}€"Sou TRIATLETA, entÃ£o me mantenho\n"
+	.string "em forma mesmo e€9€quanto crio PokÃ©mon.\p"
+	.string "TambÃ©m me e€volv€á com outras coisas\n"
+	.s€­ring "como t€=€abalho, cochilos, danÃ§a de salÃ£oâ€¦\p"
+	.strin€€ "Estando tÃ£o ocupado, nÃ£o Ã© fÃ¡cil\€­"
+	.string "€…ar€%€ mim me tornar um bom TREINADOR.\p"
+	.stri€g€u€"EntÃ£o, tenho uma proposta!\p"
+	.string "Deve haver um motivo€para€n€©s vermos.\n„y	.string "EntÃ£o, {PLAYER}{KUN}, que tal compartilhar\l"
+	.string "sua sabedoria comigo de vez €İm quando?$"
+
+gText_Appre€¡ticeRejec€ÍTeaching5::
+	.string€€"Ah, mas, por favor?\n"
+	.string "Um ca€ía como eu precisa de alguÃ©m€%como\l"
+	.string "vocÃª, {PLAYER}{KUN}!\p"
+	.string "Sinceramente, preciso€­dos seus con€Éelhos!$"
+
+gText_App€%enticeWhichLevelMode5::
+	.string "Obrigado! Assim estÃ¡ melhor!\n"
+	.strin€İ "EntÃ£o, vamos comeÃ§ar€a€com uma fÃ¡cil!\p"
+	.string "VocÃª conhece os dois percur€U€os da\n"
+	.string "BATTLE TOWER, certo?\l"
+	.string "S€Íbe, NÃ­vel 50 e NÃ­v€l Ab€mrto.\p"
+	.string "Como sou um cara ocupado, para qual\n"
+	.string "devo me preparar?$"
+
+gTex€Á_ApprenticeLevelM€d€	Thanks5::
+	.string "{STR_VAR_1}, nÃ©? Entendi.\n"
+	.string "Vou dar€Áum jeito de achar€t€9€mpo e tentar!\p"
+	.string "â€¦Opa, melhor eu ir€q€trabalhar!\n"
+	.string "Obrigado! AtÃ© mais!$"
+
+gText_Apprent€cePl„¥seTeach6::¨NÃ£o€µacredito! Nada€i€disso!\n"
+	.string "VocÃª Ã© o verdadeiro {PLAYER}?\p"
+	.st€áing "Ã‰ isso aÃ­! Demais!€A€Eu sou {STR_VAR_1},\n"
+	.string "muito prazer em €-onhecer vocÃª!\p"
+	.string "{PLAYER}, vocÃª Ã© muito forte,\n"
+	.string "nÃ£„ÙÃ©?\p"
+	.string "Todo m€™ndo fal€‚ sobre vocÃª!\p"
+	.string "Ah! Acabei de ter uma Ã³tima ideia!\n"
+	.string "Vou pedir conselhos a vocÃª,€1€{PLAYER}!\l"
+	.string "Certeza que isso me de€…xa€9€mais forte!\p"
+	.string "NÃ£o Ã© uma Ã³tima ide€åa?\n"
+	.string "Por favor,€¥quero seus€c€™nselhos€‰$"
+€ÙgText_ApprenticeRejectT„€ching6::
+	.string "Ahahaha, pode fing€µr que Ã© mal,\€¹"
+	.string "mas€nÃ£o€-€me engana!\l"
+	.string "VocÃª realmente quer€™dizer q€Ée sim, nÃ£o Ã©?$"
+
+€)‚Text_ApprenticeWhichLevelMode6::
+	.string "Iupi! Eu sabia que tinha bom coraÃ§Ã£o,\n"
+	.string "{PLAYER}!\p€Ñ
+	.string "O que devo€€perguntar primeiro?\n"
+	.string "â€¦A€©, pensei em€Ùuma coisa!\p"
+	.string €¹Rufem os tambor„,€ıpor favor!\n"
+	.string "A pergun€•a que €¹enho Ã©â€¦\p"
+	€Éstring "Se eu fosse€¡enfrentar„5€ BATTLE TOWER,\n"
+	.string "por qual caminho d€)€vo ir?\p"
+	.string "NÃ­vel 50 ou NÃ­vel Abe€t€€?\n"
+	.string "Qual combina mais comigo€‰$"
+€égText_ApprenticeLevelModeTh„€ks6::
+	.string "Oh-oh-oh!\n"
+	.string€€"{STR_VAR_1}, vocÃª disse!\l"
+	.string€¡"Obrigado€‰pel€µ resposta supe€€ legal!\p"
+	.string "Acho que Ã© tudo€‰que€9€queria\n"
+	.string "perguntar hoje.\p"
+	.string€½"Vamos nos encon„¡ar aqui d€ nov€,€%‚certo?\n"
+	.string "Obrigado!$"
+
+gText_ApprenticePleaseTeach7::
+	.string "Com todo respeito, masâ€¦\n"
+	.s€	‚ring "VocÃª Ã© {PLAYER}?\p"
+	.string "Eu sou {STR_VAR_1}, e fico encantado em\n"
+	.string "conhecer€ÙvocÃª.\p"
+	.string "HÃ¡€‘muito€¡tempo sou€E€seu\n"
+	.string "admiradorâ€¦\p"
+	.string "â€¦ â€¦€1€â€¦ â€¦ â€¦ â€¦\p"
+	.string "Humâ€¦ Espero qu„€nÃ£o ache este\n"
+	.string "pedido um€‘fardo€9‚muito grande, masâ€¦\p"
+	.string "Posso me tornar seu aprendiz,\n"
+	.string "{PLAYER}?$"
+
+gText_ApprenticeRejec€eTeaching7::
+	.string "Ohâ€¦!\p"
+	.string "â€¦ â€¦ â€¦ â€¦ â€¦ â€¦\n"
+	.string "â€¦ â€¦ â€¦€€â€¦ â€¦ â€¦\p"
+	.string "â€¦Devo t€ñr desmaiado de choque.\n"
+	.s€ring€…"D€m€sculpe, devo ter ouvido errado.\p"
+	.string "Por favor! Diga€‚que vai\n"
+	.string "me aceitar como seu aprendiz!$"
+
+gText_ApprenticeWhichLevelMode7::
+	.string "Ohâ€¦€€Estou encantado!\p"
+	.string "NÃ£o€Ùquero desperdiÃ§ar seu €empo,\n"
+	.string "entÃ£o, me aconselhe sobre isto.\p"
+	.string "Prete€U€do fazer um desafio da\n"
+	.string "BATTLE TOWER em br€mve.\p"
+	.string "No entanto, hÃ¡ dois nÃ­veisâ€¦\p"
+	.string "Qual seria mais adequado para €Ùim?\n"
+	.string "NÃ­vel€­50 ou NÃ­vel€İAberto?$"
+
+gText_Apprent€õceLevelModeThanks7::
+	.string €µ{STR_VAR_1} Ã©€	€a sua escolha!\n"
+	.string "Entendi€= Vou dar o meu melhor!\p"
+	.string "Obrigado, {PLAYER}.\n"
+	.string "Espero pode€e contar com vocÃª de novo.\l"
+	.string "Cuide-se!$"
+
+gText_ApprenticePleaseTeach8::
+	.stri€u€g "Eek! Eek! {PLAYER}!\n"
+	.string "VocÃª falou comigo!\l"
+	.s€ring "Euâ€¦ Estou radiante!\p"
+	.string "Eu! Meu nome Ã© {STR_VAR_1}!€n¬ÁAcabei de me torn€9€r TREINADOR!\p"
+	.string "Estou feliz em conhec€r€•vocÃª,€{PLAYER},\n"
+	.string "o grande nome dos cÃ­rculos PokÃ©mon!\p"
+	.strin„Y"Oh-oh-oh, eu sei!\n"
+	.string "Posso pedir um grande favor, {PLAYER}?\p"
+	.string "Por€f€Évor, aceite-me como€€seu aprendiz!\n"
+	.string "Quero apre€‚der com vocÃª!$"
+
+gText_ApprenticeRejectTeaching8::
+	.string "Waaaah!\n"
+	.string "{PLAYER} recuso€Q a mimâ€¦\l"
+	.string "Euâ€¦ Ã‰ uma experiÃªncia inestimÃ¡vel!\p"
+	.string "{PLAYER},€ùpor favor! Quero ouvir\n"
+	.str€5€ng "uma resposta afirmativa desta vez!\p"
+	.st€µing "Eu implor€© pela sua o„]€entaÃ§Ã£o!$"
+
+gText_ApprenticeWhichLevelMode8::
+	.string€I€"Hieeeeh! {PLAYER} disse sim!\n"
+	.string "{PLAYER}€‘disse€ísim!\p"
+	.string "NÃ£o vou c€…ns€Eguir dormir hojeâ€¦\n"
+	.string "Muito obrigado!\p"
+	.string "EntÃ£o, aqui vai a m„]€ha pergunta!\p"
+	.string "Na BATTLE TOWER, o que Ã© cert€\n"
+	.string "para mim, NÃ­vel 50 ou NÃ­vel Aberto?$"
+
+gText_Appr€‰nti€…eL€QvelModeThanks8::
+	.string "{STR_VAR_1}! Perfeitamente entendido!\n"
+	.string "Entendo€…pe€±feitamente!\l€ù
+	.string "Estou delirantemente€9€feliz!\p"
+	.string "Espero que esteja disposto €%€ me ensinar\n"
+	.string "mais outra hora.$€Á
+
+gText_Apprentic€€PleaseTeach9::
+	.string "Uau! SerÃ¡ qu„­vocÃª Ã©â€¦\€E"
+	.string "SerÃ¡ que vocÃª Ã©â€¦ {PLAYER}{KUN}?!\l"
+	.string "Aquele TREINADOR fo€¥te e famos€ñ?\l"
+	.string "Bem, olÃ¡, nÃ£€• sou o€mais€ísortudo!\p"
+	.string "OlÃ¡, €™eu nome€½Ã© {STR_VAR_1}!\€ñ"
+	.string "Estou sempre Ã  p€i€ocura de\n"
+	.string "um professor PokÃ©mon.\p"
+	.string "E„…co€€ um timing impecÃ¡vel,\n"
+	.string "€¥pareceu vo€%ƒÃª, {PLAYER}{KUN}!\p"
+	.string "EntÃ£o, aÃ­ estÃ¡, {PLAYER}{KUN}!\n"
+	.string "Deixe-me ser seu aprendiz!$"
+
+gText_ApprenticeRejectTeachin€9::
+	.st€i€ƒg "Gwaaaah!\n"
+	.string "VocÃª Ã© bem legal e forteâ€¦\p"
+	.string "NÃ£o seja assim, por favor.\n"
+	.string "Estou pedindo a vocÃª!$„å
+gText_ApprenticeWhichLeve€M€µde9::
+	.string€Eƒ"Ah, sim! Essa Ã© uma resposta sÃ³lida!\n"
+	.string "Excelente, devo acrescentar!\p"
+	.string "EntÃ£o, que tal um primeiro conselho\n"
+	.string "s€E€bre a BATTLE TOWER?\p"
+	.string "Se eu fosse, qual€]‚seria melhor?\n"
+	.string "NÃ­vel 50 ou NÃ­vel Aberto?$"
+
+gText_ApprenticeLevelModeThanks9::
+	.string "Aham, {STR_VAR_1}€ñentÃ£o!\n"
+	.string "Tudo cer€o, perfe€I€to!\l"
+	.string "Vou mostrar minha forÃ§a, tipo, na€éhora!\p"
+	.string "Certo, v€u€áolhar para vocÃª como meu„…en€o€5€!\n"
+	.string "Tchau!$"
+
+gText_ApprenticePleas€U€Teach10::
+	.string "Ei, {PLAYER}{KUN}, certo?\n"
+	.strŒ…"A€polÃ­cia€5estava procurando vocÃª!\p"
+	.string "â€¦ â€¦ â€¦\n"
+	.string "Claro que estou€İmentindo!\p"
+	.string "E€å sou {STR_VAR_1}. Apesar d€Ñ\n"
+	.string "minha a€Y€arÃªncia, sou o CAMPEÃƒO PokÃ©mon!\l"
+	.string "â€¦Isso€etambÃ©m Ã© mentira!\p"
+	.string "Mas isto nÃ£o Ã© mentira.\n"
+	.string "NÃ£o sou muito bom€Éem batalhas.\p"
+	.s€éring "EntÃ£o, que tal vocÃª€€se tornar\n"
+	.string "meu mestre em€¥tudo sobre€€PokÃ©mon?$"
+
+gText_ApprenticeRejec€T€ñaching10::
+	.string "Se vocÃª€±vai agir com €anta€a€frieza,\n"
+	.string "vou mostrar o que eu faÃ§o!\p"
+	.str€)ng "Waaah! Waaah! Waaah!\n"
+	.string "Hic!\p"
+	.string "Hahaha, eram minhas€‚LÃGRIMAS FALSAS!\p"
+	.string "Vamos, por favor, seja\n"
+	.string "meu mestre PokÃ©mon?$"
+
+gText_App€e€)ticeWhichLevelMode10::
+	.string "Iupi!\n"
+	.string "Vou te comprar um barco€½por isso!\p"
+	.s€	ring "Claro que estou mentindo de novo!\n"
+	.string "Masâ€¦ Obrigad€™, mestr€!€!\p"
+	.string "Sabe que na BATTLE TOWER t€e€m\n"
+	.string "NÃ­vel 50 e NÃ­vel Aberto?\p"
+	.string "Est€™u com d€Íficuldade para decid€‰r\n€
+	.string "qual nÃ­vel devo enfrentarâ€¦\p"
+	.string "Pode decidir€Õpor mim, mestre?$"
+
+gT€áxt_ApprenticeLevelModeTha€eks10::
+	.string "Certo, entÃ£o {STR_VAR_1} Ã© melhor!\n"
+	.string "EntÃ£o vou para o outro„1€Ã­vel!\p"
+	.string "Brincadeira!\n"
+	.string €ÍVou obedecer ao seu €!€nsino, mestre!\p"
+	.string "Obrigado, mes€r€™!\n"
+	.€‘tring€"Esp€ro que continue me ensinando!$"
+
+gText_ApprenticePleaseTeach11::
+	.s€€ring "A-H-O-Y!\n"
+	.string "E isso€µquer dizer aho€¥, que Ã© o€‰!\p€Á
+	.string "Eu sou€-€{STR_VAR_1}, o MARINHEIRO\n"
+	.string "rimad„, sou eu!\p"
+	.string "Agora Ã© a sua vez, conte um pouco\n"
+	.string €€sobre vocÃª, experimente!\p"
+	.string €m€Aham, aham!\n"
+	.string "{PLAYER}{KUN} Ã© o seu nome,\l"
+	.s€•ring "€I€ PokÃ©mon Ã© o seu jogo!\p"
+	.string "E vocÃª estÃ¡€‰num€€ idade delicada\n"
+	.string "quando o€ùmundo Ã© seu palco!\p"
+	.string€İ"Enfim, sÃ³ quero dizer,´¡que vocÃª€Ã© o€ñdÃ©cimo TREINADOR\l"
+	.string€…"c€•m quem€õfalei hoje.\p"
+	.string "Vamos€¡fazer uma€ùcelebraÃ§Ã£o!\n"
+	.string "Seja€ñmeu mentor em comemoraÃ§Ã£o!$„i
+gText_ApprenticeRejectTeaching11::
+	.string "Mas!\n"
+	.string "VocÃª tem que trabalhar com€Ñgo!\p"
+	.string "NÃ£o€seja tÃ£€İ provocador!\n"
+	.string€±"Seja meu men€‰or,€ıpor favor!$"
+
+gText_ApprenticeWh„hLev€U€lMode11::
+	.string "Isso mesmo!\n"
+	.string "{PLAYER},€m€vocÃª tem espÃ­rito!\p"
+	.string "EntÃ£o, aqui estÃ¡ a minha€p€)€imeira pergunta\n"
+	.string "que pede a sua€a€sugestÃ£o!\p"
+	.string "Ã‰ sobre a BATTLE TOWER,\n"
+	.strŒ…"e€ñdepende do meu poder!\p"
+	.st€%€ing "NÃ­vel 50 e NÃ­vel Aberto hÃ¡,\n"
+	.s€Éring "qual Ã© o mel€¹or para mim?$"
+€ågText_ApprenticeLevelModeT„-nks11::
+	.string "Certo, {STR_VAR_1}, vocÃª diz!\n"
+	.string "Vou seguir meu€™caminho€}€com isso!\p"
+	.string "Se um dia precisar de conselhos,\n"
+	.str€µng "{PLAYER}, €Õua palavra sempre vou €¡eguir!$"
+€ågText_ApprenticePleaseTeac€Ù12::
+	.string "Ei, nÃ£o€]€Ã© vocÃª, {PLAYER}?\n"
+	.string "O que devo fazer? Falar€c€m€v€E€cÃª?\l"
+	.string "Por que nÃ£o? JÃ¡ estou falando €a€om vocÃª!\p"
+	.string "{PLAYER}, vocÃª estÃ¡ surpreso com€ígo?\n"
+	.string "Ã‰ melhor e„5€dizer quem sou!\p"
+	.string "Pode me chamar de€í{STR_VAR_1}.\n"
+	.string "A €Ístrela mais brilhant€á do guitarrismo,\l"
+	.str€ng "sou €€u!\p"
+	.string "VocÃª estÃ¡ me recebend€€?\n"
+	.string "VocÃª estÃ¡ me rec€ábendo!\p"
+	.string "Minha€¹sorte estÃ¡ no €Euge,\n"
+	.string "vou fazer um pedido a vocÃª!\p"
+	.string "{PLAYER}, deixe-me ser€‰seu€Ñsubalterno!\n"
+	.stri€•g "Que€o que vo€±Ãª me ensine €¥udo!$"
+
+gT€™xt_Appr€n€¥iceRejectT€Ùaching12::
+	.string "En€Y€Ã£o vocÃª estÃ¡ recusando?\n"
+	.string "Vou ter que ped€r€€de novo!\p"
+	.string "{PLAYER}, eu€‰imp€Åoro ser seu subalt€…rn€ù!\n"
+	.string "Preciso que me e€sine tud€¡!$"
+
+gTex€±_ApprenticeWh€‘chLev€5€lMode12::
+	.string "Sorte, sim, uhuu!\n"
+	.str€•ng "Po€¹so fazer uma pe€İgunta a vocÃª?\p"
+	.stri€¥g "JÃ¡ que€­estamos pert€I da BATTLE TOWER,\n"
+	.string "que tal uma pergunta sobre o poder dela?\p"
+	.string€Õ"Entre as opÃ§Ãµes que€ÕvocÃª vÃª,\n"
+	.string€õ"qual Ã© a certa para mim?$"
+
+€µText_Apprentic€9€LevelModeThanks12::
+	.string "Se {STR_VAR_1} Ã©€©o que vocÃª€ùsugere,\n"
+	.string "deve ser o€…me€¥hor de tod€Y€s!\p"
+	.string "Bem, {PLAYER}, eu preciso ir por aÃ­,\n€€
+	.string "mas nÃ£o se esqueÃ§a de mim€I€\p"
+	.string "AtÃ© logo, meu amigo esperto!$"
+
+gTex€•_Appre€€ticePleaseTeach13::
+	.string "Oi!€éVocÃª aÃ­!\n"
+	.string "Pod€™ massag„r meu ombro?\p"
+	.string "â€¦Isso, aÃ­! Isso mesmo!\n"
+	.string "Ai,€‚ai! Ah, isso Ã© Ã³timo!\p"
+	.string "Meu nome Ã© {STR_VAR_1}.\n"
+	.string "FaÃ§o treino de caratÃª, mas€…me€İ corpo\l"
+	.string "nÃ£o€…ag€enta tanto abusoâ€¦\p"
+	.string "Decidi batalhar com PokÃ©mon e\n€a‚
+	.string "me fortalecer.\p"
+	.string "VocÃª Ã© {PLAYER}{KUN}, nÃ£o Ã©?\n"
+	.string "O CAMPEÃƒO da LIGA PokÃ©mon?\p"
+	.st€5€ing "Escute, pode me dar\n"
+	.string "conselho€?$"
+€ågText_ApprenticeRejectTeac€!ing13::
+	.string "Ah, por quÃª?\p"
+	.string "NÃ£o vou incomodar muito, pr€m€Q€to!\n"
+	.string "Por favor?$"
+
+gText_ApprenticeWhichL€=€velMode13::
+	.string "Obrigado. Muito gentil da €Ùua parte!\n"
+	.string "ˆ1€Tosse! Tosse!\p"
+	.string "Ugh, preciso me fo€Etalecer logoâ€¦\p"
+	.string "Vou direto para a BATTLE TOWER\n"
+	.string "agora, ma€m€ o que seria melhor\l"
+	.string "para mim? NÃ­vel 50 ou NÃ­v€Ál Aberto?$"
+
+gTex€_Apprent€)€ceLevelModeThanks13::
+	.string "Hum, certo.€E€€tÃ£o Ã© {STR_VAR_1}.\n"
+	.string "Vou pa„ lÃ¡€ñagora mesmo.\p"
+	.string "Esp„o po€q€er continuar pedindo\n"
+	.string "ajuda, afinal, vocÃª Ã© meu€İmentor!$"
+
+gText_Apprent€=€cePleaseTeach14::
+	.string "Erâ€¦ Humâ€¦\n"
+	.st€‰ing€Y"{PLAYER}{KUN}â€¦?\p"
+	.string "Por favor, nÃ£o olhe para mim assim.\n"
+	.string "VocÃª€ÕestÃ¡ me deixando sem €}€raÃ§a.\p"
+	.string "Euâ€¦ Eu sou {STR_VAR_1}.\p"
+	.string "Tenho€muit€½ vergonha de diz€±r isto,\n"
+	.€	€tring "mas exploro ruÃ­nas antigas „©afins.\p"
+	€¥string "Te€¹ho ainda mais v€€rgonha de admitir\n"
+	.string "que me€‘inter€ƒsso pela BATTLE FRONTIER.\p"
+	.string "{PLAYER}{KUN}, vocÃª tem fama de\n"
+	.string "TREINADOR durÃ£oâ€¦\p"
+	.string "Ã‰ difÃ­cil€m€para mim dizer isto,\n"
+	.string "mas quero perguntar uma co€€sa.\p"
+	.string "VocÃª poderia ser meu €rofe€€sor e\n"
+	.string "me dar conselhos?$"
+
+€¡Text_Appr€±nticeRejectTe€¡ching14::€ù	.string "Por favor, nÃ£o me di€™pense a€•sim!\n€Ù
+	.string "NÃ£o suporto€€essa humilhaÃ§Ã£o.\p"
+	.string "Po€Ñ favor, seja meu prof€a‚ssor!\n"
+	.string "Preciso dos seus conselhos!$"
+
+gText_ApprenticeWhichLevelMode14::
+	.string "Ob-obrigadoâ€¦\p"
+	.string€µ"Mas nÃ£o olhe€¥assim para€m€9€m.\n"
+	.string "Fico todo atrapalhado.\p"
+	.str€!€ng "Por favor, responda sem olhar\n"
+	.st€‰ing€€"nos meus olhos.\p"
+	.string "Na €€ATTLE TOWERâ€¦\n"
+	.string "Qual €¥Ã­vel devo€½tentar?$"
+
+gText€9€ApprenticeLevelModeThanks14::
+	.string "Ohâ€¦ C€…rt€!´Y€Vou tentar isso.\p"
+	.string "Espero conseguir fazer um€…de€u€afio\n"
+	.string "valente sem ficar atrapalhadoâ€¦\p"
+	.string€İ"Obrigado, {PLAYER}{KUN}€\n"
+	.string "Se nos reencontrarmos, espero que seja\l"
+	.string "tÃ£o€pres€Ùativo.$"
+
+gText_Apprent€%€cePleaseTeach15::
+	.string "Hum? VocÃª par€c€ù ser {PLAYER}{KUN}â€¦\n"
+	.stri€¹g "Mas vocÃª Ã©€}€mesmo real?\p"
+	.string "Pode me chamar de {STR_VAR_1}.\p"
+	.strŒ€"Estou pensando em ser aprendiz\n"
+	.s€ñring "de um TREINADOR forte.\€€"
+	.string "EntÃ£o, tenho sorte d€ vocÃª ter aparecido!\n"
+	.string "â€¦VocÃª Ã© mesmo {PLAYER}{KUN}, nÃ£o€¹Ã©?\p"
+	.string€™"NÃ£o, €ÁÃ£o, se vocÃª for€	€real, tudo bem.\n"
+	.string "SÃ³ qu€¹ro que vocÃª me€%‚reconheÃ§a\l"
+	.string "como seu aprendiz.$"
+
+gText_ApprenticeRejectTeaching15::
+	.string "Oh?\n"
+	.string€•"Mas o€)€que faria vocÃª recusar?\p"
+	.string "PeÃ§o€d€-„sculpas por ter duvidado\n"
+	.string "da sua identidade.\p"
+	.string "Por favor, aceite minhas desculpas e\n"
+	.string "me aceite como seu aprendiz.$"
+
+gText_ApprenticeWhic€LevelMod€15::¨©VocÃª estÃ¡€mesmo me€íaceitando?\n"
+	.string "NÃ£o€‘quero€­comemorar an€•es da €ñora.\p"
+	.string "Se for verd€d€, peÃ§o €‘escul€¹as.\n"
+	.string€)‚"Mas agora preciso dos seus conselhos.\p"
+	.string "Se eu fosse entrar na BATTLE TOWER,\n"
+	.string "o que €e„™a digno€de mim?\€¥"
+	.string€-"NÃ­vel 50 ou NÃ­vel Aberto?$"
+
+gText_ApprenticeLevelModeThanks15::
+	.string€-€"{STR_VAR_1}?\n"
+	.string "Tem certeza?\p"
+	€éstring "Entendi. Se for ess€!€ o caso, tudo bem.\n"
+	.string "AgradeÃ§o€o€„seu tempo.\p"
+	.string "Sei que posso incomodar, mas me alegra\n"
+	.string "que vocÃª tenha me aceitado.\p"
+	.string "Vamos nos encontrar de novo!$"
+
+gText_Appren€€iceWhatHeldItem0::
+	.string "Susp€‘roâ€¦€)SoluÃ§oâ€¦\n"
+	.string "Ah, {PLAYER}!\p"
+	.string "Estou em um dilema\n"
+	.€I€tring "e nÃ£o consigo decidir.\p"
+	.string "NÃ£o co€asigo decidir qual item\n"
+	.string "meu {STR_VAR_1} deve segurar.\p"
+	.string "Por favor,€m€€ diga, {PLAYER}.\n"
+	.string "Qual it€‰m d€•vo faz€	€r ele segurar?$"
+
+gText_ApprenticeH€5‚ldNothing0::
+	.string "Ah, sÃ©rio? NÃ£o devo fazer\n"
+	.string "meu {STR_VAR_1} segurar nada?$"
+
+gText_Apprent€c€åThanksNoHeldItem0::
+	.stri€±g "Ah, tudo b€Åm! Fico feliz que „i re„alvido!\n"
+	.string "IncrÃ­vel! Demais! Auuuh!\p"
+	.string "Muito obrigado!$"
+
+gText_Appre€½ticeThanksHeldIt€m0::
+	.s€õring "Ah, que alegriaâ€¦\n"
+	.€ıtring "Acho que eu tambÃ©m tenho€õesse {STR_VAR_1}.\p"
+	.string €!€Fico feliz que foi resolvido!\n"
+	.string€u"IncrÃ­vel! Demais! Auuuh!\p"
+	.string "Muito obrigado!$"
+
+gText_ApprenticeItemAlreadyRecommen€ùed0::
+	.string "Waaaah! Por fav€Ér, nÃ£o seja mau!\p€Ù
+	.string "Esse item {S€‚R_VAR_1} jÃ¡\n"
+	.string "foi recomendado para mim antes, soluÃ§oâ€¦\p"
+	.string "Ou vocÃª quer dizer€ıque eu nÃ£o devo fazer\n"
+	.stri€=€g "meu {STR_VAR_2} segurar nada?$"
+
+gText_Appren€€iceWhatHeldItem1::
+	.string "Iupi! Ã‰€åvocÃª, {PLAYER}!\n"
+	.stri€Ñg "Ã“timo! Queria per€‘untar€€uma coisa!\p"
+	.string "VocÃª faz seus€…Po€!€Ã©mon segurarem itens?\n"
+	.string "Quero€M€que os meus segurem, masâ€¦\p"
+	.string "Qual item s€µria bom para\n€Õ
+	.string "{STR_VAR_1}€	segurar?\p"
+	.string "O que acha?$"
+
+gText_ApprenticeHoldNothing1::¨HÃ£?€…Qu€™r dizer€™que meu€€{STR_VAR_1}\n"
+	.string "nÃ£o precis€	€ segurar nada?$"
+
+gText_ApprenticeT„nksN€¹HeldItem1::
+	.s€r€E€ng "Ah, entendi! Vou fazer isso!\n"
+	.string "Obri€Íado por me ensinar!$„Q€
+gText_ApprenticeThanksHeldItem1::
+	.string "Ah, uau!€¹Um {STR_VAR_1},€ƒnÃ©?\n"
+	.string "Certo, vou fazer isso!\p"
+	.string "Obrigado por me ensinar!$"
+
+gText_ApprenticeItemAlreadyRecommended1::
+	.stri€	g "Ah, nÃ£o, nÃ£o Ã© isso que eu quis dizer.\n"
+	.string "Quero sab€!€r sobre um item diferente\l"
+	.string "do€u‚ que jÃ¡ conheÃ§o.\p"
+	.string "Ou vocÃª quer dizer que meu PokÃ©mon nÃ£o\n"
+	.string "precisa segurar nada desta vez?$"
+
+gTex€Í_ApprenticeWhatHeldI€¹em2::
+	.string €¡{PLAYER},€­oi!\n"
+	.str„…g €­Ã‰ sobre o m€€u {STR_VAR_1}â€¦\p"
+	.string "Quero que€!€ele segure um bom item.\n"
+	.string "O qu„¹seria bom para €©le?$"
+
+gTex€€_ApprenticeHoldNothing2::
+	.string€é"Ah, entÃ£o meu {STR_VAR_1}€U€nÃ£o\n"
+	.string "precisa segurar nada?$"
+
+gText_Appre€õticeThanksNoHeldItem2::
+	.stri€±g "Certo, ent€€ndi!\n"
+	.string "AtÃ© a prÃ³xima!$"
+
+gT€€xt_ApprenticeThanksHeldItem2::
+	.string€"Ah, o item {STR_VAR_1}?\n"
+	.string "Entendido!\p"
+	.string "Vou me esf€­rÃ§ar para e€€contrar um!\n"
+	.string "AtÃ© a prÃ³x€åma!$"
+
+gText_ApprenticeIte€­AlreadyRecom€]€ended2::
+	.string "AlguÃ©m jÃ¡ me ensinou sobre\n"
+	.str€1€ng "o {STR_VAR_1}.\p"
+	.string "Quero que meu€A€PokÃ©mon segure um tipo\n"
+	.string "diferente de€M€item.\p"
+	.string "Ou vocÃª acha que {STR_VAR_2} nÃ£€ñ\n"
+	.string "precisa segurar€Énada?$"
+
+gText_Appr€…nt€c€	WhatHeldItem3::
+	.string "OlÃ¡, {PLAYER}â€¦\n"
+	.string "Me desculp€e€ por incomodar, mas tenho\l"
+	.string "outra coisa que que„•a perg€éntar.\p"
+	.string "Acho que€	‚nÃ£o sou bom o bastante para\n"
+	.string "vencer partidas sozinho, entÃ£o penso em\l"
+	.string "faz€Õr meu {STR_VAR_1} segu€Y‚ar um item.\p"
+	.string "Mas nÃ£o sei qual seria bom.\p"
+	.string "{PLAYER}, por favor, pode decidir\n"
+	.string "por m€‘m?$"
+€ÁgText_ApprenticeH€=€ldNothing3::
+	.string "Um PokÃ©mon de alguÃ©m co€q‚o eu\n"
+	.string "estaria melhor sem item?$"
+
+gText_ApprenticeThanksNoHeldItem3::
+	.string "Entendiâ€¦\n"
+	.string "VocÃª diz€M‚que nÃ£o devo depender de itens.\l"
+	.string "Vou me esforÃ§ar para nÃ£o depender!\p"
+	.string "Muito obrigado!$"
+
+g€€ext_ApprenticeThanksHeldItem3::
+	.st€i€ig "O item {STR_VAR_1}, certo.\n"
+	.string "NÃ£o sei se consigo umâ€¦\l"
+	.string "NÃ£o! Vou€İme esforÃ§ar para conseg€m€ir.\p"
+	.string "Muito obrigado!$"
+
+gText_ApprenticeItemAlre€™dyRecom„qnded3::
+	.string "Ah, masâ€¦\n"
+	.string "Acho que jÃ¡ ouvi falar dissoâ€¦\p"
+	.string "SerÃ¡€•que Ã©€p€¡rque nÃ£o€½cuidei\n"
+	.stri€€g "bem do item {STR_VAR_1}?\p"
+	.s€Åring "Ou vocÃª que€­ dizer que e€‘ nÃ£o€5devo fazer\n"
+	.string "meu {STR_VAR_2} segurar nada?$"
+
+gText_ApprenticeWhatH€ldIt€Am4::
+	.string "Ah, {PLAYER}{KUN}.\n"
+	.string "HÃ¡ uma coisa que queria perguntar€a vocÃª.\p"
+	.string "VocÃª decidiu qual\n"
+	.string "PokÃ©mon eu€™deveria„!€er para mim?\p"
+	.string "Mas nunca pergu€étei qual item\n"
+	.string "€€le deveria segurar.\p"
+	.string "JÃ¡ que€v€‰cÃª€)jÃ¡ me deu conselhos,\n"
+	.string "que tal terminar isso?\p"
+	.string "Qual€‰ser€Õa bom? Quero que meu\n€
+	.strin€1€ "{STR_VAR_1} segure algo.$"
+
+gText_Apprentic€	€HoldNothing4::
+	.string "Ah! EntÃ£o€Ámeu {STR_VAR_1} d€m€ve se virar\n"
+	.string "sem nada nas mÃ£os?$"
+
+gText_Appren€ùiceThanksNoHeldItem4::
+	.string€å"Se vocÃª acha melhor, vou€‰faz€•r isso€Í\p"
+	.string "Sabend€qƒ que foi vocÃª quem decidiu,\n"
+	.string "{PLAYER}{KUN}, nÃ£o vou ficar tÃ£o chateado\l"
+	.string "se eu perder.\p"
+	.string "Certo, vou pedir seus conselhos€!€de novo.\n"
+	.string "Tchau!$"
+
+gText_App„‚nticeThanksHeldItem4::
+	.string "O item {STR_VAR_1}, nÃ©?\n"
+	.string "Nada mal. Vou usar!\p"
+	.strin€A "Sabendo que foi vocÃª quem decidiu,\n"
+	.string "{PLAYER}{KUN}, nÃ£o vou ficar €€Ã£o chateado\l"
+	.string "se eu pe€E€der.\p"
+	.string "Certo, vou pedir seus conselhos €Ae novo.\n"
+	.string "Tchau!$"
+
+gText_ApprenticeItemAlreadyRecommended4::
+	.string€™"HÃ£? O€…qu€Ñ vocÃª estÃ¡ dizendo?´eVocÃª jÃ¡ me falou sobre o {STR_VAR_1}\l"
+	.string "antes.\p"
+	.string "Ou vocÃª quer dize€Aƒ que meu {STR_VAR_2} deve\n"
+	.string "se virar sem nada nas mÃ£os?$"
+
+gText_ApprenticeWhatHeldItem5::
+	.string "E aÃ­, {PLAYER}{KUN}!\p"
+	.strin€ "Estamo€Å os dois ocupados,€€mas parece que\n"
+	.string "vivemos nos €­ncontrando m€‘smo a€Õsim!\p"
+	.string "Hoje€€tenho que passear,\n"
+	.string "limpar e€éescovar.\p"
+	.string "Nem t€…ve€€tempo de comprar\n"
+	.string "nada p„€a o meu precioso {STR_VAR_1}.\p"
+	.s€€ring "NÃ£o tenho tempo, entÃ£o que tal\€	"
+	.string "me dar conselhos sobre o que devo fazer\l"
+	.string "me„1€{STR_VAR_1} segurar?$"
+
+gText_ApprenticeHoldN€Åthing5::
+	.string €	€Ah, entÃ£o, como sou ocupado, meu\n„ñ	.string "{STR_VAR_1} nÃ£o pr„€isa de nada?$"
+
+gText_ApprenticeThanksN€Y€HeldItem5::
+	.string "Certo, entendi.\n"
+	.string "NÃ£o€­vou precisar€©de tempo pa€)a isso.\p"
+	.string "Obrigado por hoje!\n"
+	.string "AtÃ© a prÃ³xima!$"
+
+gT€xt_Appre€½ticeThanksHeldIt€m5::
+	.s€¹ring "Certo, en€éendi.\n"
+	.string "Vou arru€åar um tempo e achar\l"
+	.s€€ring "esse {STR_VAR_1} que vocÃª €õecomendou.\p"
+	.string "Fico f€¡liz em te€A€ vocÃª como mentor.\n"
+	.string "Obrigado! AtÃ© a€ñprÃ³xima!$"
+
+gText_Apprentice€µtemAlreadyReco€-€mended5::
+	.string "HÃ£? JÃ¡ conheÃ§o\n"
+	.s€¥ring "esse€É{STR_VAR_1}.\p"
+	.s€Ùring "Ah, certo, entend€‰.\n€Y
+	.string "EntÃ£o, sendo eu ocupado,\l"
+	.string "meu {STR_VAR_2} nÃ£o precisa de nada?ÌW„u€tHeldItem6::
+	.string "Oi, {PLAYER}! Sou eu!\n"
+	.string "Prec€…so€cons€¥ltar vocÃª€õde novo hoje.\l"
+	.string "Por€±favor, precis€é dos seus conselhos!\p"
+	.s€A€ring "Rufem os tambores, por favor!\n"
+	.string "€ €%€ergunta que tenho Ã©â€¦\p"
+	.string "Se eu€íquiser fazer meu {STR_VAR_1}€½segurar\n"
+	.str€u‚ng "um item, qual deveria ser?$"
+
+gText_ApprenticeHoldNothing6::
+	.string "Ã‰ isso? Meu {STR_VAR_1} nÃ£o\n"
+	.string "precisa €±egurar um ite€í, vocÃª diz.$"
+
+gText_Appren€E€iceThanksNoHeldItem6::
+	.string "Certo, Ã© isso qu€é vou fazer!\p"
+	.string "Ac€€o que Ã© tudo que queria\n"
+	.string€"pergunt€€r hoje.\p"
+	.string "Vamos nos encontra€µ aqui de novo,€…ce€=€to?\n"
+	.string "Obrigado!$"
+
+gText_ApprenticeTh€nksHeldItem6::
+	.string "Aham! Um {STR_VAR_1}.\n"
+	.string "Que escolh€‰ le€åal!\l"
+	.string "Vou com c€€rteza tentar isso!\p"
+	.string "Acho€•que Ã©€)€tudo que queria\n"
+	.string "perguntar hoje€ù\p"
+	.string "Vamos nos encontr€)€r aqui de novo, certo?\n"
+	.string "Obrigad€Ù!$"
+
+gText_ApprenticeIt„íAlreadyRecommended6::
+	.stri€…g €€Ahahah! Que bobagem!\n"
+	.string "VocÃª€‰jÃ¡€I€me falou sobre isso\l"
+	.string "o {STR_VAR_1} ante€€!\p"
+	.string "VocÃª estÃ¡ se sentind€m€ bem, {PLAYER}?\p"
+	.string "Ah, espere! Meu {STR_VAR_2} nÃ£€u€\n"
+	.string "precisa segurar um item, vocÃª diz.$"
+
+gText_App€e€Y€ticeWhatHeldItem7::
+	.string "OlÃ¡, {PLAYER}. Espero qu€ est€%€ja bem\n"
+	.string "de saÃºde.\p"
+	.string€Ñ"Posso pedir seus con€Õelhos?\p"
+	.string "Em€Õuma batalha recente, m€­u adversÃ¡ri€½\n"
+	.string "pa€‰ece€Áter dado um item €¡o PokÃ©mo€½\l"
+	.string "de€e€para€åsegurar.\p"
+	.string "Por €€sso, fui derrotadoâ€¦\p"
+	.string "NÃ£o€½quero ficar para€y€trÃ¡s.\n"
+	.string "Gostaria que meu {STR_VAR_1}\l"
+	.string "s€‘guras€	e um item tambÃ©m.\p"
+	.string "Ficaria feliz se vocÃª pudesse deci€i€E€\n"
+	.string "o que seria certo para o meu PokÃ©mo€Áâ€¦$"
+
+gText_Appr€‰nti€™eHoldNo€…hi€íg7::
+	.string "Em outras pal€™vrasâ€¦€]Meu PokÃ©mon\n"
+	.string "nÃ£o precisa segurar um item?$"
+
+gText_ApprenticeThanksNoHeldI€Ùem7::
+	.string "Entendi€	€bem agora!\n"
+	.string "Vou continu„å tentando assim.\p"
+	.stri€€g "Obrigado, {PLAYER}.\n"
+	.string "Esp€éro poder contar com vocÃª d€¡ novo.\l"¨ÕCuide-se!$"
+
+gText_App€e€A€ticeThanksHeldItem7::
+	.string "Um {STR_VAR_1}, e€q€tÃ£o!\n"
+	.string "Vou encomendÃ¡-lo agora mesmo.\p"
+	.string€É"Obrigado, {PLAYER}€å\n"
+	.string "Espero poder€écontar com vocÃª de novo.\l€¡
+	.string€="Cuide-se!$"
+
+gText_ApprenticeItemAlreadyRecommended7::
+	.string "VocÃª jÃ¡ me f€lou €…ob€áe isso,\n"
+	.string "e eu€½jÃ¡ tenho.\p"
+	.€t€q€ing "Ou vocÃª estÃ¡ dizendoâ€¦ Meu PokÃ©mon\n"
+	.string "nÃ£o€‘preci€a segurar um item?$"
+
+gText_ApprenticeWhatHeldItem8::
+	.string "Eek!€!€{PLAYER}!\n"
+	.string "Euâ€¦ Estou radian€e em€Ùver vocÃª de novo!\p"
+	€string "Oh-oh-oh! HÃ¡ uma coisa que eu\n"
+	.string "precisava perg€éntar, {PLAYER}!\p"
+	.string€å"Por favor, decida o que o€Ámeu {STR_VAR_1}\n€¡
+	.string€á"deve segurar!$"
+
+gText_A€ùprenticeHoldNothing8::
+	.string€Ù"Oh, uau! NÃ£o esperava€¹essa resposta!\€‘"
+	.s€ring€"EntÃ£o, nÃ£o Ã© necessÃ¡rio um item?$"
+
+gText_ApprenticeThanksNoH€l€…It€Ám8::
+	.string "Pe€µfeitamente ent€±ndido!\n"
+	.s€-€ring "Vou continuar sem item!\p"
+	.string "E€¹pero que esteja€disposto€õa me ensinar\n"
+	.string "mais€¡outra hor€9€.$"
+
+gText_ApprenticeThanksHeldItem8::
+	.string€Ù"{STR_VAR_1}! Vou usar €‘sse!\€M"
+	.string "Humâ€¦ SerÃ¡ que vocÃª, {PLAYER}, tambÃ©m\n"
+	.string "faz seu PokÃ©mon €egurar esse item?\p"
+	.string "Vou garantir que vou conseguir!\n"
+	.€±tring "Espero€İque esteja disposto a me€A€ensinar\l"
+	.string "mais outra hora.$"
+
+gText_Ap€ÉrenticeItemAlreadyR€‘comme€•ded8::¨a€Oh? VocÃª recomendou esse\n"
+	.string "{STR_VAR_1} antes €ambÃ©m.\p"
+	.string "Ou Ã© a melhor coisa para segurar?\n"
+	.string "Ou€v€¥cÃª quer d€z€ér que meu {STR_VAR_2}\l"
+	.€Õtring "nÃ£o precisa de€nada€Ápara segurar?$"
+
+€­Text_Apprent€}ceWhatHeldItem9::
+	.string "Oi, pessoal!\n"
+	.string "Meu mestre, {PLAYER}{KUN}!\p"
+	.string "Qu€½ro pedir seus co€ùselhos sobre\n"
+	.string "itens€İpara PokÃ©mon.\p"
+	.stri€M€g "O que vocÃª acha que seria bom para\n"
+	.string "€é meu {STR_VAR_1} segurar?\p€Ñ
+	.string "NÃ£o fique€ÙtÃ­mido agora.\n"
+	.str€éng "Vamos soltar!$"
+
+gText_€5€pprenticeHoldNothing9::
+	.string "Oh? EntÃ£o m€I€u {STR_VAR_1}\n"
+	.string "pode vencer sem segurar €ƒenhum item?$"
+
+gText_ApprenticeThanksNoHeldItem9::
+	.string "TÃ¡ bom, entÃ£o!\n"
+	.string "Vou dar o meu melhor, com tudo!\p"
+	.s€ring€™"Certo,€1€obrigado, como sempre!\n"
+	.string "Tchau!$"
+€ígText_ApprenticeThanksHeldIt€õm9::
+	.string "Aham, entÃ£o Ã©€€um {STR_VAR_1}?\n"
+	.string "TÃ¡ bom,€ÕentÃ£o!\l"
+	.string "V€Åu sair e achar um,€tipo, pow!\p"
+	.string "Certo, obrigado, como sempre!\n"
+	.string "Tchau€‰$"
+€ÑgText_ApprenticeItemA€r€¥adyRecomme€¹ded9::
+	.string€¥"NÃ£o, nÃ£€µ! VocÃª jÃ¡ me€Ùfalou sobre\n"
+	.string€A€"aquele {STR_VAR_1} antes.\p"
+	.string "Ah, esper€m€ um minuto aquiâ€¦\n"
+	.string "EntÃ£o, meu {STR_VAR_2} pode€Ávencer\l"
+	.strin€Õ "sem segurar item nen€©um?$"
+
+gTex€ƒ_ApprenticeWhatHeldItem10::
+	.string "{PLAYER}{KUN}, algo inacreditÃ¡vel\n"
+	.string "aconteceu!\p"
+	.string "Acordei hoje de man€ÉÃ£, e meu PokÃ©mon\€y€"
+	.string "tinha 10 NUGGETS!\p"
+	.string "Claro que estou ment„­do!\n"
+	.strˆ "Wahahaha!\p"
+	.string "Mas isto nÃ£o Ã© mentira.\n"
+	.string "NÃ£o€=€sou muito bom em pensar sobre\l"
+	.string "quais€m€itens os PokÃ©mon deveriam segurar.\p"
+	.string "EntÃ£o, que€y€tal decidir por mim o que\n"
+	.string "meu {STR_VAR_1} deve seg€1rar, mestre?$"
+
+gText_ApprenticeHoldNothing10::
+	.string "O que isso quer diz„?€n¬€NÃ£o fazer ele segurar nada?$"
+
+gT€¹xt_ApprenticeTh€ÕnksNoHeldItem10::
+	.st€i€	€g "Certo, entÃ£o ele nÃ£o deve segu€Íar nada.\n"
+	.string€õ"EntÃ£o, Ã© melhor eu arranjar€algo para ele!\p"
+	.string "Brincadeira!\n"
+	.string "Vou obedecer ao€Qseu ensino, mestre!\p"
+	.string "Obrigado, mestre!\n"
+	.string "Espero que continue m€%€ ensinando!$"
+
+gText_ApprenticeThanksHeldI€¥em10::
+	.s€€ring "Certo, entÃ£o Ã© um {STR_VAR_1}!\€ù"
+	.string "Vou fazÃª-lo segura€¥ qualquer „€tra coisa!\p"
+	.string "Brincadei€€a!\n"
+	.string "Vou obedecer ao s€u€Õensino, mestre!\p"
+	.s€Y€ring "Obrigado, mestre!\n"
+	.string "Espero que continu€‰ me€e€s€9‚nando!$"
+
+gText_ApprenticeItemAlreadyRecommended10::
+	.string "Hum, vocÃª jÃ¡ me falou sobre isso antes,\n"
+	.s€Qring "nÃ£o falou?\p"
+	.string "NÃ£o hÃ¡ mais nada?\p"
+	.string "Ou vocÃª quer dizer, €½Ã£o faÃ§a\n"
+	.s€€ring "meu {STR_VAR_2} segurar nada?$"
+
+€q€Text_ApprenticeWhatHeldItem11::
+	.string "A-H-O-Y!\n"
+	.strin€A‚ "E isso quer dizer ahoy!\p"
+	.string "O MARINHEIRO rimador sou eu!\n"
+	.string "Apresento a vocÃª uma pergunta\l„©	.string "b€€m maneira!\p"
+	.string "Ã‰ uma pergunta€	€sobre item\n"
+	.string "que pede a €õua sugestÃ£o!\p"
+	.string "Meu€I€{STR_VAR_1} precisa de item,\n"
+	.string "qual seri€™, se eu€™puder s€±r ousado?$"
+
+€‘Text_€€pprenticeHoldNothing11::
+	.string €!€Ã‰ isso mesmo?\n"
+	.string "Meu {STR_VAR_€A‚} nÃ£o precisa estar\l"
+	.string "segurando nada com firmeza?$"
+
+gText_ApprenticeThanksNoHeldItem11::
+	.string "C€™rto, eu€ùentendi, claro que sim!\n"
+	.st€€ing "Meu PokÃ©mon tambÃ©m vai de mÃ£os€Ávazias!\p"
+	.stri€Mg "Se um dia precisar de conselhos,\n"
+	.string "{PLAYER}, sua palavra sempre vou se€1ƒuir!$"
+
+gText_ApprenticeThanksHeldItem11::
+	.string "Certo, um {STR_VAR_1},\n"
+	.string "Ã© isso que vou usar.\l"
+	.string "Acertei em deixar€¡vocÃª esc€lher¸¡Se um dia€p„!€cisar de conselhos,\n"
+	.string "{PLAYER}„¥sua palavr€™ sempre€]ƒvou seguir!$"
+
+gText_ApprenticeItemAlreadyRecommended11::
+	.string "Certo, um {STR_VAR_1}, vocÃª diz?\n"
+	.string "VocÃª me falou isso outro dia.\l"
+	.s€!€ring "Preciso de uma ideia nova, um jeito€İnovo.\p"
+	.string "Ou, o€¥quÃª, isso€e€ÑtÃ¡ certo?\n"
+	.strin€	„ "Meu PokÃ©mon nÃ£o precisa segurar\l"
+	.string "nada com firmeza?$"
+
+gText_ApprenticeWhatHeldItem12::
+	.string "Ei, {PLAYER}!\n"
+	.string "Encontrei vocÃª de novo€hoje!\p"
+	.string "O que devo fazer? Pedir seus conselhos?\n"
+	.string €EPor que nÃ£o? JÃ¡ estou falando com vocÃª!\p"
+	.string "{PLAYER}, vocÃª estÃ¡ cans€d€á de mim?\n"
+	.string "NÃ£€,€€de jeito nenhum, nÃ£o pode ser.\p"
+	.str€y‚ng "VocÃª vai me ouvir?\n"
+	.string "Estou procurando conselhos, Ã© disso\l"
+	.string "que estou falando.\p"
+	.string "Ã‰ sobre€-€um item para segurar\n"
+	.string "que seria €…om€epara o meu {STR_VAR_1}.\l"
+	.string "Minha indecisÃ£o me deixa melancÃ³lico.$"
+
+gText_Appr€n€-€iceHoldNothing12::
+	.string "Meu {STR_VAR_1}€u€nÃ£o precisa de nada?\n"
+	.string "NÃ£o precisa segurar nada?$€Á
+
+gText_Apprentic€€ThanksNoHeldItem12::
+	.string "Se„‰Ã£o€İsegurar nada for o melho€ñ,\n"
+	.string "vou fazer como€v€acÃª sugere!\p"
+	.string "Bem, {PLAYER}, eu preciso ir por aÃ­,\n"
+	.string "mas nÃ£o se e€€queÃ§a de mim.\p"
+	.string "AtÃ© logo, €…eu€Åamigo esperto!$"
+
+€AƒText_ApprenticeThanksHeldItem12::
+	.string "Se segurar esse {STR_VAR_1} for\n"
+	.string "o melhor, vou fazer como vocÃª sugere!\p"
+	.string "Bem,€-€{PLAYER}, eu preciso ir por aÃ­,\n"
+	.string€‘"mas €Ã£o €±e esqueÃ§a de€}€mim.\p"
+	.string "AtÃ© logo, meu amigo esperto!$"
+
+gText_Apprent€=€ceItemAlreadyRecommended12::
+	.string "NÃ£o ouvi€•falar €Áisso antes\n"
+	.s€•ring "€!€o {STR_VAR_1}?\l"
+	.string "Tenho certeza€Íde que sim!\p"
+	.str€ång "Preciso de algo novo!\€¥"
+	.string€"Ou,€Ùmeu {STR_VAR_2} nÃ£o pr€cisa de €€ada?\l"
+	.string "NÃ£o precisa segurar€qnada?$"
+
+gText_ApprenticeWhatHeldItem13::
+	.string "Gwah! Ai! {PLAYER}{KUN}, meu braÃ§o quebr€I„u!\n"
+	.string "NÃ£o encoste, por favor!\p"
+	.string "Devo ter quebrado enquanto testava\n"
+	.string "diferentes itens com meu bando\l"
+	.string "de PokÃ©mon.\p"
+	.string "EntÃ£o,€€nessas condiÃ§Ãµes,\n"
+	.string "precis€µ que vocÃª dec€q€da por mim.\p"
+	.string "{PLAYER}{KUN}, o que vocÃª acha que €e„‰a\n€)‚
+	.string "bom para o meu {STR_VAR_1} segurar?$"
+
+gText_ApprenticeHoldNothing13::
+	.string "Aiâ€¦\p"
+	.stri€‘g "En€ÁÃ£o sua sugestÃ£o€‘Ã© qu€í meu {STR_VAR_1}\n"
+	.string€‘"nÃ£o€prec€…sa€s€­gurar nada?$„½
+gText_Apprentic€ñThanksNoHeldItem13::
+	.string€¹"Hum, certo. Se„•a mais€ÅfÃ¡cil\n"
+	.string€å"para mim, do jeito que as€5€coisas estÃ£o.\p"
+	.string "Espero poder conti€E€uar pedindo\n"
+	.string "ajuda assim.$"
+
+gText_App€e€ÕticeThanksHeldItem13::¨¡Hum, cert€. EntÃ£o€…Ã©€…um€€{STR_VAR_1}.\n"
+	.string "O braÃ§oˆ9€ meu PokÃ©mon estÃ¡ bem, entÃ£o vou\l"
+	.string€Á"fazÃª-lo segurar€Ñesse item jÃ¡.\p"
+	.s€Ùring "Espero poder cont€±nuar pedindo\€¥"
+	.string€"aju€a€­assim.$"
+
+gT€xt_Appre€‘ticeI€]‚emAlreadyRecommended13::
+	.string "NÃ£o, nÃ£o, vocÃª jÃ¡ me falou sobre\n"
+	.string "aquele {STR_VAR_1}, lembra?\p"
+	.st€i€åg "Que tal me contar algo\€A"
+	.string "ainda melhor?\p"
+	.string "Ah, espere um segundo.\n"
+	.string "EntÃ£o€¡sua suges€¡Ã£o Ã© qu€€ meu {STR_VAR_2}\l"
+	.string "nÃ£o prec€…sa€¡segurar n€da?$„Í
+gText_ApprenticeWha€EHeldItem14::
+	.string "Erâ€¦ Humâ€¦\n"
+	.string "{PLAYER}{KUN}â€¦\p"
+	.string "Por€•favor,€!‚nÃ£o olhe para mim assim.\n"
+	.string "Meus PokÃ©mon nÃ£o tÃªm nada.\p"
+	.string "Euâ€¦ Estou muito enver€U€onhado com isso,\n"
+	.string "mas realmente preciso do€‘ seus€mconselhos.\p"
+	.string "NÃ£o consigo decidir qual item\n"
+	.string "deixaria meu {STR_VAR_1}€%€forte.\p"
+	.string "{PLAYER}{KUN}, o que v€ÉcÃª acha que seria\€ñ"
+	.string "bom?$"
+
+gText_App€e€Q€ticeHoldNothing14::
+	.string "Ohâ€¦ EntÃ£o, vocÃª ach€‰ qu€í seria melhor\n"
+	.string "s€ meu {ST€Á_VAR_1} nÃ£o tive€}se item?$"
+
+gText_ApprenticeThanksNoHeldItem14::
+	.string "Ohâ€¦ Certo!\n"
+	.string "Vou seguir €I€em item.\p"
+	.string "Isso Ã© angustiante, porÃ©m.\€I"
+	.string "NÃ£o seria legal demais?\p"
+	.string "Obrigado, {PLAYER}{KUN}.\n"
+	.str€‰ng €a€Se nos reencontrarmos, espero que seja\l"
+	.string "tÃ£o €Yrestativo.$"
+
+gText_ApprenticeThanksHeldItem14::
+	.string "Ohâ€¦ Certo!\n"
+	.string "Vo€¡ com esse€é{STR_VAR_1}.\p"
+	.string "I€­so Ã© angust€¹ante, porÃ©m.\n€¹
+	.string "NÃ£o€‘seria€legal demais?\p"
+	.string "Obrigado, {PLAYER}{KUN}.\n"
+	.string "Se n€™s reenc€n€Érarmos, espero que €¥eja\l"
+	.s€ƒring "tÃ£o prestativo.$"
+
+gText_ApprenticeItemAlreadyRecommended14::
+	.string "M-mas eu jÃ¡ ouvi falar disso.\p"
+	.string "Por favor,€nÃ£o€½me dispense assi€!€n¬NÃ£o€±suporto essa €€umilhaÃ§Ã£o.\p"
+	.string "Ohâ€¦ Es€1€ou tirando conclusÃµes?\n"
+	.string "VocÃª ac€Ía que seria melhor s€Õ\l"
+	.string "meu {STR€-€VAR_2} nÃ£o tivesse item?$"
+
+gText_Apprentic€¡WhatHeldI€¡em15::
+	.€q€tring "Hum? VocÃª parece ser {PLAYER}{KUN}â€¦\n"
+	.string "Ma€­ vocÃª Ã© me€Ámo?\l"
+	.string "€€alvez seja um gÃªmeo?\p"
+	.string "Oh, €qÃ£o, nÃ£o, nÃ£o, nÃ£o se preocupe!\n"
+	.string "Se vocÃª for mesmo {PLAYER}, por favor\l"
+	.s€•ring "€€squeÃ§a a minha grosseria.\p"
+	.st€e€ing "O que eu gostaria Ã© de mais\n"
+	.string "dos seus bo€És conselhos.\p"
+	.s€u€ring "Tenho aqui o meu {STR_VAR_1}, que quero\n"
+	.string "faz€•r segu€¡ar um ite€% prÃ¡tico.\p"
+	.string "O que seria digno dele?$"
+
+gText_ApprenticeHoldNot€5€ing15::
+	.string "Seria melhor se ele nÃ£o seg€õrasse nada?\n"
+	.string "Tem c€­rteza?$"
+
+gT€x€E€_ApprenticeThanksNoHeldItem15::
+	.string "Entendi.€aSe for esse o caso, tudo bem.\n"
+	.string "AgradeÃ§o o seu tempo.\p"
+	.string "Vamos nos €áncontrar de novo!$"
+
+gTex€™_Appren€Q€iceThanksHeldItem15::
+	.string "Um {STR_VAR_1}?\n"
+	.€±tring "Tem ce€­teza?\p"
+	.s€5ƒring "Entendi. Se for esse o caso, tudo bem.\n"
+	.string "AgradeÃ§o o seu tempo.\p"
+	.string "Espero que meu PokÃ©mon consiga\n"
+	.string "dar€…um€€bom uso a ele.\p"
+	.string "Vamos nos €yncontrar de novo!$"
+
+gText_ApprenticeItemAlreadyRecommended15::
+	.string "NÃ£o, nÃ£o, espere um€…mi€…ut€	€.\n"
+	.string "Acho que vocÃª me en€•inou i€	€so antes.\p"
+	.string "Gostaria que€v€±cÃª recomenda€‰se\€ı"
+	.string "algo diferente desta€€vez.\p"
+	.string "Talvez vocÃª esteja€5€sugerindo que\n"
+	.string "meu {STR_VAR_2} nÃ£€}€ deva segurar nada?\l"
+	.string "Tem certeza?$"
+
+gText_Apprentic€ÕWhichMonFirst0::
+	.str€áng "Waah, {PLAYER}!\n"
+	.€‚tring "Estou em um dilema, soluÃ§oâ€¦\p"
+	.string "Quero comeÃ§ar a batalhar com outros,\n"
+	.str€…ng€9"mas nÃ£o sei o que fazer.\p"
+	.string "Como devo organizar meus PokÃ©mon\n"
+	.€-€tring "para que fiquem no auge?\p"
+	.string €]€Por favor, me diga, {PLAYER}.\n"
+	.string "Se vocÃª foss€%‚ eu, qual destes PokÃ©mon\l"
+	.string "mandaria primeiro?$"
+
+gText_ApprenticeMonFirstThanks0::
+	.string "M€u€-‚{STR_VAR_1} deve ir primeiro?\n"
+	.string "Waaaaah!\p"
+	.string "Oh! Me desculpe muito!\n"
+	.string "VocÃª m€± deixou feliz€‘escol€Éendo\l"
+	.string "m€ıu primeiro PokÃ©mon, e isso me f€‘z cho€İarâ€¦\p"
+	.string "Muito€İobrigado!$"
+
+gText_Appre€€ticeWhichMonFirst1::
+	.string "Iupi! Ã‰€ÙvocÃª, {PLAYER}!\n"
+	.s€u€ring "Ã“timo! Queria perguntar uma coisa!\p"
+	.string "Hum, do€‘ meus€•PokÃ©m€ùn, qual vocÃª acha\n"
+	.string €que deveria ir primeiro?$"
+
+gText_ApprenticeMonFirstThanks1::
+	.string€9€"Meu {STR_VAR_1}? Ã‰ verdade.\n"
+	.string "Cert€€, vou fazer isso!\p"
+	.string "Obrig€•do por€…me€€ensinar!$"
+
+gText_ApprenticeWhichM€U€nFirst2::
+	.string "{PLAYER}, oi!\p"
+	.string "Acho qu€í, numa batalha, Ã© muito imp€€rtante\n"
+	.string "qual PokÃ©mon entra€primeiro.\p"
+	.string "Entre os PokÃ©mon que tenho,\n"
+	.string "qual€E€seria bom mandar primeiro?$"
+
+gText_ApprenticeMonF€A€rstThanks2::
+	.string "Meu {STR_VAR_1} vai primei€o?\n€¡
+	.string€€"Certo, entendi!\p"
+	.string "AtÃ©€%€a prÃ³xima!$"
+
+gText_ApprenticeWhichMonFir„•3::
+	.€-€tring "OlÃ¡, {PLAYER}â€¦\n"
+	.string "Me des€åulpe por incomodar de novo€Y€com\l"
+	.string "outra pergunta.\p"
+	.string "Tenho tÃ£„©pouca confi€‘nÃ§a,€	€nÃ£o sei\n"
+	.string "o que faria s„å vocÃª, {PLAYER}.\p"
+	.str€…ng€¹"Pode ser perda€¹de tempo para m€‰m\n€ù
+	.string "me preocupar com iss€,„±as nÃ£o consi€Éo\l"
+	.string "deci€åirâ€¦\p"
+	.string "Qual do€‘ meus€!PokÃ©mon devo\n"
+	.string "mandar primeiro numa batalha?$"
+
+gText_Apprent€}€ceMonFirstThanks3::
+	.string "Meu {STR_VAR_1}?\n"
+	.string "Ente€õdido!\p"
+	.string "NÃ£o acredi€½o que vocÃª se i€=comode\n"
+	.string "em responder minhas dÃºvidas tantas vezes!\p"
+	.string "Sou €İÃ£o grato por vocÃª atÃ©€n¬‘falar€¡comigoâ€¦€1€Obrigado!$"
+
+gText_ApprenticeWhichMonFirst4::€a€	.string "Oh, {PLAYER}{KUN}! Sou eu!\n"
+	.string "Que bom€E€ver vocÃª, porque tenho\l"
+	.string "este pequeno €U€roblema.\p"
+	.string "NÃ£o consigo decidir como os meu€ PokÃ©mo€é\n"
+	.string "devem ser org€±nizados. Deci€Íe por mim?\p"
+	.stri€ñg "Ah, nÃ£o precisa decidir a€™equipe\€y€"
+	.string "inteira agora.\p"
+	.string "Que tal decidir sÃ³ o p„M€meiro\n"
+	.string "PokÃ©mon para mim?$"
+
+gText_Appre€t€ceMonFir€•tThank€­4::
+	.string€€"Meu {STR_VAR_1}? Ã“timo!\p"
+	.string "S€1€bendo que foi vocÃª quem decidiu,\n"
+	.string€¹"{PLAYER}{KUN},€±nÃ£o vou fica€İ tÃ£o chateado\l"
+	.stri€y€g "se eu perder.\p"
+	.string "Certo, vou pedir seus conselhos d€ƒ novo.\n"
+	.string "Tchau!$"
+
+gText_ApprenticeWhichMonFirst5::
+	.string "Oi, meu professor {PLAYER}{KUN}!\n"
+	.string "Estou ocupado €ùe novo hoje!\p"
+	.string "Tenho€­que pedalar,€	€fazer compras,\n"
+	.string "e cantaˆar.\p"
+	.string "Nem tive tempo de decidir\n"
+	.string "como organiza€Í minha equipe PokÃ©m€u€n.\p"
+	.string "EntÃ£o, que tal olhar minha equipe?\n"
+	.strin€­ "Qual dever€€a ir primeiro?$"
+
+gText_ApprenticeMo€FirstTha€Íks5::
+	.string "Cert€,€€entendi.\n"
+	.string "Pelo menos tenh€A tempo de colocar\l"
+	.string "meu {STR_VAR_1} no topo da fila!\p"
+	.string "Opa,€Ñminha namorada estÃ¡ €M‚sperando!\n"
+	.string "Obrigado! AtÃ© mais!$"
+
+gText_ApprenticeWhichMonFirst6::
+	.string "Iuhuu! Oi, {PLAYER}!\n"
+	.„éring "VocÃª sempre anda por€]€aÃ­ com cara de durÃ£o!\p"
+	.string "Escute, preciso de €€lgo de vocÃª\n"
+	.string "de novo! Ã‰€•a cois€ù de sempre!\p"
+	.string "Rufem €¹s tambores, por€9€favor!\n"
+	.string "A pergunta Ã© sobre a minha€åequipe.\p"
+	.string "Qual €™os meus€y‚PokÃ©mon deve sair\n"
+	.string "primeiro numa batalha?$"
+
+gText_ApprenticeMonFirstThanks6::
+	.string "Hum-hum!\n"
+	.string "{ST„ÕVAR_1}, vocÃª disse!\l€É
+	.string "Obrigado€Õpela resposta super le€ñal!\p"
+	.string "Acho que Ã© €™udo que€i€queria\n"
+	.string "perguntar hoje.\p"
+	.string "Vamos nos €¹ncontrar aqui d€© novo, cert€Ù?\n"
+	.string "Obrigado€1€$"
+
+gText_ApprenticeWhichMonFirst7::
+	.string€‘"Muit€½ obrigado por pa€ar\n€å
+	.string "para conversar €€omigo, {PLAYER}.\p"
+	.string "Sei que es€…ou€Ñabusando da sua\n"
+	.€étring "gentileza, mas posso€•pedir €Q€onselhos?\p"
+	.string "Gostaria que vocÃª decidisse a€‰ord€ñm\n"
+	.string "da minha equip€Õ PokÃ©mon.\p"
+	.string€á"Ficaria feliz se vocÃª p€‘desse€‘decid„\n"
+	.string "qual PokÃ©mon deve vir primeiro.$"
+
+gText_Apprentic€-€MonFirstThanks7::
+	.string "Meu {STR_VAR_1},€½entÃ£o!\n"
+	.strŒé"Vou colocÃ¡-lo em primeiro€1€jÃ¡!\p"
+	.string "Obrigado, {PLAYER}.\n"
+	.st€€ing "Espero poder contar com vocÃª€…de€9€novo.\l"
+	.string "Cuide-se!$"
+
+gText_Apprentic€…Wh€¡chMonFirs€i€8::
+	.string "Eek! {PLAYER}!\n"
+	.string "Euâ€¦ Estou radia„!€e por te ver de novo!\p"
+	.string "Meus P€ÑkÃ©mon ficaram\n"
+	.s€€ring "muito mais fortes!\p"
+	.str€õng "Mas nem sempre eu ganho. P€ùrece que\n"
+	.string "depende d€€ qual PokÃ©mon vai primeiro.\p"
+	.st€€ing "{PLAYER}, por favor, preciso da sua€…aj€9€da!\p"
+	.string "Por favor, decida qual dos meu€í PokÃ©mon\n"
+	.string "deve €a€r€prim€…ir€!$"
+
+gText_ApprenticeMonFirstThanks8::
+	.string "Suspiroâ€¦ Estou tomad€ñ de felicidadeâ€¦\p"
+	.string€µ"Ã‰ como um so€ho t€Ír vocÃª decidindo\n"€	.string "por mim, {PLAYER}.\p"
+	.string "Mas entendido perfeitament€!!\n"
+	.string "Vou com o meu {STR_VAR_1} primeiro!\p"
+	.string "Espero qu€İ vocÃª esteja disposto a€µme\n"
+	.string€•"ensin€€r mais outra hora.$"
+
+gText_Apprentic€…Wh„!‚hMonFirst9::
+	.string "OlÃ¡, olÃ¡!\n"
+	.string "Meu mentor, {PLAYER}{KUN}!\l"
+	.string "Me dÃª seu sÃ¡bio€¥conselho h€Ùje!\p"
+	.string "Veja, €‚euni uma equipe de\n"
+	.string "trÃªs PokÃ©mon. AtÃ© agora, tudo bem.\p"
+	.string "Mas a ordem de€€batalha da equipe\n"
+	.string "ainda€nÃ£o€…es€¡Ã¡ defini€ƒa.\p"
+	.string "Ã‰ aqui que vocÃª entra, {PLAYER}{KUN}!\n"
+	.string "Decida qual PokÃ©mon comeÃ§a!\p"
+	.string "NÃ£o fique tÃ­mid€ù agora.\n"
+	.string "Diga logo!€…9:€Í
+	.string "Aham, meu€‚{STR_VAR_1} comeÃ§a!\n"
+	.string "Tudo certo, tudo Ã³timo!\l"
+	.string "Vou reorganizar a equipe,€t€™po, pro€ñto!\p"
+	.string "Certo, obrig€¡do, como €q‚empre!\n"
+	.string "Tchau!$"
+
+gText_ApprenticeWhichMonFirst10::
+	.string "{PLAYER}{KUN}, escute!\n"
+	.string "Ã‰ uma crise!\p€¥
+	.string €‰Meu€ PokÃ©mo€,„€odos os trÃªs, entram\n"
+	.string€µ"em batalha ao€õmesmo tempo!\p"
+	.string "Clar„‰que€m€Ã© impossÃ­vel!\n"
+	.string "Uahahaha!\p"
+	.string "Mas nÃ£o€…es€9€ou mentindo.\n"
+	.string "NÃ£o sou muito bom em€9€pensar em como\l"
+	.string "devo organizar meus€	PokÃ©mon.\p"
+	.string "EntÃ£o, que tal decidir por mim qual\n"
+	.st€i€†g "PokÃ©mon deve ir primeiro, mestre?$"
+
+gText_ApprenticeMonFirstThanks10::
+	.string "EntÃ£o foi o meu {STR_VAR_1} que vocÃª escolheu?\n"
+	.string "Deixarei qualquer um ir primeiro, menos ele!\p"
+	.string "Brincadeira!\n"
+	.stri€µg "Vou obedece€‰ ao€seu ensino, mestre!\p"
+	.string "Obrigado, mestre!\n"
+	.string "Espero€©que continu€	€ me ensinando!$"
+
+gText_ApprenticeW€ÅichMonFirst11::
+	.€=tring "A-H-O-Y!\n"
+	.string "E isso soa como ahoy!\p"
+	.string "Eu sou o SAILOR „±mador!\n"
+	.s€¹ring "Trago uma€İpergunta\l"
+	.string "be€½ maneira!\p"
+	.s€éring "Ã‰ uma dÃºvida sobre €å equipe\n"
+	.string "que p€­de a sua sug€‚stÃ£o!\p"
+	.string "Dessa turma, qual deve ir primeiro\n"
+	.string "pra ficar na frente da fila?$„©
+gText_Appr€m€nticeMonFirstThanks11::
+	.string "Certo, eu entendi, claro q€Ée sim!\n"
+	.string €Vou „€ocar a ordem, pode crer!\p"
+	.string €½Se um dia eu pre€aisar de conselho,\n"
+	.string "{PLAYER}, sua palavra eu sempre sigo!$"
+
+gText_ApprenticeW€	‚ichMonFirst12::
+	.string "Iuhu, {PLAYER}!\n"
+	.string "Tudo bem por aÃ­?\p"
+	.string "EntÃ£o, o que€1€eu faÃ§o? Mando a pergunta?\n"
+	.string "Pode€‘crer,€™tenho a€±go pra pergun€‘ar!\l€Å
+	.string "TÃ¡ me €Éuvindo?\l"
+	.string€]€"TÃ¡ me ouvindo?\p"
+	.string "VocÃª tem que decidir qual€d€sˆ½us\n"
+	.string "€­okÃ©mon Ã© o€…pr€‘meiro€Åa pegar a estrada!€l¬­Pra batalha,€yquero dizer.$"
+
+gText_ApprenticeMonFirstThanks12::
+	.string "Meu {STR_VAR_1}? Isso!\n"
+	.string€©"TÃ¡ certo,€‘sem a€}€liÃ§Ã£o!\p"
+	.string "Bom, {PLAYER}, eu tenho que seguir livre,\€ı"
+	.string "mas nÃ£o se esqueÃ§a€…de€Émim.\p"
+	.string "A€=‚Ã© a prÃ³xima, meu amigo esperto!$"
+
+gText_ApprenticeWhichMonFirst13::
+	.string "â€¦Aiâ€¦uiâ€¦ {PLAYER}{KUN}â€¦\€I€"
+	.string "Minha barriga doeu de repenteâ€¦\p"
+	.s€M€ring "â€¦Agora estÃ¡ melhorandoâ€¦\p"
+	.string "Devo€‘ter m€½ preocupado atÃ©€	€ficar doente,\n"
+	.string "quebrand€… a€€cabeÃ§a sobre como organizar\l"
+	.string€•"minha„ñurma de PokÃ©mon.\p"
+	.string€•"EntÃ£€•, como€©as coisas e„)€Ã£o,\n"
+	.string "preciso que vocÃª decida €	€or mim.\p"
+	.string "{PLAYER}{KUN},€qual€‰dos€‰meu€Ñ PokÃ©mon deve\n"
+	.s€u€ring "ir primeiro? Pra eu ganhar, quero dizer.$"
+
+gText_Appren€	€iceMonFirstThanks13::
+	.string "Hm,€tudo€€bem.\n"
+	.string "Meu {STR_VAR_1} vai €Ùrimeiro.\p"
+	.string "V„½ ajeitar a equip€‚ assim depois\n"
+	.string "que eu jantar.\p"
+	.string "Espero poder continuar pedindo\n"
+	.string€Mƒ"ajuda assim.$"
+
+gText_ApprenticeWhichMonFirst14::
+	.string "Erâ€¦ Umâ€¦\n"
+	.string "{PLAYER}{KUN}?\p"
+	.string "Por favor, nÃ£o olhe para mim dess€å jeito.\n"
+	.string "VocÃª€estÃ¡ me€€deixando todo atrapalhado.\p"
+	.stri€	€g "Humâ€¦\n"
+	.string "Eu realmente€™preciso€•do seu€Õconselho.\p"
+	.string €€Me dÃ¡ vergonha dizer isso,\n"
+	.€€tring "mas escolhi minha equipe de 3€P€‘kÃ©mo€€.\l"
+	.string "NÃ£o consigo decidir a€­ordem, porÃ©ˆp¬	€Qual PokÃ©mon devo mandar primeiro\€É"
+	.string "para pe€o€±menos parecer€c€™paz?$"
+€gText_Ap€İrenticeMonFirstThanks14:€9€
+	.string "Ohâ€¦ Certo!\n"
+	.string "Vou comeÃ§„ com€õo meu {STR_VAR_1}.\p"
+	.string€™"Espero€Õdar o meu melhor\n"
+	.€…tr„	‚g "sem ficar atrapalhado.\p"
+	.string "Obrigado, {PLAYER}{KUN}.\n"
+	.string "Se nos reencontrarmos,€ùespero que vocÃª\l"
+	.string "s€…ja€-ƒtÃ£o prestativo.$"
+
+gText_ApprenticeWhichMonFirst15::
+	.string "Hm? VocÃª parece ser {PLAYER}{KUN}â€¦\n"
+	.string "Mas vocÃª Ã© mesmo?\l"
+	.€Átring "Talvez sej€‰ um€½sÃ³sia inteligen€€e?\p"
+	.string "Oh, nÃ£o, nÃ£o, nÃ£o,€ÉnÃ£o se preocupe!\n€i€
+	.string "Se vocÃª for mesmo {PLAYER}, por favor\l"
+	.stri€g "e€=€queÃ§a a minha grosseria.\p"
+	.string "O que eu €Áostaria Ã© do seu€b€Ñm conselho.\p"
+	.stri€Íg "Tenho aqui a minh„‘equip„i€PokÃ©mon.\n"
+	.string "Gostaria que vocÃª me dissesse qual\€¥"
+	.string€%„"deve ir primeiro numa batalha.$"
+
+gText_ApprenticeMonFirstThanks15::
+	.string "Meu {STR_VAR_1}â€¦\n"
+	.string "VocÃª nÃ£o estÃ¡ me enganando?\p"
+	.string "Entendi. Se fo€å esse o caso, tudo bem.\n"€¹	.string "Agrad€AÃ§o o seu tempo.\p"
+	.string "Como vocÃª vÃª, sou assim, mas farei\n"
+	.string "o€meu melh€Ñr.\p"
+	.string "Vamos€n€m€s encontrar de novo!$"
+
+gText_ApprenticeWhichMon0::
+	.string€ƒ"Snifâ€¦\n"
+	.string "Oh, {PLAYER}!\p"
+	.string "Que momento perfeito!\n"
+	.string "Tem uma coisa que nÃ£o consigo decidirâ€¦\p"
+	.st€i€¥g "NÃ£o co€Ùsigo decidir qual PokÃ©€}€on\n"
+	.string "devo usar.\p"
+	.string "NÃ£o consigo escolher en„Ee os PokÃ©mon\n"
+	.string "{STR_VAR_1} e {STR_VAR_2}â€¦\p"
+	.string "{PLAYER}, qua€¹ vocÃª acha que€…me€­dÃ¡\n"
+	.str€…ng€­"atÃ© uma ch€A€nce de vencer?$"
+
+gText_ApprenticeMonThanks0::
+	.€Mtring "Snifâ€¦ Euâ€¦ Entendi!\n"
+	.string "Oh! Me desculpe muito!\l"
+	.string "VocÃª€…me€Ídeixou tÃ£o feliz, e„Y€ou chorandoâ€¦\p"
+	.string "Vou me esforÃ§ar para captu€ar\n€y€
+	.string "um {STR_VAR_1}!\p"
+	.string "Muito obrigado!$"
+
+gTex€µ_ApprenticeWhi€u€hMon1::
+	.string "Iupi! Ã‰ vocÃª, {PLAYER}!\n"
+	.string "Iupi,€±vocÃª chegou €A€a hora certa tambÃ©m!\l"
+	.string "Preciso do seu€	€conselho de novo!\p"
+	.string "Hum,€Qestou todo confusoâ€¦ devo usar\n"
+	.string "meu {STR_VAR_1} ou {STR_VAR_2}â€¦\p"
+	.s€Ñring "Qual vocÃª acha€õque eu devo criar,\n"
+	.string€©"{PLAYER}?$„y‚
+gText_ApprenticeMonThanks1::
+	.string "Oh, entÃ£o o meu {STR_VAR_1} Ã© melhor!\n"
+	.string "Certo, vou fazer isso!\p"
+	.string€Å"Obrigado por me e€Ysinar!$"
+
+gText_ApprenticeWhichMon2::
+	.string "{PLAYER}, oi!\n"
+	.string "Tenho uma pe€€gunta que queria fazer.\p"
+	.string "Es„¡u em dÃºv€…da€Yse devo criar\n"
+	.string "um {STR_VAR_1} ou um {STR_VAR_2}.\p"
+	.string "Qual PokÃ©mon€-€vocÃª acha que vai\n"
+	.string "ser mais for€e?$"
+
+gT€¥xt_Apprent€m€ceMonThanks2::
+	.string "EntÃ£o o {STR_VAR_1} Ã© a sua escol€Q€a?\n"
+	.string "Certo, entendi!\p"
+	.string "Vou logo€]‚capturar\n"
+	.string "um {STR_VAR_1} forte!\p"
+	.string "AtÃ© a prÃ³xima!$"
+
+gText_ApprenticeWhichMon3::
+	.string "OlÃ¡,€İ{PLAYER}â€¦\p"
+	.string €ÍHum, vocÃª provavelm€=€nte jÃ¡ se esqueceu\n"
+	.string "de alguÃ©m como€İeuâ€¦\p"
+	.string "â€¦Ma€}‚ isso nÃ£o importa, se vocÃª\n"
+	.string "puder me dar um conselhoâ€¦\p"
+	.string "NÃ£o consigo decidir qual tipo de\n"
+	.string€µ"PokÃ©mon devo€©criarâ€¦\p"€iƒ	.string "Reduzi as opÃ§Ãµes para os PokÃ©mon\n"
+	.string "{STR_VAR_1} e {STR_VAR_2}, mas aÃ­\l"
+	.string "Ã© que traveiâ€¦\p"
+	.string "{PLAYER}, vocÃª pr€Õvavelmente nÃ£o quer\n€I€
+	.string "se incomodar, mas por favor decida por m€)m.$"
+
+gText_ApprenticeMonThanks3::
+	.string "Mas um {STR_VAR_1} selvagem va€\€Á"
+	.string "mesmo€€prestar atenÃ§Ã£o em mim?\p"
+	.string€¡"Vou tent€ñr!\p"
+	.string "Mas serÃ¡ que€v€‰u c€½nseguir capturar€€umâ€¦\n"
+	.string "NÃ£o! Vou dar o meu m€…lh€5ƒr!\p"
+	.string "Obrigado!$"
+
+gText_ApprenticeWhichMon4::
+	.string "Oh, {PLAYER}{KUN}! Que bom ver vocÃª!\n"
+	.string "Eu estava prestes a sair€te p€ocurar!\p"
+	.string "Pode decidir que tipo de PokÃ©mon\n"
+	.string "eu €õevo usar?\p"
+	.string "Por exe€yploâ€¦\n"
+	.string "Que tal os PokÃ©mon {STR_VAR_1}\l"
+	.string "e {STR_VAR_2}?\p"
+	.string "Qu€Ál vocÃª acha que €e„‰a\n€…
+	.string "melhor?$"
+
+gText_ApprenticeMonThanks4::
+	.string "{STR_VAR_1}? Ã“timo!\p"
+	.string "Sabendo que foi vocÃª quem decidiu,\n"
+	.string "{PLAYER}{KUN}, nÃ£o vou ficar tÃ£o chateado\l"
+	.string €áse eu perder.\p"
+	.string€"Cer€­o, vou pedir€seus con€‘elhos€9€de novo.\n"
+	.string "Tchau!$"
+
+gText_Apprentic€m€WhichMon5::
+	.string "Olha sÃ³, Ã© {PLAYER}{KUN}! Tudo bem?\€í"
+	.string "Estou ocupado de€n€…vo„İcomo sempre!\p"
+	.string€"TambÃ©m€Åquero ir bem com o€Á PokÃ©mon,\n"
+	.s€¡ring "mas€•nÃ£o c„I€segui decidir\l"
+	.string "qual PokÃ©mon devo usar.€p¬=€Sabe como os {STR_VAR_1} parecem fortes?\n"
+	.st€i€%€g "Mas os {STR_VAR_2} sÃ£o difÃ­ceis de ig€€orar.\p"
+	.string "{PLAYER}{KUN}, me€½dÃª um pouco do €ñeu\n"
+	.string "bom conselho!€Q€½al seria bom pra€¥mim?$"
+
+gT€¥xt_Apprent€™ceMonTh€n€Ås5::
+	.string "Cer€Éo, entendi.\n"
+	.st€ing "Vou€%dar um jeito de achar tempo e capturar\l"
+	.string "aquele {STR_VAR_1} que€ÁvocÃª recomendou.€p¬©Fico feliz €m„A€er vocÃª como mentor.\n"
+	.string "Obrigado! AtÃ©€I€mais!$"
+
+gText_ApprenticeWhichMon6::
+	.string "Oh!\€i€"
+	.string "Iupi, Ã© {PLAYER}!\p"
+	.string "NÃ£o perdi temp€¡ em conta€å aos meus\n"
+	.string "ami€Q€os que encontrei vocÃª!\p"
+	.string "Preciso usar sua€¹cabeÃ§a de novo€	€hoje.\n"
+	.string "Ã‰ fÃ¡cil para v€%cÃª!\p"
+	.string "Rufem os tambores, por favor!\n"
+	.string "A minha pergu€Íta Ã©â€¦\p"
+	.string€©"Se eu foss€€ criar um PokÃ©mon,\n"
+	.string "e a€„ opÃ§Ãµes fossem um {STR_VAR_1}\l"
+	.string "ou um {STR_VAR_2}, qual deveria ser?$"
+
+gText_ApprenticeMonThanks6::
+	.string "Ahhh!\n"
+	.string "{STR_VAR_1}, vocÃª diss€}€!\l"
+	.string "Obrigado pela resposta super legal!\p"
+	.string "€™cho que€™Ã© tudo€ıque queria\n"
+	.string "pergunta€• hoje.´‰Vam€‘s nos€€encontrar aqui de novo, certo?\n"
+	.€ñtring "Obrigado!$"
+
+gText_App€e€%ticeWhichMon7::
+	.string "Oh, Ã© vocÃª, {PLAYER}?\n"
+	.string "Que alegria€…ve„½vocÃª de novo!\p€­
+	.string "D€sde que me tornei seu aprendiz,\n"
+	.string "minha confianÃ§a vem flor€i…scendo.\p"
+	.string "Acho que estou pronto para criar\n"
+	.string "um PokÃ©mon meu!\p"
+	.string "{PLAYER}, posso pedir que escolha\n"
+	.string "qual PokÃ©mon devo criar?\p"
+	.string "As opÃ§Ãµes sÃ£o os PokÃ©mon\n"
+	.st€İing "{STR_VAR_1} ou {STR€€VAR_2}â€¦\l"
+	.string "Qual PokÃ©mon€M‚Ã© o certo para mim?$"
+
+gText_ApprenticeMonThanks7::
+	.string "Um {STR_VAR_1}, entÃ£o!\n"
+	.string "Vou encontrar um€agora me€Émo!\p"
+	.string "Ob„ágado, {PLAYER}.\n"
+	.stri€¡g "Espero€Õpoder contar com vocÃª€d€… n€)vo.\l"
+	.string "Cuide-se!$"
+
+gText_ApprenticeWhichMon8::
+	.string "Eek! {P€ƒAYER}! Te encontrei de novo!\n"
+	.string "Euâ€¦ Estou radiante!\p"
+	.string "Oh-oh-oh, eu sei!\n"
+	.string "NÃ£o devo deixar passar essa€½chance!\p"
+	.str€¥ng "Posso €Y‚edir um grande favor, {PLAYER}?\n"
+	.string "Por favor, escolha um PokÃ©mon para mim!\p"
+	.string "Decida qual seria me€	hor,\n"
+	.string "{STR_VAR_1} ou {STR_VAR_2}!$"
+
+gText_ApprenticeMo€)Thanks8::
+	.string "Uau! VocÃª decidiu por mim!\n"
+	.string "Um {STR_VAR_1}€ÍÃ© o que vou criar\l€€
+	.string "com todo o meu esforÃ§o€)\p"
+	.string "Espero que vocÃª esteja disposto a me\n"
+	.string "ensinar ma€¡s outra h€İra.$"
+
+gText_ApprenticeW€UichMon9::
+	.string "Ei, ei!\n"
+	.string "Meu mentor, {PLAYER}{KUN}!\p"
+	.string "OlÃ¡,€estava procurando vocÃª\n"
+	.string "para mais um pouco do seu sÃ¡bio€conselho!\p"
+	.string "Qual tipo de PokÃ©mon seria certo\n"
+	.string €•para m€…m,€%€um {STR_VAR_1} ou {STR_VAR_2}?\p"
+	.string€é"NÃ£o fique tÃ­mido agora.\€¥"
+	.string€Q€"Diga logo!$"
+
+gText_ApprenticeMonThanks9::
+	.string €QAham, um {STR_VAR_1}, entÃ£o!\n"
+	.string "Tudo certo, tudo Ã³timo!\l"
+	.string "Vou €egar um €©uma BALL, t€‚po, rapidinho!\p"
+	.string "Certo, obrigado, como sempre!\n"
+	.string "Tchau!$"
+
+gText_ApprenticeWhichM„9€10::
+	.string "{PLAYER}{KUN}, escute! Grande no€±Ã­cia!\n"
+	.s€Áring "Capturei um€ñPokÃ©mon miragem!\p"
+	.string€½"Claro que estou€€mentindo!\n"
+	.string "Uahahaha!\p"
+	.s€íring "Mas isso nÃ£o Ã© menti€­a.\n"
+	.stri€	g "NÃ£o sou muito bom em capturar\l"
+	.string "PokÃ©mon.\p"
+	.strin€ "En€€Ã£o, que tal decidir por mim qual\n"
+	.€µtring "tipo de€a€PokÃ©mon devo capturar,\l"
+	.string "mestre?\p"
+	.string €­Qual seria m€lhor?\n"
+	.string "{STR_VAR_1} ou {STR_VAR_2}?$"
+
+gText_ApprenticeMo€ÕThanks10::
+	.string "C€årto, entÃ£o vocÃª escolheu€ñ{STR_VAR_1}?\n"
+	.string "Vou€µpegar o outro €ipo,€…en€i€Ã£o!\p"
+	.string "Brincadeira!\n"
+	.string "Vou obedecer ao€seu ensino, mestre!\p"
+	.string "Obrigado, mestre!\n"
+	.string "E€½pero que continu€‘ me e€sinando!$"
+
+gText_ApprenticeWhichMon11::
+	.string "A-H-O-Y!\n"
+	.s€Ñring "E isso soa como€éahoy!\p"
+	.string "O SAILOR€rimador sou eu!\n"
+	.string "VocÃª deve lembrar quem eu sou!\p"
+	.string€©"Hoje tenho€Õuma dÃºvida de PokÃ©mo€…\n€µ
+	.string "que€!€pede a sua sugestÃ£o!\p"
+	.string "Tenho € €…sc€™lha ent„y€ este\n"
+	.string "{STR_VAR_1} e {STR_VAR_2}, veja.\l"
+	.string€…"Q€™al Ã© o€que devo€}€capturar pra mim?$"
+
+gText_ApprenticeMonThanks11::
+	.string "{ST€Ñ_VAR_1}, vocÃª disse,€•hey, h€µy!\n"
+	.string€‘"Vou €•orrer €M€ra pegar um agora mesmo!\p"
+	.string "Se um dia eu p€‚ecisar de conselho,\n"
+	.string "{PLAYER}, sua palavra eu sempre sigo!$"
+
+gText_ApprenticeWhichMo€12::
+	.s€A€ring "Oh, nossa, se nÃ£o Ã© {PLAYER}!\p"
+	.string€•"O que€•faÃ§o?€P€©Ã§o seu con€Yelho?\n"
+	.string "Por que nÃ£o? JÃ¡ estou falando com vocÃª!\p"
+	.string "Faz tempo. D€¹ixa eu quebrar\€É"
+	.string "o gelo.€…Ta€åbÃ©m estou buscando consel€…o!€l¬éTÃ¡ me ouvindo?\l"
+	.string€U€"TÃ¡ me ouvindo?\p"
+	.string "Meus PokÃ©mon, qual devo„Qƒsar?\n"
+	.string "Ã‰ {STR_VAR_1} ou {STR_VAR_2}.\l"
+	.string "Qual vocÃª escolhe?$"
+
+gText_ApprenticeMonThanks12::
+	.string "Se esse {STR_VAR_1} for €Å melhor,\n"
+	.stri€Ùg "vou fazer como vocÃª€•sugeri€ñ!\p"
+	.string "Bom, {PLAYER},€t€‘nho q€e€áseguir livre,\n"
+	.string€©"mas nÃ£o s€	€ esqueÃ§a de mim.\p"
+	.string "AtÃ©€Ía prÃ³xima, meu amig€­ esperto!$"
+€¹gText_Apprentic€WhichMon13::
+	.string "Oi, {PLAYER}{KUN}â€¦\n"
+	.string "Estou com€‚uma dor de cabeÃ§a horrÃ­velâ€¦\p"
+	.string "Devo ter me preocupado demais com\n"
+	.string "que tipo d„ıPokÃ©mon devo criar.\p"
+	.string€"EntÃ£o,€™como as€€coisas estÃ£o,\n"
+	.string "preciso qu€-„ vocÃª decida por mim.\p"
+	.string "{PLAYER}{KUN}, se eu tivesse que escolher\n"
+	.string "entre os PokÃ©mon {STR_VAR_1} e\l"
+	.string "{STR_VAR_2}, qual deveria ser?$"
+
+gT€™xt_Appr€YnticeMonThanks13::
+	.string "Hm, um {STR_VAR_1}, tudo bem.\n"
+	.string "Vou procurar um€…qu€%€ndo eu melhorar.\p"
+	.string "Espero poder€c€=ntinuar pedindo\n"
+	.string "ajuda assim.$"
+
+gText_ApprenticeWhichMon14::
+	.stri€g "Erâ€¦€1…Umâ€¦\n"
+	.string "{PLAYER}{KUN}â€¦?\p"
+	.string "Por favor, nÃ£o olhe para mim desse jeito.\n"
+	.string "Estou ficando todo atrapalhadoâ€¦\l"
+	.string "Euâ€¦ Eu preciso do seu conselho.\p"
+	.string "Estou€%€envergonhado, mas nÃ£o consigo\n"
+	.string€…"d€İcidir qual PokÃ©mon usar€É\p"
+	.string "Se as€opÃ§Ãµes€ufossem {STR_VAR_1} ou\n"
+	.string "{STR_VAR_2}, qual seria melhor?$"
+
+gText_ApprenticeMonThank€±14::
+	.string€€"Ohâ€¦ Certo!\n"
+	.string "Vou me esf€€rÃ§ar com um {STR_VAR_1}.\p"
+	.string €9€Espero dar o meu melhor\n"
+	.string "sem ficar €õtrapalhado.\p"
+	.string "Obrig€‰do,€‚{PLAYER}{KUN}.\n"
+	.string "Se nos reencontrarmos, espero que vocÃª\l"
+	.string "seja tÃ£o presta€‘ivo.$€€
+
+gText_ApprenticeWhichMon15::
+	.string€Ñ"Hm? VocÃª parece ser€{PLAYER}{KUN}â€¦\n"
+	.string "Mas vocÃª Ã© real mesmo?\p"
+	.string "NÃ£€,€I€nÃ£o, se for real, tudo bem.\n"
+	.string "A propÃ³s€=to, gostaria de obter\l"
+	.string "seu conselho.\p"
+	.string "Ã‰ sobre o PokÃ©mo€ƒ que devo usar.\p"
+	.string "Se as opÃ§Ãµes forem os PokÃ©mon\n"
+	.string "{STR_VAR_1} e {STR_VAR_2}, qual Ã©\l"
+	.string "mais dign„‚de mim?$"
+
+gText_ApprenticeMonThanks15::
+	.string "{STR_VAR_1}?\n"
+	.string "Tem certeza?\p"
+	.strin€¡ "Entendi€µ Se for esse o€ùcaso, tudo bem.\n"
+	.string "Ag€•adeÃ§o€ño seu tempo.\p"
+	.string "Esp€‘ro qu€Q seja algo que atÃ© eu\n"
+	.string "consiga dar conta com elegÃ¢ncia.\p"
+	.string "Va€os nos e€contrar de novo!$"
+
+gText_ApprenticeWhichMove0::
+	.string "Waaah! Oh,€{PLAYER}¸€Snifâ€¦ Hicâ€¦\p"
+	.string "Estou em€™um dile€5a!\n"
+	.string "NÃ£o consigo decidir um golpe para\l"
+	.string "o meu {STR_VAR€é1}â€¦\p"
+	.string "Por favo€=€, por favor, {PLAYER}.\n"
+	.string "Pode decidir€¹por mim?\p"
+	.s€½ring "Para o meu€Õ{STR_VAR_1}, qual golp€yƒ seria\n"
+	.string "a melhor escolha: {STR_VAR_2}\l"
+	.string "ou {STR_VAR_3}?$"
+
+gText_ApprenticeMoveThanks0::
+	.string "{STR_VAR_1}?\n"
+	.string "Waaaaah!\p"€¹	.string "Oh! M€€ desculpe muito, {PLAYER}!\n"
+	.string€Q€"VocÃª me deixou tÃ£o feliz escolhendo\l"
+	.string "o€‘golpe€que €A€stou chorandoâ€¦\p"
+	.string "Snifâ€¦\n"
+	.string€ù"Muito obrigado!$"
+
+gText_Appre€eticeWhichMove1::
+	.string "Iupi! Oi, {PLAYER}!\n"
+	.string "Preciso do seu conselho de nov€E‚!\p"
+	.string "Quero ensinar um golpe legal\n"
+	.string "ao meu {STR_VAR_1}.\p"
+	.string "Gosto de qualquer um dos€golp€±s\n"
+	.string€	€"{STR_VAR_2} ou {STR_VAR_3}.\l"
+	.s€r€µng "Qual vocÃª€•recome€e€da?$"
+
+gText_ApprenticeMoveThanks1::
+	.string "{STR_VAR_1}€™Ã© melh€­r? Acho que €Q€im!\n"
+	.string "Certo, vou por esse!\p"
+	.string "Se€¥nos encont€€armos de novo, ensine-me\n"
+	.string€"„ñtra coisa, professor!$"
+
+gTex€5‚_ApprenticeWhichMove2::
+	.string "{PLAYER}, oi!\n"
+	.string "Ã‰ sobre o meu {STR_VAR_1}, mas estou\l"
+	.string€¹"preocupado com€9€os golpes dele.\p"
+	.string "Veja, sÃ£o os golp€ás {STR_VAR_2}\n"
+	.string€…"e€!{STR_VAR_3}.\p"
+	.string "Qual Ã© mais forte e melhor para\n"
+	.string "o€©meu {STR_VA€a_1}?$"
+
+gText_ApprenticeMoveThanks2::
+	.string "{STR_VAR_1} Ã© a sua escolha?\n"
+	.string€€"Certo, entendi!\p"
+	.string "Vou €e€nsinar {STR_VAR_1} ao\n"
+	.string "meu PokÃ©mon agora mesm€9‚!\p"
+	.string "AtÃ© a prÃ³xima!$"
+
+gText_ApprenticeWhichMove3::
+	.string "Ohhh, {PLAYER}â€¦\n"
+	.string "Sou um€ñcaso perdido, sÃ©rio mesmo!\p€™
+	.stri€g€]€"Decidi criar um PokÃ©mon,\n"
+	.string "mas agora nem co€9sigo decidir qual\l"
+	.string "golpe ele deve aprenderâ€¦\p"
+	.string "Sei que €Ã£o €åignifica nada para vocÃª,\€5"
+	.string "{PLAYER}.\p"
+	.string "Mas significa muito para mimâ€¦\p"
+	.string€q"Por favor, {PLAYER}, pode escolher\n"
+	.string "um golpe para o meu {STR_VAR_1}?\p"
+	.string€€"Se vocÃª pudesse escolher entre\n"
+	.s€€ring "{STR_VAR_2} e {STR_VAR_3}â€¦$"
+
+€•Text_A€]€prenticeMoveThanks3::
+	.string "Entendi!\p"
+	.string "Ma€Å serÃ¡ que ele vai€©querer apre„]er\n"
+	.string "{STR_VAR_1} por mimâ€¦\l"
+	.string "NÃ£o! Vou dar o meu melhor!\p"
+	.str€…ng€©"Obrigado!$„€
+gText_ApprenticeWhichMove4::
+	.stri€¹g "Oh, {PLAYER}€KUN}!\n"
+	.string "Eu tambÃ©m estava torcendo para te ver!\p"
+	.stri€õg "Eu me perguntava qual golpe€‚seria\n"
+	.string "adequado para o meu {STR_VAR_1}.\p"
+	.string "NÃ£o consigo decidir, entÃ£o pode\n"
+	.€Y€tring "decidir por mim?\p"
+	.string "Por exemploâ€¦ Que€tal os golpes\n"
+	.string "{STR_VAR_2} e {STR_VAR_3}?\l"
+	.string€q€"Qual seria melhor?$"
+
+gText_ApprenticeMoveThanks4::
+	.string€1‚"{STR_VAR_1}? Ã“timo!\p"
+	.string "Sabendo que foi vocÃª quem decidiu,\n"
+	.string "{PLAYER}{KUN}, nÃ£o vou f€€car tÃ£o chateado\l"
+	.string "se€ñeu perder.\p"
+	.string "Certo„‘vou p€™dir seu€‰ co€•selhos€•de nov€á.\n"
+	.string "Tchau!$"
+
+€ùText_ApprenticeWhichMove5::
+	.s€ƒring "Como pode estar tudo tÃ£o agitado?\n"
+	.string "Ei, olha sÃ³ quem Ã©, {PLAYER}{KUN}!\l"
+	.string "Tudo bem?\p"
+	.string "De€íde que acordei hoje, jÃ¡ fiz€n¬écorrida, nataÃ§Ã£o e cozinh€i¸ÑVocÃª nÃ£o acreditari€ como es€íou ocupado!\p"
+	.string "NÃ£€õ consigo nem decidir qual golp€9€\n"
+	.string "o meu {STR_VAR_1} deve aprender!\€Q€"
+	.string "{STR_VAR_2} parece bom, nÃ©?\n"
+	.string €UˆMas {STR_VAR_3} tambÃ©m Ã© razoÃ¡vel.\p"
+	.string "{PLAYER}{KUN}, me dÃª um pouco do seu\n"
+	.string "bom conselho! Qual golpe seria bom pra mim?$"
+
+gText_ApprenticeMoveThanks5::
+	.string "Certo, entendi.\n"
+	.string "Vou arrumar um tempo na agenda e\l"
+	.string "ensinar esse golpe.\p"
+	.string "Fico feliz em€€ter vocÃª como mentor.\n"
+	.string "ObˆÉado! AtÃ© mais!$"
+
+€y€Text_ApprenticeWhichMove6::
+	.string "Oh! Que sorte!\n"
+	.strin€)€ "Encontrei vocÃª de novo, {PLAYER}!\l"
+	.s€¡ring "Pre€íiso usar sua cabeÃ§a de novo€q€hoje.\p"
+	.string "Rufem os tambores, por favor!\n"
+	.string €„A minha pergunta Ã©â€¦\p"
+	.string "Para o meu {STR_VAR_1}, qual golpe\n"
+	.string "combina mais, {STR_VAR_2} ou\l"
+	.string "{STR_VAR_3}?$"
+
+gText_ApprenticeMoveTha€Q„ks6::
+	.string "Ahhh!\n"
+	.string "{STR_VAR_1}, vocÃª disse!\l"
+	.string "Obrigado pela resposta super legal!\p"
+	.string "Acho que Ã© tudo que queria\n"
+	.string "perguntar hoje.\p€¡
+	.string€…"V€mos nos encontrar aqui de novo, certo?\n"
+	.string "Obrigado!$"
+
+gTex€±_ApprenticeWh€U€chMove7::
+	.string "Oh, olÃ¡, {PLAYER}.\n"
+	.string "E€™pero qu„vocÃª es€åeja bem?\p"
+	.string "Prec€½so buscar seu co€selh€‰ de€€novo.\n"
+	.string "Ã‰ sobre o meu€•querid€€ {STR_VAR_1}.\p"
+	.string "Qual seria o€©golpe ideal€‰par€Õ\n"
+	.string "o meu ad€•rÃ¡vel€a€{STR_VAR_1}?\l"
+	.string "{STR_VAR_2} ou {STR_VAR_3}?$"
+
+€‰Tex€­_ApprenticeM€v€T€a€q€ks7::
+	.string "{STR_VAR_1}, entÃ£o!\n"
+	.string "Vou ensinar€€isso agora mesmo!\p"
+	.string "Ob„ùgado, {PLAYER}.\n"
+	.string "Es€ñero poder contar com vocÃª de€Ñnovo.\l"
+	.string "Cu€‰de-€‰e!$„½
+gText_Apprentic€ÑWhichMove8::
+	.string€"Eek! {PLAYER}! Te encontrei de novo!\n"
+	.string "Euâ€¦ Estou radiante„p¬=€Sempre que preciso, vocÃª estÃ¡\n"
+	.string "ali€¡por mim, €)€PLAYER}!\p"
+	.string "Hoje, quero que vocÃª€¡recomende´…um€€golpe para mim!\p"
+	.string "Por €…av€‰r, €Ñscolha um golpe para\€1€"
+	.string "o meu {STR_VAR_1}!\p"
+	.string "Q€¡al golpe €e„Ña melhor,\n"
+	.string€±"{STR_VAR_2} €	‡u {STR_VAR_3}?$"
+
+gText_ApprenticeMoveThanks8::
+	.string "Oh-oh-oh! Obrigado!\n"
+	.string "{STR_VAR_1} entÃ£o!\l"
+	.string "Entendido perfeitamente!\p"
+	.string "Espero que vocÃª esteja disposto a me\n"
+	.string "ensinar mais outra hora.$"
+
+gText_ApprenticeWh€e€chMove9::
+	.string "Oi, {PLAYER}{KUN}, beleza!\n"
+	.string€•"Estou€	€esperando mais do seu\l"
+	.string "€‰Ã¡b€€o conselho hoje!\p"
+	.string "Qual€s€½ria o melhor gol€€e para\n"
+	.string "o meu {STR_VAR_1}?\p€Å
+	.string "Tem que€s€•r algo€Éque me faÃ§a\n"
+	.s€ƒring "ganhar sÃ³ de encostar!\p"
+	.string "Seria {STR_VAR_2}?\n"
+	.string "Ou {STR_VAR_3}?$"
+
+gText_ApprenticeMoveThanks9::
+	.string€Å"Aham, {STR_VAR_1}€™entÃ£o!€n°™Ã¡ bom,€‰bel€z€í!\l"
+	.string "Vou ensinar, €Éipo, ka-blam!\p"
+	.„…ri€m€g "Certo, obrigado, como sempre!\n"
+	.string "Tchau!$"
+
+gTex€€_ApprenticeWhichMove10::
+	.string €µ{PLAYER}{KUN},€…Ã©€©uma loucura€t€¥tal!\p"
+	.€€tring "Meu PokÃ©mon!\n"
+	.string "Ele ap€e€u€deu seis golpes!\p"
+	.string "Claro que estou mentindo!\n"
+	.s€µring "Uahahaha¸•Mas is€¡o nÃ£o Ã©€	€mentira.\n"
+	.string "NÃ£o sou muit€™ bom em€±escolher golp€¹s\l"
+	.string "€±ara os meus P€ékÃ©mon.\p"
+	.string "EntÃ£o„que €!€al decidir por mim qual\n"
+	.string "tipo€™de golp€± devo ensinar„p¬y€{STR_VAR_2} ou {STR_VAR_3}, qual\n"
+	.string "combinaria melhor€c€m€-o meu {STR_VAR_1}?$"
+
+gText_ApprenticeMoveThanks10::
+	.string "Certo, entÃ£o€­vocÃª escolh€åu {STR_VAR_1}?\n"
+	.string€‘"Vou €™scolher€E‚outro golpe, entÃ£o!\p"
+	.string "Brincadeira!\n"
+	.string "Vou obedecer ao seu ensino, mestre!\p"
+	.string "Obrig€édo, mestre!\n"
+	.string "Es€e€™o que c€=€ntinue me ensinando!$"
+
+gText_ApprenticeWhichMov€ñ11::
+	.string "A-H-O-Y!\n"
+	.€¥tring "E i€ƒso soa como ahoy!\p"
+	.string "O SAILOR rimador sou eu!\n"
+	.string "Estou sempre ligado, nÃ£o pergunte por quÃª.\p"
+	.string "Hoje €éenho uma dÃºvida sobre golp€‚s\n"
+	.string "que pede a sua sugestÃ£o!\p"
+	.string "{STR_VAR_2} e {STR_VAR_3} sÃ£o\n"
+	.string "os gol€%€es. Qual seria o melhor\l"
+	.string "para € meu {STR_VAR_1} arrasar?$"
+
+gText_ApprenticeMoveThanks11::
+	.string€€"{STR_VAR_1}, vocÃª disse, hey, h€Áy!\n"
+	.string "V€u€¡ensinar i€so a€€ora mesmo!\p"
+	.string "Se um dia €1„u precisar de conselho,\n"
+	.string "{PLAYER}, sua palavra eu sempre sigo!$"
+
+gText_ApprenticeWhichMove12::
+	.string "Oh, Ã© vocÃª, {PLAYER}!\p"
+	.string "O que faÃ§o? PeÃ§o€…se€%€ conselho?\n"
+	.string "Por que nÃ£o? JÃ¡ €	€stou falando com vocÃª!\p"
+	.string€½"{PLAYER}, vocÃª€µse surpreendeu€ƒcomigo?\n"
+	.string "Quero seu conselho, nÃ£o estÃ¡ vendo?\p"
+	.string "TÃ¡ me ouvindo?\n"
+	.string "TÃ¡ me ouvindo?\p"
+	.string "Meu€!€{STR_VAR_1}, qual golpe deve usar?\n"
+	.s€]ring "Ã‰ {STR_VAR_2} ou {STR_VAR_3},\l"
+	.string "qual vocÃª escolhe?$"
+
+gText_Apprentic€ñMoveThanks12::
+	.string "Se e€Åse {STR_VAR_1} for€‰o m€}€lhor,\n"
+	.string "vou fazer como vocÃª sugeriu!\p"
+	.string "Bo€,„õPLAYER}, tenho que seguir livr€™,\n"
+	.€‘tring€	"mas nÃ£o se esqueÃ§a de mim.\p"
+	.string "AtÃ© a prÃ³xima, meu ami€Q€o esperto!$"
+
+gText_ApprenticeWhichMove13::
+	.string €)€Ai! Ai! Oh, {PLAYER}{KUN}â€¦\n"
+	.string "E„©ou com um r€sfri€do horrÃ­velâ€¦\p"
+	.string "Quero escolher um golpe para o meu PokÃ©mo€±,\n"
+	.string€Ù"mas nÃ£o estou em cond€ÅÃ§Ãµesâ€¦\p"
+	.str„g€-€"EntÃ£o, como as coisas estÃ£o,\n"
+	.string €1€preciso que vocÃª decida por mim.\p"
+	.string€"{PLAYER}{KUN}, entre {STR_VAR_2} e\n"
+	.string "{STR_VAR_3}, qual go€Ñpe seria melhor\l"
+	.€©tring "para„m€ meu {STR_VAR_1}?$"
+
+gText_ApprenticeMoveThanks13::
+	.string€€"Hm, {STR_VAR_1}, tudo bem. Atchim!\n€Õ
+	.string "Vou ensinar€•quando€Ñeu melhorar.\p"
+	.str€õng "Espero poder continuar ped„I„do\n"
+	.string "ajuda assim.$"
+
+gText_ApprenticeWhichMove14::
+	.string "Erâ€¦ Umâ€¦\n"
+	.string "{PLAYER}{KUN}â€¦?\p"
+	.string "Por favor, nÃ£o olhe para mim desse jeito.\n"
+	.str€Mng "Estou ficando todo atrapalhadoâ€¦\l"
+	.string "Euâ€¦ Eu preciso do seu conselho.´ıEstou envergonhado, mas nÃ£o con€	€igo\n"
+	.string "decidir qual golpe€¥ensinar ao€l¬Ímeu PokÃ©mon.\p"
+	.s€rŒí"Ã‰ para o meu {STR_VAR_1}.\€õ"
+	.string "Se as opÃ§Ãµes fos€e€Ù {STR_VAR_2} ou\l"
+	.st€i€5‚g "{STR_VAR_3}, qual seria melhor?$"
+
+gText_ApprenticeMoveThanks14::
+	.string "Ohâ€¦ Certo!\n"
+	.string "Vou t€ntar€com €€sse {STR_VAR_1}.\p"
+	.string "Esp€ro conseguir ensinar esse golpeâ€¦\n"
+	.string "Estou tÃ£o nervosoÀ‰Obr€õgado, {PLAYER}{KUN}.\n"
+	.stri€U€g "Se nos reencontrarmos, espero que vocÃª\l"
+	.string€Å"seja tÃ£o prestat€İvo.$"
+
+gText_ApprenticeW€áichMove15::
+	.string "Hm?€‘VocÃª€•parece€mser {PLAYER}{KUN}â€¦\n"
+	.string "Mas vocÃª Ã© real mesmo?\p"
+	.string "Talvez seja um desse€a populares\n"
+	.string "mÃ­micos?\p"
+	.string "NÃ£o, nÃ£o, se for real, tudo bem.\n"
+	.st€åing "NÃ£o precisa se chate€€r, garanto!\p"
+	.string "A propÃ³s€‚to, gostaria de obter\n"
+	.string "seu conselho.\p"
+	.string "Ã‰ sobre o meu {STR_VAR_1}.\p"
+	.string€Õ"Qual golpe seria melh€r para ele\n"
+	.string "usar, {STR_VAR_2} ou {STR_VAR_3}?$"
+
+gText_Appr€ÙnticeMoveThanks15::
+	.s€€ring "{STR_VAR_1}?\n"
+	.string "NÃ£o€9€hÃ¡ dÃºvida sobre isso?\p"
+	.string "Entendi. S€ for€e€‰se €€ caso, tudo bem.\n"
+	.string "AgradeÃ§o€‰o s€€u tempo.\p"
+	.string "Espero que seja €İlgo que atÃ©\n"
+	.string€"meu€©PokÃ©mon co€‚siga aprender.\p"
+	.string "Vamos nos encontrar de novo!$"
+
+gText_ApprenticePickWinSpeech0::
+	.string €éOhâ€¦ {PLAYER}?\n"
+	.string€Y"Ã‰ {PLAYER}!\l"
+	.string "Oh! Snifâ€¦ soluÃ§oâ€¦ Por favor, escute!\p"
+	.string "Euâ€¦€İQuando batalho, fico tÃ£€ €‰erv€µso\n"
+	.string€1€"que choro mesmo quando ganhoâ€¦\p"
+	.string €ÅQueria poder dizer€algo€‚legal\n"
+	.string "quando eu ganhoâ€¦\p"
+	.string "Por favor, por favor, {PLAYER}!\n"
+	.string "VocÃª p€a‚deria me ensinar algo legal\l"
+	.string "para dizer ao ganhar, sem chorar?$"
+
+gText_ApprenticeWinSpeechThanks0::
+	.string€%€"{STR_VAR_1}\p"
+	.string "Demais! Maneiro!€‰Auu€¹h!\n"
+	.string €MÃ‰ muito legal!\p"
+	.string "Ohâ€¦ Me desculpeâ€¦\n"
+	.string "Estou tÃ£o feliz que €õstou chorandoâ€¦\p"
+	.string "€1‚nifâ€¦ {PLAYER}!\n"
+	.string "Muito obrigado por tudo!\p"
+	.string "Vou batalhar da melhor forma\n"
+	.string €Y€por vocÃª, {PLAYER}!\p"
+	.string "{PLAYER}â€¦\n"
+	.stri€ñg "Da prÃ³xima vezâ€¦ DevÃ­am€s€ábatalhar!$"
+
+gText_Appren€icePickWinSpeech1::
+	.string "Iupi! Ã‰ {PLAYER}! Oi!\n"
+	.string "Qu€ria €e€q€guntar uma coisa!\p"
+	.string "Quero dizer algo legal quando\€Õ"
+	.string "eu ganhar €­ma partida.\€"
+	.€9€tring "VocÃª tem alguma frase legal\n"
+	.string€"que€½poderia recomend€År?$"
+
+gText_Appren€™iceWinS„echThank€ı1::
+	.string "{STR_VAR_1}\p"
+	.s€µring "Oh, noss€-€! Que legal!\n"
+	.string "Certo, vou dizer i€áso!\p"
+	.string "Obrigado€p€±r me ensinar €y€udo esse tempo!\n"
+	.string "Vou fazer o meu melhor\l"
+	.string€õ"por onde eu passar daqui em d€‰ant€Ñ!\p"
+	.string "Quando€1€nos encontrarmos de novo, serÃ¡\n"
+	.string "€±ara uma batal€ia!$"
+
+gText_ApprenticePickWinSpeech2::
+	.string "{PLAYER}, oi!\p"
+	.string "Eu e meus PokÃ©€‰on ˆ€amos prontos para\n"
+	.string "qualquer €)oisa, menos para uma.\p"
+	.string "Acho que seria bom ter\n"
+	.string "algo€Åpara gritar quando€‘eu ga€Ùhar.\p"
+	.string "VocÃª€p€­deria pensar€em algo „1€m\n"
+	.string "para dizer?$"
+
+gText_Apprentic€åWinSpeechThanks2::
+	.strin€Í "{STR_VAR_1}\p"
+	.s€m€ring "â€¦Legal!\n"
+	.string "Vou usar isso!\p"
+	.string "Vou€Åsair para batalhar€por\€!€"
+	.string "toda parte.\p"
+	.string "Quem€)sabe um dia eu possa\n"
+	.string "batalhar com vocÃª, {PLAYER}.\p"
+	.string€Á"Da prÃ³xima vez,€…va€©os nos enco€)‚trar\n"
+	.string "num lugar de batalha!$"
+
+gText_ApprenticePickWinSpeech3::
+	.string "Oi, {PLAYER}â€¦\n"
+	.€İtring "Desculpe incomoda€™, sou u€]€ caso perdidoâ€¦\p"
+	.string "Mesmo quandoâ€¦\n"
+	.strin€U "Mesmo quando eu ganho, nÃ£o tenho nada\l"
+	.string "especial para dizerâ€¦\p"
+	.stri€Qg "Sei que nÃ£o significa nada para vocÃª,\n"
+	.string "{PLAYER}.\p"
+	.string "Mas si€‰nif€©ca muito pa€¹a mimâ€¦\p"
+	.s€¡ring "Por€€favor, {PLAYER}, o que devo dizer\€¥"
+	.string€‰"se€g€nhar€½uma batalha?$"
+
+€U„Text_ApprenticeWinSpeechThanks3::
+	.string "{STR_VAR_1}\p"
+	.string "Que inspiradoâ€¦\p"
+	.string "Humâ€¦ Pode alguÃ©m como eu\n"
+	.string "dizer isso?\p"
+	.string "NÃ£o! Vou dar o m€ıu melhor!\p"
+	.string "{PLAYER},€•muito €ùbrigado por\n"
+	.string "me agu€ntar€‰por€9€tanto tempoâ€¦\p"
+	.string "Prometo dar o meu m€…lh€r€©daqui em di€€nte.\p"
+	.string "Tenho certeza de que€l€ñgo vocÃª vai se\n"
+	.string "€Ùsquecer de alguÃ©m como€‰eu,ˆ€s vamos\l"
+	.string "nos encontrar€…de€novo!$"
+€­gText_Appren€U€icePickWinSpeech4::
+	.string "Oh, {PLAYER}{KUN}.\n"
+	.„Åring "Tem uma cois€%€ que quero que vocÃª ouÃ§a.\p"
+	.string "E€ sei que€5nem sempre falo\n"
+	.string "de forma gentil ou educadaâ€¦\p"
+	.string "Quando€ganh€Á uma batalha, ach€=€ que\n"
+	.string "pareÃ§o arrogante.\p"
+	.string€µ"NÃ£o quero qu€ as €)essoas nÃ£o gostem de mim,\n"
+	.string "entÃ£o quero dizer algo gentil para€l¬U€quem eu venÃ§o.\p"
+	.string "Mas nÃ£o consigo pensar e„nada€…bo€€!\n"
+	.string "Pode pensar em algo€€para mim?$"
+
+gText_ApprenticeWinSp€1ƒechThanks4::
+	.string "{STR_VAR_1}\p"
+	.string "Nada mal!\n"
+	.string "Ã‰ isso, Ã© o que vou usar!\p"
+	.string "Vou cair na estrada e fazer o€M€que\n"
+	.string "puder com o que vocÃª me ensinou\l"¨•na cab€‘Ã§a e€ñno coraÃ§Ã£o.\p"
+	.string "Me€­desculpe por€t€r€asido tÃ£o\n"
+	.string "insistente com vocÃª!\p"
+	.string "Da prÃ³xima vez, batalhamos, ce€Åto?\n"
+	.string "A€áÃ© mais!$"
+
+gText_Apprent€ıcePickWinSpeech5::
+	.string "NÃ£„İacredito em quanto estou€éocupado!\n"
+	.string "Ei, e„µava procurando€QvocÃª, {PLAYER}{KUN}.\p"
+	.string "Tudo bem como sempre?\n"
+	.string "Nada mudou para€%€mim.\p"
+	.string "Tenho que correr, lutar €… m€µpear.\n"
+	.str€Áng "Por que estou€İtÃ£o ocupado?\p"
+	.strin€• "Mas,€m€}€smo ocupado, seria grosseria\n"
+	.string "virar as costas e sair€de uma v€tÃ³ria\l"
+	.string "sem dizer nada.\p"
+	.string "EntÃ£o, qual seria uma€¡frase leg„€ para\n"
+	.string "mostrar que sou dem€…is€€quando eu terminar\l"
+	.string "e for €m€iora? {PLAYER}{KUN}, me ajuda!$"
+
+gText_ApprenticeWinSpeechThanks5::
+	.string "{STR_VAR_1}\p€Í
+	.string "Certo, en€Áendi.\n"
+	.string€™"Consig€¡ arrumar €empo€E€para dizer isso!\p"
+	.string "Sinceramente, fico f€¥liz de ter€!€encontrado\n"
+	.string "um bom mentor com€Q vocÃª.\p"
+	.string "Vou arrumar um tempo de qualquer jeito\n"
+	.string "para poder e€trar nas€‰bat€‘lhas.´‰Obr€µgado por tudo,€5€{PLAYER}{KUN}!\n"
+	.string "Um dia a gente tem€±que batalhar,€5vocÃª e eu!$"
+
+gText_ApprenticePickWinSpeech6::
+	.string "Tive sorte de novo!\€)€"
+	.string "{PLAYER}! Que alegria ver vocÃª€•\l"
+	.€…trˆ­ "Como sempr€,€µpreciso do seu€…co€€selho!\p"
+	.string "Rufem os tambores,€%€por favor!\n"
+	.string "A Ãºltima pergunta€íque tenho Ã©â€¦\p"
+	.string €	€Se eu ganhar uma batalha e quiser\n€¡
+	.string€±"encerrar com€¥um toque e€ùpecial, o que\l"
+	.string "devo€]‚dizer?$"
+
+gText_ApprenticeWinSpeechThanks6::
+	.string "{STR_VAR_1}\p"
+	.string "Queâ€¦ Que fabuloso!\n"
+	.string "Ã‰ dig€o€¥e legal! V€Q€u usar!\p"
+	.string "â€¦OuÃ§a, acho que estou ficando€b€Ém\n"
+	.string "niss€­, nÃ©?\p"
+	.€tring "E€ÍtÃ£o, estou pensando€‰em €™esafiar€€outros\n"
+	.string "TREINADORES d€‰qui€€em diante.\p"
+	.string "{PLAYER},€™seu con€}€elho realmente me ajudou.\p"
+	.string "Talvez um dia chegue a ho€±a\n"
+	.string€5€"de batalharmos!\p"
+	.string "Obrigado por tud€±!$"
+
+gText_Ap€r€ÑnticePickWinSpeech7::¨O€Ù, {PLAYER}.\n"
+	.string€•"Estou€1‚tÃ£o feliz de ter conhecido vocÃª!\p"
+	.string "NÃ£o tenho mais preocupaÃ§Ãµes\n"
+	.string "com relaÃ§Ã£o aos€‰meu€ù PokÃ©mon.\p"
+	.string "Quem me€µpreocupa Ã© eu€Y€mesmoâ€¦\p"
+	.string "VocÃª sabe como um TREINADOR diz\€"
+	.string "algumas coisas ao vencer uma batalha?\p"
+	.string "Com cer€¹eza, eu tambÃ©m€½queria fazer iss€	€,\n"
+	.string "tambÃ©m!\p"
+	.string€-€"Por favor, o que devo dizer\n"
+	.string "qu€ındo eu ganhar uma batalha?$"
+
+gT€ƒxt_ApprenticeWinSpeechThanks7::
+	.string "{STR_VAR_1}\p"
+	.string "Ah! Essa frase! Me revigora\n"
+	.string "e me faz sentir renasc€€do!\p"
+	.string "Preciso usar iss€¥ agora mes€¡o!\p"
+	.s€™ring "E€‰ago€Éa, preciso me despe€©ir,\n"
+	.st€‰ing€€"{PLAYER}â€¦\p"
+	.string "Vou sair€‰par€ñ batalhar com muitos outros,\€±"
+	.string "m„ nunca e€Õquecerei seus ensiname€Utos.\p"
+	.string "Quem sabe um diaâ€¦\n"
+	.string "Adeus!$"
+
+gText_ApprenticePickWinSp€9‚ech8::
+	.string "Eek! Eu vi {PLAYER}!\n"
+	.string "Euâ€¦ Estou radiante por ver vocÃª!\p"
+	.string "Oh-oh-oh! T€i€m uma coisa que eu\n"
+	.string "precisava perguntar!\p"
+	.s€M€ring "HÃ¡ pouco tempo, venci uma batalha.\n"
+	.strin€1€ "Essa parte foi empolgante!\p"
+	.string "Mas€5€fiquei tÃ£o feliz que\n"
+	.string "engasguei e€­nÃ£o consegu€M€ dizer nada!\p"
+	.string "EntÃ£o agora, {PLAYER}, po€É favor,\n"
+	.string€…"p€nse numa€f€Áase de saÃ­da ao €Íanhar!$"
+
+gText_Appr€!nticeWinSpeechThanks8::
+	.string "{STR_VAR_1}\p"
+	.string "Auaaaah!\n"
+	.€‘tring€e€"Eu vou dizer isso?!\l"
+	.string "Euâ€¦ Estou delirando de€	€alegria!\p"
+	.string "Ob-ob-obrigad€õ!\n"
+	.string "Agora nÃ£o tenh€‘ mais€	€nada a lamentar!\p"
+	.string "Vou v€­ajar agora e€b€E‚talhar\n"
+	.string "com todo tipo de gente.\p"
+	.string "Tudo isso devo a vocÃª, {PLAYER}.\n"
+	.string "Muito, mui€=€o obrigado!\p"
+	.string "Tenho que ir agora, mas€Ñvamos nos\n"
+	.string€5€"encontrar em batalha um dia!$"
+
+gText_Apprent€©cePickWinSp€­ech9::
+	.strˆe€ "Oi, beleza!\n"
+	.string "{PLAYER}{KUN}!\p"
+	.string "Sab„¹ estou com vont€	€de de viajar\n"
+	.string "e batalha€Í onde der.\p"
+	.stri€g "Mas a€tes,€€quero seu conselho\n"
+	.string "mais uma€•vez, p€‰r f€ívor!\p"
+	.string "Se eu ganh€-€sse uma batalha, qual seria\n"
+	.string "uma„oa frase para dizer ao meu\l"
+	.string "TREINADOR derrotado?$"
+
+gT€U‚xt_ApprenticeWinSpeechThanks9::
+	.string "{STR_VAR_1}\p"
+	.string "Aham, isso Ã© fofo!\n"
+	.string "TÃ¡ bom, beleza!\l€É
+	.string "Vou tent€r€dizer is€éo, tipo, massa!\p"
+	.string€"E agora€Å Ã© hora de dizer €‰cha€Ù!\n"
+	.string "Obrigado€ñpor tudo!\p"
+	.string "Me dÃª€áuma batalha um dia, combi€ado?\n"
+	.string "Tchau!$"
+
+gText_ApprenticePickWinSpeech10::
+	.st€‰ing€í"{PLAYER}{KUN}, tem um probl€ímÃ£o!\p"
+	.string "Quando eu€I€ganho uma batalha, fico me\n"
+	.string "gabando por€ıpelo menos uma hora!\p"
+	.string€€"Claro que estou mentindo!\n"
+	.string€‰"Ua€Éahaha!\p"
+	.string €±Mas isso nÃ£o€)€Ã© mentira.\n"
+	.string "NÃ£o sou muito bom€Ùem conversar.\p"
+	.stri€‘g "En€Ã£o,€¹que tal decidir€­por mim o qu€Q‚\n"
+	.string "eu devo dizer depois de ganhar uma batalha,\l"
+	.string "mestre?$"
+
+gText_ApprenticeWinSpeechThanks10::€€	.string "{STR_VAR_1}\p"
+	.string "En€¹Ã£o Ã© isso que€€eu devo dizer?\n"
+	.string "EntÃ£o€€vou evitar isso!\p"
+	.string "Brinca€½eira!\n"
+	.strin€Ñ "Vou obedecer ao seu€1ensino, mestre!\p"
+	.string "Obrigado por me ensinar todo esse tempo,\n"
+	.st€ùing "mestre!\p"
+	.string "Estou€%€finalmente entendendo o que Ã©\n"
+	.string€"ser€€um TREINADOR.\p"
+	.string "Vou sair e€vencer b„Õalhas\n"
+	.string "con„a qualqu€ùr TREINADOR.\p"
+	.string "Quem €¹abe um dia seja€€vocÃª, mestre!\p"
+	.string "Ã‰ isso!\€•"
+	.st€€ing "Adeus, meu mestre!$"
+
+gText_Appr€]nticePickWinSpeech11::
+	.string "A-H-O-Y!\n"
+	.string "E isso soa como ahoy!\p"
+	.string€Ñ"O SAILOR rimador sou€Ñeu!\n"
+	.string "Esta€©serÃ¡ minha€%€Ãºltima pergunta,\l"
+	.string "nÃ£o chore,€e€meu!\p"
+	.string "Ã‰ uma pergunta de frase\n"
+	.string "qu€i€ pede a sua sugestÃ£o!\p"
+	.string "Se eu ganhar uma partid€€, o que posso dizer\n"
+	.string "de um€µjeito bem lega€?$"
+€i€gText_ApprenticeWinSpeechThanks11::
+	.string "{STR_VAR_1}\p€¡
+	.string€"Per€‘eito!€€Ã‰ isso que vou usar.\n"
+	.string€€"Foi certo fazer vocÃª escolher!\p"
+	.s€Q€ring "E agora, acho que seria melhor,\n"
+	.string "se€‘eu de€…xa€s€‘ o ni€áho!\p"
+	.string "Obrigado€ápor tudo que vocÃª me ens„­ou.\n"
+	.strŒI"Vou sair numa maratona de batalhas!\p"
+	.string "B-O-A-V-I-A-G-E-M!\n"
+	.string "E„s€‘o soa€İcomo boa viagem,\l"
+	.st€ing €Åpra vocÃª, essa Ã©€™a minha€h€Ímenagem!$"
+
+gText_Ap€€renticePickWinSpeech12::
+	.string€‰"Oh€½ sim, {PLAYER}!\€¥"
+	.string€¥"Encontrei€€vocÃª de novo hoje!\p"
+	.string "O que€€faÃ§o? PeÃ§o de novo?\n"
+	.string "Por€Ùque nÃ£o? JÃ¡ estou ped€€ndo a vocÃª!\p"
+	.string "Enfim, {PLAYE€İ}â€¦\n"
+	.string "TÃ¡ me€5€ouvindo?\l"
+	.string "TÃ¡ me ouvindo!\l"
+	.str€‚ng "Preciso de mais conselhos para mim!\p"
+	.string "Ã‰ sobre o que devo gritar.\n"
+	.string "Algo€±legal para be€‰rar€quando\l"
+	.string "uma batalha termina bem.\p"
+	.string "Vai, quero €uvir€v€‚cÃª dizer!$"
+
+gText_ApprenticeWinSpeechThanks12::
+	.string "{STR_VAR_1}\p"
+	.string "TÃ¡ bom, tÃ¡ bom!\€=‚"
+	.string "Vou usar, porque Ã© muito maneiro!\p"
+	.string "NÃ£o tenho mais o que perguntar.\n"
+	.string "Acenar€‘tchau€ÁÃ© sÃ³ o que rest€ñ fazer.\p"
+	.string "Mas quem€€sabe um dia nos encontramos,\n"
+	.string€"com€¡um destin€ído a cair na derrota.\p"
+	.s€¡ring "Mas€ÅÃ© mesmo hora de d€ízer adeus.\p"
+	.string "Bom,€É{PLAYER}, tenho que€useguir livre,\n"
+	.string "mas nÃ£o se esqueÃ§a de mim!\p"
+	.string "Cuide-se, {PLAYER}!\n"
+	.€Ùtring "Te amo!$"
+
+gText€©ApprenticeP€€ckWinSpeech13::
+	.string "{PLAYER}{KUN},€¡acabeiâ€¦€n¬±Meu nariz nÃ£„…pa€a de€Uescorrerâ€¦\p"
+	.string "Eu estava tentando pensar em algo\n"
+	.string "legal para diz€E€r ao ganhar uma batalha.\p"
+	.string "Me inspirou €½anto, que me fez€Áchorar,\n"
+	.stri€g€…"e€ñagora meu nariz nÃ£o para de €åscorrerâ€¦\p"
+	.string "En€Ã£o,€…co€o€M€as coisas estÃ£o,\n"
+	.string "preciso que decida po€‘ mim,€	€{PLAYER}{KUN}.\p"
+	.string "Quando €u€ùganhar uma batalha,\n"
+	.string€"€¡ que devo„izer?$"
+
+gText_ApprenticeWinSpeechThanks13::
+	.string "{STR_VAR_1}\p€A€
+	.string "â€¦ â€¦ â€¦Que bom.\n"
+	.string "NÃ£o,€…Ã©€…de€E€tirar o fÃ´lego!\l"
+	.string "Traz lÃ¡grimas novas€€aos meus olhos!\p"
+	.string "Mas ape€…ar€d€€s lÃ¡grimas e do nariz\n"
+	.string€Ù"escorrendo, vou usar e€‚sa frase!\p"
+	.string "NÃ£o tenho mais o que perguntar,\n"
+	.string "{PLAYER}{KUN}.\p"
+	.string "A€½partir de agora,€ásomos rivais!\n"
+	.string€•"Obrig€e€do por tudo!$"
+
+gText_ApprenticePickWinSpeech14::
+	.string€…"E€5€â€¦ Umâ€¦\n"
+	.string "{PLAYER}{KUN}â€¦\p"
+	.s€åring "Por favor, nÃ£o olhe€=€para mim desse jeito.\n"
+	.string "VocÃª estÃ¡ m€9 deixando nervoso.\p"
+	.string "Euâ€¦ Eu preciso do seu conselho de novo.\n"
+	.€u€tring "Vou fazer dele o Ãºltimo, porÃ©mâ€¦\p"
+	.string "Ã‰ mui€Áo constrangedor p€=€rguntar,\n"
+	.string "mas e se eu ganhar uma bat€½lha?\l"
+	.string€…"O€m®que devo dizer?$"
+
+gText_ApprenticeWinSpeechThanks14::
+	.string "{STR_VAR_1}\p"
+	.string "Ohâ€¦ Certo!\n"
+	.string "Vou tentar dizer isso!\l"
+	.string "Talvez eu fique nervoso demais para falarâ€¦\p"
+	.string "Obrigado, {PLAYER}{KUN}.\n"
+	.string "Agora tenho que me despedir.\p"
+	.string "Vou obedecer tudo que vocÃª me ensinou,\n"
+	.string "{PLAYER}{KUN}, e fazer o melhor que puder.$"
+
+gText_ApprenticePickWinSpeech15::
+	.string "Hm? VocÃª parece ser {PLAYER}{KUN}â€¦\n"
+	.string "Mas vocÃª Ã© mesmo?\l"
+	.string "Talvez um BONECO {PLAYER} esperto?\p"
+	.string "Oh, nÃ£o, nÃ£o, nÃ£o, nÃ£o se preocupe!\n"
+	.string "Se vocÃª for mesmo real, por favor\l"
+	.string "esqueÃ§a a minha grosseria.\p"
+	.string "NÃ£o precisa ficar tÃ£o bravo. Tudo que quero\n"
+	.string "Ã© mais do seu bom conselho.\p"
+	.string "Ã‰ sobre uma frase.\p"
+	.string "Mais precisamente, o que devo dizer\n"
+	.string "se eu ganhar uma batalha?$"
+
+gText_ApprenticeWinSpeechThanks15::
+	.string "{STR_VAR_1}\p"
+	.string "â€¦ â€¦ â€¦ â€¦ â€¦ â€¦\n"
+	.string "Quando eu ganhar uma partidaâ€¦\p"
+	.string "{STR_VAR_1}\p"
+	.string "â€¦VocÃª estÃ¡ falando sÃ©rio?\p"
+	.string "Entendi. Se for sÃ©rio, tudo bem.\n"
+	.string "AgradeÃ§o o seu tempo.\p"
+	.string "Espero que atÃ© eu consiga\n"
+	.string "usar essa frase bem.\p"
+	.string "Acho que nÃ£o tenho mais conselhos\n"
+	.string "de que preciso.\p"
+	.string "Acredito que jÃ¡ Ã© hora de me despedir\n"
+	.string "e seguir sozinho.\p"
+	.string "Obrigado, meu mentor!\n"
+	.string "PeÃ§o desculpas pelo meu ceticismo!$"
+¡ÑÕŒ+½¬„˜RH
