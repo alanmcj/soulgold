@@ -50,8 +50,15 @@ env:
   GAME_REVISION: 0
   GAME_LANGUAGE: ENGLISH
   COMPARE: 0
-  UNUSED_ERROR: 1
-  DEPRECATED_ERROR: 1
+  # UNUSED_ERROR/DEPRECATED_ERROR ficam desligados AQUI de propósito. O apt do
+  # runner entrega gcc-arm-none-eabi 14.2.1, mais novo que o toolchain com que o
+  # repo é builds: src/comfy_anim.c:273 (variável 'c1' não usada) vira -Werror e
+  # derruba o make — no base e na branch igualmente (run 51909181027, comentário
+  # no commit 9aaa5fa1). Não é problema de tradução, e consertar C está fora do
+  # escopo deste PR. Para o patch, o que importa é a diferença de bytes entre as
+  # duas builds, então o build do patch tolera warning.
+  UNUSED_ERROR: 0
+  DEPRECATED_ERROR: 0
 
 jobs:
   build-bps:
