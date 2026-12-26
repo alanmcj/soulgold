@@ -1,6 +1,6 @@
 Route102_Text_CalvinIntro:
 	.string "Se você tem Pokémon com você, então\n"
-	.string "você é um TRAINER Pokémon oficial!\l"
+	.string "você é um TREINADOR Pokémon oficial!\l"
 	.string "Você não pode recusar meu desafio!$"
 
 Route102_Text_CalvinDefeated:
@@ -35,7 +35,7 @@ Route102_Text_CalvinRematchPostBattle:
 	.string "eu também vou ficar.$"
 
 Route102_Text_AllenIntro:
-	.string "Você acabou de virar TRAINER?\n"
+	.string "Você acabou de virar TREINADOR?\n"
 	.string "Nós dois somos iniciantes!$"
 
 Route102_Text_AllenDefeated:
@@ -54,12 +54,12 @@ Route102_Text_RickDefeated:
 	.string "Ai! Acabou pra mim!$"
 
 Route102_Text_RickPostBattle:
-	.string "Se você cruzar o olhar com um TRAINER,\n"
+	.string "Se você cruzar o olhar com um TREINADOR,\n"
 	.string "tem que desafiar! É uma regra!$"
 
 Route102_Text_TianaIntro:
 	.string "Vou continuar vencendo e mirar\n"
-	.string "em ser o melhor TRAINER.\p"
+	.string "em ser o melhor TREINADOR.\p"
 	.string "Ajude a minha carreira a crescer!$"
 
 Route102_Text_TianaDefeated:
@@ -91,7 +91,7 @@ Route103_Text_AmyDefeated:
 Route103_Text_AmyPostBattle:
 	.string "Amy: Você precisa pensar em várias\n"
 	.string "coisas quando batalha\l"
-	.string "contra dois TRAINERS.$"
+	.string "contra dois TREINADORES.$"
 
 Route103_Text_AmyNotEnoughPokemon:
 	.string "Amy: Ah, não, você tem só um\n"
@@ -131,7 +131,7 @@ Route103_Text_AmyRematchDefeated:
 Route103_Text_AmyRematchPostBattle:
 	.string "Amy: Você precisa pensar em várias\n"
 	.string "coisas quando batalha\l"
-	.string "contra dois TRAINERS.$"
+	.string "contra dois TREINADORES.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
 	.string "Amy: Ah, não, você tem só um\n"

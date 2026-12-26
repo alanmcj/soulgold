@@ -576,7 +576,7 @@ Route20_Text_NoraRematchIntro::
 	.string "E elas cresceram!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "Nadei daqui da CINNABAR ISLAND.\n"
+	.string "Nadei daqui da ILHA CINNABAR.\n"
 	.string "Não foi fácil, como eu disse.$"
 
 Route20_Text_MelissaRematchIntro::
@@ -836,7 +836,7 @@ SixIsland_OutcastIsland_Text_TylorRematchIntro::
 
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
 	.string "Uf… Uf…\p"
-	.string "Nadei daqui do porto de SIX ISLAND\n"
+	.string "Nadei daqui do porto de ILHA SEIS\n"
 	.string "de uma vez só, de novo.$"
 
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
