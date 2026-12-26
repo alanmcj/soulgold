@@ -165,3 +165,21 @@ zip), basta trocar o primeiro argumento por
 `unzip -p "Pokemon - Emerald Version (USA, Europe).zip" > /tmp/varejo.gba`
 e gerar `create /tmp/varejo.gba pokeemerald.rom …` — mas isso muda a base do
 artefato publicado e precisa de decisão do mantenedor.
+
+### Automação no GitHub Actions (`.github/workflows/pt-br-bps.yml`)
+
+É o jeito prático de cumprir "regenere o `.bps` no fim de cada etapa" sem
+toolchain local. O workflow faz a receita acima (build da base em inglês +
+build PT-BR + `flips --create` + `bps.py check` + `cmp`) e sobe o patch como
+artifact.
+
+* `workflow_dispatch` na branch de tradução → `base_ref` opcional e
+  `commit_patch=true` para ele fazer `git add -f patches/pt-br-latest.bps` e
+  empurrar na própria branch;
+* `push` na `master` → só valida e publica artifact (nada de commit);
+* nas branches `arena/*` não há gatilho automático — são duas builds de ROM por
+  push, então rode no fim da etapa.
+
+O job sempre escreve na Step Summary o tamanho/CRC32 de source e target
+(`bps.py info`), o que documenta se a *base* do patch mudou em relação ao
+`56E379D5` hoje commitado — mudança de base = jogador precisa re-patchear.
