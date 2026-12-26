@@ -23,7 +23,7 @@ EventTicket_Text_ShowEonTicket:
 EventTicket_Text_SouthernIslandSailBack:
 	.string "Ei, camarada, não há nada para ver\n"
 	.string "ou fazer nesta ilha esquecível.\p"
-	.string "Que tal navegarmos de volta para LILYCOVE?$"
+	.string "Que tal voltarmos de barco a LILYCOVE?$"
 
 EventTicket_Text_SailHome:
 	.string "Certo, então!\n"

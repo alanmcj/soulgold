@@ -49,7 +49,7 @@ Route114_Text_FunToThinkAboutBerries:
 	.string "É divertido pensar nisso.$"
 
 Route120_Text_BerriesExpressionOfLoveIsntIt:
-	.string "As BAYAS crescem absorvendo a luz do sol.\p"
+	.string "As BAYAS crescem com a luz do sol.\p"
 	.string "Ajudamos as BAYAS a crescer regando-as\n"
 	.string "com regularidade.\p"
 	.string "É uma expressão de amor, não é?$"
@@ -204,7 +204,7 @@ SootopolisCity_Text_NameIsKiriHaveOneOfThese:
 	.string "… … …  … … …  … … …\n"
 	.string "Certo. Que legal!\p"
 	.string "Meu nome é Kiri.\p"
-	.string "Mamãe e papai me deram esse nome para que\n"
+	.string "Mamãe e papai me deram esse nome\n"
 	.string "eu crescesse saudável e carinhosa.\l"
 	.string "Era isso que eles desejavam.\p"
 	.string "Pode ficar com uma destas.$"

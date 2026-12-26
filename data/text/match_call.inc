@@ -2646,8 +2646,8 @@ MatchCall_Text_Scott1::
 	.string "em todo lugar?\p"
 	.string "Tipo nas montanhas, no mar,\n"
 	.string "na grama alta, em qualquer lugar?\p"
-	.string "Assim como os Pokémon, dá para\n"
-	.string "encontrar TREINADORES em todo lugar também.\p"
+	.string "Assim como os Pokémon, dá para achar\n"
+	.string "TREINADORES em todo lugar também.\p"
 	.string "Por isso eu preciso correr\n"
 	.string "para todo lado. Ocupado, ocupado!$"
 

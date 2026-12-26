@@ -565,7 +565,7 @@ Route20_Text_DeanRematchIntro::
 	.string "do que antes!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "Por que você está montado em um Pokémon?\n"
+	.string "Por que está montado em um Pokémon?\n"
 	.string "Você ainda não aprendeu a nadar?$"
 
 Route20_Text_RogerRematchIntro::
@@ -621,7 +621,7 @@ Route21_South_Text_NolanRematchIntro::
 
 Route21_North_Text_LilRematchIntro::
 	.string "LIL: Hã? Batalha de novo?\n"
-	.string "IAN, você não consegue fazer isso sozinho?$"
+	.string "IAN, não consegue fazer isso sozinho?$"
 
 Route21_North_Text_IanRematchIntro::
 	.string "IAN: Minha irmã ainda é uma preguiçosa.\n"
@@ -858,7 +858,7 @@ SixIsland_GreenPath_Text_JaclynRematchIntro::
 
 SixIsland_WaterPath_Text_RoseRematchIntro::
 	.string "Ah, olá.\n"
-	.string "Uma brisa agradável está soprando de novo.$"
+	.string "Que brisa agradável soprando de novo.$"
 
 SixIsland_WaterPath_Text_EdwardRematchIntro::
 	.string "Hehehe, estou treinando escondido\n"

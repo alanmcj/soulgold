@@ -97,7 +97,7 @@ MoveTutor_Text_MetronomeTeach:
 	.string "você balança um dedo?\p"
 	.string "Se quiser, posso ensinar ao seu Pokémon\n"
 	.string "o golpe METRONOME.\p"
-	.string "Dinheiro não vai aparecer, mas seu Pokémon\n"
+	.string "Dinheiro não aparece, mas seu Pokémon\n"
 	.string "vai balançar um dedo. Topa?$"
 
 MoveTutor_Text_MetronomeDeclined:

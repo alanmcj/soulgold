@@ -240,7 +240,7 @@ SecretBase_Text_Trainer4DeclineBattle:
 	.string "está com vontade.$"
 
 SecretBase_Text_Trainer4Defeated::
-	.string "Agora sei exatamente do que você é feito.$"
+	.string "Agora sei do que você é feito.$"
 
 SecretBase_Text_Trainer4PostBattle:
 	.string "Nós dois podemos ficar mais fortes.\n"
