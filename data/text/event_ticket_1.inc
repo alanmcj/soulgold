@@ -1,41 +1,41 @@
 EventTicket_Text_ShowOldSeaMap:
-	.string "The ferry to SLATEPORT is…\p"
-	.string "I beg your pardon?\n"
-	.string "Can we sail to this place on the map?\p"
-	.string "I know someone who will help you better.\n"
-	.string "Please wait.$"
+	.string "A balsa para SLATEPORT é…\p"
+	.string "Como assim?\n"
+	.string "Podemos navegar até este lugar no mapa?\p"
+	.string "Conheço alguém que pode ajudar melhor.\n"
+	.string "Por favor, aguarde.$"
 
 EventTicket_Text_ThatPass:
-	.string "The ferry to SLATEPORT is…\p"
+	.string "A balsa para SLATEPORT é…\p"
 	.string "Oh?\n"
-	.string "That PASS…$"
+	.string "Esse PASS…$"
 
 EventTicket_Text_ShowEonTicket:
-	.string "Aye, mate, are you the one who brought\n"
-	.string "that mighty odd PASS?\p"
-	.string "I'll tell you, you're trying to reach a\n"
-	.string "tiny spit of an island far in the south.\p"
-	.string "There's no telling what we'll encounter\n"
-	.string "once we reach there, aye.\l"
-	.string "That shivers my timbers!\p"
-	.string "All aboard!$"
+	.string "Ei, camarada, é você que trouxe\n"
+	.string "esse PASS tão estranho?\p"
+	.string "Vou te contar, você quer chegar a\n"
+	.string "uma pequena ilha lá no sul.\p"
+	.string "Não se sabe o que vamos encontrar\n"
+	.string "quando chegarmos lá.\l"
+	.string "Isso me arrepia!\p"
+	.string "Todos a bordo!$"
 
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Aye, mate, there's nothing here to\n"
-	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to LILYCOVE?$"
+	.string "Ei, camarada, não há nada para ver\n"
+	.string "ou fazer nesta ilha esquecível.\p"
+	.string "Que tal navegarmos de volta para LILYCOVE?$"
 
 EventTicket_Text_SailHome:
-	.string "Aye, right, then!\n"
-	.string "Sail home we will!$"
+	.string "Certo, então!\n"
+	.string "Vamos voltar para casa!$"
 
 EventTicket_Text_AsYouLike:
-	.string "Aye, right, as you like, then.$"
+	.string "Certo, como preferir, então.$"
 
 SouthernIsland_Interior_Text_Sign:
-	.string "“All dreams are but another reality.\n"
-	.string "Never forget…”$"
+	.string "“Todos os sonhos são só outra realidade.\n"
+	.string "Nunca esqueça…”$"
 
 SouthernIsland_Exterior_Text_Sign:
-	.string "“Those whose memories fade seek to\n"
-	.string "carve them in their hearts…”$"
+	.string "“Aqueles cujas memórias se apagam\n"
+	.string "buscam gravá-las no coração…”$"
