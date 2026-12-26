@@ -1,27 +1,27 @@
 Text_PictureBookShelf:
-	.string "There's a set of Pokémon picture books.$"
+	.string "Há uma coleção de livros sobre Pokémon.$"
 
 Text_BookShelf:
-	.string "It's filled with all sorts of books.$"
+	.string "Está cheia de todo tipo de livro.$"
 
 Text_PokemonCenterBookShelf:
-	.string "Pokémon magazines!\n"
+	.string "Revistas de Pokémon!\n"
 	.string "Pokémon PAL…\p"
 	.string "Pokémon HANDBOOK…\n"
-	.string "ADORABLE Pokémon…$"
+	.string "Pokémon ADORÁVEIS…$"
 
 Text_Vase:
-	.string "This vase looks expensive…\n"
-	.string "Peered inside…\p"
-	.string "But, it was empty.$"
+	.string "Este vaso parece caro…\n"
+	.string "Espiei lá dentro…\p"
+	.string "Mas estava vazio.$"
 
 Text_EmptyTrashCan:
-	.string "It's empty.$"
+	.string "Está vazia.$"
 
 Text_ShopShelf:
-	.string "The shelves brim with all sorts of\n"
-	.string "Pokémon merchandise.$"
+	.string "As prateleiras estão cheias de\n"
+	.string "produtos Pokémon.$"
 
 Text_Blueprint:
-	.string "A blueprint of some sort?\n"
-	.string "It's too complicated!$"
+	.string "Uma planta de algum tipo?\n"
+	.string "É complicada demais!$"
