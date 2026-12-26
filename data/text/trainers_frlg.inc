@@ -1,992 +1,992 @@
 Route3_Text_ColtonRematchIntro::
-	.string "Hey!\n"
-	.string "I saw you in VIRIDIAN FOREST!$"
+	.string "Ei!\n"
+	.string "Eu vi você na VIRIDIAN FOREST!$"
 
 Route3_Text_BenRematchIntro::
-	.string "Hi! I like shorts!\n"
-	.string "They're comfy and easy to wear!\p"
-	.string "You should be wearing shorts, too!$"
+	.string "Oi! Eu gosto de shorts!\n"
+	.string "Eles são confortáveis e fáceis de usar!\p"
+	.string "Você também deveria usar shorts!$"
 
 Route3_Text_JaniceRematchIntro::
-	.string "Excuse me!\n"
-	.string "You keep looking at me, don't you?$"
+	.string "Com licença!\n"
+	.string "Você fica me olhando, não é?$"
 
 Route3_Text_GregRematchIntro::
-	.string "You're a TRAINER, aren't you?\n"
-	.string "Let's get with it right away!$"
+	.string "Você é um TREINADOR, não é?\n"
+	.string "Vamos começar logo!$"
 
 Route3_Text_SallyRematchIntro::
-	.string "That look you give me…\n"
-	.string "It intrigues me so!$"
+	.string "Esse olhar que você me dá…\n"
+	.string "Me deixa muito intrigada!$"
 
 Route3_Text_CalvinRematchIntro::
-	.string "Hey! What's wrong with you?\n"
-	.string "You're still not wearing shorts!$"
+	.string "Ei! Qual é o seu problema?\n"
+	.string "Você ainda não está de shorts!$"
 
 Route3_Text_JamesRematchIntro::
-	.string "I'll battle you with the Pokémon\n"
-	.string "I started raising.$"
+	.string "Vou batalhar com o Pokémon\n"
+	.string "que comecei a criar.$"
 
 Route3_Text_RobinRematchIntro::
 	.string "Eek!\n"
-	.string "Did you push me?$"
+	.string "Você me empurrou?$"
 
 Route4_Text_CrissyRematchIntro::
-	.string "I always catch mushroom Pokémon\n"
-	.string "on MT. MOON.$"
+	.string "Eu sempre capturo Pokémon-cogumelo\n"
+	.string "no MT. MOON.$"
 
 Route6_Text_RickyRematchIntro::
-	.string "Oh! You're that nosy kid who\n"
-	.string "eavesdropped on us!$"
+	.string "Ah! Você é aquele garoto xereta que\n"
+	.string "escutou a nossa conversa!$"
 
 Route6_Text_NancyRematchIntro::
-	.string "Excuse me! Didn't I tell you that\n"
-	.string "this is a private conversation?\p"
-	.string "You shouldn't be listening in,\n"
-	.string "you uncouth person!$"
+	.string "Com licença! Eu não disse que\n"
+	.string "esta é uma conversa particular?\p"
+	.string "Você não devia ficar escutando,\n"
+	.string "seu grosseiro!$"
 
 Route6_Text_KeigoRematchIntro::
-	.string "I'm trying to find something good\n"
-	.string "that's not a BUG Pokémon, but…$"
+	.string "Estou tentando achar algo bom\n"
+	.string "que não seja um Pokémon INSETO, mas…$"
 
 Route6_Text_JeffRematchIntro::
-	.string "Huh?\n"
-	.string "You want to go with me again?$"
+	.string "Hã?\n"
+	.string "Quer ir comigo de novo?$"
 
 Route6_Text_IsabelleRematchIntro::
-	.string "Me?\n"
-	.string "Well, okay. I'll play this once.$"
+	.string "Eu?\n"
+	.string "Bem, tudo bem. Vou jogar só uma vez.$"
 
 Route6_Text_ElijahRematchIntro::
-	.string "Hey, long time!\n"
-	.string "Have you gotten better?$"
+	.string "Ei, faz tempo!\n"
+	.string "Você melhorou?$"
 
 Route8_Text_AidanRematchIntro::
-	.string "You are good at Pokémon, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Você é bom em Pokémon, mas como\n"
+	.string "está sua nota de química?$"
 
 Route8_Text_StanRematchIntro::
-	.string "All right!\n"
-	.string "Let's play another game!$"
+	.string "Certo!\n"
+	.string "Vamos jogar outra partida!$"
 
 Route8_Text_GlennRematchIntro::
-	.string "You need strategy to win at\n"
-	.string "battling.\p"
-	.string "Are you following my advice?$"
+	.string "Você precisa de estratégia para vencer\n"
+	.string "nas batalhas.\p"
+	.string "Está seguindo meus conselhos?$"
 
 Route8_Text_PaigeRematchIntro::
-	.string "I've collected many NIDORAN.\n"
-	.string "I don't want them to evolve, but…$"
+	.string "Eu já capturei muitos NIDORAN.\n"
+	.string "Não quero que evoluam, mas…$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "School is fun, but I still think\n"
-	.string "Pokémon are fun, too.$"
+	.string "A escola é divertida, mas eu ainda acho que\n"
+	.string "Pokémon também são divertidos.$"
 
 Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH and PERSIAN are so cute,\n"
-	.string "meow, meow, meow!$"
+	.string "MEOWTH e PERSIAN são tão fofos,\n"
+	.string "miau, miau, miau!$"
 
 Route8_Text_MeganRematchIntro::
-	.string "We may look silly standing here\n"
-	.string "like this, but I can still battle.$"
+	.string "Podemos parecer bobos parados aqui\n"
+	.string "desse jeito, mas ainda consigo batalhar.$"
 
 Route8_Text_RichRematchIntro::
-	.string "I'm a rambling, gaming dude!\n"
-	.string "I'm on a winning streak!$"
+	.string "Sou um cara falante e viciado em jogos!\n"
+	.string "Estou numa sequência de vitórias!$"
 
 Route8_Text_JuliaRematchIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "Pokémon?\p"
-	.string "You already know, don't you?$"
+	.string "Qual Pokémon é fofo, redondo\n"
+	.string "e fofinho?\p"
+	.string "Você já sabe, não sabe?$"
 
 Route8_Text_RicardoRematchIntro::
-	.string "My bike's still acting up, man.$"
+	.string "Minha bicicleta ainda está com defeito.$"
 
 Route8_Text_JarenRematchIntro::
-	.string "Okay, kid!\n"
-	.string "Don't expect mercy this time!$"
+	.string "Certo, garoto!\n"
+	.string "Não espere misericórdia desta vez!$"
 
 Route8_Text_EliRematchIntro::
-	.string "ELI: Our twin power became even\n"
-	.string "better!$"
+	.string "ELI: Nosso poder gêmeo ficou\n"
+	.string "ainda melhor!$"
 
 Route8_Text_AnneRematchIntro::
-	.string "ANNE: Our twin power powered up!$"
+	.string "ANNE: Nosso poder gêmeo aumentou!$"
 
 Route9_Text_AliciaRematchIntro::
-	.string "We're to battle again?\n"
-	.string "This time, you're mine!$"
+	.string "Vamos batalhar de novo?\n"
+	.string "Desta vez, você é meu!$"
 
 Route9_Text_ChrisRematchIntro::
-	.string "I haven't forgotten you were with\n"
-	.string "those good-looking Pokémon.$"
+	.string "Não esqueci que você estava com\n"
+	.string "aqueles Pokémon bonitões.$"
 
 Route9_Text_DrewRematchIntro::
-	.string "I'm taking ROCK TUNNEL to go to\n"
+	.string "Estou indo pelo ROCK TUNNEL para\n"
 	.string "LAVENDER…\p"
-	.string "But I keep getting stopped by\n"
-	.string "everyone along the way…$"
+	.string "Mas continuo sendo parado por\n"
+	.string "todo mundo pelo caminho…$"
 
 Route9_Text_CaitlinRematchIntro::
-	.string "Don't you dare patronize me today!\n"
-	.string "We're playing for keeps!$"
+	.string "Não ouse me subestimar hoje!\n"
+	.string "Estamos jogando para valer!$"
 
 Route9_Text_JeremyRematchIntro::
 	.string "Bwahaha!\n"
-	.string "Great! I was bored again, eh!$"
+	.string "Ótimo! Eu estava entediado de novo, hein!$"
 
 Route9_Text_BriceRematchIntro::
 	.string "Hahaha!\n"
-	.string "A little toughie, as always!$"
+	.string "Um pouco difícil, como sempre!$"
 
 Route9_Text_BrentRematchIntro::
-	.string "I got up early every day to train\n"
-	.string "my Pokémon from cocoons!$"
+	.string "Eu acordava cedo todo dia para treinar\n"
+	.string "meus Pokémon dos casulos!$"
 
 Route9_Text_AlanRematchIntro::
 	.string "Hahahaha!\n"
-	.string "I'll win this time!$"
+	.string "Vou vencer desta vez!$"
 
 Route9_Text_ConnerRematchIntro::
-	.string "Go win, my super BUG Pokémon!$"
+	.string "Vá e vença, meu super Pokémon INSETO!$"
 
 Route10_Text_MarkRematchIntro::
-	.string "Wow, you came here again?\n"
-	.string "Maybe you're a POKéMANIAC, too?\l"
-	.string "Want to see my collection?$"
+	.string "Uau, você veio aqui de novo?\n"
+	.string "Talvez você também seja um POKéMANÍACO?\l"
+	.string "Quer ver minha coleção?$"
 
 Route10_Text_ClarkRematchIntro::
 	.string "Ha-hahah-ah-ha!\n"
-	.string "I can't stop sneezing!$"
+	.string "Não consigo parar de espirrar!$"
 
 Route10_Text_HermanRematchIntro::
-	.string "Hi, kid!\n"
-	.string "Did I show you my Pokémon?$"
+	.string "Oi, garoto!\n"
+	.string "Já mostrei a você meus Pokémon?$"
 
 Route10_Text_HeidiRematchIntro::
-	.string "I went out to a Pokémon GYM again.\p"
-	.string "…But I lost as usual.$"
+	.string "Fui de novo a um GINÁSIO Pokémon.\p"
+	.string "…Mas perdi, como sempre.$"
 
 Route10_Text_TrentRematchIntro::
 	.string "Ah!\n"
-	.string "This mountain air is delicious!\l"
-	.string "It's so good, I can't leave!$"
+	.string "Este ar da montanha é delicioso!\l"
+	.string "É tão bom que não consigo ir embora!$"
 
 Route10_Text_CarolRematchIntro::
-	.string "My head is starting to spin.\n"
-	.string "I've been hiking for too long…$"
+	.string "Minha cabeça está começando a girar.\n"
+	.string "Estou caminhando há tempo demais…$"
 
 Route11_Text_HugoRematchIntro::
-	.string "Win, lose, or draw!\n"
-	.string "Now for our rematch!$"
+	.string "Ganhando, perdendo ou empatando!\n"
+	.string "Agora, a nossa revanche!$"
 
 Route11_Text_JasperRematchIntro::
-	.string "Competing is the ultimate thrill.\n"
-	.string "I still can't get enough!$"
+	.string "Competir é a emoção máxima.\n"
+	.string "Ainda não me canso disso!$"
 
 Route11_Text_EddieRematchIntro::
-	.string "You know, right?\n"
-	.string "Let's go, but don't cheat!$"
+	.string "Você sabe, né?\n"
+	.string "Vamos lá, mas não trapaceie!$"
 
 Route11_Text_BraxtonRematchIntro::
-	.string "Hi, there!\p"
-	.string "But be careful!\n"
-	.string "I'm still laying down some cables!$"
+	.string "Oi, aí!\p"
+	.string "Mas tome cuidado!\n"
+	.string "Ainda estou passando alguns cabos!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "I became a TRAINER a while ago.\n"
-	.string "But, I think I can win.$"
+	.string "Eu me tornei TREINADOR faz um tempo.\n"
+	.string "Mas acho que consigo vencer.$"
 
 Route11_Text_DirkRematchIntro::
-	.string "Fwahaha!\n"
-	.string "I have never lost!\p"
-	.string "…And if I did, I've forgotten all\n"
-	.string "about it!$"
+	.string "Uhahaha!\n"
+	.string "Eu nunca perdi!\p"
+	.string "…E, se perdi, já esqueci\n"
+	.string "tudo sobre isso!$"
 
 Route11_Text_DarianRematchIntro::
-	.string "I have never won before…\p"
-	.string "Perhaps I am destined to remain\n"
-	.string "that way…$"
+	.string "Eu nunca venci antes…\p"
+	.string "Talvez eu esteja destinado a\n"
+	.string "continuar assim…$"
 
 Route11_Text_YasuRematchIntro::
-	.string "I'm the best in my class.\n"
-	.string "I train every morning and night!$"
+	.string "Sou o melhor da minha turma.\n"
+	.string "Treino toda manhã e toda noite!$"
 
 Route11_Text_BernieRematchIntro::
-	.string "Keep your eyes out for live wires!$"
+	.string "Fique de olho nos fios elétricos!$"
 
 Route11_Text_DaveRematchIntro::
-	.string "I raised my Pokémon carefully.\n"
-	.string "They should be ready by now.\l"
-	.string "This time, they should win, too.$"
+	.string "Criei meus Pokémon com cuidado.\n"
+	.string "Já devem estar prontos.\l"
+	.string "Desta vez, eles também devem vencer.$"
 
 Route12_Text_NedRematchIntro::
-	.string "Yeah!\n"
-	.string "I got a bite, here!\l"
-	.string "Th-this might be the real thing!$"
+	.string "Sim!\n"
+	.string "Fisguei alguma coisa aqui!\l"
+	.string "Po-pode ser o peixe de verdade!$"
 
 Route12_Text_ChipRematchIntro::
-	.string "You're finally here.\n"
-	.string "Fishing is a waiting game.$"
+	.string "Você finalmente chegou.\n"
+	.string "Pescar é um jogo de espera.$"
 
 Route12_Text_JustinRematchIntro::
-	.string "Still can't find a MOON STONE…\n"
-	.string "Have you found one?$"
+	.string "Ainda não consigo achar uma MOON STONE…\n"
+	.string "Você encontrou alguma?$"
 
 Route12_Text_LucaRematchIntro::
-	.string "Electricity has always been my\n"
-	.string "specialty.\p"
-	.string "I don't know a thing about Pokémon\n"
-	.string "of the sea, though.$"
+	.string "Eletricidade sempre foi a\n"
+	.string "minha especialidade.\p"
+	.string "Mas não sei nada sobre\n"
+	.string "Pokémon do mar.$"
 
 Route12_Text_HankRematchIntro::
-	.string "The FISHING FOOL vs. Pokémon KID!\n"
-	.string "Another round, fight!$"
+	.string "O PESCADOR MALUCO vs. GAROTA POKÉMON!\n"
+	.string "Mais uma rodada, luta!$"
 
 Route12_Text_ElliotRematchIntro::
-	.string "I love fishing, don't get me wrong.\n"
-	.string "But, I wish I had more work…\l"
-	.string "…It's hard to give up fishing!$"
+	.string "Eu adoro pescar, não me entenda mal.\n"
+	.string "Mas queria ter mais trabalho…\l"
+	.string "…É difícil desistir da pesca!$"
 
 Route12_Text_AndrewRematchIntro::
-	.string "What's catching?\p"
-	.string "You'll never know unless you beat\n"
-	.string "me!$"
+	.string "O que está mordendo?\p"
+	.string "Você nunca vai saber, a menos\n"
+	.string "que me vença!$"
 
 Route12_Text_JesRematchIntro::
-	.string "JES: I'll win here today and\n"
-	.string "propose to my GIA.$"
+	.string "JES: Vou vencer aqui hoje e\n"
+	.string "pedir minha GIA em casamento.$"
 
 Route12_Text_GiaRematchIntro::
-	.string "GIA: Hey, JES…\n"
-	.string "I've been waiting a long time now.\p"
-	.string "If we win today, I'll marry you!$"
+	.string "GIA: Ei, JES…\n"
+	.string "Estou esperando há muito tempo.\p"
+	.string "Se vencermos hoje, caso com você!$"
 
 Route13_Text_SebastianRematchIntro::
-	.string "My bird Pokémon remember you!$"
+	.string "Meus Pokémon VOADORES lembram de você!$"
 
 Route13_Text_SusieRematchIntro::
-	.string "I want to be the best TRAINER \n"
-	.string "while I'm a kid!$"
+	.string "Quero ser o melhor TREINADOR\n"
+	.string "enquanto sou criança!$"
 
 Route13_Text_ValerieRematchIntro::
-	.string "Wow!\n"
-	.string "You got more cool BADGES!$"
+	.string "Uau!\n"
+	.string "Você conseguiu mais distintivos legais!$"
 
 Route13_Text_GwenRematchIntro::
-	.string "My cutely grown Pokémon wish to\n"
-	.string "become reacquainted with you.$"
+	.string "Meus Pokémon, que cresceram lindamente,\n"
+	.string "querem reencontrar você.$"
 
 Route13_Text_AlmaRematchIntro::
-	.string "I cleaned out my savings and\n"
-	.string "bought more CARBOS.$"
+	.string "Esvaziei minhas economias e\n"
+	.string "comprei mais CARBOS.$"
 
 Route13_Text_PerryRematchIntro::
-	.string "I'm not going to lose this time.\n"
-	.string "The wind's blowing my way!$"
+	.string "Não vou perder desta vez.\n"
+	.string "O vento está soprando a meu favor!$"
 
 Route13_Text_LolaRematchIntro::
-	.string "Oh, you're back?\p"
-	.string "Sure, I'll play again with you,\n"
-	.string "sweetie.$"
+	.string "Ah, você voltou?\p"
+	.string "Claro, jogo de novo com você,\n"
+	.string "querido.$"
 
 Route13_Text_SheilaRematchIntro::
-	.string "Can't you forget that you battled\n"
-	.string "with me?$"
+	.string "Não consegue esquecer que batalhou\n"
+	.string "comigo?$"
 
 Route13_Text_JaredRematchIntro::
-	.string "What're you starin' at?$"
+	.string "Que foi, tá olhando o quê?$"
 
 Route13_Text_RobertRematchIntro::
-	.string "I always go with bird Pokémon.\n"
-	.string "I've dedicated myself to them.$"
+	.string "Eu sempre escolho Pokémon VOADORES.\n"
+	.string "Me dediquei totalmente a eles.$"
 
 Route14_Text_CarterRematchIntro::
-	.string "I used TMs to teach good moves\n"
-	.string "to my Pokémon.$"
+	.string "Usei MTs para ensinar bons golpes\n"
+	.string "aos meus Pokémon.$"
 
 Route14_Text_MitchRematchIntro::
-	.string "My bird Pokémon should be ready\n"
-	.string "for battle this time.$"
+	.string "Meus Pokémon VOADORES devem estar\n"
+	.string "prontos para a batalha desta vez.$"
 
 Route14_Text_BeckRematchIntro::
-	.string "Are you using TMs on Pokémon?\n"
-	.string "Just holding them is useless.$"
+	.string "Você está usando MTs nos Pokémon?\n"
+	.string "Só segurá-las não adianta nada.$"
 
 Route14_Text_MarlonRematchIntro::
-	.string "Have you taught your bird Pokémon\n"
-	.string "how to FLY?\p"
-	.string "You'll be able to soar with it into\n"
-	.string "the sky! Give it a try.$"
+	.string "Você já ensinou FLY ao seu\n"
+	.string "Pokémon VOADOR?\p"
+	.string "Assim vocês podem voar pelo\n"
+	.string "céu juntos! Experimente.$"
 
 Route14_Text_DonaldRematchIntro::
-	.string "The legend of the winged mirages…\n"
-	.string "You've heard it, right?$"
+	.string "A lenda das miragens aladas…\n"
+	.string "Você já ouviu falar, né?$"
 
 Route14_Text_BennyRematchIntro::
-	.string "I'm really not into it, but okay.\n"
-	.string "Let's go!$"
+	.string "Não é bem o meu tipo, mas tudo bem.\n"
+	.string "Vamos lá!$"
 
 Route14_Text_LukasRematchIntro::
-	.string "Hey!\n"
-	.string "I remember you!\p"
-	.string "C'mon, c'mon.\n"
-	.string "Let's go, let's go, let's go!$"
+	.string "Ei!\n"
+	.string "Eu me lembro de você!\p"
+	.string "Vamos, vamos.\n"
+	.string "Vamos lá, vamos lá, vamos lá!$"
 
 Route14_Text_IsaacRematchIntro::
-	.string "You're here again, huh?\n"
-	.string "Shut up and battle.$"
+	.string "Você voltou de novo, hein?\n"
+	.string "Cala a boca e batalha.$"
 
 Route14_Text_GeraldRematchIntro::
-	.string "We've been riding here because of\n"
-	.string "the wide-open spaces.$"
+	.string "Estamos pedalando aqui por causa dos\n"
+	.string "espaços abertos.$"
 
 Route14_Text_MalikRematchIntro::
-	.string "Pokémon battle, right?\n"
-	.string "Cool! Rumble!$"
+	.string "Batalha Pokémon, né?\n"
+	.string "Legal! Vamos nessa!$"
 
 Route14_Text_KiriRematchIntro::
-	.string "KIRI: JAN, I hope we win today.$"
+	.string "KIRI: JAN, espero que a gente vença hoje.$"
 
 Route14_Text_JanRematchIntro::
-	.string "JAN: KIRI, here we go!\n"
-	.string "Let's win for sure this time!$"
+	.string "JAN: KIRI, lá vamos nós!\n"
+	.string "Vamos vencer com certeza desta vez!$"
 
 Route15_Text_KindraRematchIntro::
-	.string "I'm going to keep battling with the\n"
-	.string "Pokémon I got in trades.$"
+	.string "Vou continuar batalhando com os\n"
+	.string "Pokémon que consegui nas trocas.$"
 
 Route15_Text_BeckyRematchIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it one more go!$"
+	.string "Você parece gentil, então acho que\n"
+	.string "consigo vencer você.\p"
+	.string "Vou tentar mais uma vez!$"
 
 Route15_Text_EdwinRematchIntro::
-	.string "When I whistle, bird Pokémon\n"
-	.string "gather around.\p"
-	.string "They're amazingly cute!$"
+	.string "Quando eu assobio, os Pokémon VOADORES\n"
+	.string "se reúnem ao meu redor.\p"
+	.string "São incrivelmente fofos!$"
 
 Route15_Text_ChesterRematchIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "Wait, aren't you that TRAINER…$"
+	.string "Hmm? Meus pássaros estão tremendo!\n"
+	.string "Espere, você não é aquele TREINADOR…$"
 
 Route15_Text_GraceRematchIntro::
-	.string "Oh, you're a little cutie!\n"
-	.string "So like a darling Pokémon!\l"
-	.string "I remember you now!$"
+	.string "Ah, você é um fofinho!\n"
+	.string "Parece um Pokémon querido!\l"
+	.string "Agora me lembro de você!$"
 
 Route15_Text_OliviaRematchIntro::
-	.string "I raise Pokémon for protection\n"
-	.string "because I live alone.\p"
-	.string "That hasn't changed.$"
+	.string "Crio Pokémon para proteção\n"
+	.string "porque moro sozinha.\p"
+	.string "Isso não mudou.$"
 
 Route15_Text_ErnestRematchIntro::
-	.string "Hey, kid! C'mon!\n"
-	.string "I got these off some loser!$"
+	.string "Ei, garoto! Vamos!\n"
+	.string "Peguei estes do um perdedor!$"
 
 Route15_Text_AlexRematchIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "Vai ter que entregar todo o seu dinheiro\n"
+	.string "quando perder para mim, garoto!$"
 
 Route15_Text_CeliaRematchIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading Pokémon, of course.$"
+	.string "O que está rolando de legal?\n"
+	.string "Trocar Pokémon, claro.$"
 
 Route15_Text_YazminRematchIntro::
-	.string "Want to play with my Pokémon\n"
-	.string "again?$"
+	.string "Quer jogar com meus Pokémon\n"
+	.string "de novo?$"
 
 Route15_Text_MyaRematchIntro::
-	.string "MYA: Hi, we keep meeting,\n"
-	.string "don't we?\p"
-	.string "Help me train my little brother\n"
-	.string "again?$"
+	.string "MYA: Oi, a gente não para de se encontrar,\n"
+	.string "não é?\p"
+	.string "Pode me ajudar a treinar\n"
+	.string "meu irmãozinho de novo?$"
 
 Route15_Text_RonRematchIntro::
-	.string "RON: My sister's gotten more\n"
-	.string "powerful…$"
+	.string "RON: Minha irmã ficou\n"
+	.string "mais forte…$"
 
 Route16_Text_LaoRematchIntro::
-	.string "What do you want?$"
+	.string "O que você quer?$"
 
 Route16_Text_KojiRematchIntro::
-	.string "Nice BIKE!\n"
-	.string "Hand it over quick!$"
+	.string "Belo BIKE!\n"
+	.string "Passa logo pra cá!$"
 
 Route16_Text_LukeRematchIntro::
-	.string "Come out and play, little mouse.\n"
-	.string "I'll treat you right!$"
+	.string "Saia para brincar, ratinho.\n"
+	.string "Vou tratar você bem!$"
 
 Route16_Text_HideoRematchIntro::
-	.string "Hey, wait a second!\n"
-	.string "Don't call me and then run away!$"
+	.string "Ei, espera um pouco!\n"
+	.string "Não me chama e depois sai correndo!$"
 
 Route16_Text_CamronRematchIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I really need a punching bag!$"
+	.string "Estou com fome e de mau humor!\n"
+	.string "Preciso muito de um saco de pancadas!$"
 
 Route16_Text_RubenRematchIntro::
-	.string "Hey, there!\n"
-	.string "We'll have ourselves a good time!$"
+	.string "Ei, aí!\n"
+	.string "Vamos nos divertir bastante!$"
 
 Route16_Text_JedRematchIntro::
-	.string "JED: Are you here to see our\n"
-	.string "love, which knows no bounds?$"
+	.string "JED: Você veio ver o nosso\n"
+	.string "amor, que não conhece limites?$"
 
 Route16_Text_LeaRematchIntro::
-	.string "LEA: Sometimes, the intensity of\n"
-	.string "our love scares me.$"
+	.string "LEA: Às vezes, a intensidade do\n"
+	.string "nosso amor me assusta.$"
 
 Route17_Text_RaulRematchIntro::
-	.string "I told you, there's no getting rich\n"
-	.string "quick in battling kids.$"
+	.string "Eu já disse, não dá para enriquecer\n"
+	.string "rápido batalhando contra crianças.$"
 
 Route17_Text_IsaiahRematchIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+	.string "Tenho muito orgulho do meu corpo, garoto.\n"
+	.string "Vamos!$"
 
 Route17_Text_VirgilRematchIntro::
-	.string "You out for a stroll?$"
+	.string "Está passeando?$"
 
 Route17_Text_BillyRematchIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+	.string "Somos BIKERS!\n"
+	.string "Dominamos as estradas, cara!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "VOLTORB's going to seriously\n"
-	.string "electrify you today!$"
+	.string "O VOLTORB vai eletrificar você\n"
+	.string "seriamente hoje!$"
 
 Route17_Text_ZeekRematchIntro::
-	.string "I leveled up my Pokémon, but it\n"
-	.string "absolutely won't evolve. Why?$"
+	.string "Subi de nível meus Pokémon, mas eles\n"
+	.string "não evoluem de jeito nenhum. Por quê?$"
 
 Route17_Text_JamalRematchIntro::
-	.string "Gaah! I really need to exercise\n"
-	.string "and seriously trim some flab!$"
+	.string "Caramba! Preciso mesmo me exercitar\n"
+	.string "e perder essa gordura!$"
 
 Route17_Text_CoreyRematchIntro::
-	.string "Be a rebel!$"
+	.string "Seja um rebelde!$"
 
 Route17_Text_JaxonRematchIntro::
-	.string "Yep, that's a nice BIKE!\n"
-	.string "How's it handle?$"
+	.string "Pois é, que BIKE legal!\n"
+	.string "Como ele se comporta?$"
 
 Route17_Text_WilliamRematchIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+	.string "Sai daqui, garoto!\n"
+	.string "Estou exausto!$"
 
 Route18_Text_WiltonRematchIntro::
-	.string "I've been checking every grassy\n"
-	.string "area for new Pokémon.\p"
-	.string "But it's not always easy…$"
+	.string "Tenho verificado cada área de\n"
+	.string "mato em busca de novos Pokémon.\p"
+	.string "Mas nem sempre é fácil…$"
 
 Route18_Text_RamiroRematchIntro::
-	.string "Koorukukukoo!\n"
-	.string "Is my birdcall getting better?$"
+	.string "Kuruuukukukoo!\n"
+	.string "Meu canto de pássaro está melhorando?$"
 
 Route18_Text_JacobRematchIntro::
-	.string "I warned you before, this is my\n"
-	.string "turf!\p"
-	.string "I don't want you coming around.$"
+	.string "Já avisei antes, este é o meu\n"
+	.string "território!\p"
+	.string "Não quero você por aqui.$"
 
 Route19_Text_RichardRematchIntro::
-	.string "I'm almost warmed up to go\n"
-	.string "out for a swim.$"
+	.string "Estou quase aquecido para\n"
+	.string "sair para nadar.$"
 
 Route19_Text_ReeceRematchIntro::
-	.string "Wait! Slow down!\n"
-	.string "What if you have a heart attack?$"
+	.string "Espera! Calma!\n"
+	.string "E se você tiver um ataque cardíaco?$"
 
 Route19_Text_MatthewRematchIntro::
-	.string "I love swimming!\n"
-	.string "I guess you're the surfing type.$"
+	.string "Eu adoro nadar!\n"
+	.string "Acho que você é do tipo que surfa.$"
 
 Route19_Text_DouglasRematchIntro::
-	.string "What's beyond the horizon?\n"
-	.string "Have you seen?$"
+	.string "O que tem além do horizonte?\n"
+	.string "Você já viu?$"
 
 Route19_Text_DavidRematchIntro::
-	.string "I tried diving for Pokémon again,\n"
-	.string "but it was a no-go like before.$"
+	.string "Tentei mergulhar atrás de Pokémon de novo,\n"
+	.string "mas não deu certo, como antes.$"
 
 Route19_Text_TonyRematchIntro::
-	.string "I look at the sea to forget all\n"
-	.string "the bad things that happened.\p"
-	.string "…Like losing to you the last time!$"
+	.string "Olho para o mar para esquecer\n"
+	.string "todas as coisas ruins que aconteceram.\p"
+	.string "…Como perder para você da última vez!$"
 
 Route19_Text_AnyaRematchIntro::
-	.string "You always get to ride your\n"
+	.string "Você sempre pode andar no seu\n"
 	.string "Pokémon…\p"
-	.string "It looks so relaxing.\n"
-	.string "Can I have it if I win?$"
+	.string "Parece tão relaxante.\n"
+	.string "Posso ficar com ele se eu vencer?$"
 
 Route19_Text_AliceRematchIntro::
-	.string "Swimming's great!\n"
-	.string "Sunburns aren't!$"
+	.string "Nadar é ótimo!\n"
+	.string "Queimaduras de sol não são!$"
 
 Route19_Text_AxleRematchIntro::
-	.string "These waters are treacherous!\n"
-	.string "You shouldn't come back here!$"
+	.string "Essas águas são traiçoeiras!\n"
+	.string "Você não deveria voltar aqui!$"
 
 Route19_Text_ConnieRematchIntro::
-	.string "I swam here with my friends…\n"
-	.string "I'm tired…\l"
-	.string "Must we really battle again?$"
+	.string "Nadei aqui com meus amigos…\n"
+	.string "Estou cansada…\l"
+	.string "Precisamos mesmo batalhar de novo?$"
 
 Route19_Text_LiaRematchIntro::
-	.string "LIA: You know my brother just\n"
-	.string "became a TRAINER, right?\p"
-	.string "I want to make him better, so I\n"
-	.string "need your help again.$"
+	.string "LIA: Você sabe que meu irmão acabou\n"
+	.string "de se tornar TREINADOR, né?\p"
+	.string "Quero ajudá-lo a melhorar, então\n"
+	.string "preciso da sua ajuda de novo.$"
 
 Route19_Text_LucRematchIntro::
-	.string "LUC: My big sis taught me all\n"
-	.string "about Pokémon.\p"
-	.string "I wonder if I'm better?$"
+	.string "LUC: Minha irmã mais velha me ensinou\n"
+	.string "tudo sobre Pokémon.\p"
+	.string "Será que estou melhor?$"
 
 Route20_Text_BarryRematchIntro::
-	.string "The water is shallow here.\n"
-	.string "There are many people swimming.$"
+	.string "A água é rasa aqui.\n"
+	.string "Há muita gente nadando.$"
 
 Route20_Text_ShirleyRematchIntro::
-	.string "Are you jealous that I'm\n"
-	.string "vacationing on SEAFOAM?$"
+	.string "Está com inveja de eu estar\n"
+	.string "de férias em SEAFOAM?$"
 
 Route20_Text_TiffanyRematchIntro::
-	.string "I love floating with the fishes\n"
-	.string "here among the waves.$"
+	.string "Adoro boiar aqui com os peixes\n"
+	.string "entre as ondas.$"
 
 Route20_Text_IreneRematchIntro::
-	.string "Were you on vacation, too?$"
+	.string "Você também estava de férias?$"
 
 Route20_Text_DeanRematchIntro::
-	.string "Check out my physique!\p"
-	.string "It's even more buff than ever\n"
-	.string "before!$"
+	.string "Olhe meu físico!\p"
+	.string "Está ainda mais forte\n"
+	.string "do que antes!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "Why are you riding a Pokémon?\n"
-	.string "Haven't you learned to swim yet?$"
+	.string "Por que você está montado em um Pokémon?\n"
+	.string "Você ainda não aprendeu a nadar?$"
 
 Route20_Text_RogerRematchIntro::
-	.string "I rode my bird Pokémon here.$"
+	.string "Vim montado no meu Pokémon VOADOR.$"
 
 Route20_Text_NoraRematchIntro::
-	.string "My boyfriend gave me big pearls.\n"
-	.string "And, they've grown bigger!$"
+	.string "Meu namorado me deu pérolas grandes.\n"
+	.string "E elas cresceram!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "I swam here from CINNABAR ISLAND.\n"
-	.string "It wasn't easy, like I said.$"
+	.string "Nadei daqui da CINNABAR ISLAND.\n"
+	.string "Não foi fácil, como eu disse.$"
 
 Route20_Text_MelissaRematchIntro::
-	.string "CINNABAR, in the west, has a LAB\n"
-	.string "for Pokémon.\p"
-	.string "My daddy works there.$"
+	.string "CINNABAR, no oeste, tem um LABORATÓRIO\n"
+	.string "para Pokémon.\p"
+	.string "Meu papai trabalha lá.$"
 
 Route21_North_Text_RonaldRematchIntro::
-	.string "You want to know if the fish are\n"
-	.string "biting?$"
+	.string "Você quer saber se os peixes\n"
+	.string "estão mordendo?$"
 
 Route21_North_Text_WadeRematchIntro::
-	.string "I got a big haul again!\n"
-	.string "Wanna go for it once more?$"
+	.string "Eu peguei muita coisa de novo!\n"
+	.string "Quer tentar mais uma vez?$"
 
 Route21_North_Text_SpencerRematchIntro::
-	.string "The sea cleanses my body and soul!$"
+	.string "O mar purifica meu corpo e minha alma!$"
 
 @ Unused trainer from RB that had a rematch intro added
 Route21_North_Text_CueBallRematchIntro::
-	.string "きょうも　およぎに\n"
-	.string "きちまったぜ$"
+	.string "Hoje também vim nadar,\n"
+	.string "cara!$"
 
 Route21_South_Text_JackRematchIntro::
-	.string "I caught my Pokémon at sea.\n"
-	.string "And that's where I train them.$"
+	.string "Peguei meus Pokémon no mar.\n"
+	.string "É ali que eu os treino.$"
 
 Route21_South_Text_JeromeRematchIntro::
-	.string "Right now, I'm in another triathlon\n"
-	.string "meet!$"
+	.string "Agora estou em outro encontro\n"
+	.string "de triatlo!$"
 
 Route21_South_Text_RolandRematchIntro::
 	.string "Ahh!\n"
-	.string "Feel the sun and the wind!$"
+	.string "Sinta o sol e o vento!$"
 
 Route21_South_Text_ClaudeRematchIntro::
-	.string "Hey, cut it out already.\n"
-	.string "You always scare away the fish!$"
+	.string "Ei, para com isso!\n"
+	.string "Você sempre assusta os peixes!$"
 
 Route21_South_Text_NolanRematchIntro::
-	.string "Keep me company till I get a hit.$"
+	.string "Fique comigo até eu fisgar algo!$"
 
 Route21_North_Text_LilRematchIntro::
-	.string "LIL: Huh? A battle again?\n"
-	.string "IAN, can't you do it alone?$"
+	.string "LIL: Hã? Batalha de novo?\n"
+	.string "IAN, você não consegue fazer isso sozinho?$"
 
 Route21_North_Text_IanRematchIntro::
-	.string "IAN: My sis is still a slob.\n"
-	.string "Help me get her into shape!$"
+	.string "IAN: Minha irmã ainda é uma preguiçosa.\n"
+	.string "Me ajude a deixá-la em forma!$"
 
 Route25_Text_JoeyRematchIntro::
-	.string "I won't lose while I'm here!$"
+	.string "Não vou perder enquanto estiver aqui!$"
 
 Route25_Text_DanRematchIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "Papai me levou a uma festa incrível no\n"
+	.string "S.S. ANNE, em VERMILION CITY.$"
 
 Route25_Text_FlintRematchIntro::
-	.string "I'm a cool guy.\n"
-	.string "I've got a girlfriend!\p"
-	.string "I'll show her how cool I am for\n"
-	.string "sure this time!$"
+	.string "Sou um cara legal.\n"
+	.string "Tenho uma namorada!\p"
+	.string "Vou mostrar para ela o quanto\n"
+	.string "sou legal, com certeza desta vez!$"
 
 Route25_Text_KelseyRematchIntro::
-	.string "Hi!\n"
-	.string "My boyfriend is cool!\l"
-	.string "My conditioning's good today!$"
+	.string "Oi!\n"
+	.string "Meu namorado é legal!\l"
+	.string "Meu condicionamento está ótimo hoje!$"
 
 Route25_Text_ChadRematchIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you again!$"
+	.string "Eu tive uma sensação…\n"
+	.string "Eu sabia que devia batalhar com você!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "My friend has many cute Pokémon.\n"
-	.string "I'm so jealous!$"
+	.string "Minha amiga tem muitos Pokémon fofos.\n"
+	.string "Estou morrendo de inveja!$"
 
 Route25_Text_FranklinRematchIntro::
-	.string "I just trained up on MT. MOON,\n"
-	.string "but I've still got gas in the tank!$"
+	.string "Acabei de treinar no MT. MOON,\n"
+	.string "mas ainda tenho energia de sobra!$"
 
 Route25_Text_NobRematchIntro::
-	.string "A POKéMANIAC lives on the cape.\n"
-	.string "Have you seen his collection?$"
+	.string "Um POKéMANÍACO mora no cabo.\n"
+	.string "Você já viu a coleção dele?$"
 
 Route25_Text_WayneRematchIntro::
-	.string "You're going to see BILL again?\n"
-	.string "First, we battle!$"
+	.string "Você vai ver o BILL de novo?\n"
+	.string "Primeiro, batalha!$"
 
 Route24_Text_ShaneRematchIntro::
-	.string "I saw your feat from the grass!$"
+	.string "Eu vi o seu feito da grama!$"
 
 Route24_Text_EthanRematchIntro::
-	.string "Okay!\n"
-	.string "I'll stomp you!$"
+	.string "Certo!\n"
+	.string "Vou pisotear você!$"
 
 Route24_Text_ReliRematchIntro::
-	.string "You always look so busy…\n"
-	.string "Aren't you getting tired?$"
+	.string "Você sempre parece tão ocupado…\n"
+	.string "Não está cansado?$"
 
 Route24_Text_TimmyRematchIntro::
-	.string "You really must love coming to\n"
+	.string "Você realmente deve gostar de vir à\n"
 	.string "NUGGET BRIDGE.$"
 
 Route24_Text_AliRematchIntro::
-	.string "The time we battled…\p"
-	.string "Even though I was the second in\n"
-	.string "line, I was the best, wasn't I?$"
+	.string "A nossa batalha…\p"
+	.string "Mesmo eu sendo o segundo da fila,\n"
+	.string "era o melhor, não era?$"
 
 Route24_Text_CaleRematchIntro::
-	.string "People call this the NUGGET\n"
-	.string "BRIDGE!\p"
-	.string "You've already beaten us, so you're\n"
-	.string "not allowed to take the challenge…\p"
-	.string "…But, you're welcome to battle with\n"
-	.string "us again.$"
+	.string "As pessoas chamam isto de\n"
+	.string "NUGGET BRIDGE!\p"
+	.string "Você já nos venceu, então não\n"
+	.string "pode fazer o desafio…\p"
+	.string "…Mas pode batalhar com\n"
+	.string "a gente de novo.$"
 
 OneIsland_TreasureBeach_Text_AmaraRematchIntro::
-	.string "Lying back, rocked by the waves…\n"
-	.string "I don't notice time slipping by…$"
+	.string "Deitada, embalada pelas ondas…\n"
+	.string "Nem percebo o tempo passar…$"
 
 OneIsland_KindleRoad_Text_MariaRematchIntro::
-	.string "The weather's gorgeous!\n"
-	.string "I'll try not to spoil it.$"
+	.string "O tempo está lindo!\n"
+	.string "Vou tentar não estragar isso.$"
 
 OneIsland_KindleRoad_Text_AbigailRematchIntro::
-	.string "My sunburn is starting to hurt…$"
+	.string "Minha queimadura de sol está doendo…$"
 
 OneIsland_KindleRoad_Text_FinnRematchIntro::
-	.string "The fire bird's mountain casts\n"
-	.string "a huge shadow…$"
+	.string "A montanha do pássaro de fogo lança\n"
+	.string "uma sombra enorme…$"
 
 OneIsland_KindleRoad_Text_GarrettRematchIntro::
-	.string "I have this strong feeling that\n"
-	.string "I can win this time!$"
+	.string "Tenho a forte sensação de que\n"
+	.string "posso vencer desta vez!$"
 
 OneIsland_KindleRoad_Text_TommyRematchIntro::
-	.string "Wait! Wait a second!\n"
-	.string "I'm sure I've hooked a big one!$"
+	.string "Espera! Espera um pouco!\n"
+	.string "Tenho certeza de que fisguei um grande!$"
 
 OneIsland_KindleRoad_Text_SharonRematchIntro::
-	.string "You'll help me out with my\n"
-	.string "training again?$"
+	.string "Você vai me ajudar no meu\n"
+	.string "treino de novo?$"
 
 OneIsland_KindleRoad_Text_TanyaRematchIntro::
-	.string "We haven't missed a single day of\n"
-	.string "training yet!$"
+	.string "Ainda não perdemos um único dia de\n"
+	.string "treino!$"
 
 OneIsland_KindleRoad_Text_SheaRematchIntro::
-	.string "Every morning, before breakfast,\n"
-	.string "I swim around this island…\l"
-	.string "Three times!$"
+	.string "Todo dia de manhã, antes do café,\n"
+	.string "nado ao redor desta ilha…\l"
+	.string "Três vezes!$"
 
 OneIsland_KindleRoad_Text_HughRematchIntro::
-	.string "Dress appropriately for battle!\n"
-	.string "Lose that frivolous outfit, I said!$"
+	.string "Vista-se adequadamente para a batalha!\n"
+	.string "Tire essa roupa frívola, eu disse!$"
 
 OneIsland_KindleRoad_Text_BryceRematchIntro::
-	.string "You know, everything tastes great\n"
-	.string "when you're out in the wild.$"
+	.string "Sabe, tudo tem gosto melhor\n"
+	.string "quando você está ao ar livre.$"
 
 OneIsland_KindleRoad_Text_ClaireRematchIntro::
-	.string "I ate too much again, so will you\n"
-	.string "battle us for some exercise?$"
+	.string "Comi demais de novo, então você\n"
+	.string "quer batalhar comigo para se exercitar?$"
 
 OneIsland_KindleRoad_Text_KiaRematchIntro::
-	.string "KIA: My big brother and I make\n"
-	.string "an awesome combination!\p"
-	.string "We won't lose this time!$"
+	.string "KIA: Meu irmão mais velho e eu formamos\n"
+	.string "uma combinação incrível!\p"
+	.string "Não vamos perder desta vez!$"
 
 OneIsland_KindleRoad_Text_MikRematchIntro::
-	.string "MIK: Together with KIA, we're\n"
-	.string "afraid of nothing!\p"
-	.string "We'll prove it to you this time!$"
+	.string "MIK: Juntos com a KIA, não temos\n"
+	.string "medo de nada!\p"
+	.string "Vamos provar isso a você desta vez!$"
 
 ThreeIsland_BondBridge_Text_NikkiRematchIntro::
-	.string "Are we to battle again?$"
+	.string "Vamos batalhar de novo?$"
 
 ThreeIsland_BondBridge_Text_VioletRematchIntro::
-	.string "From where have you come, and\n"
-	.string "where are you bound?$"
+	.string "De onde você veio e para onde\n"
+	.string "está indo?$"
 
 ThreeIsland_BondBridge_Text_AmiraRematchIntro::
-	.string "I want to swim without my float\n"
-	.string "ring soon.$"
+	.string "Em breve quero nadar\n"
+	.string "sem a minha boia.$"
 
 ThreeIsland_BondBridge_Text_AlexisRematchIntro::
-	.string "Yay, yay!\n"
+	.string "Oba, oba!\n"
 	.string "Pokémon!$"
 
 ThreeIsland_BondBridge_Text_TishaRematchIntro::
-	.string "Oh, no, didn't I tell you already?\n"
-	.string "Please, stay away from me!$"
+	.string "Ah, não, eu já não disse?\n"
+	.string "Por favor, fique longe de mim!$"
 
 ThreeIsland_BondBridge_Text_JoyRematchIntro::
-	.string "JOY: We've gotten stronger!\n"
-	.string "Lots and lots!$"
+	.string "JOY: Nós ficamos mais fortes!\n"
+	.string "Muito, muito mais!$"
 
 ThreeIsland_BondBridge_Text_MegRematchIntro::
-	.string "MEG: You can't beat us today!$"
+	.string "MEG: Você não pode vencer a gente hoje!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro::
-	.string "Oh, hello!\p"
-	.string "Are you raising your Pokémon in a\n"
-	.string "good environment?$"
+	.string "Ah, olá!\p"
+	.string "Você está criando seus Pokémon em um\n"
+	.string "ambiente bom?$"
 
 FiveIsland_ResortGorgeous_Text_DaisyRematchIntro::
-	.string "With these hands, I will create\n"
-	.string "my victory today.$"
+	.string "Com estas mãos, vou criar\n"
+	.string "minha vitória hoje.$"
 
 FiveIsland_ResortGorgeous_Text_CelinaRematchIntro::
-	.string "Must I repeat myself?\n"
-	.string "I'm trying to paint.\l"
-	.string "Please keep out of my sight!$"
+	.string "Preciso repetir?\n"
+	.string "Estou tentando pintar.\l"
+	.string "Por favor, saia da minha vista!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaRematchIntro::
-	.string "I haven't made any progress…\n"
-	.string "I still can't get the right angle…$"
+	.string "Não fiz nenhum progresso…\n"
+	.string "Ainda não consigo achar o ângulo certo…$"
 
 FiveIsland_ResortGorgeous_Text_JackiRematchIntro::
-	.string "Oh, you will give me another\n"
-	.string "opportunity to match wits with you?$"
+	.string "Ah, você vai me dar outra chance de\n"
+	.string "medir forças com você?$"
 
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
-	.string "They're almost finished making the\n"
-	.string "pool for my Pokémon.\p"
-	.string "You must drop in for a visit.$"
+	.string "Estão quase terminando a piscina\n"
+	.string "para os meus Pokémon.\p"
+	.string "Você precisa passar aqui para uma visita.$"
 
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro::
-	.string "I'm a good runner.\n"
-	.string "I've gotten even faster!$"
+	.string "Sou um bom corredor.\n"
+	.string "Fiquei ainda mais rápido!$"
 
 FiveIsland_ResortGorgeous_Text_TobyRematchIntro::
-	.string "I say, friend!\n"
-	.string "Let us enjoy our time together!$"
+	.string "Digo, amigo!\n"
+	.string "Vamos aproveitar nosso tempo juntos!$"
 
 FiveIsland_MemorialPillar_Text_MiloRematchIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS. Remember me?\p"
-	.string "That's right, I'm the one who loves\n"
-	.string "birds for their beaks!$"
+	.string "Sou o mais velho dos IRMÃOS PÁSSARO.\n"
+	.string "Lembra de mim?\p"
+	.string "Isso mesmo, sou quem adora\n"
+	.string "pássaros pelos bicos!$"
 
 FiveIsland_MemorialPillar_Text_ChazRematchIntro::
-	.string "I'm the middle kid of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I'm the one that loves wings.\n"
-	.string "Let's battle again!$"
+	.string "Sou o do meio dos IRMÃOS\n"
+	.string "PÁSSARO.\p"
+	.string "Sou quem adora as asas.\n"
+	.string "Vamos batalhar de novo!$"
 
 FiveIsland_MemorialPillar_Text_HaroldRematchIntro::
-	.string "I'm the youngest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I love birds for their down.\n"
-	.string "I didn't think I'd see you again!$"
+	.string "Sou o mais novo dos IRMÃOS\n"
+	.string "PÁSSARO.\p"
+	.string "Adoro pássaros pela penugem.\n"
+	.string "Não achei que veria você de novo!$"
 
 SixIsland_OutcastIsland_Text_TylorRematchIntro::
-	.string "I'm still having no luck at all.\n"
-	.string "A battle'd be a change of pace!$"
+	.string "Continuo sem sorte nenhuma.\n"
+	.string "Uma batalha seria uma mudança de ritmo!$"
 
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
-	.string "Gasp… Gasp…\p"
-	.string "I swam here from SIX ISLAND's port\n"
-	.string "in one go again.$"
+	.string "Uf… Uf…\p"
+	.string "Nadei daqui do porto de SIX ISLAND\n"
+	.string "de uma vez só, de novo.$"
 
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
-	.string "You always come along while I'm\n"
-	.string "swimming.$"
+	.string "Você sempre aparece enquanto\n"
+	.string "estou nadando.$"
 
 SixIsland_OutcastIsland_Text_AvaRematchIntro::
-	.string "AVA: Let's have another\n"
-	.string "two-on-two marine battle today!$"
+	.string "AVA: Vamos ter outra batalha marinha\n"
+	.string "de 2 contra 2 hoje!$"
 
 SixIsland_OutcastIsland_Text_GebRematchIntro::
-	.string "GEB: My big sister and I are way\n"
-	.string "tougher than before!$"
+	.string "GEB: Minha irmã mais velha e eu estamos\n"
+	.string "bem mais fortes do que antes!$"
 
 SixIsland_GreenPath_Text_JaclynRematchIntro::
-	.string "…Huh?\p"
-	.string "I envision my house, but TELEPORT\n"
-	.string "always brings me here!$"
+	.string "…Hã?\p"
+	.string "Eu imagino minha casa, mas o TELEPORT\n"
+	.string "sempre me traz para cá!$"
 
 SixIsland_WaterPath_Text_RoseRematchIntro::
-	.string "Oh, hello.\n"
-	.string "A pleasant breeze is blowing again.$"
+	.string "Ah, olá.\n"
+	.string "Uma brisa agradável está soprando de novo.$"
 
 SixIsland_WaterPath_Text_EdwardRematchIntro::
-	.string "Hehehe, I'm practicing in secret\n"
-	.string "again.$"
+	.string "Hehehe, estou treinando escondido\n"
+	.string "de novo.$"
 
 SixIsland_WaterPath_Text_SamirRematchIntro::
-	.string "What, you're sick of seeing\n"
-	.string "SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!\n"
-	.string "Battle with me again.$"
+	.string "O quê, você está cansado de ver\n"
+	.string "NADADORES como eu?\p"
+	.string "Ah, não me odeie!\n"
+	.string "Batalha comigo de novo.$"
 
 SixIsland_WaterPath_Text_DeniseRematchIntro::
-	.string "Sigh…\n"
-	.string "My boyfriend's busy again…$"
+	.string "Suspiro…\n"
+	.string "Meu namorado está ocupado de novo…$"
 
 SixIsland_WaterPath_Text_EarlRematchIntro::
-	.string "Come on, tell me, where are the\n"
-	.string "mountains around these parts?$"
+	.string "Vamos, me diga, onde ficam as\n"
+	.string "montanhas por aqui?$"
 
 SixIsland_WaterPath_Text_MiuRematchIntro::
-	.string "MIU: Hello, Pokémon!\n"
-	.string "It's time to play again!$"
+	.string "MIU: Olá, Pokémon!\n"
+	.string "Hora de jogar de novo!$"
 
 SixIsland_WaterPath_Text_MiaRematchIntro::
-	.string "MIA: Hello, Pokémon!\n"
-	.string "It's time to battle again!$"
+	.string "MIA: Olá, Pokémon!\n"
+	.string "Hora de batalhar de novo!$"
 
 SixIsland_RuinValley_Text_StanlyRematchIntro::
-	.string "There appear to be many secrets\n"
-	.string "still unsolved in this world.$"
+	.string "Parecem existir muitos segredos\n"
+	.string "ainda não resolvidos neste mundo.$"
 
 SixIsland_RuinValley_Text_FosterRematchIntro::
-	.string "Hi, didn't we meet before?\n"
-	.string "What compelled you to come back?$"
+	.string "Oi, a gente não se conheceu antes?\n"
+	.string "O que fez você voltar?$"
 
 SixIsland_RuinValley_Text_LarryRematchIntro::
-	.string "It's been said that there are\n"
-	.string "mysterious stones on this island.\p"
-	.string "Have you discovered anything since\n"
-	.string "we last met?$"
+	.string "Dizem que há pedras misteriosas\n"
+	.string "nesta ilha.\p"
+	.string "Você descobriu alguma coisa desde\n"
+	.string "a nossa última vez?$"
 
 SixIsland_RuinValley_Text_DarylRematchIntro::
-	.string "A rematch with you, so high up!$"
+	.string "Uma revanche com você, tão alto assim!$"
 
 SixIsland_RuinValley_Text_HectorRematchIntro::
-	.string "I'm pretty familiar with the land\n"
-	.string "around these parts.$"
+	.string "Conheço bem a região\n"
+	.string "por aqui.$"
 
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
-	.string "I sensed your approach.$"
+	.string "Senti você se aproximando.$"
 
 SevenIsland_TrainerTower_Text_RodetteRematchIntro::
-	.string "Somewhere on this island, peculiar\n"
-	.string "Pokémon are sleeping.$"
+	.string "Em algum lugar desta ilha, Pokémon\n"
+	.string "peculiares estão dormindo.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahRematchIntro::
 	.string "Kyahaha!\p"
-	.string "Coming back won't change a thing.\n"
-	.string "I'll flick you away effortlessly!$"
+	.string "Voltar não vai mudar nada.\n"
+	.string "Vou jogar você para longe sem esforço!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro::
-	.string "Howdy! You're a member of my\n"
-	.string "fan club, isn't that right?$"
+	.string "Olá! Você é membro do meu\n"
+	.string "fã-clube, não é?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasRematchIntro::
-	.string "This island is too spread out…\n"
-	.string "Patrolling the place is a drag…$"
+	.string "Esta ilha é espalhada demais…\n"
+	.string "Patrulhar o lugar é um saco…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineRematchIntro::
-	.string "I don't forgive people who abuse\n"
+	.string "Não perdoo quem maltrata\n"
 	.string "Pokémon!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro::
-	.string "EVE: I'll team up with JON and\n"
-	.string "battle together again.$"
+	.string "EVE: Vou fazer dupla com JON e\n"
+	.string "batalhar junto de novo.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonRematchIntro::
-	.string "JON: When I'm with EVE, it feels\n"
-	.string "like we could never lose, not ever.$"
+	.string "JON: Quando estou com EVE, parece que\n"
+	.string "nunca poderíamos perder, jamais.$"
 
 SevenIsland_SevaultCanyon_Text_CyndyRematchIntro::
-	.string "Let's have another battle.\n"
-	.string "My conditioning's in top form!$"
+	.string "Vamos ter outra batalha.\n"
+	.string "Meu condicionamento está em plena forma!$"
 
 SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
-	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest Pokémon…\p"
-	.string "It doesn't mean a thing if you don't\n"
-	.string "know how to use them properly!$"
+	.string "Não importa se você tem o Pokémon\n"
+	.string "mais forte…\p"
+	.string "Não significa nada se você não\n"
+	.string "souber usá-los direito!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+	.string "Trabalho para proteger o meio ambiente.\n"
+	.string "Em troca, a natureza me protege!$"
 
 SevenIsland_SevaultCanyon_Text_KatelynRematchIntro::
-	.string "Every time we meet, you have those\n"
-	.string "snazzy shoes on.$"
+	.string "Sempre que nos encontramos, você usa\n"
+	.string "esses tênis chamativos.$"
 
 SevenIsland_SevaultCanyon_Text_LeroyRematchIntro::
-	.string "You must have gotten tougher.\n"
-	.string "Let me battle you, please!$"
+	.string "Você deve ter ficado mais forte.\n"
+	.string "Deixe-me batalhar com você, por favor!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I won't lose this time.\n"
-	.string "Absolutely not!$"
+	.string "Recebi a melhor educação possível\n"
+	.string "para me tornar tão forte.\p"
+	.string "Não vou perder desta vez.\n"
+	.string "Com certeza, não!$"
 
 SevenIsland_SevaultCanyon_Text_LexRematchIntro::
-	.string "LEX: My darling NYA, together\n"
-	.string "we will win for certain!$"
+	.string "LEX: Minha querida NYA, juntos\n"
+	.string "vamos vencer com certeza!$"
 
 SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
-	.string "NYA: I won't drag down my mentor\n"
-	.string "LEX! We're going to win!$"
+	.string "NYA: Não vou atrapalhar meu mentor\n"
+	.string "LEX! Vamos vencer!$"
 
 SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Have you discovered anything about\n"
-	.string "this stone chamber?$"
+	.string "Você descobriu algo sobre\n"
+	.string "esta câmara de pedra?$"
 
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
-	.string "A mystic Pokémon is said to sleep\n"
-	.string "inside here.$"
+	.string "Diz-se que um Pokémon místico dorme\n"
+	.string "aqui dentro.$"
 
 SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
-	.string "My teacher is showing me how to\n"
-	.string "paint some more.$"
+	.string "Minha professora está me ensinando\n"
+	.string "a pintar mais.$"
 
 SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber again.$"
+	.string "Hoje, além da nossa aula,\n"
+	.string "viemos ver a câmara de novo.$"

@@ -1,130 +1,130 @@
 @ Same as Hoenn's day-care text, used by the Four Island Day-Care. Unused text translated in Emerald
 
 DayCare_Text_ImDaycareManSpeakToMyWife::
-	.string "I'm the DAY-CARE MAN.\p"
-	.string "I help take care of the precious\n"
-	.string "Pokémon of TRAINERS.\p"
-	.string "If you'd like me to raise your\n"
-	.string "Pokémon, have a word with my wife.$"
+	.string "Sou o HOMEM DA CRECHE.\p"
+	.string "Eu ajudo a cuidar dos preciosos\n"
+	.string "Pokémon dos TREINADORES.\p"
+	.string "Se quiser que eu crie seu\n"
+	.string "Pokémon, fale com a minha esposa.$"
 
 DayCare_Text_DoYouWantEgg::
-	.string "Ah, it's you!\p"
-	.string "We were raising your Pokémon, and\n"
-	.string "my goodness, were we surprised!\p"
-	.string "Your Pokémon had an EGG!\p"
-	.string "We don't know how it got there,\n"
-	.string "but your Pokémon had it.\p"
-	.string "You do want it, yes?$"
+	.string "Ah, é você!\p"
+	.string "Estávamos criando o seu Pokémon, e\n"
+	.string "nossa, que surpresa!\p"
+	.string "Seu Pokémon tinha um OVO!\p"
+	.string "Não sabemos como ele chegou lá,\n"
+	.string "mas seu Pokémon tinha.\p"
+	.string "Você quer ficar com ele, não é?$"
 
 DayCare_Text_YourMonIsDoingFine::
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "Ah, é você! Que bom ver você.\n"
+	.string "Seu {STR_VAR_1} está bem.$"
 
 DayCare_Text_IllKeepIt::
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "Então, eu fico com ele.\n"
+	.string "Obrigado!$"
 
 DayCare_Text_YouHaveNoRoomForIt::
-	.string "You have no room for it…\n"
-	.string "Come back when you've made room.$"
+	.string "Você não tem espaço para ele…\n"
+	.string "Volte quando liberar espaço.$"
 
 DayCare_Text_ReceivedEgg::
-	.string "{PLAYER} received the EGG from\n"
-	.string "the DAY-CARE MAN.$"
+	.string "{PLAYER} recebeu o OVO do\n"
+	.string "HOMEM DA CRECHE.$"
 
 DayCare_Text_TakeGoodCareOfIt::
-	.string "Take good care of it.$"
+	.string "Cuide bem dele.$"
 
 DayCare_Text_SeeWifeIfYouWantToPickUpMon::
 	.string "ポケモンを　ひきとりたい　ときは\n"
 	.string "ばさんに　いって　おくれ$"
 
 DayCare_Text_YourMonsAreDoingFine::
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "Ah, é você! Seu {STR_VAR_1} e\n"
+	.string "{STR_VAR_2} estão bem.$"
 
 DayCare_Text_IWillKeepDoYouWantIt::
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "Eu realmente vou ficar com ele.\n"
+	.string "Você quer este, não é?$"
 
 DayCare_Text_WouldYouLikeUsToRaiseMon::
-	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise Pokémon for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "Sou a DAMA DA CRECHE.\p"
+	.string "Podemos criar Pokémon para você.\p"
+	.string "Quer que criemos um deles?$"
 
 DayCare_Text_WhichMonShouldWeRaise::
-	.string "Which Pokémon should we raise for\n"
-	.string "you?$"
+	.string "Qual Pokémon devemos criar\n"
+	.string "para você?$"
 
 DayCare_Text_WellRaiseYourMon::
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "Certo, vamos criar seu {STR_VAR_1}\n"
+	.string "por um tempo.\p"
+	.string "Volte para buscá-lo depois.$"
 
 DayCare_Text_WeCanRaiseOneMore::
-	.string "We can raise two of your Pokémon.\p"
-	.string "Would you like us to raise one\n"
-	.string "more Pokémon for you?$"
+	.string "Podemos criar dois dos seus Pokémon.\p"
+	.string "Quer que criemos mais um\n"
+	.string "Pokémon para você?$"
 
 DayCare_Text_HusbandWasLookingForYou::
-	.string "My husband was looking for you.$"
+	.string "Meu marido estava procurando por você.$"
 
 DayCare_Text_FineThenComeAgain::
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "Ah, tudo bem, então.\n"
+	.string "Volte sempre.$"
 
 DayCare_Text_NotEnoughMoney::
-	.string "You don't have enough money…$"
+	.string "Você não tem dinheiro suficiente…$"
 
 DayCare_Text_TakeOtherOneBackToo::
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "Você vai levar o outro de volta\n"
+	.string "também?$"
 
 DayCare_Text_ComeAgain::
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "Certo.\n"
+	.string "Volte sempre.$"
 
 DayCare_Text_GoodToSeeYou::
-	.string "Ah, it's you!\n"
-	.string "Good to see you.\p"
-	.string "Your Pokémon can only be doing\n"
-	.string "good!$"
+	.string "Ah, é você!\n"
+	.string "Que bom ver você.\p"
+	.string "Seu Pokémon só pode estar\n"
+	.string "bem!$"
 
 DayCare_Text_YourMonHasGrownXLevels::
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "Seu {STR_VAR_1} subiu\n"
+	.string "{STR_VAR_2} de nível.$"
 
 DayCare_Text_YourPartyIsFull::
-	.string "Your Pokémon party is full.\n"
-	.string "Make room, then come see me.$"
+	.string "Sua equipe de Pokémon está cheia.\n"
+	.string "Abra espaço e volte para me ver.$"
 
 DayCare_Text_TakeBackWhichMon::
 	.string "どっちの　ポケモンを　ひきとるかい？$"
 
 DayCare_Text_ItWillCostX::
-	.string "If you want your {STR_VAR_1} back,\n"
-	.string "it will cost ¥{STR_VAR_2}.$"
+	.string "Se quiser de volta o seu {STR_VAR_1},\n"
+	.string "custará ¥{STR_VAR_2}.$"
 
 DayCare_Text_HeresYourMon::
-	.string "Perfect!\n"
-	.string "Here's your Pokémon.$"
+	.string "Perfeito!\n"
+	.string "Aqui está o seu Pokémon.$"
 
 DayCare_Text_TookBackMon::
-	.string "{PLAYER} took back {STR_VAR_1} from\n"
-	.string "the DAY-CARE LADY.$"
+	.string "{PLAYER} pegou de volta {STR_VAR_1} com\n"
+	.string "a DAMA DA CRECHE.$"
 
 DayCare_Text_YouHaveJustOneMon::
-	.string "Oh? But you have just one\n"
+	.string "Oh? Mas você tem apenas um\n"
 	.string "Pokémon.\p"
-	.string "Come back another time.$"
+	.string "Volte outra hora.$"
 
 DayCare_Text_TakeYourMonBack::
-	.string "Will you take your Pokémon back?$"
+	.string "Você vai pegar seu Pokémon de volta?$"
 
 DayCare_Text_WhatWillYouBattleWith::
-	.string "If you leave me that Pokémon,\n"
-	.string "what will you battle with?\p"
-	.string "Come back another time.$"
+	.string "Se você me deixar esse Pokémon,\n"
+	.string "com o que vai batalhar?\p"
+	.string "Volte outra hora.$"
 
 DayCare_Text_Huh::
-	.string "Huh?$"
+	.string "Hã?$"

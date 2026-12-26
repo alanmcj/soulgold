@@ -1,58 +1,58 @@
 MoveRelearner_Text_WouldLearnNewMoves:
-	.string "Hi, I'm the Move Relearner.\n"
-	.string "Would you like to learn new moves?$"
+	.string "Oi, sou o Reaprendedor de Golpes.\n"
+	.string "Quer aprender novos golpes?$"
 
 MoveRelearner_Text_LevelUpMoves:
-	.string "Level Up Moves$"
+	.string "Golpes por Nível$"
 
 MoveRelearner_Text_EggMoves:
-	.string "Egg Moves$"
+	.string "Golpes de Ovo$"
 
 MoveRelearner_Text_TMMoves:
-	.string "TM Moves$"
+	.string "Golpes de MT$"
 
 MoveRelearner_Text_TutormoveMoves:
-	.string "Tutor Moves$"
+	.string "Golpes de Tutor$"
 
 MoveRelearner_Text_SeeYa:
-	.string "See ya!$"
+	.string "Até mais!$"
 
 MoveRelearner_Text_AnythingElse:
-	.string "Is there anything else I may do for you?$"
+	.string "Posso fazer mais alguma coisa por você?$"
 
 MoveRelearner_Text_ChoosePkmn:
-	.string "Please choose your Pokémon.$"
+	.string "Escolha o seu Pokémon.$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "You have no Pokémon.$"
+	.string "Você não tem Pokémon.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Sorry…\n"
-	.string "But an Egg can't learn moves.$"
+	.string "Desculpe…\n"
+	.string "Mas um OVO não pode aprender golpes.$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+	.string "Desculpe…\p"
+	.string "Parece que não tenho nenhum golpe\n"
+	.string "que eu possa ensinar a esse Pokémon.$"
 
 MoveRelearner_Text_LevelUpMoveLWR::
-	.string "level up move$"
+	.string "golpe por nível$"
 
 MoveRelearner_Text_EggMoveLWR::
-	.string "egg move$"
+	.string "golpe de ovo$"
 
 MoveRelearner_Text_TMMoveLWR::
-	.string "TM move$"
+	.string "golpe de MT$"
 
 MoveRelearner_Text_TutorMoveLWR::
-	.string "tutor move$"
+	.string "golpe de tutor$"
 
 MoveRelearner_Text_MoveLWR::
-	.string "move$"
+	.string "golpe$"
 
 MoveRelearner_Text_WhichXmoveShouldTeach:
-	.string "Which {STR_VAR_3} should I teach?$"
+	.string "Qual {STR_VAR_3} devo ensinar?$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "Thank you for using our services.\n"
-	.string "Please come again!$"
+	.string "Obrigado por usar nossos serviços.\n"
+	.string "Volte sempre!$"

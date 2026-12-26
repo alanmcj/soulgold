@@ -229,16 +229,16 @@ BravoTrainerBattleTower_Text_Unsatisfied::
 	.string "ficou insatisfeito ao ouvir isso:$"
 
 BravoTrainerBattleTower_Text_None1::
-	.string "None$"
+	.string "Nenhum$"
 
 BravoTrainerBattleTower_Text_None2::
-	.string "None$"
+	.string "Nenhum$"
 
 BravoTrainerBattleTower_Text_None3::
-	.string "None$"
+	.string "Nenhum$"
 
 BravoTrainerBattleTower_Text_None4::
-	.string "None$"
+	.string "Nenhum$"
 
 BravoTrainerBattleTower_Text_Response::
 	.string "“{STR_VAR_1}.”$"
@@ -1204,18 +1204,18 @@ gTVTodaysRivalTrainerText01::
 	.string "O número é {STR_VAR_1}!$"
 
 gTVTodaysRivalTrainerText02::
-	.string "But our rival hasn't obtained\n"
-	.string "a single BADGE yet!$"
+	.string "Mas nosso rival ainda não\n"
+	.string "conquistou nenhuma BADGE!$"
 
 gTVTodaysRivalTrainerText03::
-	.string "Our rival hasn't obtained a single\n"
-	.string "BATTLE FRONTIER Symbol yet.$"
+	.string "Nosso rival ainda não conquistou\n"
+	.string "nenhum SÍMBOLO da FRONTEIRA DE BATALHA.$"
 
 gTVTodaysRivalTrainerText04::
-	.string "Let's see how many BATTLE FRONTIER\n"
-	.string "Symbols our rival has.\p"
-	.string "Gold Symbols: {STR_VAR_1}!\n"
-	.string "Silver Symbols: {STR_VAR_2}!$"
+	.string "Vamos ver quantos SÍMBOLOS da\n"
+	.string "FRONTEIRA DE BATALHA nosso rival tem.\p"
+	.string "Símbolos de Ouro: {STR_VAR_1}!\n"
+	.string "Símbolos de Prata: {STR_VAR_2}!$"
 
 gTVTodaysRivalTrainerText05::
 	.string "Nosso rival acumulou {STR_VAR_1} Pontos de\n"
