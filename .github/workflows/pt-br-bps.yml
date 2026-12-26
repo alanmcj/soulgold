@@ -268,8 +268,10 @@ jobs:
         run: |
           set -euo pipefail
           SHORT=$(git -C ptbr rev-parse --short HEAD)
-          PR=$(gh api "/repos/$GITHUB_REPOSITORY/pulls?head=$GITHUB_REPOSITORY:$GITHUB_REF_NAME&state=open" \
-               --jq '.[0].number' || true)
+          # O filtro ?head=owner:branch quebra quando a branch tem "/" no nome
+          # (foi o caso: o passo passou, mas sem comentar). Lista e filtra no jq.
+          PR=$(gh api "/repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+               --jq ".[] | select(.head.ref == \"$GITHUB_REF_NAME\") | .number" | head -1 || true)
           if [ -z "${PR:-}" ]; then echo "sem PR aberta para $GITHUB_REF_NAME"; exit 0; fi
           REL="https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest"
           {
