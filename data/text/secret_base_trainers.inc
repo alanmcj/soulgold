@@ -1,116 +1,116 @@
 SecretBase_Text_Trainer0Intro:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Since you're already here, how would\n"
-	.string "you like to battle?$"
+	.string "Você já fez uma BASE SECRETA?\p"
+	.string "Passei por todo canto antes\n"
+	.string "de escolher este lugar.\p"
+	.string "Já que está aqui, que tal\n"
+	.string "uma batalha?$"
 
 SecretBase_Text_Trainer0AcceptBattle:
-	.string "Okay!\n"
-	.string "Here we come!$"
+	.string "Certo!\n"
+	.string "Lá vamos nós!$"
 
 SecretBase_Text_Trainer0DeclineBattle:
-	.string "Hunh?\n"
-	.string "Oh, you can't now…$"
+	.string "Hã?\n"
+	.string "Ah, agora você não pode…$"
 
 SecretBase_Text_Trainer0Defeated::
-	.string "Waaargh! You're too strong!\n"
-	.string "About me losing… Please keep it secret!$"
+	.string "Waaargh! Você é forte demais!\n"
+	.string "Sobre eu ter perdido… Guarde segredo!$"
 
 SecretBase_Text_Trainer0PostBattle:
-	.string "What do you think of my SECRET BASE?\n"
-	.string "Come visit me again tomorrow.$"
+	.string "O que você acha da minha BASE SECRETA?\n"
+	.string "Volte para me visitar amanhã.$"
 
 SecretBase_Text_Trainer0PreChampion:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Feel free to hang out!$"
+	.string "Você já fez uma BASE SECRETA?\p"
+	.string "Passei por todo canto antes\n"
+	.string "de escolher este lugar.\p"
+	.string "Fique à vontade para passar o tempo!$"
 
 SecretBase_Text_Trainer5Intro:
-	.string "There're a lot of places where\n"
-	.string "you can make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?\p"
-	.string "Oh, would you like to have a battle?$"
+	.string "Há muitos lugares onde\n"
+	.string "você pode fazer uma BASE SECRETA.\p"
+	.string "Mas eu gosto mais deste.\n"
+	.string "Não acha bonito?\p"
+	.string "Ah, você quer batalhar?$"
 
 SecretBase_Text_Trainer5AcceptBattle:
-	.string "Okay, here goes!$"
+	.string "Certo, lá vamos nós!$"
 
 SecretBase_Text_Trainer5DeclineBattle:
 	.string "Oh…\n"
-	.string "You can't now, okay.$"
+	.string "Agora não pode, tudo bem.$"
 
 SecretBase_Text_Trainer5Defeated::
-	.string "Hmmm… It's our loss…\n"
-	.string "But don't tell anyone!\l"
-	.string "It's a confidential secret!$"
+	.string "Hmmm… Foi a nossa derrota…\n"
+	.string "Mas não conte a ninguém!\l"
+	.string "É um segredo confidencial!$"
 
 SecretBase_Text_Trainer5PostBattle:
-	.string "If you're in this area again,\n"
-	.string "I hope you'll visit me.$"
+	.string "Se estiver nesta área de novo,\n"
+	.string "espero que me visite.$"
 
 SecretBase_Text_Trainer5PreChampion:
-	.string "There're a lot of places where you can\n"
-	.string "make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?$"
+	.string "Há muitos lugares onde você pode\n"
+	.string "fazer uma BASE SECRETA.\p"
+	.string "Mas eu gosto mais deste.\n"
+	.string "Não acha bonito?$"
 
 SecretBase_Text_Trainer1Intro:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "Oh! Were you thinking about\n"
-	.string "taking this spot, too?\p"
-	.string "I'll tell you what, you can have this\n"
-	.string "spot if you can beat me.$"
+	.string "Este é um lugar muito procurado.\n"
+	.string "Está sempre ocupado.\p"
+	.string "Ah! Você também estava pensando\n"
+	.string "em ficar com este lugar?\p"
+	.string "Que tal assim: você pode ficar com\n"
+	.string "ele se conseguir me vencer.$"
 
 SecretBase_Text_Trainer1AcceptBattle:
-	.string "Okay!\n"
-	.string "I'm going to defend my SECRET BASE!$"
+	.string "Certo!\n"
+	.string "Vou defender a minha BASE SECRETA!$"
 
 SecretBase_Text_Trainer1DeclineBattle:
-	.string "Hunh? Is that right?\n"
-	.string "You're not interested in this spot?$"
+	.string "Hã? É isso mesmo?\n"
+	.string "Não tem interesse neste lugar?$"
 
 SecretBase_Text_Trainer1Defeated::
-	.string "I can't keep going!\n"
-	.string "I surrender!$"
+	.string "Não consigo continuar!\n"
+	.string "Eu me rendo!$"
 
 SecretBase_Text_Trainer1PostBattle:
-	.string "Okay, when I move one day,\n"
-	.string "this place will be yours!$"
+	.string "Certo, quando eu me mudar um dia,\n"
+	.string "este lugar será seu!$"
 
 SecretBase_Text_Trainer1PreChampion:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "I waited a long time for it to open.\n"
-	.string "I finally got to use it!$"
+	.string "Este é um lugar muito procurado.\n"
+	.string "Está sempre ocupado.\p"
+	.string "Esperei muito tempo para ele ficar livre.\n"
+	.string "Finalmente pude usá-lo!$"
 
 SecretBase_Text_Trainer6Intro:
-	.string "Welcome to my Pokémon LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.\p"
-	.string "Would you like to see how strong I am?$"
+	.string "Bem-vindo ao meu LABORATÓRIO Pokémon.\p"
+	.string "Faço pesquisas sobre batalhas em\n"
+	.string "segredo.\p"
+	.string "Quer ver o quão forte eu sou?$"
 
 SecretBase_Text_Trainer6AcceptBattle:
-	.string "I'm going to go all out!$"
+	.string "Vou dar tudo de mim!$"
 
 SecretBase_Text_Trainer6DeclineBattle:
 	.string "Oh.\n"
-	.string "Some other time, then!$"
+	.string "Então, outra hora!$"
 
 SecretBase_Text_Trainer6Defeated::
-	.string "Hmm… I've still got lots to learn.\n"
-	.string "I have to study some more.$"
+	.string "Hmm… Ainda tenho muito a aprender.\n"
+	.string "Preciso estudar mais.$"
 
 SecretBase_Text_Trainer6PostBattle:
-	.string "Thanks for battling with me.\n"
-	.string "Please come back again tomorrow.$"
+	.string "Obrigado por batalhar comigo.\n"
+	.string "Volte amanhã, por favor.$"
 
 SecretBase_Text_Trainer6PreChampion:
-	.string "Welcome to my Pokémon LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.$"
+	.string "Bem-vindo ao meu LABORATÓRIO Pokémon.\p"
+	.string "Faço pesquisas sobre batalhas em\n"
+	.string "segredo.$"
 
 SecretBase_Text_Trainer2Intro:
 	.string "A big mansion is nice, but I like this\n"
