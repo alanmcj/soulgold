@@ -449,20 +449,20 @@ BattleFrontier_Lounge3_Text_Oh::
 	.string "Oh…$"
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer::
-	.string "I backed the wrong Trainer again!\p"
-	.string "Maybe I should be battling normally\n"
-	.string "like everyone else…$"
+	.string "Apostei no TREINADOR errado de novo!\\p"
+	.string "Talvez devesse batalhar normalmente\\n"
+	.string "como todo mundo…$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled::
-	.string "That Trainer…\p"
-	.string "He's good, but he gets rattled too\n"
-	.string "easily to survive the Battle Dome…$"
+	.string "Aquele TREINADOR…\\p"
+	.string "É bom, mas se agita também\\n"
+	.string "facilmente para sobreviver ao Domo…$"
 
 BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
-	.string "Giggle!\n"
-	.string "I know a winner when I see one!$"
+	.string "Risos!\\n"
+	.string "Reconheço um vencedor quando vejo!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Those Trainers…\n"
-	.string "What are they doing?\l"
-	.string "They should be taking challenges.$"
+	.string "Aqueles TREINADORES…\\n"
+	.string "O que eles estão fazendo?\\l"
+	.string "Deveriam estar fazendo desafios.$"
