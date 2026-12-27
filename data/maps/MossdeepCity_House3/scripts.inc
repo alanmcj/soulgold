@@ -26,26 +26,26 @@ MossdeepCity_House3_EventScript_DeclineSuperRod::
 	end
 
 MossdeepCity_House3_Text_YouWantSuperRod:
-	.string "Hey there, Trainer!\n"
-	.string "A Super Rod really is super!\p"
-	.string "Say all you want, but this baby can\n"
-	.string "catch Pokémon off the seafloor!\p"
-	.string "What do you think?\n"
-	.string "You want it, don't you?$"
+	.string "E aí, TREINADOR!\n"
+	.string "Uma Super Rod é super mesmo!\p"
+	.string "Diga o que quiser, mas este\n"
+	.string "consigo pegar Pokémon do fundo do mar!\p"
+	.string "O que acha?\n"
+	.string "Quer, não quer?$"
 
 MossdeepCity_House3_Text_SuperRodIsSuper:
-	.string "You bet, you bet!\n"
-	.string "After all, a Super Rod is really super!$"
+	.string "Com certeza, com certeza!\n"
+	.string "Afinal, uma Super Rod é super mesmo!$"
 
 MossdeepCity_House3_Text_TryDroppingRodInWater:
-	.string "If there's any water, try dropping in\n"
-	.string "your Rod and see what bites!$"
+	.string "Se houver água, tente jogar a sua\n"
+	.string "Haste e ver o que fisga!$"
 
 MossdeepCity_House3_Text_DontYouLikeToFish:
-	.string "Hunh?\n"
-	.string "Don't you like to fish?$"
+	.string "Hã?\n"
+	.string "Não gosta de pescar?$"
 
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
-	.string "Go after the seafloor Pokémon with\n"
-	.string "your Super Rod.$"
+	.string "Vá atrás dos Pokémon do fundo do mar\n"
+	.string "com sua Super Rod.$"
 
