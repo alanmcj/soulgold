@@ -284,82 +284,82 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 	step_end
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
-	.string "Mom: See, {PLAYER}?\n"
-	.string "Isn't it nice in here, too?$"
+	.string "MÃE: Viu, {PLAYER}?\n"
+	.string "Aqui embaixo também é gostoso, não é?$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "The mover's Pokémon do all the work\n"
-	.string "of moving us in and cleaning up after.\l"
-	.string "This is so convenient!\p"
-	.string "{PLAYER}, your room is upstairs.\n"
-	.string "Go check it out, dear!\p"
-	.string "Dad bought you a new clock to mark\n"
-	.string "our move here.\l"
-	.string "Don't forget to set it!$"
+	.string "Os Pokémon dos carregadores fazem\n"
+	.string "toda a mudança e ainda limpam tudo\l"
+	.string "É tão conveniente!\p"
+	.string "{PLAYER}, o seu quarto é lá em cima.\n"
+	.string "Vá dar uma olhada!\p"
+	.string "Seu pai comprou um relógio novo para\n"
+	.string "marcar a nossa mudança.\l"
+	.string "Não esqueça de acertá-lo!$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
-	.string "Mom: Well, {PLAYER}?\p"
-	.string "Aren't you interested in seeing your\n"
-	.string "very own room?$"
+	.string "MÃE: Então, {PLAYER}?\p"
+	.string "Você não quer conhecer o seu\n"
+	.string "próprio quarto?$"
 
 PlayersHouse_1F_Text_GoSetTheClock:
-	.string "Mom: {PLAYER}.\p"
-	.string "Go set the clock in your room, honey.$"
+	.string "MÃE: {PLAYER}.\p"
+	.string "Vá acertar o relógio do seu quarto!$"
 
 PlayersHouse_1F_Text_OhComeQuickly:
-	.string "Mom: Oh! {PLAYER}, {PLAYER}!\n"
-	.string "Quick! Come quickly!$"
+	.string "MÃE: Oh! {PLAYER}, {PLAYER}!\n"
+	.string "Rápido! Venha já!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "Mom: Look! It's Petalburg Gym!\n"
-	.string "Maybe Dad will be on!$"
+	.string "MÃE: Olha! É o GINÁSIO DE PETALBURG!\n"
+	.string "Talvez o seu pai apareça!$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:
-	.string "Mom: Oh… It's over.\p"
-	.string "I think Dad was on, but we missed him.\n"
-	.string "Too bad.$"
+	.string "MÃE: Oh… Acabou.\p"
+	.string "Acho que o seu pai apareceu, mas\n"
+	.string "perdemos. Que pena.$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "Oh, yes.\n"
-	.string "One of Dad's friends lives in town.\p"
-	.string "Prof. Birch is his name.\p"
-	.string "He lives right next door, so you should\n"
-	.string "go over and introduce yourself.$"
+	.string "Ah, sim.\n"
+	.string "Um amigo do seu pai mora aqui.\p"
+	.string "O nome dele é PROF. BIRCH.\p"
+	.string "Ele mora logo ao lado, então vá lá\n"
+	.string "se apresentar.$"
 
 PlayersHouse_1F_Text_SeeYouHoney:
-	.string "Mom: See you, honey!$"
+	.string "MÃE: Até logo!$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:
-	.string "Mom: Did you introduce yourself to\n"
-	.string "Prof. Birch?$"
+	.string "MÃE: Você foi se apresentar ao\n"
+	.string "PROF. BIRCH?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
-	.string "Mom: How are you doing, {PLAYER}?\n"
-	.string "You look a little tired.\p"
-	.string "I think you should rest a bit.$"
+	.string "MÃE: Como você está, {PLAYER}?\n"
+	.string "Você parece meio sem energia.\p"
+	.string "Acho que deveria descansar um pouco.$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
-	.string "Mom: Take care, honey!$"
+	.string "MÃE: Se cuide!$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
-	.string "Mom: Oh? Did Dad give you that Badge?\p"
-	.string "Then here's something from your Mom!$"
+	.string "MÃE: Oh? Um DISTINTIVO do seu pai?\p"
+	.string "Então tome uma lembrança da sua MÃE!$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
-	.string "Don't push yourself too hard, dear.\n"
-	.string "You can always come home.\p"
-	.string "Go for it, honey!$"
+	.string "Não force demais, tá? Você sempre\n"
+	.string "pode voltar para casa.\p"
+	.string "Vá com tudo!$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
-	.string "Mom: What is that, honey? A PokéNav?\n"
-	.string "Someone from Devon gave it to you?\p"
-	.string "Well, honey, how about registering\n"
-	.string "your mom?\p"
-	.string "… … …$"
+	.string "MÃE: O que é isso? Um POKéNAV?\n"
+	.string "Alguém da DEVON te deu?\p"
+	.string "Então, que tal cadastrar a sua\n"
+	.string "mãe nele?\p"
+	.string "… … … …$"
 
 PlayersHouse_1F_Text_RegisteredMom:
-	.string "Registered Mom\n"
-	.string "in the PokéNav.$"
+	.string "Mãe cadastrada\n"
+	.string "no POKéNAV.$"
 
 PlayersHouse_1F_Text_Vigoroth1:
 	.string "Fugiiiiih!$"
@@ -368,69 +368,69 @@ PlayersHouse_1F_Text_Vigoroth2:
 	.string "Huggoh, uggo uggo…$"
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "Interviewer: …We brought you this\n"
-	.string "report from in front of Petalburg Gym.$"
+	.string "ENTREVISTADOR: …Trazemos esta\n"
+	.string "reportagem do GINÁSIO DE PETALBURG.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "There is a movie on TV.\p"
-	.string "Two men are dancing on a big piano\n"
-	.string "keyboard.\p"
-	.string "Better get going!$"
+	.string "Tem um filme passando na TV.\p"
+	.string "Dois homens dançam sobre um teclado\n"
+	.string "gigante de piano.\p"
+	.string "Melhor você ir!$"
 
 PlayersHouse_1F_Text_RunningShoesManual:
-	.string "It's the instruction booklet for the\n"
-	.string "Running Shoes.\p"
-	.string "“Press the B Button to run while\n"
-	.string "wearing your Running Shoes.\p"
-	.string "“Lace up your Running Shoes and hit\n"
-	.string "the road running!”$"
+	.string "É o manual de instruções dos\n"
+	.string "TÊNIS DE CORRIDA.\p"
+	.string "“Aperte o botão B para correr\n"
+	.string "calçando os TÊNIS DE CORRIDA.\p"
+	.string "“Calce os TÊNIS DE CORRIDA e saia\n"
+	.string "correndo por aí!”$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
-	.string "Dad: Hm?\p"
-	.string "Hey, it's {PLAYER}!\p"
-	.string "It's been a while since I saw you,\n"
-	.string "but you look…stronger, somehow.\p"
-	.string "That's the impression I get.\n"
-	.string "But your old man hasn't given up yet!\p"
-	.string "Oh, yes, I have something for you.\n"
-	.string "This came to you from someone named\l"
-	.string "Mr. Briney.$"
+	.string "PAI: Hm?\p"
+	.string "Oi, é você, {PLAYER}!\p"
+	.string "Faz tempo que não te vejo, mas você\n"
+	.string "parece… mais forte, de algum jeito.\p"
+	.string "É a impressão que tenho.\n"
+	.string "Mas o seu velho aqui não desistiu!\p"
+	.string "Ah, sim, tenho algo para você.\n"
+	.string "Chegou isto de um tal de\l"
+	.string "MR. BRINEY.$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
-	.string "Dad: Hm, a Ticket for a ferry?\p"
-	.string "If I recall, there are ferry ports in\n"
-	.string "Slateport and Lilycove.$"
+	.string "PAI: Hm, um BILHETE de balsa?\p"
+	.string "Se não me engano, há portos de balsa\n"
+	.string "em SLATEPORT e LILYCOVE.$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:
-	.string "I'd better get back to Petalburg Gym.\p"
-	.string "Mom, thanks for looking after the house\n"
-	.string "while I'm away.$"
+	.string "Tenho que voltar ao GINÁSIO.\p"
+	.string "MÃE, obrigado por cuidar da casa\n"
+	.string "enquanto eu estiver fora.$"
 
 PlayersHouse_1F_Text_DadShouldStayLonger:
-	.string "Mom: That Dad of yours…\p"
-	.string "He comes home for the first time in a\n"
-	.string "while, but all he talks about is Pokémon.\p"
-	.string "He should relax and stay a little longer.$"
+	.string "MÃE: Esse seu pai…\p"
+	.string "Voltou depois de tanto tempo e só fala\n"
+	.string "de Pokémon.\p"
+	.string "Deveria relaxar e ficar mais.$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
-	.string "Mom: Is that a breaking news story?$"
+	.string "MÃE: É alguma notícia de última hora?$"
 
 PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
-	.string "We bring you this emergency\n"
-	.string "news flash!\p"
-	.string "In various Hoenn locales, there have\n"
-	.string "been reports of a Bzzt…colored\l"
-	.string "Pokémon in flight.\p"
-	.string "The identity of this Pokémon is\n"
-	.string "currently unknown.\p"
-	.string "We now return you to the regular\n"
-	.string "movie program.$"
+	.string "Trazemos até você este\n"
+	.string "alerta de emergência!\p"
+	.string "Em vários lugares de HOENN, há\n"
+	.string "relatos de um Pokémon Bzzt… cor\l"
+	.string "em pleno voo.\p"
+	.string "A identidade desse Pokémon é\n"
+	.string "desconhecida até agora.\p"
+	.string "Voltamos agora ao programa\n"
+	.string "normal de filmes.$"
 
 PlayersHouse_1F_Text_WhatColorDidTheySay:
-	.string "Mom: {PLAYER}, did you catch that?\p"
-	.string "What color did the announcer say\n"
-	.string "that Pokémon was?$"
+	.string "MÃE: {PLAYER}, você ouviu direito?\p"
+	.string "De que cor o locutor disse que era\n"
+	.string "aquele Pokémon?$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
-	.string "Mom: Well, isn't that something!\n"
-	.string "There are still unknown Pokémon.$"
+	.string "MÃE: Nossa, que coisa!\n"
+	.string "Ainda existem Pokémon desconhecidos.$"

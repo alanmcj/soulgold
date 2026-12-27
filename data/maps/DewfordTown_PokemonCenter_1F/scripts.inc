@@ -25,13 +25,13 @@ DewfordTown_PokemonCenter_1F_EventScript_Man::
 	end
 
 DewfordTown_PokemonCenter_1F_Text_StoneCavern:
-	.string "There's a stone cavern at the edge\n"
-	.string "of town.\p"
-	.string "I've heard you can find rare stones\n"
-	.string "there.$"
+	.string "Há uma caverna de pedra na borda\n"
+	.string "da vila.\p"
+	.string "Dizem que dá para encontrar por lá\n"
+	.string "pedras raras.$"
 
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
-	.string "Even if a Pokémon faints and can't\n"
-	.string "battle, it can still use a move learned\l"
-	.string "from a Hidden Machine (HM).$"
+	.string "Mesmo desmaiado e sem poder\n"
+	.string "batalhar, um Pokémon ainda pode usar\l"
+	.string "um golpe aprendido de uma HM.$"
 

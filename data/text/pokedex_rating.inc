@@ -194,7 +194,7 @@ PokedexRating_Text_LessThan130::
 
 PokedexRating_Text_LessThan140::
 	.string "Excepcional!\n"
-	.string "Você se tornou um verdadeiro profissional!$"
+	.string "Você virou um profissional de verdade!$"
 
 PokedexRating_Text_LessThan150::
 	.string "Não tenho mais nada a dizer!\n"
@@ -218,7 +218,7 @@ PokedexRating_Text_YouveCompletedDex::
 	.string "Você finalmente completou a\n"
 	.string "POKéDEX!\p"
 	.string "É magnífico!\n"
-	.string "Realmente, isto é uma façanha fantástica!$"
+	.string "Esta é uma façanha e tanto!$"
 
 PokedexRating_Text_Wroooaaarrr::
 	.string "Wroooooooaaaaaarrrr!$"

@@ -24,11 +24,11 @@ LilycoveCity_ContestLobby_Text_WhatImageWhenYouHearX:
 
 LilycoveCity_ContestLobby_Text_ThatsAllForInterview:
 	.string "Entendi!\p"
-	.string "Então é assim que você imagina o conceito\n"
+	.string "É assim que você imagina o conceito\n"
 	.string "de “{STR_VAR_2}”.\p"
 	.string "Agradeço muito!\n"
 	.string "Você me deu boas ideias.\p"
-	.string "Acho que consigo escrever uma boa matéria\n"
+	.string "Dá para escrever uma boa matéria\n"
 	.string "sobre os Pokémon CONTESTS agora.\p"
 	.string "Talvez, quem sabe, essa matéria até\n"
 	.string "vá parar na televisão.\l"
@@ -59,7 +59,7 @@ gTVBravoTrainerText01::
 	.string "proclama “{STR_VAR_3}”!$"
 
 gTVBravoTrainerText02::
-	.string "Enfim, quando o TRAINER {STR_VAR_1}\n"
+	.string "Enfim, quando o TREINADOR {STR_VAR_1}\n"
 	.string "inscreveu o Pokémon no CONTEST,\l"
 	.string "conseguimos algumas declarações\l"
 	.string "falas emocionadas sobre o parceiro fiel.$"
@@ -106,13 +106,13 @@ gTVBravoTrainerText07::
 	.string "Até a próxima, então!$"
 
 gTVBravoTrainerText08::
-	.string "Apresentando o {STR_VAR_1} do TRAINER!$"
+	.string "Apresentando o {STR_VAR_1} do TREINADOR!$"
 
 BattleFrontier_BattleTowerLobby_Text_InterviewRequest::
-	.string "Olá! Você é o TRAINER que acabou de\n"
+	.string "Olá! Você é o TREINADOR que acabou de\n"
 	.string "fazer uma batalha, certo?\p"
-	.string "Estou reunindo entrevistas com TRAINERS\n"
-	.string "de todos os cantos.\p"
+	.string "Estou reunindo entrevistas com\n"
+	.string "TREINADORES de todos os cantos.\p"
 	.string "Posso pegar umas palavras suas sobre\n"
 	.string "suas impressões das batalhas?$"
 
@@ -128,8 +128,8 @@ BattleFrontier_BattleTowerLobby_Text_HowDidBattleTowerTurnOut::
 BattleFrontier_BattleTowerLobby_Text_SorryWeDisturbedYou::
 	.string "Ah…\n"
 	.string "Desculpe por incomodar.\p"
-	.string "Por favor, nos dê uma entrevista na próxima\n"
-	.string "vez que visitar a BATTLE TOWER.$"
+	.string "Por favor, nos dê uma entrevista na\n"
+	.string "próxima vez que visitar a BATTLE TOWER.$"
 
 BattleFrontier_BattleTowerLobby_Text_ObviousYouHadGreatBattle::
 	.string "Ora, claro!\p"
@@ -152,7 +152,7 @@ BattleFrontier_BattleTowerLobby_Text_DescribeYourBattle::
 BattleFrontier_BattleTowerLobby_Text_ThatsGreatLine::
 	.string "Ah, isso é incrivelmente legal!\p"
 	.string "Que frase ótima!\n"
-	.string "Espero que você vá bem na próxima, também.\p"
+	.string "Boa sorte na próxima também!\p"
 	.string "Espero encontrar você de novo!$"
 
 BattleFrontier_BattleTowerLobby_Text_SilentType::
@@ -182,10 +182,10 @@ BravoTrainerBattleTower_Text_NewRecord::
 BravoTrainerBattleTower_Text_Lost::
 	.string "A dupla finalmente perdeu para\n"
 	.string "{STR_VAR_1} na partida número {STR_VAR_2}.\l"
-	.string "Boa tentativa, TRAINER!\p"
+	.string "Boa tentativa, TREINADOR!\p"
 	.string "Mas, ei, é só azar dar de cara com\n"
 	.string "{STR_VAR_1} tão cedo no desafio.\p"
-	.string "Perguntamos ao TRAINER suas impressões\n"
+	.string "Pedimos a impressão do TREINADOR\n"
 	.string "sobre a partida contra {STR_VAR_1}.$"
 
 BravoTrainerBattleTower_Text_Won::
@@ -194,38 +194,38 @@ BravoTrainerBattleTower_Text_Won::
 	.string "Bravo, TRAINER!\p"
 	.string "Derrotar até {STR_VAR_1}…\n"
 	.string "Incrível! Simplesmente impressionante!\p"
-	.string "Perguntamos ao TRAINER suas impressões\n"
+	.string "Pedimos a impressão do TREINADOR\n"
 	.string "sobre o momento de glória.$"
 
 BravoTrainerBattleTower_Text_LostFinal::
 	.string "Após uma sequência de vitórias, a dupla\n"
 	.string "caiu diante do {STR_VAR_2} de {STR_VAR_1},\l"
 	.string "o último obstáculo.\p"
-	.string "Boa tentativa, TRAINER!\p"
+	.string "Boa tentativa, TREINADOR!\p"
 	.string "Mesmo assim, é preciso reconhecer.\n"
 	.string "Não se vê muitas combinações famosas\l"
 	.string "como {STR_VAR_1} e {STR_VAR_2}.\p"
-	.string "Perguntamos ao TRAINER suas impressões\n"
+	.string "Pedimos a impressão do TREINADOR\n"
 	.string "sobre enfrentar a dupla de celebridades.$"
 
 BravoTrainerBattleTower_Text_Satisfied::
-	.string "Esta foi a resposta do TRAINER:\n"
+	.string "Esta foi a resposta do TREINADOR:\n"
 	.string "“Estou muito contente!”\p"
 	.string "Não é uma resposta refrescante?\n"
 	.string "Bravo, TRAINER!\p"
 	.string "Não é incrível poder batalhar\n"
 	.string "com total satisfação?\p"
-	.string "Descobri exatamente o nível de\n"
-	.string "satisfação ao ouvir o TRAINER dizer isso:$"
+	.string "Descobri o nível exato de\n"
+	.string "satisfação ao ouvir isso:$"
 
 BravoTrainerBattleTower_Text_Unsatisfied::
-	.string "Esta foi a resposta do TRAINER:\n"
+	.string "Esta foi a resposta do TREINADOR:\n"
 	.string "“Não estou nada contente…”\p"
-	.string "Nosso TRAINER estava claramente um pouco\n"
+	.string "Nosso TREINADOR estava claramente\n"
 	.string "para baixo quando disse isso.\p"
-	.string "Mesmo assim, não é fácil conseguir batalhar\n"
+	.string "Mesmo assim, não é fácil batalhar\n"
 	.string "com total satisfação, não é mesmo?\p"
-	.string "Enfim, descobri o quanto nosso TRAINER\n"
+	.string "Enfim, descobri o quanto nosso TREINADOR\n"
 	.string "ficou insatisfeito ao ouvir isso:$"
 
 BravoTrainerBattleTower_Text_None1::
@@ -337,8 +337,8 @@ SlateportCity_PokemonFanClub_Text_InterviewRequest:
 	.string "Sou repórter de TV.\p"
 	.string "Viajo entrevistando pessoas\n"
 	.string "sobre Pokémon.\p"
-	.string "Você se importaria de me contar um pouco\n"
-	.string "sobre o seu {STR_VAR_1}?$"
+	.string "Você se importaria de me contar um\n"
+	.string "pouco sobre o seu {STR_VAR_1}?$"
 
 SlateportCity_PokemonFanClub_Text_TellMeAnythingAboutYourMon:
 	.string "Uau, obrigado!\p"
@@ -363,7 +363,7 @@ gTVFanClubOpinionsText00::
 	.string "Estamos no ar!\p"
 	.string "Aqui recebemos a opinião de vocês,\n"
 	.string "e eu grito tudo em nome de vocês!\l"
-	.string "Não é um conceito de programa fantástico?\p"
+	.string "Não é um conceito fantástico?\p"
 	.string "Hoje, trazemos esta reportagem de\n"
 	.string "nossa repórter, que foi enviada ao\l"
 	.string "Pokémon FAN CLUB.\p"
@@ -395,7 +395,7 @@ gTVFanClubOpinionsText02::
 	.string "“{STR_VAR_3}!”\p"
 	.string "Uau, essa sim é uma ideia original!\p"
 	.string "Dá para sentir bem a intensidade do\n"
-	.string "sentimento que o TRAINER tem por\l"
+	.string "sentimento que o TREINADOR tem por\l"
 	.string "{STR_VAR_2}.$"
 
 gTVFanClubOpinionsText03::
@@ -405,7 +405,7 @@ gTVFanClubOpinionsText03::
 	.string "… … … … … … … …\p"
 	.string "“{STR_VAR_3}!”\p"
 	.string "Uau! Que declaração espetacular!\p"
-	.string "O amor do TRAINER pelo {STR_VAR_2}\n"
+	.string "O amor do TREINADOR pelo {STR_VAR_2}\n"
 	.string "fica muito claro!$"
 
 gTVFanClubOpinionsText04::
@@ -433,7 +433,7 @@ gTVFanClubText00::
 	.string "Hoje, começamos com a\n"
 	.string "Pokémon SURVEY CORNER.\p"
 	.string "Entre as histórias criadas por Pokémon\n"
-	.string "e TRAINERS, qual drama chocante\l"
+	.string "e TREINADORES, qual drama chocante\l"
 	.string "vai chamar nossa atenção hoje?\p"
 	.string "Deixa eu ver…\p"
 	.string "Esta!\p"
@@ -483,21 +483,21 @@ SlateportCity_OceanicMuseum_1F_Text_InterviewRequest:
 	.string "Ah?\n"
 	.string "Você gosta de Pokémon, por acaso?\p"
 	.string "Trabalho para uma emissora de TV.\p"
-	.string "Estou reunindo histórias sobre Pokémon e\n"
-	.string "TRAINERS que aconteceram recentemente.\p"
+	.string "Estou reunindo histórias recentes sobre\n"
+	.string "Pokémon e TREINADORES.\p"
 	.string "Se não se importar, poderia me contar\n"
 	.string "algo sobre você?$"
 
 SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort:
-	.string "Estou reunindo histórias sobre Pokémon e\n"
-	.string "TRAINERS que aconteceram recentemente.\p"
+	.string "Estou reunindo histórias recentes sobre\n"
+	.string "Pokémon e TREINADORES.\p"
 	.string "Se não se importar, poderia me contar\n"
 	.string "algo sobre você?$"
 
 SlateportCity_OceanicMuseum_1F_Text_TellMeExperienceInvolvingPokemon:
 	.string "Ah, vai mesmo?\n"
 	.string "Agradeço!\p"
-	.string "Então, por favor, conte algo interessante\n"
+	.string "Então, conte algo interessante\n"
 	.string "que tenha vivido há pouco\l"
 	.string "envolvendo Pokémon.$"
 
@@ -520,12 +520,12 @@ SlateportCity_OceanicMuseum_1F_Text_BetterWriteUpStory:
 
 gTVRecentHappeningsText00::
 	.string "Olá, é hora de RECENT HAPPENINGS.\p"
-	.string "Para os TRAINERS de Pokémon, cada dia\n"
-	.string "é como um conto de fadas.\p"
+	.string "Para os TREINADORES de Pokémon, cada\n"
+	.string "dia é como um conto de fadas.\p"
 	.string "O que queremos é apresentar a vocês\n"
 	.string "algumas dessas histórias de Pokémon.\p"
 	.string "Hoje, trazemos a história\n"
-	.string "do TRAINER {STR_VAR_1}.\p"
+	.string "do TREINADOR {STR_VAR_1}.\p"
 	.string "O que {STR_VAR_1} viveu recentemente?\n"
 	.string "Vamos descobrir.\p"
 	.string "Vamos ver…$"
@@ -534,7 +534,7 @@ gTVRecentHappeningsText01::
 	.string "Não foi esclarecedor?\p"
 	.string "A história dá uma ideia clara do que\n"
 	.string "{STR_VAR_1} viveu recentemente.\l"
-	.string "Parece que estávamos lá como testemunhas!$"
+	.string "Foi como se estivéssemos lá!$"
 
 gTVRecentHappeningsText02::
 	.string "“{STR_VAR_3}.” Isso\n"
@@ -542,8 +542,8 @@ gTVRecentHappeningsText02::
 
 gTVRecentHappeningsText03::
 	.string "“{STR_VAR_3}.”\n"
-	.string "Isso dá um senso de lugar para a história.\l"
-	.string "Nos permite imaginar o cenário da história.$"
+	.string "Isso situa a história no lugar.\l"
+	.string "E permite imaginar o cenário.$"
 
 gTVRecentHappeningsText04::
 	.string "A parte “{STR_VAR_3}”\n"
@@ -574,7 +574,7 @@ gTVMassOutbreakText00::
 	.string "Essas foram as notícias do Pokémon NEWS.$"
 
 gTV3CheersForPokeblocksText00::
-	.string "MC: Esperamos que você esteja de bom humor,\n"
+	.string "MC: Esperamos que esteja de bom humor,\n"
 	.string "“3 CHEERS FOR {POKEBLOCK}S” está no ar!\p"
 	.string "Hoje, analisamos o {POKEBLOCK} preparado\n"
 	.string "por {STR_VAR_1} e colegas.\p"
@@ -592,7 +592,7 @@ gTV3CheersForPokeblocksText01::
 gTV3CheersForPokeblocksText02::
 	.string "O desempenho de {STR_VAR_1} na mistura\n"
 	.string "deixou a desejar.\p"
-	.string "Se este TRAINER soubesse misturar melhor,\n"
+	.string "Se este TREINADOR misturasse melhor,\n"
 	.string "o {POKEBLOCK} seria bem mais saboroso.$"
 
 gTV3CheersForPokeblocksText03::
@@ -619,7 +619,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThatsWhatYouThink::
 	.string "Entendi. É isso que você pensa\n"
-	.string "sobre o TRAINER.$"
+	.string "sobre o TREINADOR.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer::
 	.string "Você já se esqueceu completamente\n"
@@ -662,7 +662,7 @@ gTVTrainerFanClubSpecialText00::
 	.string "Hoje, fazemos a pergunta: “O que as\n"
 	.string "pessoas pensam sobre {STR_VAR_1}?”\p"
 	.string "Fizemos a pergunta para {STR_VAR_2},\n"
-	.string "como representante dos TRAINERS.\p"
+	.string "como representante dos TREINADORES.\p"
 	.string "Perguntamos: “Em uma palavra, como você\n"
 	.string "descreveria {STR_VAR_1}?”\p"
 	.string "A resposta: “{STR_VAR_3}.”\p"
@@ -708,7 +708,7 @@ gTVTrainerFanClubSpecialText05::
 gTVNameRaterText00::
 	.string "E agora, é hora de…\n"
 	.string "THE NAME RATER SHOW.\p"
-	.string "Eu leio o destino do seu Pokémon a partir do\n"
+	.string "Leio o destino do seu Pokémon pelo\n"
 	.string "apelido que você deu a ele.\p"
 	.string "Meu papel é dar conselhos, e são\n"
 	.string "conselhos úteis que eu ofereço.\p"
@@ -722,12 +722,12 @@ gTVNameRaterText00::
 gTVNameRaterText01::
 	.string "Um apelido que indica talento de\n"
 	.string "muitas maneiras diferentes.\p"
-	.string "Eu incentivo este TRAINER a ter coragem\n"
-	.string "e encarar muitos desafios.$"
+	.string "Eu incentivo este TREINADOR a ter\n"
+	.string "coragem e encarar muitos desafios.$"
 
 gTVNameRaterText02::
 	.string "Um apelido que combina perfeitamente\n"
-	.string "com {STR_VAR_1}, o nome do TRAINER.\p"
+	.string "com {STR_VAR_1}, o nome do TREINADOR.\p"
 	.string "Sugere que você vai formar uma ótima\n"
 	.string "parceria, com um timing preciso.$"
 
@@ -738,8 +738,8 @@ gTVNameRaterText03::
 	.string "deste Pokémon vai florescer demais!$"
 
 gTVNameRaterText04::
-	.string "Um apelido que vai nutrir o lado carinhoso\n"
-	.string "e compassivo dos Pokémon.\p"
+	.string "Um apelido que vai nutrir o lado\n"
+	.string "carinhoso e compassivo dos Pokémon.\p"
 	.string "Se for bem criado, este Pokémon vai\n"
 	.string "mostrar um calor humano de verdade!$"
 
@@ -764,7 +764,7 @@ gTVNameRaterText07::
 gTVNameRaterText08::
 	.string "Um apelido cativante, que deve deixar o\n"
 	.string "Pokémon muito charmoso!\p"
-	.string "Não tenho dúvidas de que este Pokémon será\n"
+	.string "Sem dúvidas, este Pokémon será\n"
 	.string "um sucesso nos CONTESTS de Pokémon.$"
 
 gTVNameRaterText09::
@@ -792,7 +792,7 @@ gTVNameRaterText12::
 
 gTVNameRaterText13::
 	.string "Tente este exemplo. Pegue uma parte do\n"
-	.string "nome do TRAINER {STR_VAR_1} e chegue ao\l"
+	.string "nome do TREINADOR {STR_VAR_1} e chegue ao\l"
 	.string "bom apelido {STR_VAR_2}{STR_VAR_3}.$"
 
 gTVNameRaterText14::
@@ -818,7 +818,7 @@ gTVNameRaterText17::
 gTVNameRaterText18::
 	.string "Preciso dizer que {STR_VAR_1} é um\n"
 	.string "bom apelido.\p"
-	.string "Espero que o TRAINER continue\n"
+	.string "Espero que o TREINADOR continue\n"
 	.string "tratando {STR_VAR_1} com carinho.\p"
 	.string "Isso é tudo por hoje no programa.\n"
 	.string "Até a próxima.$"
@@ -833,15 +833,15 @@ gTVPokemonAnglerText00::
 	.string "Bem, deixa eu te dizer: tenha paciência e\l"
 	.string "espere. Essa é a regra básica.\p"
 	.string "Está vendo {STR_VAR_1} ali?\n"
-	.string "Esse TRAINER é um bom exemplo.\p"
-	.string "Esse TRAINER já deixou\n"
+	.string "Esse TREINADOR é um bom exemplo.\p"
+	.string "Esse TREINADOR já deixou\n"
 	.string "{STR_VAR_3} Pokémon escaparem.\p"
 	.string "Mas lá está {STR_VAR_1}. Sem desistir.\n"
 	.string "Essa é a lei para pegar {STR_VAR_2}.\p"
 	.string "ANUNCIANTE: Entendi…\p"
 	.string "Ah! {STR_VAR_1} finalmente fisgou um\n"
 	.string "{STR_VAR_2} difícil de pegar!\p"
-	.string "O TRAINER parece quase às lágrimas\n"
+	.string "O TREINADOR parece quase às lágrimas\n"
 	.string "de pura alegria!\p"
 	.string "Vendo essa cara de felicidade, estou com\n"
 	.string "vontade de ir pescar também!\p"
@@ -861,7 +861,7 @@ gTVPokemonAnglerText01::
 	.string "VARA de pesca com vigor!\p"
 	.string "Está vendo {STR_VAR_1} ali?\n"
 	.string "Veja como a VARA está sendo manejada!\p"
-	.string "Esse TRAINER já pegou\n"
+	.string "Esse TREINADOR já pegou\n"
 	.string "{STR_VAR_3} seguidos.\p"
 	.string "ANUNCIANTE: É incrível!\n"
 	.string "Parece uma tempestade…\p"
@@ -885,10 +885,10 @@ gTVPokemonTodayFailedText00::
 gTVPokemonTodayFailedText01::
 	.string "Ah!\n"
 	.string "Falando em {STR_VAR_1}…\p"
-	.string "BIG SIS, eu vi o TRAINER com os meus\n"
+	.string "BIG SIS, eu vi o TREINADOR com os meus\n"
 	.string "próprios olhos!\p"
 	.string "BIG SIS: Ah, e o que você viu?\p"
-	.string "BIG BRO: Bem, eu precisei fazer uma viagem\n"
+	.string "BIG BRO: Bem, precisei fazer uma viagem\n"
 	.string "para {STR_VAR_2}.\p"
 	.string "Foi quando, por acaso, encontrei\n"
 	.string "{STR_VAR_1}, que tentava pegar o\l"
@@ -938,7 +938,7 @@ gTVPokemonTodayFailedText06::
 	.string "Hã?\n"
 	.string "Já acabou o tempo?\p"
 	.string "Ah, que pena!\n"
-	.string "Não conseguimos analisar um Pokémon hoje!\p"
+	.string "Não deu para analisar um Pokémon!\p"
 	.string "BIG BRO: A gente se vê na próxima!\p"
 	.string "BIG SIS: Ei, não encerrem o programa\n"
 	.string "sem mim!$"
@@ -960,7 +960,7 @@ gTVPokemonTodaySuccessfulText01::
 	.string "muito carinho e cuidado!$"
 
 gTVPokemonTodaySuccessfulText02::
-	.string "BIG BRO: O TRAINER precisou jogar\n"
+	.string "BIG BRO: O TREINADOR precisou jogar\n"
 	.string "{STR_VAR_3} POKé BALLS para pegá-lo!\p"
 	.string "No fim, foi preciso um único {STR_VAR_2}\n"
 	.string "para pegá-lo!$"
@@ -974,12 +974,12 @@ gTVPokemonTodaySuccessfulText04::
 	.string "BIG SIS: Uau! Que legal!\p"
 	.string "Mas sabe o que dizem: um Pokémon\n"
 	.string "que dá trabalho para pegar\l"
-	.string "conquista o amor do seu TRAINER!$"
+	.string "conquista o amor do seu TREINADOR!$"
 
 gTVPokemonTodaySuccessfulText05::
-	.string "BIG SIS: O {STR_VAR_2} de {STR_VAR_1}\n"
-	.string "é um Pokémon memorável, porque foi preciso\l"
-	.string "uma inestimável MASTER BALL para pegá-lo!\p"
+	.string "BIG SIS: O {STR_VAR_2} de {STR_VAR_1} é um\n"
+	.string "Pokémon memorável: foi preciso usar\l"
+	.string "uma inestimável MASTER BALL!\p"
 	.string "BIG BRO: Uau! Isso é mega incrível!\p"
 	.string "BIG SIS: Com certeza, {STR_VAR_1} queria muito\n"
 	.string "aquele {STR_VAR_2}!$"
@@ -988,7 +988,7 @@ gTVPokemonTodaySuccessfulText06::
 	.string "BIG BRO: E dar o apelido\n"
 	.string "{STR_VAR_3} para aquele {STR_VAR_2}…\p"
 	.string "Dá para ter uma boa ideia do\n"
-	.string "senso de TRAINER de {STR_VAR_1}.\p"
+	.string "senso de TREINADOR de {STR_VAR_1}.\p"
 	.string "BIG SIS: Concordo plenamente!$"
 
 gTVPokemonTodaySuccessfulText07::
@@ -1006,11 +1006,11 @@ gTVPokemonTodaySuccessfulText08::
 	.string "BIG BRO: Pois é, verdade!$"
 
 gTVPokemonTodaySuccessfulText09::
-	.string "Pelo que sei, nenhum TRAINER jamais\n"
+	.string "Pelo que sei, nenhum TREINADOR jamais\n"
 	.string "deu o apelido {STR_VAR_2} para o seu\l"
 	.string "{STR_VAR_1}!\p"
 	.string "BIG BRO: Isso só mostra o ótimo gosto\n"
-	.string "que o TRAINER tem para escolher\l"
+	.string "que o TREINADOR tem para escolher\l"
 	.string "apelidos!$"
 
 gTVPokemonTodaySuccessfulText10::
@@ -1030,7 +1030,7 @@ gTVPokemonTodaySuccessfulText11::
 SmartShopper_Text_Intro::
 	.string "Olá!\p"
 	.string "Está na hora da TODAY'S SMART SHOPPER.\p"
-	.string "ENTREVISTADOR: Como vão, telespectadores?\p"
+	.string "ENTREVISTADOR: Olá, telespectadores!\p"
 	.string "Hoje visitamos uma loja\n"
 	.string "em {STR_VAR_2}.\p"
 	.string "Vamos ver quais são os itens\n"
@@ -1043,11 +1043,11 @@ SmartShopper_Text_ClerkNormal::
 	.string "ATENDENTE: Ah, estamos indo muito bem.\p"
 	.string "Recentemente, {STR_VAR_2} tem\n"
 	.string "vendido especialmente bem.\p"
-	.string "Outro dia mesmo, um TRAINER\n"
+	.string "Outro dia mesmo, um TREINADOR\n"
 	.string "chamado {STR_VAR_1} comprou {STR_VAR_3}.$"
 
 SmartShopper_Text_RandomComment1::
-	.string "ENTREVISTADOR: O TRAINER comprou\n"
+	.string "ENTREVISTADOR: O TREINADOR comprou\n"
 	.string "{STR_VAR_3} {STR_VAR_2}S? Que estoque!\p"
 	.string "Se me permitem dizer, {STR_VAR_1} deve\n"
 	.string "ter se preparado para uma longa jornada\l"
@@ -1086,8 +1086,8 @@ SmartShopper_Text_SecondItem::
 	.string "{STR_VAR_2} também é um item muito bom.$"
 
 SmartShopper_Text_ThirdItem::
-	.string "ATENDENTE: E o TRAINER também comprou\n"
-	.string "{STR_VAR_3} do item {STR_VAR_2}.$"
+	.string "ATENDENTE: E o TREINADOR também\n"
+	.string "comprou {STR_VAR_3} do item {STR_VAR_2}.$"
 
 SmartShopper_Text_DuringSale::
 	.string "ATENDENTE: Além disso, foi em promoção.\n"
@@ -1112,9 +1112,9 @@ SmartShopper_Text_ClerkMax::
 	.string "Oi, como vai o seu negócio?\p"
 	.string "ATENDENTE: Estamos com um movimento\n"
 	.string "incrível. Está quase avassalador.\p"
-	.string "Recentemente, um TRAINER chamado {STR_VAR_1}\n"
+	.string "Recentemente, um TREINADOR chamado {STR_VAR_1}\n"
 	.string "comprou {STR_VAR_2} em grande quantidade.\p"
-	.string "O TRAINER quase esvaziou nosso\n"
+	.string "O TREINADOR quase esvaziou nosso\n"
 	.string "estoque inteiro de {STR_VAR_2}S.\p"
 	.string "Nunca imaginei que um cliente\n"
 	.string "precisaria de tantos {STR_VAR_2}S.\l"
@@ -1130,7 +1130,7 @@ SmartShopper_Text_ClerkMax::
 SmartShopper_Text_OutroMax::
 	.string "ENTREVISTADOR: Hmm…\n"
 	.string "Isso é impressionante.\p"
-	.string "Mas por que o TRAINER precisaria\n"
+	.string "Mas por que o TREINADOR precisaria\n"
 	.string "comprar tantos?\p"
 	.string "… …\p"
 	.string "O mistério aumenta, mas este é todo o\n"
@@ -1141,13 +1141,13 @@ SmartShopper_Text_OutroMax::
 gTVWorldOfMastersText00::
 	.string "O MUNDO DOS MESTRES\p"
 	.string "Olá, telespectadores.\p"
-	.string "Talvez você conheça um TRAINER\n"
+	.string "Talvez você conheça um TREINADOR\n"
 	.string "chamado {STR_VAR_1}.\p"
 	.string "{STR_VAR_1} é famoso por ser um mestre\n"
 	.string "em capturar Pokémon.\p"
-	.string "A busca de {STR_VAR_1} por Pokémon depende\n"
-	.string "totalmente de uma cuidadosa procura a pé.\p"
-	.string "Em um dia memorável, o TRAINER\n"
+	.string "A busca de {STR_VAR_1} por Pokémon\n"
+	.string "depende de uma cuidadosa procura a pé.\p"
+	.string "Em um dia memorável, o TREINADOR\n"
 	.string "caminhou {STR_VAR_2} passos.\p"
 	.string "O número total de Pokémon capturados\n"
 	.string "naquele dia foram {STR_VAR_3}, um recorde!$"
@@ -1155,44 +1155,44 @@ gTVWorldOfMastersText00::
 gTVWorldOfMastersText01::
 	.string "Esse feito notável deve ter sido\n"
 	.string "possível graças à confiança entre o\l"
-	.string "TRAINER e {STR_VAR_1}.$"
+	.string "TREINADOR e {STR_VAR_1}.$"
 
 gTVWorldOfMastersText02::
 	.string "O mestre capturou o último\n"
 	.string "{STR_VAR_3} do dia perto de {STR_VAR_2}.\p"
 	.string "Esse Pokémon aparentemente tem um\n"
-	.string "status especial como detentor de recorde.\p"
-	.string "TRAINERS habilidosos devem ser\n"
-	.string "incentivados a desafiar este belo recorde.\p"
+	.string "status especial de recordista.\p"
+	.string "TREINADORES habilidosos devem ser\n"
+	.string "incentivados a bater este recorde.\p"
 	.string "É tudo por hoje.\n"
 	.string "Sintonizem na próxima vez.$"
 
 gTVTodaysRivalTrainerText00::
-	.string "O TRAINER RIVAL DE HOJE!\p"
-	.string "Olá, colegas TRAINERS Pokémon!\n"
+	.string "O TREINADOR RIVAL DE HOJE!\p"
+	.string "Olá, colegas TREINADORES Pokémon!\n"
 	.string "Como vão todos hoje?\p"
 	.string "Hoje, como em todos os dias,\n"
 	.string "vamos examinar um dos nossos rivais!$"
 
 gTVTodaysRivalTrainerText07::
-	.string "O TRAINER rival de hoje é {STR_VAR_1},\n"
+	.string "O TREINADOR rival de hoje é {STR_VAR_1},\n"
 	.string "que está por volta de {STR_VAR_3} agora.\p"
 	.string "{STR_VAR_1} já registrou até agora\n"
 	.string "{STR_VAR_2} Pokémon na POKéDEX.$"
 
 gTVTodaysRivalTrainerText08::
-	.string "O TRAINER rival de hoje é {STR_VAR_1},\n"
+	.string "O TREINADOR rival de hoje é {STR_VAR_1},\n"
 	.string "que está em uma BASE SECRETA agora.\p"
 	.string "{STR_VAR_1} já registrou até agora\n"
 	.string "{STR_VAR_2} Pokémon na POKéDEX.$"
 
 gTVTodaysRivalTrainerText09::
-	.string "O TRAINER rival de hoje é {STR_VAR_1}.\p"
+	.string "O TREINADOR rival de hoje é {STR_VAR_1}.\p"
 	.string "Até agora, {STR_VAR_1} já registrou\n"
 	.string "{STR_VAR_2} Pokémon na POKéDEX.$"
 
 gTVTodaysRivalTrainerText10::
-	.string "O TRAINER rival de hoje é {STR_VAR_1},\n"
+	.string "O TREINADOR rival de hoje é {STR_VAR_1},\n"
 	.string "que está em uma balsa agora.\p"
 	.string "{STR_VAR_1} já registrou até agora\n"
 	.string "{STR_VAR_2} Pokémon na POKéDEX.$"
@@ -1208,8 +1208,8 @@ gTVTodaysRivalTrainerText02::
 	.string "conquistou nenhuma BADGE!$"
 
 gTVTodaysRivalTrainerText03::
-	.string "Nosso rival ainda não conquistou\n"
-	.string "nenhum SÍMBOLO da FRONTEIRA DE BATALHA.$"
+	.string "Nosso rival ainda não conquistou nenhum\n"
+	.string "SÍMBOLO da FRONTEIRA DE BATALHA.$"
 
 gTVTodaysRivalTrainerText04::
 	.string "Vamos ver quantos SÍMBOLOS da\n"
@@ -1225,7 +1225,7 @@ gTVTodaysRivalTrainerText06::
 	.string "Então, como você se saiu em\n"
 	.string "comparação com {STR_VAR_1}?\p"
 	.string "A aventura continua!\p"
-	.string "Colegas TRAINERS!\p"
+	.string "Colegas TREINADORES!\p"
 	.string "Vamos todos seguir em frente\n"
 	.string "e na frente dos nossos rivais!$"
 
@@ -1270,8 +1270,8 @@ TrendWatcher_Text_PhraseWasHopeless::
 	.string "que pude, mas…\p"
 	.string "Talvez a parte {STR_VAR_1} simplesmente\n"
 	.string "não tenha dado certo…\p"
-	.string "APRESENTADOR: Com licença, chapa, preciso\n"
-	.string "saber o que está na moda agora…$"
+	.string "APRESENTADOR: Com licença, chapa,\n"
+	.string "preciso saber o que está na moda agora…$"
 
 @ Identical to below, may have been different in other languages
 TrendWatcher_Text_MaleTellMeBigger::
@@ -1308,11 +1308,11 @@ gTVHoennTreasureInvestigatorsText01::
 	.string "espero que estejam bem.\p"
 	.string "Recentemente, vi {STR_VAR_2} em algum lugar\n"
 	.string "perto de {STR_VAR_3}.\p"
-	.string "O TRAINER encontrou o item\n"
+	.string "O TREINADOR encontrou o item\n"
 	.string "{STR_VAR_1}. Fiquei com inveja.\p"
 	.string "…Muito bem, {STR_VAR_2}!\p"
-	.string "Telespectadores, que isso motive vocês a\n"
-	.string "ligar seus ITEMFINDERS e procurar!\p"
+	.string "Telespectadores, que isso motive vocês\n"
+	.string "a ligar seus ITEMFINDERS e procurar!\p"
 	.string "Estou esperando notícias empolgantes\n"
 	.string "de todos vocês!$"
 
@@ -1322,11 +1322,11 @@ gTVHoennTreasureInvestigatorsText02::
 	.string "…Caros INVESTIGADORES,\n"
 	.string "espero que estejam bem.\p"
 	.string "Recentemente, vi {STR_VAR_2} em uma balsa.\p"
-	.string "O TRAINER encontrou o item\n"
+	.string "O TREINADOR encontrou o item\n"
 	.string "{STR_VAR_1}. Fiquei com inveja.\p"
 	.string "…Muito bem, {STR_VAR_2}!\p"
-	.string "Telespectadores, que isso motive vocês a\n"
-	.string "ligar seus ITEMFINDERS e procurar!\p"
+	.string "Telespectadores, que isso motive vocês\n"
+	.string "a ligar seus ITEMFINDERS e procurar!\p"
 	.string "Estou esperando notícias empolgantes\n"
 	.string "de todos vocês!$"
 
@@ -1335,7 +1335,7 @@ gTVFindThatGamerText00::
 	.string "E aí, todos os gamers!\n"
 	.string "Como anda a sua rodada de {STR_VAR_2}?\p"
 	.string "Como sempre, vamos iluminar\n"
-	.string "um TRAINER raro que visitou o\l"
+	.string "um TREINADOR raro que visitou o\l"
 	.string "GAME CORNER!\p"
 	.string "Hoje, nosso gamer número 1 é…\n"
 	.string "{STR_VAR_1}!$"
@@ -1383,12 +1383,12 @@ gTVBreakingNewsText01::
 
 gTVBreakingNewsText02::
 	.string "Quando {STR_VAR_1} encontrou o raro\n"
-	.string "{STR_VAR_2}, o TRAINER lançou\l"
+	.string "{STR_VAR_2}, o TREINADOR lançou\l"
 	.string "o Pokémon {STR_VAR_3}.$"
 
 gTVBreakingNewsText03::
-	.string "Na batalha, o número de POKé\n"
-	.string "BALLS lançadas pelo TRAINER foi {STR_VAR_1}.\p"
+	.string "Na batalha, o número de POKé BALLS\n"
+	.string "lançadas pelo TREINADOR foi {STR_VAR_1}.\p"
 	.string "No fim, o Pokémon raro foi\n"
 	.string "capturado pelo {STR_VAR_2} usado por último.$"
 
@@ -1411,21 +1411,21 @@ gTVBreakingNewsText05::
 
 gTVBreakingNewsText06::
 	.string "Quando {STR_VAR_1} encontrou o raro\n"
-	.string "{STR_VAR_2}, o TRAINER lançou\l"
+	.string "{STR_VAR_2}, o TREINADOR lançou\l"
 	.string "o Pokémon {STR_VAR_3}.$"
 
 gTVBreakingNewsText07::
-	.string "O TRAINER fez o {STR_VAR_2}\n"
+	.string "O TREINADOR fez o {STR_VAR_2}\n"
 	.string "usar o golpe {STR_VAR_1}.\p"
-	.string "Sem querer, o TRAINER\n"
+	.string "Sem querer, o TREINADOR\n"
 	.string "fez o Pokémon raro desmaiar…$"
 
 gTVBreakingNewsText12::
 	.string "Porém, {STR_VAR_1} entrou em pânico ao\n"
 	.string "ver o {STR_VAR_2} raro.\p"
-	.string "Confuso, o TRAINER ordenou que\n"
+	.string "Confuso, o TREINADOR ordenou que\n"
 	.string "{STR_VAR_3} atacasse.\p"
-	.string "Sem querer, o TRAINER\n"
+	.string "Sem querer, o TREINADOR\n"
 	.string "fez o Pokémon raro desmaiar.$"
 
 gTVBreakingNewsText08::
@@ -1436,7 +1436,7 @@ gTVBreakingNewsText08::
 gTVBreakingNewsText09::
 	.string "Porém, {STR_VAR_1} pareceu ficar sem\n"
 	.string "POKé BALLS.\p"
-	.string "O TRAINER teve que interromper\n"
+	.string "O TREINADOR teve que interromper\n"
 	.string "a batalha com o {STR_VAR_2} raro.\p"
 	.string "Naquele instante, {STR_VAR_3}\n"
 	.string "ecoou com os gritos de\l"
@@ -1521,59 +1521,59 @@ gTVSecretBaseVisitText07::
 gTVSecretBaseVisitText08::
 	.string "Ah!\n"
 	.string "Aí vem {STR_VAR_1}!\l"
-	.string "Vamos desafiar o TRAINER!\p"
+	.string "Vamos desafiar o TREINADOR!\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 gTVSecretBaseVisitText09::
 	.string "Suspiro…\n"
 	.string "Preciso reconhecer o valor de {STR_VAR_1}.\p"
-	.string "Os Pokémon do TRAINER eram realmente\n"
+	.string "Os Pokémon do TREINADOR eram realmente\n"
 	.string "dignos do título de CAMPEÃO.\p"
 	.string "Deram provas claras da força de\n"
-	.string "{STR_VAR_1} como TRAINER.\p"
+	.string "{STR_VAR_1} como TREINADOR.\p"
 	.string "Que o {STR_VAR_2} conhecesse o golpe\n"
 	.string "{STR_VAR_3}…\p"
-	.string "Isso mostra que tipo de TRAINER\n"
+	.string "Isso mostra que tipo de TREINADOR\n"
 	.string "{STR_VAR_1} é.\p"
 	.string "Com certeza, foi uma bela lição!$"
 
 gTVSecretBaseVisitText10::
 	.string "Ai, caramba!\n"
 	.string "Preciso reconhecer o valor de {STR_VAR_1}.\p"
-	.string "Os Pokémon do TRAINER eram\n"
+	.string "Os Pokémon do TREINADOR eram\n"
 	.string "monstruosamente fortes!\p"
 	.string "Deram provas claras da tenacidade de\n"
-	.string "{STR_VAR_1} como TRAINER.\p"
+	.string "{STR_VAR_1} como TREINADOR.\p"
 	.string "Que o {STR_VAR_2} conhecesse o golpe\n"
 	.string "{STR_VAR_3}…\p"
-	.string "Isso mostra que tipo de TRAINER\n"
+	.string "Isso mostra que tipo de TREINADOR\n"
 	.string "{STR_VAR_1} é.\p"
 	.string "Com certeza, foi uma bela lição!$"
 
 gTVSecretBaseVisitText11::
 	.string "Uf!\n"
 	.string "Preciso reconhecer o valor de {STR_VAR_1}.\p"
-	.string "Os Pokémon do TRAINER foram claramente\n"
+	.string "Os Pokémon do TREINADOR foram\n"
 	.string "criados de forma bem equilibrada.\p"
 	.string "Deram provas claras do cuidado de\n"
-	.string "{STR_VAR_1} como TRAINER.\p"
+	.string "{STR_VAR_1} como TREINADOR.\p"
 	.string "Que o {STR_VAR_2} conhecesse o golpe\n"
 	.string "{STR_VAR_3}…\p"
-	.string "Isso mostra que tipo de TRAINER\n"
+	.string "Isso mostra que tipo de TREINADOR\n"
 	.string "{STR_VAR_1} é.\p"
 	.string "Com certeza, foi uma bela lição!$"
 
 gTVSecretBaseVisitText12::
 	.string "Mas, veja só!\n"
 	.string "Preciso reconhecer o valor de {STR_VAR_1}.\p"
-	.string "Os Pokémon do TRAINER mostraram\n"
+	.string "Os Pokémon do TREINADOR mostraram\n"
 	.string "grande potencial de crescimento.\p"
 	.string "Eles representam as esperanças\n"
 	.string "e os sonhos de {STR_VAR_1}.\p"
 	.string "Que o {STR_VAR_2} conhecesse o golpe\n"
 	.string "{STR_VAR_3}…\p"
-	.string "Isso mostra que tipo de TRAINER\n"
+	.string "Isso mostra que tipo de TREINADOR\n"
 	.string "{STR_VAR_1} é.\p"
 	.string "Com certeza, foi uma bela lição!$"
 
@@ -1594,17 +1594,17 @@ gTVPokemonLotteryWinnerFlashReportText00::
 	.string "da LOJA DE DEPARTAMENTOS\l"
 	.string "DE LILYCOVE!\p"
 	.string "Como sempre acontece, outro\n"
-	.string "TRAINER sortudo apareceu hoje!\p"
-	.string "O nome desse TRAINER é…\n"
+	.string "TREINADOR sortudo apareceu hoje!\p"
+	.string "O nome desse TREINADOR é…\n"
 	.string "{STR_VAR_1}!\p"
 	.string "{STR_VAR_1} ganhou o prêmio {STR_VAR_2}\n"
 	.string "e levou para casa o {STR_VAR_3}!\p"
 	.string "{STR_VAR_1}!\n"
 	.string "Parabéns!\p"
-	.string "Telespectadores, não fiquem só assistindo,\n"
+	.string "Telespectadores, não fiquem só vendo,\n"
 	.string "entrem na ação!\p"
-	.string "Todos nós da LOJA DE DEPARTAMENTOS\n"
-	.string "de LILYCOVE aguardamos sua próxima visita!\p"
+	.string "A equipe da LOJA DE DEPARTAMENTOS\n"
+	.string "de LILYCOVE espera sua visita!\p"
 	.string "Esta foi uma transmissão ao vivo da\n"
 	.string "LOJA DE DEPARTAMENTOS DE LILYCOVE,\l"
 	.string "oferecendo a maior seleção\l"
@@ -1627,7 +1627,7 @@ gTVThePokemonBattleSeminarText01::
 
 gTVThePokemonBattleSeminarText02::
 	.string "Além do golpe fadado ao fracasso,\n"
-	.string "o {STR_VAR_1} do TRAINER também conhecia$"
+	.string "o {STR_VAR_1} do TREINADOR também conhecia$"
 
 gTVThePokemonBattleSeminarText03::
 	.string "os golpes {STR_VAR_1}, {STR_VAR_2},\n"
@@ -1642,7 +1642,7 @@ gTVThePokemonBattleSeminarText05::
 
 gTVThePokemonBattleSeminarText06::
 	.string "Então, nessa situação, o que deveria\n"
-	.string "o TRAINER ter usado?\p"
+	.string "o TREINADOR ter usado?\p"
 	.string "… … … … … …\n"
 	.string "O golpe {STR_VAR_1}!\p"
 	.string "O golpe {STR_VAR_1} teria sido\n"
@@ -1653,10 +1653,10 @@ gTVThePokemonBattleSeminarText06::
 
 gTVTrainerFanClubText00::
 	.string "Todos juntos agora!\n"
-	.string "CLUBE DE FÃS DE TRAINERS!\p"
+	.string "CLUBE DE FÃS DE TREINADORES!\p"
 	.string "MC: Como todo mundo está animado?\n"
 	.string "Hoje, reunimos os fãs do\l"
-	.string "superpopular TRAINER {STR_VAR_1}!\p"
+	.string "superpopular TREINADOR {STR_VAR_1}!\p"
 	.string "FÃS: Uuuuuuuaaaaah!\p"
 	.string "FÃS: {STR_VAR_1}!\p"
 	.string "MC: Pessoal!\n"
@@ -1673,15 +1673,15 @@ gTVTrainerFanClubText02::
 	.string "FÃS: O jeito fofo de correr!$"
 
 gTVTrainerFanClubText03::
-	.string "FÃS: Como o TRAINER fica forte\n"
+	.string "FÃS: Como o TREINADOR fica forte\n"
 	.string "quando a coisa aperta!$"
 
 gTVTrainerFanClubText04::
-	.string "FÃS: O conhecimento do TRAINER sobre\n"
+	.string "FÃS: O conhecimento do TREINADOR sobre\n"
 	.string "Pokémon!$"
 
 gTVTrainerFanClubText05::
-	.string "FÃS: A gentileza do TRAINER com\n"
+	.string "FÃS: A gentileza do TREINADOR com\n"
 	.string "todos os Pokémon!$"
 
 gTVTrainerFanClubText06::
@@ -1722,7 +1722,7 @@ gTVTrainerFanClubText11::
 	.string "Tem um toque tão único!\n"
 	.string "Dá para entender por que viram FÃS\l"
 	.string "de {STR_VAR_1}!\p"
-	.string "Ok, você, na frente da TV, junte-se a nós!\n"
+	.string "Você aí na TV, junte-se a nós!\n"
 	.string "Todos juntos agora!\p"
 	.string "MC: Quando eu disser {STR_VAR_1},\n"
 	.string "vocês respondem…\p"
@@ -1742,8 +1742,8 @@ TVSpotTheCuties_Text_Intro::
 	.string "CAÇA AOS FOFOS!\n"
 	.string "Pokémon com RIBBONS!\p"
 	.string "Olá, meus queridos telespectadores!\p"
-	.string "Tenho certeza de que vão concordar, mas um\n"
-	.string "Pokémon com RIBBONS é simplesmente divino!\p"
+	.string "Vão concordar comigo: um\n"
+	.string "Pokémon com RIBBONS é algo divino!\p"
 	.string "Hoje, quero compartilhar com vocês\n"
 	.string "um Pokémon adorável que vi\l"
 	.string "durante um passeio pela cidade.\p"
@@ -1886,91 +1886,91 @@ gTVPokemonNewsBattleFrontierText00::
 	.string "BATTLE FRONTIER.$"
 
 gTVPokemonNewsBattleFrontierText01::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio SINGLE BATTLE da\l"
 	.string "BATTLE ROOM da BATTLE TOWER.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText02::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio DOUBLE BATTLE da\l"
 	.string "BATTLE ROOM da BATTLE TOWER.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText03::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio MULTI BATTLE da\l"
 	.string "BATTLE ROOM da BATTLE TOWER.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText04::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio LINK MULTI BATTLE da\l"
 	.string "BATTLE ROOM da BATTLE TOWER.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText05::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} campeonatos seguidos\l"
 	.string "disputando os torneios da BATTLE DOME\l"
 	.string "de SINGLE BATTLE.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText06::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} campeonatos seguidos\l"
 	.string "disputando os torneios da BATTLE DOME\l"
 	.string "de DOUBLE BATTLE.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText07::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio Battle Swap SINGLE da\l"
 	.string "BATTLE FACTORY.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText08::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio Battle Swap DOUBLE da\l"
 	.string "BATTLE FACTORY.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText09::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} salas vencidas\l"
 	.string "no desafio Battle Choice da\l"
 	.string "BATTLE PIKE.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText10::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "disputando os torneios Set KO da\l"
 	.string "BATTLE ARENA.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText11::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio SINGLE BATTLE do\l"
 	.string "HALL do BATTLE PALACE.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText12::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} vitórias seguidas\l"
 	.string "no desafio DOUBLE BATTLE do\l"
 	.string "HALL do BATTLE PALACE.\p"
 	.string "Um brinde a {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText13::
-	.string "O TRAINER {STR_VAR_1} bateu um novo\n"
+	.string "O TREINADOR {STR_VAR_1} bateu um novo\n"
 	.string "recorde de {STR_VAR_2} andares vencidos\l"
 	.string "no desafio Battle Quest da\l"
 	.string "BATTLE PYRAMID.\p"
@@ -2009,9 +2009,9 @@ gTVWhatsNo1InHoennTodayText00::
 	.string "Sim, é aquela hora de novo!\p"
 	.string "Olá, telespectadores! Vocês estão dando\n"
 	.string "o melhor no que fazem?\p"
-	.string "Vamos ver o TRAINER que\n"
+	.string "Vamos ver o TREINADOR que\n"
 	.string "foi o melhor de hoje!\p"
-	.string "O TRAINER nº 1 de hoje não é outro\n"
+	.string "O TREINADOR nº 1 de hoje não é outro\n"
 	.string "que {STR_VAR_1}!$"
 
 gTVWhatsNo1InHoennTodayText01::
@@ -2028,7 +2028,7 @@ gTVWhatsNo1InHoennTodayText02::
 	.string "CORNER {STR_VAR_2} vezes.\p"
 	.string "Enquanto jogava, {STR_VAR_1} gritou,\n"
 	.string "“Que as bolinhas decidam!”\p"
-	.string "Os olhos do TRAINER estavam focados e\n"
+	.string "Os olhos do TREINADOR estavam focados e\n"
 	.string "o rosto mostrava concentração.$"
 
 gTVWhatsNo1InHoennTodayText03::
@@ -2036,15 +2036,15 @@ gTVWhatsNo1InHoennTodayText03::
 	.string "Pokémon selvagens {STR_VAR_2} vezes!\p"
 	.string "Aparentemente, os Pokémon de {STR_VAR_1}\n"
 	.string "ficaram incomparavelmente mais fortes.\p"
-	.string "Parecem ansiosos para lutar em qualquer\n"
-	.string "lugar, a qualquer hora e de qualquer jeito!$"
+	.string "Parecem ansiosos para lutar em\n"
+	.string "qualquer lugar, hora e jeito!$"
 
 gTVWhatsNo1InHoennTodayText04::
 	.string "Em apenas um dia, {STR_VAR_1} girou\n"
 	.string "o BERRY BLENDER {STR_VAR_2} vezes!\p"
 	.string "Lá no fim, até {STR_VAR_1}\n"
 	.string "parecia ficar tonto.\p"
-	.string "O TRAINER parecia cambalear\n"
+	.string "O TREINADOR parecia cambalear\n"
 	.string "como um SPINDA!$"
 
 gTVWhatsNo1InHoennTodayText05::
@@ -2052,7 +2052,7 @@ gTVWhatsNo1InHoennTodayText05::
 	.string "{STR_VAR_2} BERRIES!\p"
 	.string "Como resultado, as roupas de {STR_VAR_1}\n"
 	.string "ficaram sujas de terra.\p"
-	.string "Onde o TRAINER plantou, incontáveis\n"
+	.string "Onde o TREINADOR plantou, incontáveis\n"
 	.string "flores desabrocharam.\p"
 	.string "Dizem que as flores acalmam\n"
 	.string "as emoções das pessoas.$"
@@ -2061,7 +2061,7 @@ gTVWhatsNo1InHoennTodayText06::
 	.string "Em apenas um dia, {STR_VAR_1} colheu\n"
 	.string "{STR_VAR_2} BERRIES!\p"
 	.string "A BAG de {STR_VAR_1} ficou tão cheia\n"
-	.string "de BERRIES que o TRAINER teve dificuldade\l"
+	.string "de BERRIES que ele teve dificuldade\l"
 	.string "para andar depois!$"
 
 gTVWhatsNo1InHoennTodayText07::
@@ -2071,19 +2071,19 @@ gTVWhatsNo1InHoennTodayText07::
 	.string "entre trocar os Pontos de Batalha\l"
 	.string "por um item legal ou por uma\l"
 	.string "decoração interna bacana.\p"
-	.string "Dizem que o TRAINER sorria\n"
+	.string "Dizem que o TREINADOR sorria\n"
 	.string "enquanto pensava nas opções.$"
 
 gTVWhatsNo1InHoennTodayText08::
 	.string "Bem, não é incrível!\p"
 	.string "{STR_VAR_1}!\n"
-	.string "Você é o TRAINER nº 1 de hoje!\p"
+	.string "Você é o TREINADOR nº 1 de hoje!\p"
 	.string "Telespectadores, inspirem-se em {STR_VAR_1}!\n"
 	.string "Vocês também podem ser o nº 1 sempre!$"
 
 TVSecretBaseSecrets_Text_Intro::
 	.string "SEGREDOS DAS BASES SECRETAS!\p"
-	.string "O que os TRAINERS fazem no sigilo\n"
+	.string "O que os TREINADORES fazem no sigilo\n"
 	.string "das BASES SECRETAS?\p"
 	.string "Hoje, investigamos a BASE SECRETA\n"
 	.string "de {STR_VAR_1}.\p"
@@ -2118,7 +2118,7 @@ TVSecretBaseSecrets_Text_PlayerHugeFanOfBase::
 	.string "BASE SECRETA de {STR_VAR_1}.$"
 
 TVSecretBaseSecrets_Text_Outro::
-	.string "Os telespectadores podem querer conferir\n"
+	.string "Os telespectadores podem ver\n"
 	.string "a BASE SECRETA de {STR_VAR_1}, também.\p"
 	.string "Sintonizem na próxima, com outra\n"
 	.string "BASE SECRETA! Obrigado pela companhia!$"
@@ -2139,8 +2139,8 @@ TVSecretBaseSecrets_Text_UsedChair::
 	.string "O visitante sentou em uma cadeira!\n"
 	.string "O visitante está sentado!\p"
 	.string "Veja aquela cara de deleite!\p"
-	.string "Aquela cadeira deve ser muito confortável\n"
-	.string "para causar essa reação!$"
+	.string "Aquela cadeira deve ser muito\n"
+	.string "confortável para causar essa reação!$"
 
 TVSecretBaseSecrets_Text_UsedBalloon::
 	.string "O visitante correu em direção a um balão!\p"
@@ -2191,8 +2191,8 @@ TVSecretBaseSecrets_Text_UsedMudBall::
 
 TVSecretBaseSecrets_Text_UsedBag::
 	.string "…Ah?\p"
-	.string "O visitante estendeu a mão para a própria\n"
-	.string "BAG e começou a revirar!\p"
+	.string "O visitante estendeu a mão para a\n"
+	.string "própria BAG e começou a revirar!\p"
 	.string "O visitante tirou\n"
 	.string "{STR_VAR_2}!\p"
 	.string "Veja o visitante sorrindo enquanto\n"
@@ -2264,7 +2264,7 @@ TVSecretBaseSecrets_Text_BattledDraw::
 	.string "E…\p"
 	.string "Empate!\n"
 	.string "Nada foi decidido!\p"
-	.string "Os dois TRAINERS parecem\n"
+	.string "Os dois TREINADORES parecem\n"
 	.string "muito decepcionados!$"
 
 TVSecretBaseSecrets_Text_UsedSpinMat::
@@ -2288,11 +2288,11 @@ TVSecretBaseSecrets_Text_UsedDesk::
 	.string "sobre a superfície de uma mesa!\p"
 	.string "Aparentemente, o visitante não gosta\n"
 	.string "de poeira!\p"
-	.string "O visitante é surpreendentemente zeloso\n"
-	.string "com a organização!$"
+	.string "O visitante é surpreendentemente\n"
+	.string "zeloso com a organização!$"
 
 TVSecretBaseSecrets_Text_UsedBrick::
-	.string "O visitante olha fixamente para um BRICK!\p"
+	.string "O visitante encara um BRICK!\p"
 	.string "Talvez o visitante esteja pensando no\n"
 	.string "objeto em cima do BRICK.$"
 
@@ -2337,7 +2337,7 @@ TVSecretBaseSecrets_Text_BrokeDoor::
 	.string "O visitante está rindo às gargalhadas!$"
 
 TVSecretBaseSecrets_Text_UsedDoll::
-	.string "O visitante está conversando com uma DOLL!\p"
+	.string "O visitante conversa com uma DOLL!\p"
 	.string "…É um pouco assustador…$"
 
 TVSecretBaseSecrets_Text_UsedSlide::
@@ -2374,7 +2374,7 @@ gTVSafariFanClubText00::
 	.string "Vamos lá bater um papo com\n"
 	.string "este bom sujeito, um SAFARI GUIDE!\p"
 	.string "Então, amigo, como estão os\n"
-	.string "TRAINERS visitantes?$"
+	.string "TREINADORES visitantes?$"
 
 gTVSafariFanClubText01::
 	.string "GUIA: Todo mundo parece estar\n"
@@ -2384,11 +2384,11 @@ gTVSafariFanClubText01::
 	.string "{STR_VAR_2} Pokémon.$"
 
 gTVSafariFanClubText02::
-	.string "O TRAINER é hábil com {POKEBLOCK}S.\n"
+	.string "O TREINADOR é hábil com {POKEBLOCK}S.\n"
 	.string "Usou {STR_VAR_2} naquela vez, acho.$"
 
 gTVSafariFanClubText03::
-	.string "O TRAINER não usou nenhum\n"
+	.string "O TREINADOR não usou nenhum\n"
 	.string "{POKEBLOCK}! Nenhum mesmo!\p"
 	.string "Aí está um expert para você.$"
 
@@ -2396,31 +2396,31 @@ gTVSafariFanClubText04::
 	.string "REPÓRTER: É mesmo?\p"
 	.string "Parece que nosso amigo {STR_VAR_1}\n"
 	.string "é um grande mestre da SAFARI!\p"
-	.string "GUIA: Espero que o TRAINER volte\n"
+	.string "GUIA: Espero que o TREINADOR volte\n"
 	.string "e mostre essa ótima técnica.$"
 
 gTVSafariFanClubText05::
 	.string "GUIA: Ninguém parece estar indo\n"
 	.string "muito bem.\p"
 	.string "{STR_VAR_1} se saiu especialmente mal.\p"
-	.string "Aliás, antes, o TRAINER só\n"
+	.string "Aliás, antes, o TREINADOR só\n"
 	.string "conseguiu pegar {STR_VAR_2} Pokémon.$"
 
 gTVSafariFanClubText06::
 	.string "GUIA: Ninguém parece estar indo\n"
 	.string "muito bem.\p"
 	.string "{STR_VAR_1} se saiu especialmente mal.\p"
-	.string "Aliás, antes, o TRAINER não\n"
+	.string "Aliás, antes, o TREINADOR não\n"
 	.string "pegou um Pokémon sequer. Nenhum!$"
 
 gTVSafariFanClubText07::
-	.string "O TRAINER usa {POKEBLOCK}S, sim.\n"
+	.string "O TREINADOR usa {POKEBLOCK}S, sim.\n"
 	.string "Usou {STR_VAR_2} naquela vez, acho.\p"
-	.string "Mas, nossa, queria que o TRAINER\n"
+	.string "Mas, nossa, queria que o TREINADOR\n"
 	.string "melhorasse um pouco nisso.$"
 
 gTVSafariFanClubText08::
-	.string "Acho que o TRAINER teria mais\n"
+	.string "Acho que o TREINADOR teria mais\n"
 	.string "sorte usando {POKEBLOCK}S, que não\l"
 	.string "foram usados nada naquela vez.$"
 
@@ -2428,7 +2428,7 @@ gTVSafariFanClubText09::
 	.string "REPÓRTER: É mesmo?\p"
 	.string "Parece que nosso amigo {STR_VAR_1}\n"
 	.string "precisa de mais tempero de SAFARI.\p"
-	.string "GUIA: Espero que o TRAINER visite\n"
+	.string "GUIA: Espero que o TREINADOR visite\n"
 	.string "sempre de novo para pegar o jeito.$"
 
 gTVSafariFanClubText10::
@@ -2447,7 +2447,7 @@ ContestLiveUpdates_Text_Intro::
 	.string "uma plateia que não quer ir embora.\p"
 	.string "Espectador: {STR_VAR_2}!\p"
 	.string "Espectador: {STR_VAR_3}!\p"
-	.string "MC: Como vocês acabaram de ouvir, o CONTEST\n"
+	.string "MC: Como vocês ouviram, o CONTEST\n"
 	.string "foi vencido pelo Pokémon {STR_VAR_2}\l"
 	.string "de {STR_VAR_3}.\p"
 	.string "Espectador: {STR_VAR_2}!\n"
@@ -2524,8 +2524,8 @@ ContestLiveUpdates_Text_WasTough::
 	.string "Você foi durão!$"
 
 ContestLiveUpdates_Text_VeryExcitingAppeal::
-	.string "Espectador: O apelo do {STR_VAR_2}\n"
-	.string "vencedor ainda faz meu coração disparar!$"
+	.string "Espectador: O apelo do {STR_VAR_2} vencedor\n"
+	.string "ainda faz meu coração disparar!$"
 
 ContestLiveUpdates_Text_VeryCool::
 	.string "{STR_VAR_2}!\n"
@@ -2576,8 +2576,8 @@ ContestLiveUpdates_Text_TalkAboutAnotherMon::
 	.string "O {STR_VAR_3} de {STR_VAR_2}…$"
 
 ContestLiveUpdates_Text_FailedToAppeal::
-	.string "Não conseguiu fazer nenhum apelo durante a\n"
-	.string "avaliação secundária, de tanto nervosismo.\p"
+	.string "Não fez nenhum apelo durante a\n"
+	.string "avaliação secundária, de nervosismo.\p"
 	.string "Da próxima vez, gostaria de ver este\n"
 	.string "{STR_VAR_1} fazer pelo menos um apelo.$"
 
@@ -2652,7 +2652,7 @@ gTVPokemonBattleUpdateText00::
 	.string "batalhas Pokémon à medida que chegam!$"
 
 gTVPokemonBattleUpdateText01::
-	.string "Os TRAINERS {STR_VAR_1} e\n"
+	.string "Os TREINADORES {STR_VAR_1} e\n"
 	.string "{STR_VAR_2} se enfrentaram em uma\l"
 	.string "batalha {STR_VAR_3}.\p"
 	.string "Esta partida terminou com a vitória de\n"
@@ -2676,7 +2676,7 @@ gTVPokemonBattleUpdateText04::
 	.string "“Pokémon BATTLE UPDATE!”$"
 
 gTVPokemonBattleUpdateText05::
-	.string "Os times dos TRAINERS {STR_VAR_1} e\n"
+	.string "Os times dos TREINADORES {STR_VAR_1} e\n"
 	.string "{STR_VAR_2} se enfrentaram em MULTI BATTLE.\p"
 	.string "Esta partida terminou com a vitória do\n"
 	.string "time de {STR_VAR_1}.$"
@@ -2698,19 +2698,19 @@ gTVPokemonBattleUpdateText07::
 
 GabbyAndTy_Text_GabbyPreFirstBattle:
 	.string "GABBY: Oh! Acabamos de encontrar um\n"
-	.string "TRAINER com cara de durão logo aqui!\p"
+	.string "TREINADOR com cara de durão logo aqui!\p"
 	.string "Certo, câmera ligada!\n"
 	.string "Vamos fazer essa entrevista.$"
 
 GabbyAndTy_Text_GabbyIntro:
 	.string "GABBY: Oh! Você é {PLAYER}! Oi!\n"
 	.string "Lembra da gente da última vez?\p"
-	.string "Pode nos mostrar o quanto\n"
-	.string "você ficou mais forte? Certo, entrevista!$"
+	.string "Pode nos mostrar o quanto você ficou\n"
+	.string "mais forte? Certo, entrevista!$"
 
 GabbyAndTy_Text_GabbyDefeatFirstTime:
 	.string "GABBY: Meus olhos não mentiram!\n"
-	.string "Eu descobri um TRAINER impressionante!$"
+	.string "Eu descobri um TREINADOR impressionante!$"
 
 GabbyAndTy_Text_WhoAreYouInterview:
 	.string "GABBY: Demais! Demais!\n"
@@ -2719,7 +2719,7 @@ GabbyAndTy_Text_WhoAreYouInterview:
 	.string "incrível quando vimos você!\p"
 	.string "Ah, deixa eu explicar. Viajamos\n"
 	.string "por toda parte entrevistando todo\l"
-	.string "tipo de TRAINER.\p"
+	.string "tipo de TREINADOR.\p"
 	.string "Então, vocês nos dariam um pouco do\n"
 	.string "seu tempo para uma entrevista?$"
 
@@ -2738,20 +2738,20 @@ GabbyAndTy_Text_YouStompedUsInterviewAgain:
 GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain:
 	.string "Da última vez que batalhamos, você não\n"
 	.string "jogou uma POKé BALL em nós?\p"
-	.string "Ficamos chocados! Então contamos a todos,\n"
-	.string "absolutamente todos, sobre isso!\p"
+	.string "Ficamos chocados! Então contamos a\n"
+	.string "todos, absolutamente todos, sobre isso!\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 
 GabbyAndTy_Text_CleverItemSkillsInterviewAgain:
 	.string "Da última vez que batalhamos, suas\n"
-	.string "habilidades nos derrotaram com esperteza.\p"
+	.string "habilidades nos venceram com esperteza.\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 
 GabbyAndTy_Text_WeLookedRespectableInterviewAgain:
-	.string "Da última vez que batalhamos, conseguimos\n"
-	.string "parecer respeitáveis.\p"
+	.string "Da última vez que batalhamos,\n"
+	.string "conseguimos parecer respeitáveis.\p"
 	.string "Enfim, o que acha?\n"
 	.string "Quer dar outra entrevista?$"
 
@@ -2786,7 +2786,7 @@ GabbyAndTy_Text_KeepingAnEyeOutForYou:
 	.string "em você!$"
 
 GabbyAndTy_Text_GabbyNotEnoughMons:
-	.string "GABBY: Tem algum TRAINER forte\n"
+	.string "GABBY: Tem algum TREINADOR forte\n"
 	.string "por aí, com muitos Pokémon?$"
 
 GabbyAndTy_Text_GiveUsAnInterviewThisTime:
@@ -2794,7 +2794,7 @@ GabbyAndTy_Text_GiveUsAnInterviewThisTime:
 	.string "Ficou muito mais forte--muito mais--\n"
 	.string "desde a nossa última batalha.\p"
 	.string "Acertamos sobre você quando\n"
-	.string "vimos que era um TRAINER promissor.\p"
+	.string "vimos que era um TREINADOR promissor.\p"
 	.string "Então, o que acha?\n"
 	.string "Aceita nos dar uma entrevista\l"
 	.string "desta vez?$"
@@ -2804,7 +2804,7 @@ GabbyAndTy_Text_GabbyDefeat:
 	.string "Você conseguiu registrar tudo na câmera?$"
 
 GabbyAndTy_Text_TyPreFirstBattle:
-	.string "TY: Ei, olha só! Um TRAINER com cara de\n"
+	.string "TY: Ei, olha só! Um TREINADOR com cara de\n"
 	.string "durão logo aqui, de todos os lugares!\l"
 	.string "A câmera está rodando!$"
 
@@ -2825,7 +2825,7 @@ GabbyAndTy_Text_TyNotEnoughMons:
 	.string "imagens melhores, mas…$"
 
 GabbyAndTy_Text_TyDefeatFirstTime:
-	.string "TY: É isso mesmo, achamos um TRAINER\n"
+	.string "TY: É isso mesmo, achamos um TREINADOR\n"
 	.string "promissor. É um furo enorme para nós!$"
 
 GabbyAndTy_Text_TyDefeat:
@@ -2833,26 +2833,26 @@ GabbyAndTy_Text_TyDefeat:
 	.string "A batalha inteira está na câmera.$"
 
 gTVInSearchOfTrainersText00::
-	.string "EM BUSCA DE TRAINERS…\p"
+	.string "EM BUSCA DE TREINADORES…\p"
 	.string "GABBY: Oi! Hoje estou visitando uma área\n"
 	.string "perto de {STR_VAR_1}.\p"
 	.string "Estamos tentando identificar talentos\n"
 	.string "promissores em campo.\p"
 	.string "Hoje, apontamos nossa lente para o\n"
-	.string "TRAINER {PLAYER}.\p"
-	.string "Tem algo nesse TRAINER\n"
+	.string "TREINADOR {PLAYER}.\p"
+	.string "Tem algo nesse TREINADOR\n"
 	.string "que despertou nosso interesse.$"
 
 gTVInSearchOfTrainersText01::
 	.string "Já enfrentamos {PLAYER} antes, mas podemos\n"
-	.string "afirmar que o TRAINER melhorou muito\l"
+	.string "afirmar que o TREINADOR melhorou muito\l"
 	.string "desde aquela época.\p"
 	.string "Eu sabia que estávamos diante de algo\n"
-	.string "especial ao identificar este TRAINER!$"
+	.string "especial ao identificar este TREINADOR!$"
 
 gTVInSearchOfTrainersText02::
 	.string "A melhor forma de medir a força de um\n"
-	.string "TRAINER é…\p"
+	.string "TREINADOR é…\p"
 	.string "Bem, o jeito mais rápido é batalhar.\n"
 	.string "E assim começamos a nossa investigação!\p"
 	.string "… …\p"
@@ -2862,7 +2862,7 @@ gTVInSearchOfTrainersText02::
 	.string "esmagados, enrolados e jogados de lado!\p"
 	.string "{PLAYER} é implacavelmente forte…\p"
 	.string "Aqui estão nossas impressões depois de\n"
-	.string "batalhar com o TRAINER em destaque.$"
+	.string "batalhar com o TREINADOR em destaque.$"
 
 gTVInSearchOfTrainersText03::
 	.string "A combinação de {STR_VAR_1} e\n"
@@ -2871,7 +2871,7 @@ gTVInSearchOfTrainersText03::
 	.string "{STR_VAR_3}, se apoiando sem egoísmo\l"
 	.string "um ao outro no meio da batalha…\p"
 	.string "Foi uma visão maravilhosa!\p"
-	.string "{STR_VAR_2} foi o golpe que o TRAINER\n"
+	.string "{STR_VAR_2} foi o golpe que o TREINADOR\n"
 	.string "usou por último na nossa batalha.\p"
 	.string "O golpe {STR_VAR_2} é o sinal de\n"
 	.string "amizade de {STR_VAR_1} e {STR_VAR_3}!$"
@@ -2884,18 +2884,18 @@ gTVInSearchOfTrainersText04::
 	.string "Ohhh… Snif…\p"
 	.string "Apesar disso, as batalhas de {PLAYER}\n"
 	.string "valem a pena ser vistas.\p"
-	.string "Recomendo que TRAINERS confiantes\n"
+	.string "Recomendo que TREINADORES confiantes\n"
 	.string "desafiem {PLAYER}.$"
 
 gTVInSearchOfTrainersText05::
 	.string "Só há uma coisa a dizer.\n"
 	.string "Não ouse jogar uma POKé BALL durante\l"
-	.string "uma batalha de TRAINER!\p"
+	.string "uma batalha de TREINADOR!\p"
 	.string "{PLAYER} é certamente forte, mas não tem\n"
 	.string "ideia das regras básicas.\p"
-	.string "Para o nosso público da TV, tenho um pedido.\p"
+	.string "Ao nosso público da TV, um pedido.\p"
 	.string "Se virem {PLAYER}, por favor, alertem o\n"
-	.string "TRAINER!$"
+	.string "TREINADOR!$"
 
 gTVInSearchOfTrainersText06::
 	.string "{PLAYER} é hábil em ler as\n"
@@ -2914,13 +2914,13 @@ gTVInSearchOfTrainersText07::
 gTVInSearchOfTrainersText08::
 	.string "Depois da batalha, pedimos a {PLAYER} um\n"
 	.string "resumo sucinto.\p"
-	.string "O TRAINER respondeu: “{STR_VAR_1}.”\p"
+	.string "O TREINADOR respondeu: “{STR_VAR_1}.”\p"
 	.string "Os Pokémon de {PLAYER}, {STR_VAR_2} e\n"
 	.string "{STR_VAR_3}…\l"
 	.string "E “{STR_VAR_1}”…\p"
 	.string "Hmm! Isso é profundo! Há um profundo\n"
 	.string "significado por trás dessa frase!\p"
-	.string "Não é surpresa, afinal um bom TRAINER\n"
+	.string "Não é surpresa, afinal um bom TREINADOR\n"
 	.string "tem coisas boas a dizer.\p"
 	.string "É tudo por hoje!\n"
 	.string "A gente se vê no próximo programa!$"
@@ -2948,8 +2948,8 @@ ContestLadyShow_Text_Won::
 	.string "vitória impressionante de hoje?\p"
 	.string "BEAUTY: Demos o nosso melhor\n"
 	.string "hoje, eu e {STR_VAR_2}!\p"
-	.string "Mas tenho certeza de que não chegaríamos\n"
-	.string "lá sem toda a ajuda que\l"
+	.string "Mas não teria chegado tão longe\n"
+	.string "sem toda a ajuda que\l"
 	.string "recebemos antes do CONTEST!\p"
 	.string "MC: Você tem alguém especial\n"
 	.string "com quem queira dividir essa alegria?\l"
@@ -2985,7 +2985,7 @@ ContestLadyShow_Text_LostBadly::
 	.string "Como foi a sua participação no CONTEST?\p"
 	.string "BEAUTY: Nada deu certo…\n"
 	.string "Não sei por que, mas meu {STR_VAR_2}\l"
-	.string "não conseguiu atrair popularidade nenhuma.\p"
+	.string "não conquistou popularidade nenhuma.\p"
 	.string "MC: Odeio dizer isso, mas a coloração\n"
 	.string "do Pokémon deixa um pouco a desejar.\p"
 	.string "BEAUTY: … … … … … …\n"

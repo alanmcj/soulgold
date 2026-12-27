@@ -200,9 +200,9 @@ VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded:
 	.string "Peço que aguarde um instante.$"
 
 VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak:
-	.string "Para alcançar uma sequência de 3 vitórias…\p"
+	.string "Para uma sequência de 3 vitórias…\p"
 	.string "Os laços que unem seu coração aos\n"
-	.string "seus Pokémon parecem firmes e verdadeiros.$"
+	.string "seus Pokémon parecem firmes.$"
 
 VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded:
 	.string "Sua façanha será registrada.\n"
@@ -286,7 +286,7 @@ SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
 	.string "Oh?\n"
-	.string "Parece que você não tem espaço para isto.\p"
+	.string "Parece que não há espaço para isto.\p"
 	.string "Por favor, libere espaço na MOCHILA\n"
 	.string "e me avise.$"
 
@@ -370,7 +370,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules:
 	.string "Aqui, na TENDA DE BATALHA VERDANTURF,\n"
 	.string "os Pokémon precisam pensar e\l"
 	.string "batalhar por conta própria.\p"
-	.string "Ao contrário dos selvagens, os Pokémon que\n"
+	.string "Diferente dos selvagens, os Pokémon\n"
 	.string "convivem com pessoas agem de forma\l"
 	.string "diferente, conforme a sua natureza.$"
 
@@ -399,13 +399,13 @@ VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
 	.string "que podem enfraquecer os inimigos com\l"
 	.string "problemas de status, como veneno e\l"
 	.string "paralisia.\p"
-	.string "Os Pokémon consideram usar golpes nestas\n"
+	.string "Os Pokémon cogitam golpes destas\n"
 	.string "três categorias.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
 	.string "Quando não está sob o comando do seu\n"
-	.string "TREINADOR, um Pokémon pode não conseguir\l"
+	.string "TREINADOR, talvez não consiga\l"
 	.string "usar certos golpes com eficiência.\p"
 	.string "Um Pokémon não é bom em usar nenhum\n"
 	.string "golpe de que não gosta.\p"
@@ -415,11 +415,11 @@ VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
-	.string "Conforme a sua natureza, um Pokémon pode\n"
-	.string "começar a usar golpes que não combinam com\l"
-	.string "sua natureza quando está em apuros.\p"
+	.string "Pela natureza, um Pokémon pode\n"
+	.string "usar golpes que não combinam com ela\l"
+	.string "quando está em apuros.\p"
 	.string "Se um Pokémon começar a agir de forma\n"
-	.string "estranha em apuros, observe-o com atenção.$"
+	.string "estranha em apuros, observe bem!$"
 
 BattleTentLobby_Text_ExplainLevelRules:
 	.string "Nesta TENDA DE BATALHA, o nível dos seus\n"

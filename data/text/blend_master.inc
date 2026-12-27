@@ -5,8 +5,8 @@ BerryBlender_Text_BlendWithTheBlendMaster:
 	.string "a maestria que trago para misturar!$"
 
 BerryBlender_Text_SeeMyMasteryInAction:
-	.string "MESTRE DA MISTURA: Hmmm! Então você quer\n"
-	.string "ver a minha maestria em ação?$"
+	.string "MESTRE DA MISTURA: Hmmm! Então você\n"
+	.string "quer ver a minha maestria em ação?$"
 
 BerryBlender_Text_TooBusyNowIsee:
 	.string "Hmmm!\p"
@@ -31,8 +31,8 @@ BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
 BerryBlender_Text_BlendMasterExplainBerryBlending:
 	.string "Hmmm!\p"
 	.string "Ah, mas é um processo simples!\p"
-	.string "Quando a seta do BLENDER chegar\n"
-	.string "à sua marcação, basta apertar o Botão A.\p"
+	.string "Quando a seta do BLENDER chegar à sua\n"
+	.string "marcação, basta apertar o Botão A.\p"
 	.string "É só isso que você precisa fazer.\p"
 	.string "Quando vir como eu aperto\n"
 	.string "o Botão A com precisão, vai entender.$"

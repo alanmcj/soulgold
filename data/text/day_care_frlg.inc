@@ -36,8 +36,8 @@ DayCare_Text_TakeGoodCareOfIt::
 	.string "Cuide bem dele.$"
 
 DayCare_Text_SeeWifeIfYouWantToPickUpMon::
-	.string "ポケモンを　ひきとりたい　ときは\n"
-	.string "ばさんに　いって　おくれ$"
+	.string "Se quiser buscar seu Pokémon,\n"
+	.string "fale com a minha esposa.$"
 
 DayCare_Text_YourMonsAreDoingFine::
 	.string "Ah, é você! Seu {STR_VAR_1} e\n"
@@ -99,7 +99,7 @@ DayCare_Text_YourPartyIsFull::
 	.string "Abra espaço e volte para me ver.$"
 
 DayCare_Text_TakeBackWhichMon::
-	.string "どっちの　ポケモンを　ひきとるかい？$"
+	.string "Qual Pokémon você vai levar de volta?$"
 
 DayCare_Text_ItWillCostX::
 	.string "Se quiser de volta o seu {STR_VAR_1},\n"

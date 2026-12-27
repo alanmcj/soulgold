@@ -1,0 +1,312 @@
+name: PT-BR BPS
+
+# Regenera patches/pt-br-latest.bps: compila a base (master, inglês) e esta
+# branch (PT-BR), cria o delta com o Flips do repo e valida com
+# dev_scripts/ptbr/bps.py. Sem build não há como atualizar o patch — é isto que
+# fecha o ciclo, já que o sandbox de tradução não tem toolchain ARM.
+#
+#   push na master → build + validação + release (gate de regressão do patch)
+#   workflow_dispatch → no fim de cada rodada de tradução; commit_patch=true
+#                      grava o .bps na branch e publish_rom=false distribui só
+#                      os patches. Auto-build em arena/* foi desligado de
+#                      propósito: dois runs concorrentes na mesma branch
+#                      disputavam a release pt-br-latest.
+#
+# O dispatch só existe depois que o GitHub registra a workflow (primeiro run).
+# Para pular o build duplo num push de texto puro, commite com [skip ci].
+#
+# Diagnóstico: o sandbox não alcança os hosts de log/artifact do Actions, então
+# o job sempre publica o rodapé do log de build como comentário no commit
+# (api.github.com funciona). Assim dá para ler o erro sem abrir a UI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_ref:
+        description: "Ref usada como imagem-base (ROM em inglês)"
+        required: false
+        default: master
+      commit_patch:
+        description: "Commitar patches/pt-br-latest.bps na branch"
+        type: boolean
+        default: false
+      publish_rom:
+        description: "Publicar a ROM PT-BR (além do .bps) na release pt-br-latest"
+        type: boolean
+        default: true
+  push:
+    branches:
+      - master
+    paths:
+      - 'data/**'
+      - 'src/**'
+      - 'charmap.txt'
+      - 'Makefile'
+      - '*.mk'
+      - '.github/workflows/pt-br-bps.yml'
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  # group por branch, sem cancel: matar um run no meio da publicação deixava
+  # release criada sem assets e o próximo gh release create estourava.
+  group: pt-br-bps-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  GAME_VERSION: EMERALD
+  GAME_REVISION: 0
+  GAME_LANGUAGE: ENGLISH
+  COMPARE: 0
+  # UNUSED_ERROR/DEPRECATED_ERROR ficam desligados AQUI de propósito. O apt do
+  # runner entrega gcc-arm-none-eabi 14.2.1, mais novo que o toolchain com que o
+  # repo é builds: src/comfy_anim.c:273 (variável 'c1' não usada) vira -Werror e
+  # derruba o make — no base e na branch igualmente (run 51909181027, comentário
+  # no commit 9aaa5fa1). Não é problema de tradução, e consertar C está fora do
+  # escopo deste PR. Para o patch, o que importa é a diferença de bytes entre as
+  # duas builds, então o build do patch tolera warning.
+  UNUSED_ERROR: 0
+  DEPRECATED_ERROR: 0
+
+jobs:
+  build-bps:
+    if: github.actor != 'github-actions[bot]' && github.actor != 'allcontributors[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (PT-BR)
+        uses: actions/checkout@v4
+        with:
+          path: ptbr
+
+      - name: Checkout (base em inglês)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.base_ref || 'master' }}
+          path: base
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi \
+            libpng-dev python3
+          echo "make: $(make --version | head -1)" >> /tmp/env.txt
+          echo "gcc-arm: $(arm-none-eabi-gcc --version | head -1)" >> /tmp/env.txt
+          echo "base HEAD: $(git -C base log -1 --oneline)" >> /tmp/env.txt
+          echo "ptbr HEAD: $(git -C ptbr log -1 --oneline)" >> /tmp/env.txt
+
+      # continue-on-error nos dois builds: assim um único run mostra o que
+      # quebrou em cada um, e a etapa de diagnóstico sempre tem log para publicar.
+      - name: Build base ROM
+        working-directory: base
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/base-build.log 2>&1 || echo "BASE_BUILD_FAILED" >> /tmp/base-build.log
+
+      - name: Build PT-BR ROM
+        working-directory: ptbr
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" -O all > /tmp/ptbr-build.log 2>&1 || echo "PTBR_BUILD_FAILED" >> /tmp/ptbr-build.log
+
+      - name: Build flips
+        working-directory: ptbr
+        run: make -j"$(nproc)" -C tools/flips > /tmp/flips.log 2>&1 || echo "FLIPS_FAILED" >> /tmp/flips.log
+
+      - name: Publish build diagnostics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        if: always()
+        run: |
+          {
+            echo "## pt-br-bps — logs de build ($GITHUB_SHA)"
+            echo
+            cat /tmp/env.txt 2>/dev/null
+            echo
+            for log in base ptbr flips; do
+              echo "### $log"
+              echo '```'
+              if [ -f "/tmp/$log-build.log" ]; then
+                grep -E "error:|Error|No rule to make target|not found|cannot|undefined|No such file" \
+                  "/tmp/$log-build.log" | sort -u | head -18
+                echo "--- tail ---"
+                tail -22 "/tmp/$log-build.log"
+              elif [ -f "/tmp/$log.log" ]; then
+                tail -12 "/tmp/$log.log"
+              else
+                echo "(sem log)"
+              fi
+              echo '```'
+              echo
+            done
+          } > /tmp/report.md
+          # comentário no commit = legível via api.github.com (logs não)
+          gh api -X POST "/repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" \
+            -f body="$(cat /tmp/report.md)" || true
+          if [ "$GITHUB_STEP_SUMMARY" ]; then cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Create and validate the patch
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          grep -q BASE_BUILD_FAILED /tmp/base-build.log && { echo "base não compilou"; exit 1; }
+          grep -q PTBR_BUILD_FAILED /tmp/ptbr-build.log && { echo "pt-br não compilou"; exit 1; }
+          BASE_ROM=$(find ../base -maxdepth 1 -name "*.gba" -printf "%p\n" | head -1)
+          NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
+          if [ -z "$BASE_ROM" ] || [ -z "$NEW_ROM" ]; then
+            echo "ROM não encontrada (base='$BASE_ROM' ptbr='$NEW_ROM')"; exit 1
+          fi
+          echo "base=$BASE_ROM  ptbr=$NEW_ROM"
+          mkdir -p patches
+          tools/flips/flips --create "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
+          python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
+            --base "$BASE_ROM" --out /tmp/roundtrip.gba
+          cmp /tmp/roundtrip.gba "$NEW_ROM"
+          python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
+
+          # Segundo patch: contra a Emerald de varejo versionada no zip da raiz,
+          # para quem patcheia a própria cópia sem buildar nada.
+          ZIP="$(cd ../base && pwd)/$(git -C ../base ls-files | grep -i '\.zip$' | head -1)"
+          {
+            echo "zip candidato: $ZIP"
+            if [ -f "$ZIP" ]; then echo "existe: sim ($(stat -c%s "$ZIP") bytes)"; else echo "existe: NAO"; fi
+          } > /tmp/retail.log
+          if [ -f "$ZIP" ]; then
+            rm -rf /tmp/retail && unzip -o -q -d /tmp/retail "$ZIP"
+            RETAIL=$(find /tmp/retail -iname "*.gba" | head -1)
+            echo "retail rom: $RETAIL ($(stat -c%s "$RETAIL") bytes)" >> /tmp/retail.log
+            tools/flips/flips --create "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
+            python3 dev_scripts/ptbr/bps.py check /tmp/pt-br-retail.bps --base "$RETAIL" --out /tmp/retail-rt.gba >> /tmp/retail.log 2>&1
+            cmp /tmp/retail-rt.gba "$NEW_ROM" && echo "patch retail validado OK" >> /tmp/retail.log
+            echo "tamanho do patch: $(stat -c%s /tmp/pt-br-retail.bps) bytes" >> /tmp/retail.log
+          fi
+
+      # A cada rodada: ROM + patch + checksums numa release rolável, e um
+      # comentário na PR com os links. A ROM é derivada da imagem de varejo
+      # (só instala em hardware/emulador com a Emerald legítima); se preferir
+      # distribuir apenas o .bps, rode o dispatch com publish_rom=false.
+      - name: Publish rolling PT-BR build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PUBLISH_ROM: ${{ github.event.inputs.publish_rom || 'true' }}
+        run: |
+          set -euo pipefail
+          exec > >(tee /tmp/publish.log) 2>&1
+          SHORT=$(git -C ptbr rev-parse --short HEAD)
+          NEW_ROM=$(find ptbr -maxdepth 1 -name "*.gba" | head -1)
+          if [ -z "$NEW_ROM" ]; then echo "sem ROM PT-BR (build falhou?)"; exit 1; fi
+          cp "$NEW_ROM" "/tmp/pt-br-$SHORT.gba"
+          cp ptbr/patches/pt-br-latest.bps "/tmp/pt-br-build-$SHORT.bps"
+          python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps > /tmp/patch-info.txt
+
+          ASSETS=("/tmp/pt-br-build-$SHORT.bps")
+          if [ -f /tmp/pt-br-retail.bps ]; then
+            cp /tmp/pt-br-retail.bps "/tmp/pt-br-retail-$SHORT.bps"
+            ASSETS+=("/tmp/pt-br-retail-$SHORT.bps")
+            python3 ptbr/dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps >> /tmp/patch-info.txt
+          fi
+          if [ "$PUBLISH_ROM" = "true" ]; then
+            ASSETS+=("/tmp/pt-br-$SHORT.gba")
+            TITLE="PT-BR build ($SHORT)"
+          else
+            TITLE="PT-BR patch ($SHORT)"
+          fi
+          (cd /tmp && sha256sum "${ASSETS[@]#/tmp/}" > checksums.txt)
+          ASSETS+=(/tmp/checksums.txt)
+
+          # Idempotente: outro run (push + dispatch na mesma branch) pode ter
+          # criado a release antes, e gh release create nesse caso erro.
+          if gh release view pt-br-latest >/dev/null 2>&1; then
+            gh release edit pt-br-latest --title "$TITLE" --prerelease \
+              --notes-file /tmp/patch-info.txt
+          else
+            gh release create pt-br-latest --target "$GITHUB_SHA" \
+              --title "$TITLE" --prerelease --notes-file /tmp/patch-info.txt
+          fi
+          gh release upload pt-br-latest "${ASSETS[@]}" --clobber
+          echo "RELEASE=https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest" >> "$GITHUB_ENV"
+          ls -l /tmp/pt-br-*"$SHORT"* /tmp/checksums.txt
+
+      # Qualquer passo que falhar é denunciado no comentário do commit: os logs
+      # do Actions não são alcançáveis a partir do sandbox de tradução.
+      - name: Report failing step to the commit
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          {
+            echo "## pt-br-bps: falha em \`$GITHUB_RUN_ID\` ($GITHUB_SHA)"
+            echo
+            for log in /tmp/publish.log /tmp/retail.log /tmp/flips.log; do
+              if [ -f "$log" ]; then
+                echo "### $log"
+                echo '```'
+                tail -25 "$log"
+                echo '```'
+                echo
+              fi
+            done
+            echo '### arquivos em /tmp'
+            echo '```'
+            ls -l /tmp | tail -14
+            echo '```'
+          } > /tmp/fail.md
+          gh api -X POST "/repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/comments" \
+            -f body="$(cat /tmp/fail.md)" || true
+
+      - name: Comment the build on the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          SHORT=$(git -C ptbr rev-parse --short HEAD)
+          # O filtro ?head=owner:branch quebra quando a branch tem "/" no nome
+          # (foi o caso: o passo passou, mas sem comentar). Lista e filtra no jq.
+          PR=$(gh api "/repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+               --jq ".[] | select(.head.ref == \"$GITHUB_REF_NAME\") | .number" | head -1 || true)
+          if [ -z "${PR:-}" ]; then echo "sem PR aberta para $GITHUB_REF_NAME"; exit 0; fi
+          REL="https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest"
+          {
+            echo "### Build PT-BR da rodada \`$SHORT\`"
+            echo
+            echo "Publicado na release rolável **pt-br-latest**: $REL"
+            echo
+            echo "| arquivo | o que é |"
+            echo "|---|---|"
+            echo "| \`pt-br-retail-$SHORT.bps\` | BPS para aplicar na **Emerald USA/Europe de varejo** (16.777.216 B / CRC \`1F1C08FB\`) — é este que o jogador usa |"
+            echo "| \`pt-br-build-$SHORT.bps\` | BPS entre a build de \`$GITHUB_BASE_REF\` e a desta branch (valida o delta de texto) |"
+            echo "| \`pt-br-$SHORT.gba\` | ROM PT-BR já compilada, para testar sem toolchain |"
+            echo "| \`checksums.txt\` | SHA-256 dos três |"
+            echo
+            echo "Validação do job: \`bps.py check\` aplica cada patch na sua base e \`cmp\` confirma que o resultado é byte a byte a ROM desta branch (run \`$GITHUB_RUN_ID\`)."
+          } > /tmp/pr-build-comment.md
+          gh pr comment "$PR" --body-file /tmp/pr-build-comment.md
+
+      - name: Upload patch
+        uses: actions/upload-artifact@v4
+        with:
+          name: pt-br-latest
+          path: ptbr/patches/pt-br-latest.bps
+          if-no-files-found: warn
+
+      - name: Commit the patch
+        if: ${{ github.event.inputs.commit_patch == 'true' }}
+        working-directory: ptbr
+        run: |
+          set -euo pipefail
+          test -f patches/pt-br-latest.bps
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f patches/pt-br-latest.bps
+          git diff --cached --quiet || {
+            git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          }

@@ -699,46 +699,46 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Where has our Wally gone?\p"
-	.string "We have to leave for Verdanturf Town\n"
-	.string "very soon…$"
+	.string "Para onde foi o WALLY?\p"
+	.string "Temos de partir para VERDANTURF\n"
+	.string "em breve…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "Hiya! Are you maybe…\n"
-	.string "A rookie Trainer?\p"
-	.string "Do you know what Pokémon Trainers\n"
-	.string "do when they reach a new town?\p"
-	.string "They first check what kind of Gym\n"
-	.string "is in the town.$"
+	.string "Oi! Será que você é…\n"
+	.string "um TREINADOR novato?\p"
+	.string "Sabe o que os TREINADORES\n"
+	.string "fazem numa cidade nova?\p"
+	.string "Primeiro veem que tipo de GINÁSIO\n"
+	.string "há na cidade.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "See? This is Petalburg City's Gym.$"
+	.string "Viu? O GINÁSIO de PETALBURG.$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "This is the Gym's sign. Look for it\n"
-	.string "whenever you're looking for a Gym.$"
+	.string "Esta é a placa do GINÁSIO. Procure\n"
+	.string "por ela quando procurar um GINÁSIO.$"
 
 PetalburgCity_Text_WaterReflection:
-	.string "My face is reflected in the water.\p"
-	.string "It's a shining grin full of hope…\p"
-	.string "Or it could be a look of somber silence\n"
-	.string "struggling with fear…\p"
-	.string "What do you see reflected in your face?$"
+	.string "Meu rosto se reflete na água.\p"
+	.string "Um sorriso cheio de esperança…\p"
+	.string "Ou talvez um silêncio sombrio,\n"
+	.string "lutando com o medo…\p"
+	.string "O que você vê no seu rosto?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Let's say you have six Pokémon.\n"
-	.string "If you catch another one…\p"
-	.string "It is automatically sent to a Storage\n"
-	.string "Box over a PC connection.$"
+	.string "Digamos que você tenha seis\n"
+	.string "Pokémon. Se pegar mais um…\p"
+	.string "Ele vai automaticamente para uma\n"
+	.string "CAIXA, pela conexão do PC.$"
 
 PetalburgCity_Text_GymSign:
-	.string "Petalburg City Pokémon Gym\n"
-	.string "Leader: Norman\l"
-	.string "“A man in pursuit of power!”$"
+	.string "GINÁSIO Pokémon de PETALBURG\n"
+	.string "Líder: NORMAN\l"
+	.string "“Um homem em busca de poder!”$"
 
 PetalburgCity_Text_CitySign:
-	.string "Petalburg City\n"
-	.string "“Where people mingle with nature.”$"
+	.string "CIDADE PETALBURG\n"
+	.string "“Onde o povo convive com a natureza.”$"
 
 PetalburgCity_Text_WallyHouseSign:
 	.string "Wally's House$"
