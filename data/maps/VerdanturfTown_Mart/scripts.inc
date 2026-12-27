@@ -39,20 +39,20 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "For any Pokémon match, X Special\n"
-	.string "is crucial.\p"
-	.string "It jacks up the power of some moves\n"
-	.string "even though it's only for one battle.$"
+	.string "Para qualquer batalha Pokémon, o\n"
+	.string "X Special é crucial.\p"
+	.string "Ele aumenta o poder de alguns golpes,\n"
+	.string "embora só por uma batalha.$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "They don't seem to sell any winning\n"
-	.string "strategy guides for the Battle Tent…\p"
-	.string "It seems one must rely on one's\n"
-	.string "own wits after all…$"
+	.string "Parece que não vendem guias de\n"
+	.string "estratégia da TENDA DE BATALHA…\p"
+	.string "Parece que é preciso confiar na\n"
+	.string "própria esperteza, afinal…$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
-	.string "The Nest Ball works better on\n"
-	.string "weakened Pokémon.\p"
-	.string "Verdanturf is the only place you can\n"
-	.string "buy it.$"
+	.string "A Nest Ball funciona melhor em\n"
+	.string "Pokémon enfraquecidos.\p"
+	.string "Verdanturf é o único lugar onde\n"
+	.string "você pode comprá-la.$"
 

@@ -43,32 +43,32 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which Contest are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any Contest, for example, a Cute\n"
-	.string "Contest, I don't think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "Pokémon better.$"
+	.string "Em qual CONTEST você vai entrar?\n"
+	.string "Quer um conselho?\p"
+	.string "Em qualquer CONTEST, por exemplo, um\n"
+	.string "CONTEST de Fofura, acho que não julgam\l"
+	.string "só a fofura na primeira rodada.\p"
+	.string "Você precisa pensar em formas de criar\n"
+	.string "Pokémon melhor.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my Pokémon to be cute.\p"
-	.string "I found out you can put Pokémon in\n"
-	.string "a Contest for cuteness!\p"
-	.string "I'm so glad I raised my Pokémon with\n"
-	.string "loving care…$"
+	.string "Criei meu Pokémon para ser fofo.\p"
+	.string "Descobri que dá para inscrever Pokémon\n"
+	.string "em um CONTEST de fofura!\p"
+	.string "Estou tão feliz por ter criado meu\n"
+	.string "Pokémon com carinho…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My Pokémon rules!\p"
-	.string "It's cool, tough yet beautiful, cute,\n"
-	.string "and smart. It's complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single Contest.$"
+	.string "Meu Pokémon é o máximo!\p"
+	.string "Ele é legal, durão mas belo, fofo\n"
+	.string "e inteligente. Ele é completo!\p"
+	.string "Posso muito bem buscar vitórias em\n"
+	.string "cada CONTEST.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "Pokémon Contests\n"
-	.string "Normal Rank Stage!$"
+	.string "CONTESTS Pokémon\n"
+	.string "Palco do Rank Normal!$"
 

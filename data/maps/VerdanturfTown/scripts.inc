@@ -62,64 +62,64 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel:
-	.string "My papa told me.\p"
-	.string "He says this tunnel is full of\n"
-	.string "timid Pokémon.\p"
-	.string "They get all scared of loud noise and\n"
-	.string "make a big uproar.\p"
-	.string "So they had to stop the big tunnel\n"
-	.string "project.\p"
-	.string "But there's one man. He's trying to dig\n"
-	.string "the tunnel by himself!$"
+	.string "Meu pai me contou.\p"
+	.string "Ele diz que este túnel está cheio de\n"
+	.string "Pokémon tímidos.\p"
+	.string "Eles se assustam com barulho alto e\n"
+	.string "fazem um grande alvoroço.\p"
+	.string "Então tiveram que parar o grande\n"
+	.string "projeto do túnel.\p"
+	.string "Mas há um homem tentando cavar\n"
+	.string "o túnel sozinho!$"
 
 VerdanturfTown_Text_ManDugTunnelForLove:
-	.string "There was a man who dug a tunnel for\n"
-	.string "a lady he loved.\p"
-	.string "I don't really get it, but hey!$"
+	.string "Havia um homem que cavou um túnel\n"
+	.string "para uma moça que ele amava.\p"
+	.string "Não entendo muito, mas tudo bem!$"
 
 VerdanturfTown_Text_AirCleanHere:
-	.string "The way the winds blow, volcanic ash\n"
-	.string "is never blown in this direction.\p"
-	.string "The air is clean and delicious here.\n"
-	.string "Living here should do wonders for even\l"
-	.string "frail and sickly people.$"
+	.string "Do jeito que os ventos sopram, cinzas\n"
+	.string "vulcânicas nunca vêm para cá.\p"
+	.string "O ar aqui é limpo e delicioso.\n"
+	.string "Morar aqui deve fazer maravilhas até\l"
+	.string "para pessoas frágeis e doentes.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "My Pokémon and I, we've been riding\n"
-	.string "a hot winning streak.\p"
-	.string "So I decided to make my Battle Tent\n"
-	.string "debut in this town.$"
+	.string "Meu Pokémon e eu estamos numa\n"
+	.string "série quente de vitórias.\p"
+	.string "Então decidi estrear na TENDA DE\n"
+	.string "BATALHA nesta cidade.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
-	.string "Did you see the cave next to the\n"
+	.string "Você viu a caverna ao lado do\n"
 	.string "Pokémon Mart?\p"
-	.string "There's a guy in there who's trying to\n"
-	.string "bust up boulders so he can bust out\l"
-	.string "through to the other side.\p"
-	.string "It'd be great if we could go through…\n"
-	.string "It'll make it easy to visit Rustboro.$"
+	.string "Há um cara lá tentando quebrar\n"
+	.string "pedras para atravessar até o outro\l"
+	.string "lado.\p"
+	.string "Seria ótimo poder passar…\n"
+	.string "Ficaria fácil visitar Rustboro.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
-	.string "That cave next to the Pokémon Mart\n"
-	.string "is now a tunnel to the other side.\p"
-	.string "It's great--it's easy to go shop for\n"
-	.string "new Devon products in Rustboro now.$"
+	.string "Aquela caverna ao lado do Pokémon\n"
+	.string "Mart virou um túnel para o outro lado.\p"
+	.string "É ótimo: agora é fácil comprar\n"
+	.string "produtos novos da Devon em Rustboro.$"
 
 VerdanturfTown_Text_TownSign:
 	.string "Verdanturf Town\p"
-	.string "“The windswept highlands with the\n"
-	.string "sweet fragrance of grass.”$"
+	.string "“As terras altas ventosas com a\n"
+	.string "doce fragrância da grama.”$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "Wanda's House$"
+	.string "Casa da Wanda$"
 
 VerdanturfTown_Text_BattleTentSign:
-	.string "Battle Tent Verdanturf Site\n"
-	.string "“Feast Your Eyes on Battles!”$"
+	.string "TENDA DE BATALHA Unidade Verdanturf\n"
+	.string "“Deleite os olhos com batalhas!”$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
 	.string "Rusturf Tunnel\n"
-	.string "“Linking Rustboro and Verdanturf\p"
-	.string "“The tunnel project has been\n"
-	.string "canceled.”$"
+	.string "“Ligando Rustboro e Verdanturf\p"
+	.string "“O projeto do túnel foi\n"
+	.string "cancelado.”$"
 
