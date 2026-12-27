@@ -41,93 +41,93 @@ MtPyre_2F_EventScript_Zander::
 	end
 
 MtPyre_2F_Text_MemoriesOfSkitty:
-	.string "Memories of my darling Skitty…\n"
-	.string "My eyes overflow thinking about it.$"
+	.string "Memórias da minha querida Skitty…\n"
+	.string "Meus olhos se enchem pensando nela.$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
-	.string "Ooch, ouch… There are holes in the\n"
-	.string "ground here and there.\p"
-	.string "I didn't notice and took a tumble from\n"
-	.string "the floor above.$"
+	.string "Ai, ai… Há buracos no chão aqui\n"
+	.string "e ali.\p"
+	.string "Não percebi e caí rolando do\n"
+	.string "andar de cima.$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for Pokémon?\n"
-	.string "You came along after me! You're rude!$"
+	.string "Ei! Você está procurando Pokémon?\n"
+	.string "Veio depois de mim! Que mal-educado!$"
 
 MtPyre_2F_Text_MarkDefeat:
-	.string "Ayieeeeh!\n"
-	.string "I'm sorry, forgive me, please!$"
+	.string "Ayyyy!\n"
+	.string "Desculpe, perdoe-me, por favor!$"
 
 MtPyre_2F_Text_MarkPostBattle:
-	.string "People don't come here often, so\n"
-	.string "I thought there'd be rare Pokémon.$"
+	.string "As pessoas não vem aqui muitas vezes,\n"
+	.string "então achei que haveria Pokémon raros.$"
 
 MtPyre_2F_Text_LukeIntro:
-	.string "Luke: We're here on a dare.\p"
-	.string "Heheh, if I show her how cool I am,\n"
-	.string "she'll fall for me. I know it!\p"
-	.string "I know! I'll cream you and show her\n"
-	.string "how cool I am!$"
+	.string "Luke: Viemos aqui por um desafio.\p"
+	.string "Heheh, se eu mostrar a ela o quanto\n"
+	.string "sou legal, ela vai me amar, eu sei!\p"
+	.string "Sei! Vou arrasar com você e mostrar\n"
+	.string "a ela o quanto sou legal!$"
 
 MtPyre_2F_Text_LukeDefeat:
-	.string "Luke: Whoopsie!$"
+	.string "Luke: Ops!$"
 
 MtPyre_2F_Text_LukePostBattle:
-	.string "Luke: Well, we lost but that's okay!\n"
-	.string "I'm right here by your side.\l"
-	.string "We'll make it through this dare!$"
+	.string "Luke: Bem, perdemos, mas tudo bem!\n"
+	.string "Estou bem aqui, ao seu lado.\l"
+	.string "Vamos superar esse desafio!$"
 
 MtPyre_2F_Text_LukeNotEnoughMons:
-	.string "Luke: If you want to take me on,\n"
-	.string "bring some more Pokémon.\p"
-	.string "If you don't, I won't be able to show\n"
-	.string "off to my girl how cool I am!$"
+	.string "Luke: Se quer me enfrentar,\n"
+	.string "traga mais Pokémon.\p"
+	.string "Se não, não vou conseguir me\n"
+	.string "exibir para a minha garota!$"
 
 MtPyre_2F_Text_DezIntro:
-	.string "Dez: I came here on a dare with my\n"
-	.string "boyfriend.\p"
-	.string "It's really scary, but I'm with my\n"
-	.string "boyfriend. It's okay.\p"
-	.string "I know! I'll get my boyfriend to look\n"
-	.string "cool by beating you!$"
+	.string "Dez: Vim aqui por um desafio com\n"
+	.string "meu namorado.\p"
+	.string "É muito assustador, mas estou com\n"
+	.string "meu namorado. Está tudo bem.\p"
+	.string "Sei! Vou deixar meu namorado\n"
+	.string "ficar legal ao te vencer!$"
 
 MtPyre_2F_Text_DezDefeat:
-	.string "Dez: Waaaah! I'm scared!$"
+	.string "Dez: Waaaah! Tenho medo!$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "Dez: We're lovey-dovey, so we don't\n"
-	.string "care if we lose!$"
+	.string "Dez: Somos muito apaixonados, então\n"
+	.string "não nos importamos de perder!$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
-	.string "Dez: If you want to challenge us, you\n"
-	.string "should bring at least two Pokémon.\p"
-	.string "My boyfriend's strong.\n"
-	.string "Just one Pokémon won't do at all.$"
+	.string "Dez: Se quer nos enfrentar, deve\n"
+	.string "trazer pelo menos dois Pokémon.\p"
+	.string "Meu namorado é forte.\n"
+	.string "Um Pokémon só não serve de nada.$"
 
 MtPyre_2F_Text_LeahIntro:
-	.string "You are an unfamiliar sight…\n"
-	.string "Depart before anything befalls you!$"
+	.string "Você é uma presença desconhecida…\n"
+	.string "Vá embora antes que algo lhe aconteça!$"
 
 MtPyre_2F_Text_LeahDefeat:
 	.string "Hmm…\n"
-	.string "You're durable.$"
+	.string "Você é resistente.$"
 
 MtPyre_2F_Text_LeahPostBattle:
-	.string "Our family has been Trainers here\n"
-	.string "since my great-grandmother's time…\p"
-	.string "It is my duty to protect this\n"
-	.string "mountain…$"
+	.string "Nossa família é de TREINADORES daqui\n"
+	.string "desde a época da minha bisavó…\p"
+	.string "É meu dever proteger esta\n"
+	.string "montanha…$"
 
 MtPyre_2F_Text_ZanderIntro:
 	.string "Kiyaaaaah!\n"
-	.string "I'm terrified!$"
+	.string "Estou apavorado!$"
 
 MtPyre_2F_Text_ZanderDefeat:
-	.string "Nooooooo!\n"
-	.string "I lost my wits!$"
+	.string "Noooooooo!\n"
+	.string "Perdi a razão!$"
 
 MtPyre_2F_Text_ZanderPostBattle:
-	.string "I get freaked out every time I see\n"
-	.string "anything move…\p"
-	.string "I shouldn't have come here to train…$"
+	.string "Fico apavorado toda vez que vejo\n"
+	.string "alguma coisa se mover…\p"
+	.string "Não deveria ter vindo treinar aqui…$"
 

@@ -27,42 +27,42 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "When I'm here…\n"
-	.string "A curious power flows into me…$"
+	.string "Quando estou aqui…\n"
+	.string "Um poder curioso flui para mim…$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "The power is ebbing away…$"
+	.string "O poder está se esvaindo…$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "Perhaps the power is from the spirits\n"
-	.string "of Pokémon in fitful sleep here…$"
+	.string "Talvez o poder venha dos espíritos\n"
+	.string "de Pokémon em sono inquieto aqui…$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "Fufufu… I lost the match, but…\n"
-	.string "I have this little ability…\p"
-	.string "Without ever laying my hands on\n"
-	.string "your PokéNav… Hiyah!$"
+	.string "Fufufu… Perdi a partida, mas…\n"
+	.string "Tenho esta pequena habilidade…\p"
+	.string "Sem nunca pôr as mãos no seu\n"
+	.string "PokéNav… Hiyah!$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "Behind you…\n"
-	.string "What is it…$"
+	.string "Atrás de você…\n"
+	.string "O que é…$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "Something faded away…$"
+	.string "Algo se dissipou…$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "The Pokémon at rest here…\n"
-	.string "Sometimes, they play…$"
+	.string "Os Pokémon que repousam aqui…\n"
+	.string "Às vezes, eles brincam…$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Have you lost your bearings?\n"
-	.string "Have no fear for I am here!$"
+	.string "Você perdeu a direção?\n"
+	.string "Não tenha medo, pois estou aqui!$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Weren't you lost?$"
+	.string "Não estava perdido?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "I had this feeling that a lost Trainer\n"
-	.string "would be panicked and easy to beat.\p"
-	.string "It's dirty and I won't try it again…$"
+	.string "Tinha a sensação de que um TREINADOR\n"
+	.string "perdido ficaria apavorado e fácil.\p"
+	.string "É sujo e não vou tentar de novo…$"
 
