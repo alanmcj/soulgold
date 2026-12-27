@@ -512,107 +512,107 @@ BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
 	.string "a lhe dar mais Pontos de Batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TreeckoDollDesc::
-	.string "A Treecko Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Treecko.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TorchicDollDesc::
-	.string "A Torchic Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Torchic.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MudkipDollDesc::
-	.string "A Mudkip Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Mudkip.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A Togepi Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Togepi.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A Meowth Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Meowth.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A Clefairy Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Clefairy.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A Ditto Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Ditto.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A Cyndaquil Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Cyndaquil.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A Chikorita Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Chikorita.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A Totodile Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Totodile.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco grande.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Raises the stat Attack of one\n"
+	.string "Aumenta o atributo Ataque de um\n"
 	.string "Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Raises the stat Sp. Atk of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Ataque Especial\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Raises the stat Defense of one\n"
+	.string "Aumenta o atributo Defesa de um\n"
 	.string "Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Raises the stat Sp. Def of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Defesa Especial\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Raises the stat Speed of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Velocidade\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the Hp of one Pokémon.$"
+	.string "Aumenta a Hp de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "Hp in battle.$"
+	.string "Um item de porte que restaura\n"
+	.string "gradualmente a Hp em batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Um item de porte que restaura\n"
+	.string "qualquer atributo reduzido.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Um item de porte que ocasionalmente\n"
+	.string "permite o primeiro ataque.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps Pokémon out\n"
-	.string "of infatuation.$"
+	.string "Um item de porte que tira o Pokémon\n"
+	.string "do encantamento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Um item de porte que lança um olhar\n"
+	.string "para reduzir a precisão.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Aumenta o poder de um movimento,\n"
+	.string "mas permite só esse movimento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Um item de porte que pode causar\n"
+	.string "vacilo quando o inimigo é atingido.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Um item de porte que ocasionalmente\n"
+	.string "evita o desmaio.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Um item de porte que aumenta a\n"
+	.string "taxa de golpe crítico.$"
 
 EventScript_DoWonderTrade::
 	goto_if_set FLAG_GARBAGEFLAG, EventScript_DoWonderTradeStartNoLimit
@@ -806,12 +806,12 @@ EventScript_DoWonderTrade_Text_FiveBadges:
 	.string "mais tarde.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a Smoochum print.$"
+	.string "Pôster grande com estampa de Smoochum.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A Smoochum cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma almofada de Smoochum.\n"
+	.string "Coloque-a num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A Smoochum Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Smoochum.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"

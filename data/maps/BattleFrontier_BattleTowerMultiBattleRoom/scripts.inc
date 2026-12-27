@@ -483,9 +483,9 @@ BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext:
 	.string "Dê o seu melhor!$"
 
 gText_LinkStandby3::
-	.string "Link standby…$"
+	.string "Esperando pelo parceiro…$"
 
 gText_YourPartnerHasRetired::
-	.string "Your partner has retired.\p"
-	.string "Your Battle Room challenge\n"
-	.string "will be canceled.$"
+	.string "Seu parceiro se retirou.\\p"
+	.string "Seu desafio da Sala de Batalha\\n"
+	.string "serrá cancelado.$"

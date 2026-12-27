@@ -135,7 +135,7 @@ BattlePyramid_Retire::
 
 @ Also used by Trainer Hill
 BattleFacility_TrainerBattle_PlaceholderText:
-	.string "This is a sample message.$"
+	.string "Esta é uma mensagem de exemplo.$"
 
 gText_BattlePyramidConfirmRest::
 	.string "Sua jornada na Pirâmide será\n"
