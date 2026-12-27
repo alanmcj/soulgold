@@ -914,435 +914,435 @@ SlateportCity_EventScript_BerryCrushRankingsSign::
 	end
 
 SlateportCity_Text_EnergyGuruSellWhatYouNeed:
-	.string "I'm the Energy Guru! I'll go for it and\n"
-	.string "sell you what you need!$"
+	.string "Sou o Guru da Energia! Vou com tudo e\n"
+	.string "te vendo o que você precisa!$"
 
 SlateportCity_Text_OhYourPokemon:
 	.string "Oh?\n"
-	.string "Your {STR_VAR_1}…$"
+	.string "Seu {STR_VAR_1}…$"
 
 SlateportCity_Text_PleaseGiveItThisEffortRibbon:
-	.string "Went for it stupendously!\p"
-	.string "As its reward, please give it this\n"
+	.string "Se esforçou tremendamente!\p"
+	.string "Como recompensa, dê a ele este\n"
 	.string "Effort Ribbon.$"
 
 SlateportCity_Text_ReceivedEffortRibbon:
-	.string "{PLAYER} received the Effort Ribbon.$"
+	.string "{PLAYER} recebeu o Effort Ribbon.$"
 
 SlateportCity_Text_PutEffortRibbonOnMon:
-	.string "{PLAYER} put the Effort Ribbon\n"
-	.string "on {STR_VAR_1}.$"
+	.string "{PLAYER} colocou o Effort Ribbon\n"
+	.string "em {STR_VAR_1}.$"
 
 SlateportCity_Text_GoForItLittleHarder:
-	.string "You have to go for it a little harder.\p"
-	.string "If you do, I'll give your Pokémon\n"
-	.string "something nice.$"
+	.string "Precisa se esforçar um pouco mais.\p"
+	.string "Se fizer isso, darei ao seu Pokémon\n"
+	.string "algo bem legal.$"
 
 SlateportCity_Text_EffortRibbonLooksGoodOnIt:
-	.string "Oh! Your {STR_VAR_1}, that Effort\n"
-	.string "Ribbon looks good on it!$"
+	.string "Oh! Seu {STR_VAR_1}, esse Effort\n"
+	.string "Ribbon fica bem nele!$"
 
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
-	.string "The light of the lighthouse reaches\n"
-	.string "dozens of miles away.\p"
-	.string "I wonder if it doesn't startle Pokémon\n"
-	.string "in the sea.$"
+	.string "A luz do farol alcança dezenas\n"
+	.string "de quilômetros de distância.\p"
+	.string "Será que ela não assusta os Pokémon\n"
+	.string "no mar?$"
 
 SlateportCity_Text_SeaweedFullOfLife:
-	.string "Ooh, look at this!\p"
-	.string "The seaweed you can get around these\n"
-	.string "parts is fresh and full of life.\p"
-	.string "Why, it looks like it can even rear up\n"
-	.string "and attack!$"
+	.string "Ooh, olha só isto!\p"
+	.string "As algas que dá para pegar por aqui\n"
+	.string "são frescas e cheias de vida.\p"
+	.string "Ora, parece que elas podem até se\n"
+	.string "erguer e atacar!$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
-	.string "Where the water is clean, the fruits\n"
-	.string "of bountiful harvest gather.\p"
-	.string "And where people gather, a market\n"
-	.string "soon starts.\p"
-	.string "That is how a town is born and grows.$"
+	.string "Onde a água é limpa, reúnem-se os\n"
+	.string "frutos de colheitas abundantes.\p"
+	.string "E onde as pessoas se reúnem, logo\n"
+	.string "começa um mercado.\p"
+	.string "É assim que uma cidade nasce e cresce.$"
 
 SlateportCity_Text_SlateportWonderfulPlace:
-	.string "Shopping where you can breathe the\n"
-	.string "scent of the ocean…\p"
-	.string "Slateport is such a wonderful place!$"
+	.string "Fazer compras respirando o cheiro\n"
+	.string "do oceano…\p"
+	.string "Slateport é um lugar maravilhoso!$"
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:
-	.string "If you put Dolls or Cushions on\n"
-	.string "the floor, they'll get dirty.\p"
-	.string "I'm going to buy some Bricks so my\n"
-	.string "Dolls and Cushions won't get dirty\l"
-	.string "when I leave them out.$"
+	.string "Se você colocar Dolls ou Cushions no\n"
+	.string "chão, eles vão sujar.\p"
+	.string "Vou comprar uns Bricks para meus\n"
+	.string "Dolls e Cushions não sujarem\l"
+	.string "quando eu os deixar expostos.$"
 
 SlateportCity_Text_GoingToCompeteInBattleTent:
-	.string "Wroooar! I'm going to compete in\n"
-	.string "the Battle Tent, too!\p"
-	.string "But before that, I need to catch\n"
-	.string "some Pokémon!$"
+	.string "Wroooar! Eu também vou competir na\n"
+	.string "Battle Tent!\p"
+	.string "Mas antes disso, preciso capturar\n"
+	.string "uns Pokémon!$"
 
 SlateportCity_Text_BushedHikingFromMauville:
-	.string "Whew… I'm just bushed…\p"
-	.string "I hiked over from Mauville City.\n"
-	.string "But, boy, this city's huge.\p"
-	.string "If I'd known this, I would've ridden\n"
-	.string "my Bike here.$"
+	.string "Ufa… Estou acabado…\p"
+	.string "Vim caminhando de Mauville City.\n"
+	.string "Mas, nossa, esta cidade é enorme.\p"
+	.string "Se eu soubesse, teria vindo de\n"
+	.string "Bike para cá.$"
 
 SlateportCity_Text_EveryoneCallsHimCaptStern:
-	.string "Stern, the fellow who built the\n"
-	.string "Museum, also happens to be the leader\l"
-	.string "of an undersea exploration team.\p"
-	.string "So, everyone calls him Capt. Stern.$"
+	.string "Stern, o cara que construiu o\n"
+	.string "Museu, também é o líder de uma\l"
+	.string "equipe de exploração submarina.\p"
+	.string "Por isso o chamam de Capt. Stern.$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
-	.string "What is that over there?\n"
-	.string "That long line…$"
+	.string "O que é aquilo ali?\n"
+	.string "Aquela fila enorme…$"
 
 SlateportCity_Text_VisitedMuseumOften:
-	.string "When I was a child, I visited\n"
-	.string "the Museum often.\p"
-	.string "I used to dream about the mysteries of\n"
-	.string "the sea after seeing the exhibits.$"
+	.string "Quando eu era criança, visitava\n"
+	.string "o Museu com frequência.\p"
+	.string "Eu sonhava com os mistérios do mar\n"
+	.string "depois de ver as exibições.$"
 
 SlateportCity_Text_QuitPushing:
-	.string "Hey, there! Quit pushing!\n"
-	.string "This is the line, can't you see?$"
+	.string "Ei, você aí! Para de empurrar!\n"
+	.string "Esta é a fila, não está vendo?$"
 
 SlateportCity_Text_AquaHasPolicy:
-	.string "Team Aqua has a policy of\n"
-	.string "assembling and dispersing at\l"
-	.string "the operation site.$"
+	.string "A Team Aqua tem a política de se\n"
+	.string "reunir e se dispersar no\l"
+	.string "local da operação.$"
 
 SlateportCity_Text_BossIsBrilliant:
-	.string "Our Boss is brilliant.\p"
-	.string "What would he want to do with\n"
-	.string "a Museum now?$"
+	.string "Nosso Chefe é brilhante.\p"
+	.string "O que ele iria querer com um\n"
+	.string "Museu agora?$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
-	.string "What's the new scheme, I wonder?\p"
-	.string "Our Boss is scary when he's mad, so\n"
-	.string "I'd better not screw things up…$"
+	.string "Qual será o novo plano?\p"
+	.string "Nosso Chefe é assustador quando fica\n"
+	.string "bravo, então é melhor eu não errar…$"
 
 SlateportCity_Text_ShouldTakeItAll:
-	.string "If there's something we need in\n"
-	.string "the Museum, we should take it all!$"
+	.string "Se houver algo de que precisamos no\n"
+	.string "Museu, devemos pegar tudo!$"
 
 SlateportCity_Text_DontButtIn:
-	.string "Hey, you there!\n"
-	.string "Don't butt in!$"
+	.string "Ei, você aí!\n"
+	.string "Não se intrometa!$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
-	.string "A long line, huh?\p"
-	.string "It reminds me of the times I lined up to\n"
-	.string "buy smash-hit games…$"
+	.string "Uma fila enorme, hein?\p"
+	.string "Me lembra das vezes em que entrei na\n"
+	.string "fila para comprar jogos de sucesso…$"
 
 SlateportCity_Text_WhyAreWeLiningUp:
-	.string "Why are we even lining up and paying?\n"
-	.string "We should just march in!$"
+	.string "Por que estamos na fila e pagando?\n"
+	.string "Deveríamos só entrar marchando!$"
 
 SlateportCity_Text_WhatDoYouWant:
-	.string "What?\n"
-	.string "What do you want?$"
+	.string "O quê?\n"
+	.string "O que você quer?$"
 
 SlateportCity_Text_IllReadSignForYou:
-	.string "You want to read this sign?\n"
-	.string "I'll read it for you!$"
+	.string "Quer ler esta placa?\n"
+	.string "Eu leio para você!$"
 
 SlateportCity_Text_SaysSomethingLikeSeaIsEndless:
-	.string "Let's see…\p"
-	.string "Um… I think it says something like\n"
-	.string "“the life in the sea is endless.”\p"
-	.string "Yup, I'm pretty sure that's what\n"
-	.string "it says.$"
+	.string "Vamos ver…\p"
+	.string "Hmm… Acho que diz algo como\n"
+	.string "“a vida no mar é infinita.”\p"
+	.string "É, tenho quase certeza de que é\n"
+	.string "isso que diz.$"
 
 SlateportCity_Text_ShouldveBroughtMyGameBoy:
 	.string "Grumble…\p"
-	.string "I should've brought my Game Boy\n"
-	.string "Advance so I wouldn't get bored in line…\p"
+	.string "Eu deveria ter trazido meu Game Boy\n"
+	.string "Advance para não entediar na fila…\p"
 	.string "Grumble…$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "When this operation's over, I'll take\n"
-	.string "you to a hot spring spa!\p"
-	.string "That's what our leader said.\n"
-	.string "I can't wait!$"
+	.string "Quando esta operação acabar, vou te\n"
+	.string "levar a um spa de águas termais!\p"
+	.string "Foi o que nosso líder disse.\n"
+	.string "Mal posso esperar!$"
 
 SlateportCity_Text_SeaIsSoWet:
-	.string "The sea is just so vast…\p"
-	.string "Could the sea have been made by\n"
-	.string "the tears shed by Pokémon?$"
+	.string "O mar é tão vasto…\p"
+	.string "Será que o mar foi feito das\n"
+	.string "lágrimas derramadas pelos Pokémon?$"
 
 SlateportCity_Text_SinkOldBoats:
-	.string "Do you know what they do with old\n"
-	.string "ships that become too creaky to sail?\p"
-	.string "They sink them in the sea so they\n"
-	.string "become habitats for Pokémon.$"
+	.string "Você sabe o que fazem com navios\n"
+	.string "velhos, gastos demais para navegar?\p"
+	.string "Eles os afundam no mar para virarem\n"
+	.string "habitats para Pokémon.$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "Whenever I visit here, I get carried\n"
-	.string "away and buy too much.$"
+	.string "Sempre que venho aqui, me empolgo\n"
+	.string "e compro demais.$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
-	.string "If you want to change your Pokémon's\n"
-	.string "nickname, you'll have to get the Name\l"
-	.string "Rater to help you.$"
+	.string "Se quiser mudar o apelido do seu\n"
+	.string "Pokémon, terá que pedir ajuda ao\l"
+	.string "Avaliador de Nomes.$"
 
 SlateportCity_Text_CantChangeTradeMonName:
-	.string "Any Pokémon you get in a trade,\n"
-	.string "you can't change its nickname.\p"
-	.string "The original Trainer's love for that\n"
-	.string "Pokémon is in the nickname.$"
+	.string "Qualquer Pokémon que você recebe em\n"
+	.string "troca, não dá para mudar o apelido.\p"
+	.string "O amor do TREINADOR original por\n"
+	.string "aquele Pokémon está no apelido.$"
 
 SlateportCity_Text_BattleTentBuiltRecently:
-	.string "Recently, a Battle Tent was built\n"
-	.string "in Slateport.\p"
-	.string "Gyms are fun, but the Battle Tent's\n"
-	.string "awesome in its own way.\p"
-	.string "You should go find tough Pokémon\n"
-	.string "for the Battle Tent!$"
+	.string "Recentemente, uma Battle Tent foi\n"
+	.string "construída em Slateport.\p"
+	.string "Ginásios são divertidos, mas a Battle\n"
+	.string "Tent é incrível do seu jeito.\p"
+	.string "Você deveria procurar Pokémon fortes\n"
+	.string "para a Battle Tent!$"
 
 SlateportCity_Text_CaptSternBeingInterviewed:
-	.string "I was hoping that it was a famous star\n"
-	.string "so I could get an autograph.\p"
-	.string "But who's that being interviewed?\n"
-	.string "Isn't that Capt. Stern?$"
+	.string "Eu esperava que fosse uma estrela\n"
+	.string "famosa, para pegar um autógrafo.\p"
+	.string "Mas quem está sendo entrevistado?\n"
+	.string "Não é o Capt. Stern?$"
 
 SlateportCity_Text_InterviewerSoCool:
-	.string "That lady interviewer is so cool\n"
-	.string "and pretty.\p"
-	.string "When I grow up, I'm going to be\n"
-	.string "an international journalist!$"
+	.string "Aquela repórter é tão legal\n"
+	.string "e bonita.\p"
+	.string "Quando eu crescer, vou ser uma\n"
+	.string "jornalista internacional!$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "Capt. Stern says they discovered\n"
-	.string "something at the bottom of the sea.\p"
-	.string "I wonder what it is?\n"
-	.string "What could it be?$"
+	.string "O Capt. Stern diz que descobriram\n"
+	.string "algo no fundo do mar.\p"
+	.string "Será o que é?\n"
+	.string "O que pode ser?$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
-	.string "What's going on here?\p"
-	.string "Did the good Captain come back with\n"
-	.string "a big fish from the ocean floor?$"
+	.string "O que está acontecendo aqui?\p"
+	.string "O bom Capitão voltou com um peixe\n"
+	.string "enorme do fundo do oceano?$"
 
 SlateportCity_Text_AmIOnTV:
-	.string "Hey! Are you watching?\n"
-	.string "Am I on TV?$"
+	.string "Ei! Vocês estão vendo?\n"
+	.string "Estou na TV?$"
 
 SlateportCity_Text_CaptainsACelebrity:
-	.string "A TV interview! Here!\n"
-	.string "The Captain's a celebrity!$"
+	.string "Uma entrevista de TV! Aqui!\n"
+	.string "O Capitão é uma celebridade!$"
 
 SlateportCity_Text_BigSmileForCamera:
-	.string "Ty: Okay, Capt. Stern, a big smile\n"
-	.string "for the camera!$"
+	.string "Ty: Certo, Capt. Stern, um sorrisão\n"
+	.string "para a câmera!$"
 
 SlateportCity_Text_MostInvaluableExperience:
-	.string "Gabby: I see, I see. You've had a most\n"
-	.string "invaluable experience…$"
+	.string "Gabby: Entendo, entendo. Você teve uma\n"
+	.string "experiência inestimável…$"
 
 SlateportCity_Text_SternMoveAheadWithExploration:
-	.string "Capt. Stern: Yes, indeed. We intend to\n"
-	.string "move ahead with our exploration.$"
+	.string "Capt. Stern: Sim, de fato. Pretendemos\n"
+	.string "seguir em frente com a exploração.$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
-	.string "Gabby: That's wonderful, Capt. Stern!\n"
-	.string "Thank you for taking the time from\l"
-	.string "your busy schedule to talk to us.\p"
-	.string "We hope we can interview you again\n"
-	.string "with news of more discoveries!$"
+	.string "Gabby: Que maravilha, Capt. Stern!\n"
+	.string "Obrigada por tirar um tempo da sua\l"
+	.string "agenda cheia para falar conosco.\p"
+	.string "Esperamos entrevistá-lo de novo com\n"
+	.string "notícias de mais descobertas!$"
 
 SlateportCity_Text_SternWhewFirstInterview:
-	.string "Capt. Stern: Whew…\p"
-	.string "That was my first time to be filmed for\n"
-	.string "TV. That was nerve-wracking.$"
+	.string "Capt. Stern: Ufa…\p"
+	.string "Foi minha primeira vez sendo filmado\n"
+	.string "para a TV. Foi de dar nervoso.$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
 	.string "Oh! {PLAYER}{KUN}!\n"
-	.string "You're looking great!\p"
-	.string "We made a huge discovery on our last\n"
-	.string "seafloor exploration.\p"
-	.string "We found an underwater cavern on\n"
-	.string "Route 128.\p"
-	.string "We think it's the habitat of a Pokémon\n"
-	.string "that's said to have been long extinct.$"
+	.string "Você está ótimo!\p"
+	.string "Fizemos uma descoberta enorme na nossa\n"
+	.string "última exploração do fundo do mar.\p"
+	.string "Encontramos uma caverna submarina na\n"
+	.string "ROTA 128.\p"
+	.string "Achamos que é o habitat de um Pokémon\n"
+	.string "dito extinto há muito tempo.$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
 	.string "Fufufu…\n"
-	.string "Capt. Stern, I presume.\p"
-	.string "We of Team Aqua will assume\n"
-	.string "control of your submarine!\p"
-	.string "Your objections are meaningless!\n"
-	.string "We expect your total cooperation!\p"
+	.string "Capt. Stern, presumo.\p"
+	.string "Nós, da Team Aqua, assumiremos o\n"
+	.string "controle do seu submarino!\p"
+	.string "Suas objeções não significam nada!\n"
+	.string "Esperamos sua total cooperação!\p"
 	.string "Fufufu…\n"
-	.string "Just watch and learn what Team\l"
-	.string "Aqua has planned!$"
+	.string "Só observe e aprenda o que a Team\l"
+	.string "Aqua planejou!$"
 
 SlateportCity_Text_SternWhatWasAllThat:
-	.string "Capt. Stern: What was that all about?\p"
-	.string "It sounded like someone using\n"
-	.string "a megaphone…\p"
-	.string "Where did it come from?$"
+	.string "Capt. Stern: O que foi tudo isso?\p"
+	.string "Parecia alguém usando\n"
+	.string "um megafone…\p"
+	.string "De onde veio isso?$"
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
-	.string "It's from the Harbor!\p"
-	.string "The submarine!\n"
-	.string "They're trying to take it!$"
+	.string "É do Porto!\p"
+	.string "O submarino!\n"
+	.string "Eles estão tentando pegá-lo!$"
 
 SlateportCity_Text_PleaseComeWithMe:
 	.string "{PLAYER}{KUN}!\n"
-	.string "Please, come with me!$"
+	.string "Por favor, venha comigo!$"
 
 SlateportCity_Text_BattleTentSign:
-	.string "Battle Tent Slateport Site\n"
-	.string "“Find it! The ultimate Pokémon!”$"
+	.string "Battle Tent de Slateport\n"
+	.string "“Encontre-o! O Pokémon definitivo!”$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
-	.string "Stern's Shipyard\p"
-	.string "“Wanted: A sailor capable of sailing\n"
-	.string "in all currents.”$"
+	.string "Estaleiro do Stern\p"
+	.string "“Procura-se: um marinheiro capaz de\n"
+	.string "navegar em todas as correntes.”$"
 
 SlateportCity_Text_SternsShipyardNearsCompletion:
-	.string "Stern's Shipyard\p"
-	.string "“The ferry S.S. Tidal nears\n"
-	.string "completion for serving the ports of\l"
-	.string "Slateport and Lilycove.”$"
+	.string "Estaleiro do Stern\p"
+	.string "“A balsa S.S. Tidal está quase pronta\n"
+	.string "para atender os portos de\l"
+	.string "Slateport e Lilycove.”$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:
-	.string "Stern's Shipyard\p"
-	.string "“Boarding of the Slateport-Lilycove\n"
-	.string "ferry S.S. Tidal is handled at the\l"
-	.string "Harbor.”$"
+	.string "Estaleiro do Stern\p"
+	.string "“O embarque da balsa S.S. Tidal, da\n"
+	.string "linha Slateport-Lilycove, é feito no\l"
+	.string "Porto.”$"
 
 SlateportCity_Text_PokemonFanClubSign:
 	.string "Pokémon Fan Club\n"
-	.string "“Calling all fans of Pokémon!”$"
+	.string "“Chamando todos os fãs de Pokémon!”$"
 
 SlateportCity_Text_OceanicMuseumSign:
-	.string "“The endless sea sustains\n"
-	.string "all life.”\p"
-	.string "Oceanic Museum$"
+	.string "“O mar infinito sustenta\n"
+	.string "toda a vida.”\p"
+	.string "Museu Oceanic$"
 
 SlateportCity_Text_CitySign:
 	.string "Slateport City\p"
-	.string "“The port where people and Pokémon\n"
-	.string "cross paths.”$"
+	.string "“O porto onde pessoas e Pokémon\n"
+	.string "cruzam caminhos.”$"
 
 SlateportCity_Text_MarketSign:
-	.string "Slateport Market\n"
-	.string "“Unique items found nowhere else!”$"
+	.string "Mercado de Slateport\n"
+	.string "“Itens únicos, só encontrados aqui!”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
-	.string "Slateport Harbor\p"
-	.string "“The ferry S.S. Tidal is under\n"
-	.string "construction in the Shipyard.\p"
-	.string "“Service is scheduled to begin\n"
-	.string "shortly.”$"
+	.string "Porto de Slateport\p"
+	.string "“A balsa S.S. Tidal está em\n"
+	.string "construção no Estaleiro.\p"
+	.string "“O serviço deve começar\n"
+	.string "em breve.”$"
 
 SlateportCity_Text_HarborSign:
-	.string "Slateport Harbor\p"
-	.string "“Enjoy a delightful cruise on\n"
-	.string "the ferry S.S. Tidal.”$"
+	.string "Porto de Slateport\p"
+	.string "“Aproveite um cruzeiro delicioso na\n"
+	.string "balsa S.S. Tidal.”$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "Name Rater's House\n"
-	.string "“Pokémon nicknames rated.”$"
+	.string "Casa do Avaliador de Nomes\n"
+	.string "“Apelidos de Pokémon avaliados.”$"
 
 SlateportCity_Text_ExplainBerries:
-	.string "If a wild Pokémon gets hurt, it heals\n"
-	.string "itself by chewing on Berries.\p"
-	.string "Did you know that?\p"
-	.string "Somebody saw that and got the idea\n"
-	.string "of making medicine from Berries.\p"
-	.string "Did you know that?\p"
-	.string "To turn Berries into medicine,\n"
-	.string "they must be crushed into powder.\p"
-	.string "Did you know that?\p"
-	.string "You seem to have an interest\n"
-	.string "in Berries!\p"
-	.string "I've got something good for someone\n"
-	.string "like you.$"
+	.string "Se um Pokémon selvagem se machuca, ele\n"
+	.string "se cura mastigando Berries.\p"
+	.string "Você sabia disso?\p"
+	.string "Alguém viu isso e teve a ideia de\n"
+	.string "fazer remédio com Berries.\p"
+	.string "Você sabia disso?\p"
+	.string "Para transformar Berries em remédio,\n"
+	.string "elas precisam ser moídas até virar pó.\p"
+	.string "Você sabia disso?\p"
+	.string "Você parece ter interesse\n"
+	.string "em Berries!\p"
+	.string "Tenho algo bom para alguém\n"
+	.string "como você.$"
 
 SlateportCity_Text_ExplainBerryPowder:
-	.string "I recently had machines installed at\n"
-	.string "Pokémon Centers for crushing Berries.\p"
-	.string "The Berry Crush machines are at\n"
-	.string "the Direct Corner upstairs.\p"
-	.string "Did you know?\p"
-	.string "Could you make Berry Powder for\n"
-	.string "me using those machines?\p"
-	.string "I can make you all sorts of medicine\n"
-	.string "if you bring me lots of Berry Powder.$"
+	.string "Recentemente, instalei máquinas nos\n"
+	.string "Centros Pokémon para moer Berries.\p"
+	.string "As máquinas Berry Crush ficam no\n"
+	.string "Direct Corner, no andar de cima.\p"
+	.string "Você sabia?\p"
+	.string "Você poderia fazer Berry Powder para\n"
+	.string "mim usando essas máquinas?\p"
+	.string "Posso fazer todo tipo de remédio se\n"
+	.string "você me trouxer muito Berry Powder.$"
 
 SlateportCity_Text_BroughtMeSomeBerryPowder:
-	.string "Have you brought me some\n"
+	.string "Você me trouxe um pouco de\n"
 	.string "Berry Powder?$"
 
 SlateportCity_Text_ExchangeWhatWithIt:
-	.string "What would you like to exchange\n"
-	.string "it with?$"
+	.string "O que você gostaria de trocar\n"
+	.string "por ele?$"
 
 SlateportCity_Text_ExchangeBerryPowderForItem:
-	.string "Okay, you want to exchange your\n"
-	.string "Berry Powder for one {STR_VAR_1}?$"
+	.string "Certo, você quer trocar seu\n"
+	.string "Berry Powder por um {STR_VAR_1}?$"
 
 SlateportCity_Text_DontHaveEnoughBerryPowder:
-	.string "Oh, dear. You don't have enough\n"
-	.string "Berry Powder.$"
+	.string "Oh, meu Deus. Você não tem Berry\n"
+	.string "Powder suficiente.$"
 
 SlateportCity_Text_FineBerryPowderTradeSomethingElse:
-	.string "This is fine Berry Powder.\n"
-	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more of your\n"
-	.string "Berry Powder for something else?$"
+	.string "Este é um Berry Powder de qualidade.\n"
+	.string "Ele renderá um remédio excelente.\p"
+	.string "Gostaria de trocar mais do seu Berry\n"
+	.string "Powder por outra coisa?$"
 
 SlateportCity_Text_WhenYouGetMoreBringItToMe:
-	.string "Okay! When you get some more\n"
-	.string "Berry Powder, bring it to me, please!$"
+	.string "Certo! Quando conseguir mais Berry\n"
+	.string "Powder, traga para mim, por favor!$"
 
 SlateportCity_Text_ComeBackToTradeBerryPowder:
-	.string "Come back if you'd like to trade your\n"
-	.string "Berry Powder for some medicine.\p"
-	.string "I'm always running a bazaar here.\p"
-	.string "Did you know?$"
+	.string "Volte se quiser trocar seu Berry\n"
+	.string "Powder por algum remédio.\p"
+	.string "Estou sempre com uma barraca aqui.\p"
+	.string "Você sabia?$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "Scott: Huh?\n"
-	.string "I'm sure I met you somewhere before.\p"
-	.string "Have I introduced myself to you?\n"
-	.string "If not, my name's Scott.\p"
-	.string "I just saw Team Aqua run away from\n"
-	.string "here like they were stung.\p"
-	.string "Let me guess--you drove them away?$"
+	.string "Scott: Hã?\n"
+	.string "Certeza de que já te vi por aí.\p"
+	.string "Eu já me apresentei para você?\n"
+	.string "Se não, meu nome é Scott.\p"
+	.string "Acabei de ver a Team Aqua fugir daqui\n"
+	.string "como se tivesse sido picada.\p"
+	.string "Deixa eu adivinhar--você os expulsou?$"
 
 SlateportCity_Text_MaybeThisTrainer:
 	.string "Scott: Hmm…\n"
-	.string "Maybe, just maybe, this Trainer…$"
+	.string "Talvez, só talvez, este TREINADOR…$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "Scott: All right! I think you're going\n"
-	.string "to become a good friend.\p"
-	.string "So, let's register each other in our\n"
-	.string "PokéNavs.\p"
+	.string "Scott: Certo! Acho que você vai se\n"
+	.string "tornar um bom amigo.\p"
+	.string "Então, vamos nos cadastrar um no\n"
+	.string "POKéNAV do outro.\p"
 	.string "… … … … … …$"
 
 SlateportCity_Text_RegisteredScott:
-	.string "Registered this Scott person\n"
-	.string "in the PokéNav.$"
+	.string "Cadastrou esse tal de Scott\n"
+	.string "no POKéNAV.$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "Scott: What I'd like to do is tag along\n"
-	.string "with you, but I do want to keep an eye\l"
-	.string "on the talents of other people, too.\p"
-	.string "So, I'll be off to roam other towns\n"
-	.string "a bit more.\p"
-	.string "Be seeing you, {PLAYER}{KUN}!$"
+	.string "Scott: Eu gostaria de te acompanhar,\n"
+	.string "mas também quero ficar de olho nos\l"
+	.string "talentos de outras pessoas.\p"
+	.string "Então, vou vagar por outras cidades\n"
+	.string "um pouco mais.\p"
+	.string "Até logo, {PLAYER}{KUN}!$"
 
 SlateportCity_Text_TakingBattleTentChallenge:
-	.string "Scott: Oh, hey!\n"
-	.string "If it isn't {PLAYER}{KUN}!\p"
-	.string "{PLAYER}{KUN}, let me guess--you're going\n"
-	.string "to take the Battle Tent challenge?\p"
-	.string "Yeah! That's a good idea!\n"
-	.string "That's a really great idea!\p"
-	.string "After all, a tough Trainer is\n"
-	.string "the perfect fit for the Battle Tent!\p"
-	.string "Give it your best effort!$"
+	.string "Scott: Oh, ei!\n"
+	.string "Se não é {PLAYER}{KUN}!\p"
+	.string "{PLAYER}{KUN}, adivinha--vai\n"
+	.string "encarar o desafio da Battle Tent?\p"
+	.string "É! Isso é uma boa ideia!\n"
+	.string "Isso é uma ideia realmente ótima!\p"
+	.string "Afinal, um TREINADOR forte é\n"
+	.string "perfeito para a Battle Tent!\p"
+	.string "Dê o seu melhor!$"

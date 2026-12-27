@@ -222,156 +222,156 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-	.string "Welcome to the Oceanic Museum.\p"
-	.string "The entrance fee is ¥50.\n"
-	.string "Would you like to enter?$"
+	.string "Bem-vindo ao Museu Oceanic.\p"
+	.string "A entrada custa ¥50.\n"
+	.string "Você gostaria de entrar?$"
 
 SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
-	.string "Please enjoy yourself.$"
+	.string "Aproveite a visita.$"
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
-	.string "Oh? I'm sorry, but you don't seem to\n"
-	.string "have enough money.$"
+	.string "Oh? Sinto muito, mas parece que você\n"
+	.string "não tem dinheiro suficiente.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "Oh? You're with that group that\n"
-	.string "went in earlier?\p"
-	.string "You're the only one who's late.\n"
-	.string "You'd better go catch up to them!$"
+	.string "Oh? Você está com aquele grupo que\n"
+	.string "entrou mais cedo?\p"
+	.string "Você é o único atrasado.\n"
+	.string "Melhor ir atrás deles!$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "We, Team Aqua, exist for the good\n"
-	.string "of all!$"
+	.string "Nós, da Team Aqua, existimos para\n"
+	.string "o bem de todos!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-	.string "We were told to assemble here,\n"
-	.string "so we did, but…\p"
-	.string "Our Boss, the linchpin, isn't here.$"
+	.string "Mandaram a gente se reunir aqui,\n"
+	.string "então viemos, mas…\p"
+	.string "Nosso Chefe, a peça-chave, não veio.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-	.string "If I ripped off the stuff here,\n"
-	.string "would it make me rich?$"
+	.string "Se eu roubasse as coisas daqui,\n"
+	.string "ficaria rico?$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-	.string "What I learn here, I can put to use on\n"
-	.string "nefarious deeds…$"
+	.string "O que eu aprender aqui, posso usar\n"
+	.string "em atos nefastos…$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "If our goons didn't bungle things\n"
-	.string "in Rustboro, we wouldn't be here!$"
+	.string "Se os capangas não tivessem errado\n"
+	.string "em Rustboro, não estaríamos aqui!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "I didn't have ¥50, so it took a long\n"
-	.string "time getting by the receptionist.$"
+	.string "Eu não tinha ¥50, então demorei\n"
+	.string "para passar pela recepcionista.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
-	.string "I want to learn about the sea and\n"
-	.string "use that knowledge for battling.$"
+	.string "Quero aprender sobre o mar e usar\n"
+	.string "esse conhecimento em batalhas.$"
 
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
-	.string "I get all giddy and gooey when\n"
-	.string "I see the sea!\p"
-	.string "For me, Capt. Stern is the number\n"
-	.string "one role model!$"
+	.string "Fico todo animado e derretido quando\n"
+	.string "vejo o mar!\p"
+	.string "Para mim, o Capt. Stern é o maior\n"
+	.string "exemplo de todos!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "The sea is vast without end, and\n"
-	.string "infinitely deep…\p"
-	.string "There must be many Pokémon that\n"
-	.string "we don't know about.$"
+	.string "O mar é vasto, sem fim, e\n"
+	.string "infinitamente profundo…\p"
+	.string "Deve haver muitos Pokémon que\n"
+	.string "a gente ainda não conhece.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-	.string "I want a sea Pokémon.\p"
-	.string "I think it would feel cool and nice\n"
-	.string "to hug.$"
+	.string "Eu quero um Pokémon do mar.\p"
+	.string "Acho que seria fresquinho e gostoso\n"
+	.string "de abraçar.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
 	.string "Aiyeeeh!\n"
-	.string "What are you doing here?\p"
-	.string "Me? I'm the Team Aqua member\n"
-	.string "you thumped before, remember?\l"
-	.string "Back in Rusturf Tunnel?\p"
-	.string "Here, take this!\n"
-	.string "You have to forgive me!$"
+	.string "O que você está fazendo aqui?\p"
+	.string "Eu? Sou o membro da Team Aqua que\n"
+	.string "você detonou antes, lembra?\l"
+	.string "Lá no Rusturf Tunnel?\p"
+	.string "Aqui, pega isso!\n"
+	.string "Você tem que me perdoar!$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-	.string "That TM, it suits you more than it\n"
-	.string "does me.\p"
-	.string "Hope I never see you again!\n"
+	.string "Aquele TM combina mais com você\n"
+	.string "do que comigo.\p"
+	.string "Espero nunca mais te ver!\n"
 	.string "Wahahaha!$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-	.string "Awww, come on!\n"
-	.string "You have to take this and let me go!$"
+	.string "Awww, qual é!\n"
+	.string "Pega isso e me deixa ir, vai!$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
-	.string "A blue fluid is spiraling inside\n"
-	.string "a glass vessel.\p"
-	.string "“This is an experiment to create a\n"
-	.string "Whirlpool artificially using wind.”$"
+	.string "Um fluido azul gira em espiral\n"
+	.string "dentro de um recipiente de vidro.\p"
+	.string "“Este é um experimento para criar um\n"
+	.string "Whirlpool artificialmente com vento.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
-	.string "A red ball is bobbing up and down\n"
-	.string "inside a glass vessel.\p"
-	.string "“This is an experiment simulating a\n"
-	.string "Waterfall using the ball's buoyancy.”$"
+	.string "Uma bola vermelha sobe e desce\n"
+	.string "dentro de um recipiente de vidro.\p"
+	.string "“Este é um experimento que simula uma\n"
+	.string "Waterfall usando o empuxo da bola.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
-	.string "It's a sample of soil from the ocean\n"
-	.string "floor.\p"
-	.string "“Over many years, the remains of\n"
-	.string "life-forms settle at the bottom of\l"
-	.string "the sea, making sedimentary layers.\p"
-	.string "“By analyzing these layers, the\n"
-	.string "ancient past is revealed.”$"
+	.string "É uma amostra de solo do fundo\n"
+	.string "do oceano.\p"
+	.string "“Ao longo de muitos anos, restos de\n"
+	.string "formas de vida se depositam no fundo\l"
+	.string "do mar, formando camadas sedimentares.\p"
+	.string "“Analisando essas camadas, o\n"
+	.string "passado antigo é revelado.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
-	.string "It's a sample of beach sand.\p"
-	.string "“Stones from mountains are washed\n"
-	.string "down by rivers where they are\l"
-	.string "chipped and ground down.\p"
-	.string "“They are reduced to grains and end\n"
-	.string "up as sand on beaches.”$"
+	.string "É uma amostra de areia de praia.\p"
+	.string "“Pedras das montanhas são levadas\n"
+	.string "pelos rios, onde são lascadas e\l"
+	.string "moídas.\p"
+	.string "“Elas se reduzem a grãos e acabam\n"
+	.string "virando areia nas praias.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-	.string "“Oceanic Minifact 1\n"
-	.string "Why is seawater blue?\p"
-	.string "“Light is composed of many colors.\p"
-	.string "“When light passes through water,\n"
-	.string "most kinds of light lose color.\p"
-	.string "“However, blue light retains its\n"
-	.string "color, making the sea appear blue.”$"
+	.string "“Minifato Oceânico 1\n"
+	.string "Por que a água do mar é azul?\p"
+	.string "“A luz é composta de muitas cores.\p"
+	.string "“Quando a luz passa pela água,\n"
+	.string "a maioria dos tipos perde a cor.\p"
+	.string "“Porém, a luz azul mantém sua cor,\n"
+	.string "fazendo o mar parecer azul.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-	.string "“Oceanic Minifact 2\n"
-	.string "Why is the sea salty?\p"
-	.string "“Seawater contains dissolved salt in\n"
-	.string "the form of sodium and chlorine ions.\p"
-	.string "“These ions leech out of rocks\n"
-	.string "and are carried out to sea by rain.\p"
-	.string "“The concentration of dissolved salt\n"
-	.string "makes the sea salty.”$"
+	.string "“Minifato Oceânico 2\n"
+	.string "Por que o mar é salgado?\p"
+	.string "“A água do mar tem sal dissolvido na\n"
+	.string "forma de íons de sódio e cloro.\p"
+	.string "“Esses íons saem das rochas e são\n"
+	.string "levados ao mar pela chuva.\p"
+	.string "“A concentração de sal dissolvido\n"
+	.string "deixa o mar salgado.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-	.string "“Oceanic Minifact 3\n"
-	.string "Which is bigger? The sea or land?\p"
-	.string "“The sea covers about 70% of\n"
-	.string "the planet, and the rest is land.\p"
-	.string "“The sea is therefore more than twice\n"
-	.string "the size of land.”$"
+	.string "“Minifato Oceânico 3\n"
+	.string "O que é maior? O mar ou a terra?\p"
+	.string "“O mar cobre cerca de 70% do\n"
+	.string "planeta, e o resto é terra.\p"
+	.string "“Portanto, o mar tem mais que o dobro\n"
+	.string "do tamanho da terra.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
-	.string "It's a fossil with wavy ridges on it.\p"
-	.string "“Soil on the ocean floor gets scoured\n"
-	.string "by the tide.\p"
-	.string "“The flowing seawater marks the soil\n"
-	.string "with small ridges and valleys.\p"
-	.string "“If this soil becomes fossilized, it is\n"
-	.string "called a ripple mark.”$"
+	.string "É um fóssil com ondulações nele.\p"
+	.string "“O solo do fundo do oceano é varrido\n"
+	.string "pela maré.\p"
+	.string "“A água do mar em movimento marca o\n"
+	.string "solo com pequenas cristas e vales.\p"
+	.string "“Se esse solo se fossilizar, é\n"
+	.string "chamado de marca de ondulação.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine:
-	.string "A strange machine is rotating under\n"
-	.string "a glass dome.\p"
-	.string "Maybe it's for measuring the depth\n"
-	.string "of something…$"
+	.string "Uma máquina estranha gira sob uma\n"
+	.string "cúpula de vidro.\p"
+	.string "Talvez seja para medir a profundidade\n"
+	.string "de alguma coisa…$"
 

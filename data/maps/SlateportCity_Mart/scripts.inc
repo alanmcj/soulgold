@@ -33,14 +33,14 @@ SlateportCity_Mart_EventScript_Man::
 	end
 
 SlateportCity_Mart_Text_SomeItemsOnlyAtMart:
-	.string "The Market does have some interesting\n"
-	.string "merchandise.\p"
-	.string "But there are some items you can only\n"
-	.string "get at a Pokémon Mart.$"
+	.string "O Mercado tem umas mercadorias\n"
+	.string "bem interessantes.\p"
+	.string "Mas há itens que você só consegue\n"
+	.string "em um Poké Mart.$"
 
 SlateportCity_Mart_Text_GreatBallIsBetter:
-	.string "A Great Ball is better than a Poké Ball\n"
-	.string "at catching Pokémon.\p"
-	.string "With this, I should be able to get that\n"
-	.string "elusive Pokémon…$"
+	.string "Uma Great Ball é melhor que uma\n"
+	.string "Poké Ball para capturar Pokémon.\p"
+	.string "Com isso, devo conseguir pegar\n"
+	.string "aquele Pokémon arisco…$"
 
