@@ -44,27 +44,27 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "Wallace is rumored to be the toughest\n"
-	.string "Trainer in the whole Hoenn region.\p"
-	.string "This town's Gym is led by the Trainer\n"
-	.string "who taught Wallace.\p"
-	.string "But the Elite Four… They're said to be\n"
-	.string "even stronger than Wallace's mentor.\p"
-	.string "How strong could they be?$"
+	.string "Diz-se que Wallace é o TREINADOR\n"
+	.string "mais forte de toda a região de Hoenn.\p"
+	.string "O Ginásio desta cidade é liderado pelo\n"
+	.string "TREINADOR que ensinou a Wallace.\p"
+	.string "Mas a Elite… Diz-se que são\n"
+	.string "mais fortes que o mentor de Wallace.\p"
+	.string "Que força terão?$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
-	.string "Everyone in town has taken refuge\n"
-	.string "and won't come out of their homes.\p"
-	.string "Even I would rather not venture\n"
-	.string "outside.$"
+	.string "Todos na cidade se refugiaram\n"
+	.string "e não saem de casa.\p"
+	.string "Até eu prefiro não se arriscar\n"
+	.string "a sair.$"
 
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
-	.string "Whenever, wherever, and whatever\n"
-	.string "happens, I will always be friends with\l"
-	.string "Pokémon.\p"
-	.string "Because it's fun to be with Pokémon!$"
+	.string "Sempre, onde quer que esteja e\n"
+	.string "o que quer que aconteça, serei sempre\l"
+	.string "amigo dos Pokémon.\p"
+	.string "Porque é divertido estar com Pokémon!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Aren't Pokémon our friends?\p"
-	.string "Why are they going wild this way?$"
+	.string "Os Pokémon não são nossos amigos?\p"
+	.string "Por que estão selvagens assim?$"
 
