@@ -41,40 +41,40 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "People… Pokémon…\p"
-	.string "Their hidden powers are aroused by\n"
-	.string "living in natural environments…$"
+	.string "Pessoas… Pokémon…\p"
+	.string "Os poderes ocultos são despertados\n"
+	.string "pela vida em ambientes naturais…$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "Let this old woman see if your hidden\n"
-	.string "power has awoken…\p"
-	.string "I hold a coin in my hand.\p"
-	.string "Now, tell me, have I palmed it in\n"
-	.string "the right hand? Or in the left?$"
+	.string "Deixe esta velha ver se seu poder\n"
+	.string "oculto despertou…\p"
+	.string "Tenho uma moeda na mão.\p"
+	.string "Agora, diga-me: eu a escondi na\n"
+	.string "mão direita? Ou na esquerda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "Ah! Sim, certo!\p"
+	.string "Vamos tentar novamente.\p"
+	.string "Em qual mão escondi a moeda?\n"
+	.string "Na direita ou na esquerda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "Ah! Sim, certo!\p"
+	.string "Vamos tentar novamente.\p"
+	.string "Em qual mão escondi a moeda?\n"
+	.string "Na direita ou na esquerda?$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "Oh! Splendid!\n"
-	.string "Your hidden power has awoken!\p"
-	.string "Here, take this and awaken the hidden\n"
-	.string "power of your Pokémon.$"
+	.string "Ah! Maravilhoso!\n"
+	.string "Seu poder oculto despertou!\p"
+	.string "Aqui, pegue isto e desperte o poder\n"
+	.string "oculto do seu Pokémon.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "Hidden Power is a move that changes\n"
-	.string "with the Pokémon.$"
+	.string "Hidden Power é um golpe que muda\n"
+	.string "conforme o Pokémon.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "No, too bad.\n"
-	.string "You guessed wrong.$"
+	.string "Não, que pena.\n"
+	.string "Você errou.$"
 

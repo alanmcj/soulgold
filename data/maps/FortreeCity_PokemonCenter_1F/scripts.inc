@@ -28,28 +28,28 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "Listen, kid, are you working\n"
-	.string "on a Pokédex?\p"
-	.string "Hmm… Go to the Safari Zone.\n"
-	.string "That's my suggestion.$"
+	.string "Olha, garoto, você está trabalhando\n"
+	.string "num Pokédex?\p"
+	.string "Hmm… Vá à Safari Zone.\n"
+	.string "É o que eu sugiro.$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
-	.string "Have you done anything at\n"
-	.string "the Record Corner?\p"
-	.string "It's pretty neat. It mixes and matches\n"
-	.string "the records of Trainers.\p"
-	.string "I don't know quite how it works,\n"
-	.string "but it's cool. It's exciting, even!$"
+	.string "Você já fez algo no\n"
+	.string "Record Corner?\p"
+	.string "É bem legal. Ele mistura e combina\n"
+	.string "os registros de TREINADORES.\p"
+	.string "Não sei bem como funciona,\n"
+	.string "mas é bacana. É até empolgante!$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:
-	.string "Oh, wow, you have a PokéNav!\n"
-	.string "And it's just like mine!\p"
-	.string "Do you know about PokéNav's\n"
-	.string "Match Call system?\p"
-	.string "Access it, and you can chat with\n"
-	.string "registered Trainers anytime.\p"
-	.string "It also shows you which Trainers\n"
-	.string "want a rematch with you.\p"
-	.string "It's really nifty! Those Devon guys\n"
-	.string "sure know what they're doing!$"
+	.string "Ah, uau, você tem um PokéNav!\n"
+	.string "E é igual ao meu!\p"
+	.string "Você conhece o sistema\n"
+	.string "Match Call do PokéNav?\p"
+	.string "Acesse, e converse com TREINADORES\n"
+	.string "registrados a qualquer hora.\p"
+	.string "Ele também mostra quais TREINADORES\n"
+	.string "querem uma revanche com você.\p"
+	.string "É realmente bacana! A turma da Devon\n"
+	.string "sabem mesmo o que fazem!$"
 

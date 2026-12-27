@@ -69,65 +69,65 @@ Route119_WeatherInstitute_1F_EventScript_Grunt4::
 	end
 
 Route119_WeatherInstitute_1F_Text_Grunt1Intro:
-	.string "The Boss got interested in\n"
-	.string "the research they have going here,\l"
-	.string "so he sent us out.\p"
-	.string "You quit meddling!$"
+	.string "O Chefe se interessou\n"
+	.string "pelas pesquisas que fazem aqui,\l"
+	.string "então nos enviou.\p"
+	.string "Pare de se intrometer!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
-	.string "Blast it…\n"
-	.string "Blasted by a kid…$"
+	.string "Maldição…\n"
+	.string "Perder para uma criança…$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
-	.string "Our Boss knows everything.\p"
-	.string "But I'm just a Grunt. What would I know\n"
-	.string "about what he's thinking?$"
+	.string "Nosso Chefe sabe de tudo.\p"
+	.string "Mas sou só um Grunt. Que saberia eu\n"
+	.string "sobre o que ele pensa?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
-	.string "Huh?\n"
-	.string "What's a kid doing here?$"
+	.string "Hã?\n"
+	.string "O que uma criança faz aqui?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
-	.string "Huh?\n"
-	.string "I lost?!$"
+	.string "Hã?\n"
+	.string "Perdi?!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "Oh, no…\n"
-	.string "I'll catch an earful for losing to a kid…\p"
-	.string "I should just take a nap in the bed…$"
+	.string "Ah, não…\n"
+	.string "Perdi para uma criança, levo bronca.\p"
+	.string "Vou é tirar um cochilo na cama…$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:
-	.string "While I was sleeping, everyone went\n"
-	.string "upstairs!$"
+	.string "Enquanto eu dormia, todos subiram\n"
+	.string "lá para cima!$"
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong:
-	.string "Wow, you're really strong!\p"
-	.string "I wish I could be a Pokémon Trainer\n"
-	.string "like you!$"
+	.string "Nossa, você é forte mesmo!\p"
+	.string "Quem dera eu fosse TREINADOR Pokémon\n"
+	.string "como você!$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
-	.string "The Professor loves rain.\n"
-	.string "That's a fact.\p"
-	.string "But if it keeps raining, people will be in\n"
-	.string "trouble. That's another fact.\p"
-	.string "And thus, the Professor is studying\n"
-	.string "if the rain can be put to good use.$"
+	.string "O Professor adora chuva.\n"
+	.string "É um fato.\p"
+	.string "Mas se continuar chovendo, as pessoas\n"
+	.string "vão passar sufoco. Outro fato.\p"
+	.string "E então o Professor estuda\n"
+	.string "se a chuva pode ser bem aproveitada.$"
 
 Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
-	.string "On the 2nd floor of the Institute,\n"
-	.string "we study the weather patterns over\l"
-	.string "the Hoenn region.\p"
-	.string "We've been noticing temporary and\n"
-	.string "isolated cases of droughts and\l"
-	.string "heavy rain lately…$"
+	.string "No segundo andar do Instituto,\n"
+	.string "estudamos os padrões de clima da\l"
+	.string "região de Hoenn.\p"
+	.string "Temos notado casos temporários e\n"
+	.string "isolados de seca e\l"
+	.string "chuvas fortes ultimamente…$"
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
-	.string "Hello!\n"
-	.string "We've been saved by your actions!\p"
-	.string "What I don't understand is what on\n"
-	.string "earth the Aquas were up to.$"
+	.string "Olá!\n"
+	.string "Suas ações nos salvaram!\p"
+	.string "O que não entendo é o que\n"
+	.string "os Aqua estavam tramando.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Tem uma cama…\n"
+	.string "Vamos descansar.$"
 

@@ -62,32 +62,32 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-	.string "By being together with Pokémon,\n"
-	.string "people make more and more friends.\p"
-	.string "And that brings the world closer\n"
-	.string "together. I think it's wonderful!$"
+	.string "Estando juntos com Pokémon,\n"
+	.string "as pessoas fazem cada vez mais amigos.\p"
+	.string "E isso aproxima o mundo,\n"
+	.string "acho isso maravilhoso!$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-	.string "There!\n"
-	.string "Go, Bird Pokémon!$"
+	.string "Lá!\n"
+	.string "Vamos, Pokémon alado!$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-	.string "Heheh, I asked my Wingull to run\n"
-	.string "an errand for me.$"
+	.string "Heheh, pedi ao meu Wingull que fizesse\n"
+	.string "um favor para mim.$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "Good!\n"
-	.string "Welcome back, Wingull!\p"
-	.string "Huh? What is this?\n"
-	.string "What is it holding?\p"
-	.string "A Mental Herb?\n"
-	.string "It must have picked it up somewhere.\p"
-	.string "But I'm not a Trainer, so you can\n"
-	.string "have it.$"
+	.string "Bom!\n"
+	.string "Volte bem, Wingull!\p"
+	.string "Hã? O que é isso?\n"
+	.string "O que ele está segurando?\p"
+	.string "Uma Mental Herb?\n"
+	.string "Ele deve ter pegado em algum lugar.\p"
+	.string "Mas eu não sou TREINADOR, então pode\n"
+	.string "ficar com ela.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "Thanks to my Wingull, I have friends\n"
-	.string "who live far away.$"
+	.string "Graças ao meu Wingull, tenho amigos\n"
+	.string "que moram longe.$"
 
 FortreeCity_House4_Text_Wingull:
 	.string "Wingull: Pihyoh!$"
