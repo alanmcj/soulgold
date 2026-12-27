@@ -977,104 +977,104 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
-	.string "Yippee!\p"
-	.string "The lady at the reception counter\n"
-	.string "gave me a case for {POKEBLOCK}s!$"
+	.string "Uau!\p"
+	.string "A moça do balcão de recepção\n"
+	.string "me deu uma caixa para {POKEBLOCK}s!$"
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
-	.string "Make {POKEBLOCK}s and put them in there.\p"
-	.string "When you make a {POKEBLOCK}, everyone\n"
-	.string "has to put in a different Berry.$"
+	.string "Faça {POKEBLOCK}s e coloque lá dentro.\p"
+	.string "Quando você faz um {POKEBLOCK}, todos\n"
+	.string "tem que colocar uma Berry diferente.$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
-	.string "Congratulations!\p"
-	.string "I did a painting of your Pokémon to\n"
-	.string "commemorate its victory…\p"
-	.string "Well, your Pokémon's appeals were\n"
-	.string "so fantastic, it spurred me into\l"
-	.string "painting better than I usually do.\l"
-	.string "Look, see?$"
+	.string "Parabéns!\p"
+	.string "Pintei um quadro do seu Pokémon para\n"
+	.string "comemorar a vitória dele…\p"
+	.string "Bem, as apresentações do seu Pokémon\n"
+	.string "foram tão fantásticas, me incentivaram\l"
+	.string "a pintar melhor que o normal.\l"
+	.string "Olha, vê?$"
 
 LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum:
-	.string "What do you think? I'm confident in\n"
-	.string "what I've done, but do you like it?\p"
-	.string "A work of this caliber, it wouldn't look\n"
-	.string "out of place in an art museum.\p"
-	.string "Huh? An art museum really is looking\n"
-	.string "for paintings?\p"
-	.string "Do you think I should take this there?$"
+	.string "O que acha? Tenho confiança no\n"
+	.string "que fiz, mas você gostou?\p"
+	.string "Uma obra desse nível não ficaria\n"
+	.string "mal num museu de arte.\p"
+	.string "Hã? Um museu de arte está mesmo\n"
+	.string "procurando quadros?\p"
+	.string "Acha que eu deveria levar isto lá?$"
 
 LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum:
-	.string "What, really? Then, sure, I will take\n"
-	.string "this painting there right now.\p"
-	.string "I'll give it a proper title, too.\p"
-	.string "I hope they'll like it and consider\n"
-	.string "exhibiting this.\p"
-	.string "Please check if they did accept this.\n"
-	.string "Thank you!$"
+	.string "Sério? Então, com certeza, vou levar\n"
+	.string "esta pintura lá agora mesmo.\p"
+	.string "Vou dar um título adequado também.\p"
+	.string "Espero que gostem e considerem\n"
+	.string "expor isto.\p"
+	.string "Por favor, verifique se aceitaram.\n"
+	.string "Obrigado!$"
 
 LilycoveCity_ContestLobby_Text_TakeMementoOfPainting:
-	.string "Oh, that's right!\p"
-	.string "As a memento of me painting your\n"
-	.string "Pokémon, please take this.$"
+	.string "Ah, é mesmo!\p"
+	.string "Como lembrança de eu ter pintado\n"
+	.string "seu Pokémon, por favor, pegue isto.$"
 
 LilycoveCity_ContestLobby_Text_ReceivedARibbon:
-	.string "{PLAYER} received a Ribbon.$"
+	.string "{PLAYER} recebeu um Ribbon.$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon:
-	.string "{PLAYER} put the Ribbon on\n"
+	.string "{PLAYER} colocou o Ribbon em\n"
 	.string "{STR_VAR_1}.$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou:
-	.string "Okay, see you!$"
+	.string "Está bem, até logo!$"
 
 LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum:
-	.string "Oh… Then, I guess I'll just take\n"
-	.string "this home with me…\p"
-	.string "But, you know, I would like to take\n"
-	.string "this to the art museum… Okay?$"
+	.string "Ah… Então, acho que vou levar\n"
+	.string "isto para casa comigo…\p"
+	.string "Mas, sabe, eu gostaria de levar\n"
+	.string "isto ao museu de arte… Está bem?$"
 
 LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
-	.string "Oh, fine, that's the way it is.\n"
-	.string "I will hang this in my own house.\p"
-	.string "I'll just have to try harder next time.\n"
-	.string "Well, be seeing you.$"
+	.string "Ah, está bem, que assim seja.\n"
+	.string "Vou pendurar isto na minha casa.\p"
+	.string "Só vou me esforçar mais na próxima.\n"
+	.string "Bem, até mais.$"
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
-	.string "Hoo, boy… Master Rank Contests,\n"
-	.string "here I come.\p"
-	.string "The world will know that my dearest\n"
-	.string "Pokémon is the cutest being in all\l"
-	.string "existence. The time has come!\l"
+	.string "Hmm, Concursos de Rank Master,\n"
+	.string "aí vou eu.\p"
+	.string "O mundo saberá que meu maior\n"
+	.string "Pokémon é o ser mais fofo de toda\l"
+	.string "a existência. Chegou a hora!\l"
 	.string "Uheheheh.$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
-	.string "You can see a whole variety of\n"
-	.string "Pokémon here.\p"
-	.string "That's why I make this place a regular\n"
-	.string "part of my daily stroll.$"
+	.string "Você consegue ver toda variedade\n"
+	.string "de Pokémon aqui.\p"
+	.string "É por isso que faço deste lugar uma\n"
+	.string "parte regular do meu passeio diário.$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
-	.string "Wow, coming out to a Contest is\n"
-	.string "a feast for these eyes!\p"
-	.string "Would you look at all the Pokémon\n"
-	.string "that just scream to be painted?$"
+	.string "Uau, sair para um Concurso é um\n"
+	.string "banho de olhos!\p"
+	.string "Olha só todos os Pokémon que\n"
+	.string "clamam por serem pintados?$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
-	.string "The Toughness Contest is like\n"
-	.string "extreme, man!\p"
-	.string "Those muscular appeals…\n"
-	.string "Cascading sweat… I swoon!$"
+	.string "O Concurso de Determinação é tipo\n"
+	.string "extremo, cara!\p"
+	.string "Apresentações musculosas…\n"
+	.string "Suor em cascata… Desmaio!$"
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
-	.string "Day in and day out, I lavished my care\n"
-	.string "on this Pokémon.\p"
-	.string "Its condition is peaking.\n"
-	.string "Today, victory is mine!$"
+	.string "Dia após dia, dediquei meu cuidado\n"
+	.string "a este Pokémon.\p"
+	.string "A condição dele está no auge.\n"
+	.string "Hoje, a vitória é minha!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
-	.string "I made {POKEBLOCK}s with Mom, Dad, and\n"
-	.string "Big Sister. They turned out great!\p"
-	.string "I bet you can make smoother, better\n"
-	.string "{POKEBLOCK}s if you have more people.$"
+	.string "Fiz {POKEBLOCK}s com a Mamãe, o Papai\n"
+	.string "e a Irmã. Ficaram ótimos!\p"
+	.string "Aposto que, com mais pessoas, você\n"
+	.string "consegue fazer {POKEBLOCK}s melhores.$"
 

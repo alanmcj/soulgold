@@ -67,40 +67,40 @@ LilycoveCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 	end
 
 LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the Move Deleter.\p"
-	.string "I can make Pokémon forget their moves.\p"
-	.string "Would you like me to do that?$"
+	.string "Hã…\n"
+	.string "Ah, sim, sou o Move Deleter.\p"
+	.string "Posso fazer Pokémon esquecer\p"
+	.string "movimentos. Quer que eu faça isso?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget:
-	.string "Which Pokémon should forget a move?$"
+	.string "Qual Pokémon deve esquecer movimento?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
-	.string "Which move should be forgotten?$"
+	.string "Qual movimento deve ser esquecido?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
-	.string "{STR_VAR_1} knows only one move\n"
-	.string "so it can't be forgotten…$"
+	.string "{STR_VAR_1} sabe de apenas um movimento\n"
+	.string "então não pode ser esquecido…$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
-	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
-	.string "That move should be forgotten?$"
+	.string "Hm! {STR_VAR_1}, o {STR_VAR_2}?\n"
+	.string "Esse movimento deve ser esquecido?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove:
-	.string "It worked to perfection!\p"
-	.string "{STR_VAR_1} has forgotten\n"
-	.string "{STR_VAR_2} completely.$"
+	.string "Funcionou perfeitamente!\p"
+	.string "{STR_VAR_1} esqueceu\n"
+	.string "{STR_VAR_2} completamente.$"
 
 LilycoveCity_MoveDeletersHouse_Text_ComeAgain:
-	.string "Come again if there are moves that\n"
-	.string "need to be forgotten.$"
+	.string "Volte se houver movimentos que\n"
+	.string "precisem ser esquecidos.$"
 
 LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-	.string "What?\n"
-	.string "No Egg should know any moves.$"
+	.string "O quê?\n"
+	.string "Nenhum Ovo deveria saber movimentos.$"
 
 LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
 	.string "Hm!\p"
-	.string "Your {STR_VAR_1} doesn't seem willing\n"
-	.string "to forget Surf.$"
+	.string "O seu {STR_VAR_1} não parece disposto\n"
+	.string "a esquecer Surf.$"
 
