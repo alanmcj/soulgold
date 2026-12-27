@@ -65,53 +65,53 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
 	.string "Prof. Cozmo: Oh…\n"
-	.string "I never should have let myself be\l"
-	.string "conned into telling Team Magma where\l"
-	.string "you can find Meteorites…\p"
-	.string "That Meteorite from Meteor Falls…\n"
-	.string "It's never going to be mine now…$"
+	.string "Eu nunca devia ter me deixado\l"
+	.string "enganar e contado à Team Magma onde\l"
+	.string "se acham Meteorites…\p"
+	.string "Aquele Meteorite de Meteor Falls…\n"
+	.string "Nunca vai ser meu agora…$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
 	.string "Oh!\n"
-	.string "Hah?\p"
-	.string "That item…\p"
-	.string "Could it be?\p"
-	.string "Is it the Meteorite that Team Magma\n"
-	.string "took from Meteor Falls?\p"
-	.string "Please, may I have it?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+	.string "Hã?\p"
+	.string "Esse item…\p"
+	.string "Será que é?\p"
+	.string "É o Meteorite que a Team Magma\n"
+	.string "pegou em Meteor Falls?\p"
+	.string "Por favor, posso ficar com ele?\p"
+	.string "Não estou pedindo de graça.\n"
+	.string "Que tal em troca desta TM?$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "Prof. Cozmo: This TM, it represents\n"
-	.string "my feeling of gratitude.\l"
-	.string "Please use it!$"
+	.string "Prof. Cozmo: Esta TM representa\n"
+	.string "meu sentimento de gratidão.\l"
+	.string "Por favor, use-a!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "Prof. Cozmo: Oh, I can't believe it.\n"
-	.string "This is really, really great!\p"
-	.string "This is really going to help my research!$"
+	.string "Prof. Cozmo: Oh, não acredito.\n"
+	.string "Isso é muito, muito ótimo!\p"
+	.string "Isso vai ajudar muito minha pesquisa!$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
-	.string "Prof. Cozmo: Oh, but…\n"
-	.string "I'm crushed with disappointment…$"
+	.string "Prof. Cozmo: Oh, mas…\n"
+	.string "Estou arrasado de decepção…$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "Prof. Cozmo: Please, may I have that\n"
-	.string "Meteorite?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+	.string "Prof. Cozmo: Por favor, posso ficar\n"
+	.string "com esse Meteorite?\p"
+	.string "Não estou pedindo de graça.\n"
+	.string "Que tal em troca desta TM?$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
-	.string "Prof. Cozmo went off to Meteor Falls\n"
-	.string "on Route 114 with some people from\l"
+	.string "O Prof. Cozmo foi para Meteor Falls\n"
+	.string "na ROTA 114 com um pessoal da\l"
 	.string "Team Magma.$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
-	.string "Poor Prof. Cozmo…\n"
-	.string "He's so depressed… I feel sorry for him.$"
+	.string "Pobre Prof. Cozmo…\n"
+	.string "Ele está tão deprimido… Coitado.$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "Look at Prof. Cozmo…\n"
-	.string "He's so happy! I think it's cute.$"
+	.string "Olhe o Prof. Cozmo…\n"
+	.string "Ele está tão feliz! Acho fofo.$"
 

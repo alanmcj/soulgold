@@ -59,41 +59,41 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "I'm the Move Tutor.\p"
-	.string "I know all the moves that Pokémon\n"
-	.string "learn--every one of them--and I can\l"
-	.string "teach Pokémon those moves.\p"
-	.string "I can teach a move to a Pokémon\n"
-	.string "of yours if you'd like.\p"
-	.string "I'll do it for a Heart Scale.\n"
-	.string "I'm collecting those now.$"
+	.string "Sou o Move Tutor.\p"
+	.string "Conheço todos os golpes que os Pokémon\n"
+	.string "aprendem, todos mesmo, e posso\l"
+	.string "ensinar esses golpes a Pokémon.\p"
+	.string "Posso ensinar um golpe a um Pokémon\n"
+	.string "seu, se quiser.\p"
+	.string "Faço isso por uma Heart Scale.\n"
+	.string "Estou colecionando essas agora.$"
 
 FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
-	.string "Oh! That's it! That's an honest to\n"
-	.string "goodness Heart Scale!\p"
-	.string "Let me guess, you want me to teach\n"
-	.string "a move?$"
+	.string "Oh! É isso! É uma Heart Scale\n"
+	.string "de verdade!\p"
+	.string "Deixe-me adivinhar: quer que eu ensine\n"
+	.string "um golpe?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon:
-	.string "Which Pokémon needs tutoring?$"
+	.string "Qual Pokémon precisa de aulas?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
-	.string "Which move should I teach?$"
+	.string "Qual golpe devo ensinar?$"
 
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+	.string "Desculpe…\p"
+	.string "Parece que não tenho nenhum golpe\n"
+	.string "que eu possa ensinar a esse Pokémon.$"
 
 FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale:
-	.string "{PLAYER} handed over one Heart Scale\n"
-	.string "in exchange.$"
+	.string "{PLAYER} entregou uma Heart Scale\n"
+	.string "em troca.$"
 
 FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
-	.string "If your Pokémon need to learn a move,\n"
-	.string "come back with a Heart Scale.$"
+	.string "Se seus Pokémon precisarem aprender\n"
+	.string "um golpe, volte com uma Heart Scale.$"
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
-	.string "Hunh? There isn't a single move that\n"
-	.string "I can teach an Egg.$"
+	.string "Hã? Não há um único golpe que\n"
+	.string "eu possa ensinar a um OVO.$"
 

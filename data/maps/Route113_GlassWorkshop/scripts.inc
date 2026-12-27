@@ -293,89 +293,89 @@ Route113_GlassWorkshop_EventScript_NinjaBoy::
 	end
 
 Route113_GlassWorkshop_Text_GoCollectAshWithThis:
-	.string "This area is covered in volcanic ash,\n"
-	.string "huff-puff!\p"
-	.string "I'm specially gifted, huff-puff.\p"
-	.string "I make glass out of volcanic ash\n"
-	.string "and make items, huff-puff.\p"
-	.string "Go collect ashes with this, huff-puff.$"
+	.string "Esta área está coberta de cinzas\n"
+	.string "vulcânicas, huff-puff!\p"
+	.string "Sou muito talentoso, huff-puff.\p"
+	.string "Faço vidro de cinzas vulcânicas\n"
+	.string "e faço itens, huff-puff.\p"
+	.string "Vá coletar cinzas com isto, huff-puff.$"
 
 Route113_GlassWorkshop_Text_ExplainSootSack:
-	.string "Just take that Soot Sack and walk\n"
-	.string "through piles of ash, huff-puff.\p"
-	.string "And it will fill up with the volcanic ash,\n"
+	.string "Pegue esse Soot Sack e ande\n"
+	.string "por montes de cinzas, huff-puff.\p"
+	.string "Ele se encherá de cinzas vulcânicas,\n"
 	.string "huff-puff.\p"
-	.string "Once you think you've collected a good\n"
-	.string "amount, come see me, huff-puff.$"
+	.string "Quando achar que coletou uma boa\n"
+	.string "quantidade, venha me ver, huff-puff.$"
 
 Route113_GlassWorkshop_Text_LetsSeeCollectedAshes:
-	.string "Have you collected ashes, huff-puff?\n"
-	.string "Let me see, huff-puff.$"
+	.string "Você coletou cinzas, huff-puff?\n"
+	.string "Deixe-me ver, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshNeedX:
 	.string "Hmmm…\n"
-	.string "There's not enough ash here, huff-puff.\l"
-	.string "I can't make glass with this, huff-puff.\p"
-	.string "Let's see… {STR_VAR_1} is the number of steps\n"
-	.string "you'll need to walk for me to make you\l"
-	.string "a Blue Flute, huff-puff.$"
+	.string "Não há cinzas suficientes aqui,\l"
+	.string "huff-puff. Não dá para fazer vidro.\p"
+	.string "Vejamos… {STR_VAR_1} é o número de passos\n"
+	.string "que você precisará andar para eu\l"
+	.string "fazer uma Blue Flute, huff-puff.$"
 
 Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike:
 	.string "Oh!\n"
-	.string "You've got a lot of ashes, huff-puff!\p"
-	.string "I'll make you a glass item, huff-puff!\n"
-	.string "Which one would you like, huff-puff?$"
+	.string "Você tem muitas cinzas, huff-puff!\p"
+	.string "Vou fazer um item de vidro, huff-puff!\n"
+	.string "Qual você gostaria, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IsThatTheItemForYou:
-	.string "A {STR_VAR_1}, huff-puff?\n"
-	.string "Is that the one for you, huff-puff?$"
+	.string "Um {STR_VAR_1}, huff-puff?\n"
+	.string "É esse para você, huff-puff?$"
 
 Route113_GlassWorkshop_Text_WhichWouldYouLike:
-	.string "Which one would you like, huff-puff?$"
+	.string "Qual você gostaria, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IllMakeItemForYou:
-	.string "A {STR_VAR_1} it is, then, huff-puff!\p"
-	.string "Okay! I'll make it for you, huff-puff.\n"
-	.string "Just wait a little while, huff-puff.$"
+	.string "Um {STR_VAR_1}, então, huff-puff!\p"
+	.string "Certo! Vou fazer para você, huff-puff.\n"
+	.string "Espere um pouquinho, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem:
-	.string "A {STR_VAR_1}, huff-puff?\p"
-	.string "There's not enough ash here to make\n"
-	.string "that, though, huff-puff.\p"
-	.string "Let's see… {STR_VAR_2} is the number of steps\n"
-	.string "you'll need to walk through volcanic ash\l"
-	.string "for me to make that item, huff-puff.\p"
-	.string "Which item would you rather have me\n"
-	.string "make instead, huff-puff?$"
+	.string "Um {STR_VAR_1}, huff-puff?\p"
+	.string "Não há cinzas suficientes aqui para\n"
+	.string "fazer isso, porém, huff-puff.\p"
+	.string "Vejamos… {STR_VAR_2} é o número de passos\n"
+	.string "que você precisará andar pelas\l"
+	.string "cinzas vulcânicas para eu fazer isso.\p"
+	.string "Qual item você preferiria que eu\n"
+	.string "fizesse em vez disso, huff-puff?$"
 
 Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything:
-	.string "You've collected all that ash, but you\n"
-	.string "don't want anything, huff-puff?$"
+	.string "Você coletou todas essas cinzas, mas\n"
+	.string "não quer nada, huff-puff?$"
 
 Route113_GlassWorkshop_Text_IveFinishedGlassItem:
-	.string "Ah, I've finished your {STR_VAR_1}.\n"
-	.string "Take it, huff-puff.$"
+	.string "Ah, terminei seu {STR_VAR_1}.\n"
+	.string "Pegue, huff-puff.$"
 
 Route113_GlassWorkshop_Text_NoRoomInBag:
 	.string "Oh?\n"
-	.string "You've no room in your Bag, huff-puff.\p"
-	.string "I'll hold on to it, so come back later,\n"
+	.string "Sem espaço na Mochila, huff-puff.\p"
+	.string "Vou guardar, então volte depois,\n"
 	.string "huff-puff.$"
 
 Route113_GlassWorkshop_Text_NoRoomInPC:
 	.string "Oh?\n"
-	.string "You've no room in your PC, huff-puff?\p"
-	.string "I'll hold on to it, so come back later,\n"
+	.string "Você não tem espaço no PC, huff-puff?\p"
+	.string "Vou guardar, então volte depois,\n"
 	.string "huff-puff.$"
 
 Route113_GlassWorkshop_Text_HaventGotYourSootSack:
-	.string "Hah? You haven't got your Soot Sack\n"
-	.string "with you, huff-puff.\p"
-	.string "You have to keep it with you to collect\n"
-	.string "volcanic ash, huff-puff.$"
+	.string "Hã? Você não está com seu Soot Sack,\n"
+	.string "huff-puff.\p"
+	.string "Você precisa mantê-lo consigo para\n"
+	.string "coletar cinzas vulcânicas, huff-puff.$"
 
 Route113_GlassWorkshop_Text_FunToBlowGlassFlute:
-	.string "It's fun to blow a glass flute while\n"
-	.string "my boss is talking.\p"
+	.string "É divertido soprar uma flauta de vidro\n"
+	.string "enquanto meu chefe fala.\p"
 	.string "Huff-huff! Puff-puff!$"
 
