@@ -34,21 +34,21 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "That man over there, he says weird\n"
-	.string "things!\p"
-	.string "He's funny in a weird way.\n"
-	.string "I doubt I'll forget about him!$"
+	.string "Aquele homem ali diz coisas\n"
+	.string "estranhas!\p"
+	.string "Ele é engraçado de um jeito\n"
+	.string "estranho. Não vou esquecê-lo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "When I accessed the Record Corner,\n"
-	.string "the data for what's hot in Dewford\l"
-	.string "got updated.\p"
-	.string "Now that bit of data is the same\n"
-	.string "as my friend's!$"
+	.string "Quando acessei o Record Corner,\n"
+	.string "os dados do que está em alta em\l"
+	.string "Dewford foram atualizados.\p"
+	.string "Agora esses dados são iguais\n"
+	.string "aos do meu amigo!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "A Record Corner opened upstairs in\n"
-	.string "the Pokémon Center.\p"
-	.string "I don't know what it's about, but it\n"
-	.string "sounds fun. I'll go check it out!$"
+	.string "Um Record Corner abriu no andar\n"
+	.string "de cima do Centro Pokémon.\p"
+	.string "Não sei do que se trata, mas\n"
+	.string "parece divertido. Vou conferir!$"
 

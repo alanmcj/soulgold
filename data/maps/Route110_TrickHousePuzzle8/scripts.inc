@@ -27,44 +27,44 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	end
 
 Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master I love.”\n"
+	.string "{PLAYER} escreveu o código secreto\n"
+	.string "na porta.\p"
+	.string "“Trick Master eu amo.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "A fechadura se abriu com um clique!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "Not many Trainers have made it\n"
-	.string "this far.$"
+	.string "Poucos TREINADORES chegaram\n"
+	.string "tão longe.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
-	.string "That must mean you're tough, too…$"
+	.string "Isso significa que você é durão…$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-	.string "You've beaten the Pokémon League\n"
-	.string "Champion? That's too much!$"
+	.string "Você venceu o campeão da Liga\n"
+	.string "Pokémon? Isso é demais!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
-	.string "Consider yourself lucky to be\n"
-	.string "battling me!$"
+	.string "Considere-se com sorte por\n"
+	.string "batalhar comigo!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-	.string "This isn't right!\n"
-	.string "I can't lose!$"
+	.string "Isso não está certo!\n"
+	.string "Não posso perder!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:
-	.string "It's a miracle that you beat me.\n"
-	.string "You can brag about it.$"
+	.string "É um milagre você ter me vencido.\n"
+	.string "Pode se gabar.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyIntro:
-	.string "You've been slugging through the Trick\n"
-	.string "House challenge, too.$"
+	.string "Você também vem enfrentando o\n"
+	.string "desafio da Trick House.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyDefeat:
-	.string "I see…\n"
-	.string "You possess an extraordinary style.$"
+	.string "Entendo…\n"
+	.string "Você tem um estilo extraordinário.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
-	.string "Seeing someone like you should please\n"
-	.string "the Trick Master.$"
+	.string "Ver alguém como você deve agradar\n"
+	.string "o Trick Master.$"
 
