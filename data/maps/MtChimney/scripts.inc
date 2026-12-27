@@ -540,312 +540,312 @@ MtChimney_EventScript_SawyerRematch::
 	end
 
 MtChimney_Text_MeteoriteWillActivateVolcano:
-	.string "The power contained in the Meteorite…\p"
-	.string "By amplifying its power with this\n"
-	.string "machine, Mt. Chimney's volcanic\l"
-	.string "activity will instantly intensify…\p"
-	.string "Its energy will grow deep inside\n"
-	.string "the crater and…\l"
+	.string "O poder contido no Meteorite…\p"
+	.string "Amplificando seu poder com esta\n"
+	.string "máquina, a atividade vulcânica do\l"
+	.string "Mt. Chimney vai se intensificar já…\p"
+	.string "Sua energia crescerá no fundo\n"
+	.string "da cratera e…\l"
 	.string "Fufufu…$"
 
 MtChimney_Text_MaxieIntro:
 	.string "Maxie: Hm?\n"
-	.string "Who are you?\p"
+	.string "Quem é você?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "I'd heard Archie bemoaning a child\n"
-	.string "who's been meddling in Team Aqua's\l"
-	.string "affairs.\p"
-	.string "It must be you he meant.\p"
-	.string "Humph! So you're thinking of\n"
-	.string "interfering with us, Team Magma?\p"
-	.string "Now you listen.\n"
-	.string "Long ago, living things used the\l"
-	.string "land to live and grow.\p"
-	.string "That is why land is all important!\n"
-	.string "It is the cradle of all!\p"
-	.string "That is why Team Magma is dedicated\n"
-	.string "to the expansion of the land mass.\p"
-	.string "It is for further advancement of\n"
-	.string "humankind and Pokémon!\p"
-	.string "And for that, we need the power of\n"
-	.string "what sleeps within this mountain…\p"
-	.string "Oh! There was no need for you to\n"
-	.string "learn that much.\p"
-	.string "But, no matter!\n"
-	.string "I'll teach you the consequences of\l"
-	.string "meddling in our grand design!$"
+	.string "Ouvi o Archie lamentando uma criança\n"
+	.string "que vem se metendo nos assuntos da\l"
+	.string "Team Aqua.\p"
+	.string "Deve ser você.\p"
+	.string "Humph! Então você pensa em\n"
+	.string "interferir conosco, a Team Magma?\p"
+	.string "Agora escute.\n"
+	.string "Há muito tempo, os seres vivos usavam\l"
+	.string "terra para viver e crescer.\p"
+	.string "É por isso que a terra é tudo!\n"
+	.string "É o berço de tudo!\p"
+	.string "É por isso que a Team Magma se dedica\n"
+	.string "à expansão da massa de terra.\p"
+	.string "É para o avanço da\n"
+	.string "humanidade e dos Pokémon!\p"
+	.string "E para isso, precisamos do poder do\n"
+	.string "que dorme dentro desta montanha…\p"
+	.string "Oh! Não havia necessidade de você\n"
+	.string "saber tanto.\p"
+	.string "Mas não importa!\n"
+	.string "Vou lhe ensinar as consequências de\l"
+	.string "se meter em nosso grande plano!$"
 
 MtChimney_Text_MaxieDefeat:
-	.string "What?!\p"
-	.string "I, Maxie, was caught off guard?!$"
+	.string "O quê?!\p"
+	.string "Eu, Maxie, fui pego de surpresa?!$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
-	.string "Maxie: But, enough.\n"
-	.string "I will back off this time.\p"
-	.string "But don't think that this is the last\n"
-	.string "you've seen of Team Magma.\p"
+	.string "Maxie: Mas chega.\n"
+	.string "Vou recuar desta vez.\p"
+	.string "Mas não pense que foi a última vez\n"
+	.string "que viu a Team Magma.\p"
 	.string "Fufufu…\p"
-	.string "Even without the Meteorite, if we\n"
-	.string "obtain that Orb… Fufufu…$"
+	.string "Mesmo sem o Meteorite, se obtivermos\n"
+	.string "aquele Orb… Fufufu…$"
 
 MtChimney_Text_TabithaIntro:
 	.string "Hehehe!\p"
-	.string "So you've come all the way here!\p"
-	.string "But you're too late!\n"
-	.string "I've already delivered the Meteorite\l"
-	.string "from Meteor Falls to the Boss!$"
+	.string "Então você veio até aqui!\p"
+	.string "Mas chegou tarde!\n"
+	.string "Já entreguei o Meteorite\l"
+	.string "de Meteor Falls ao Chefe!$"
 
 MtChimney_Text_TabithaDefeat:
 	.string "Hehehe…\p"
-	.string "Even though I've lost, if our leader\n"
-	.string "awakens that thing…$"
+	.string "Mesmo tendo perdido, se nosso líder\n"
+	.string "despertar aquela coisa…$"
 
 MtChimney_Text_TabithaPostBattle:
-	.string "Boss, hurry!\n"
-	.string "Give it the Meteorite's energy!\p"
+	.string "Chefe, rápido!\n"
+	.string "Dê a ele a energia do Meteorite!\p"
 	.string "Hehehe…$"
 
 MtChimney_Text_Grunt2Intro:
-	.string "We of Team Magma are working hard for\n"
-	.string "everyone's sake.\p"
-	.string "Like, if that thing's power made more\n"
-	.string "land, there'd be more places to live.\p"
-	.string "Everyone'd be happy!$"
+	.string "Nós, da Team Magma, trabalhamos duro\n"
+	.string "pelo bem de todos.\p"
+	.string "Tipo, se o poder dela criasse mais\n"
+	.string "terra, haveria mais lugar para viver.\p"
+	.string "Todos ficariam felizes!$"
 
 MtChimney_Text_Grunt2Defeat:
-	.string "Hunh?\n"
-	.string "What do you mean I lost?$"
+	.string "Hã?\n"
+	.string "Como assim eu perdi?$"
 
 MtChimney_Text_Grunt2PostBattle:
-	.string "Our Boss says, “It will make everyone\n"
-	.string "happy.”\p"
-	.string "But why does everyone keep getting\n"
-	.string "in our way?$"
+	.string "Nosso Chefe diz: “Isso fará todos\n"
+	.string "felizes.”\p"
+	.string "Mas por que todo mundo fica\n"
+	.string "no nosso caminho?$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "If there were more land, I'd be able\n"
-	.string "to get a big house of my own!\p"
-	.string "I'm going to build it on hardened lava!$"
+	.string "Se houvesse mais terra, eu poderia\n"
+	.string "ter uma casa grande só minha!\p"
+	.string "Vou construí-la sobre lava endurecida!$"
 
 MtChimney_Text_Grunt1Defeat:
-	.string "My dream of a big house…$"
+	.string "Meu sonho de uma casa grande…$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "A kid like you, you ought to be\n"
-	.string "splashing about in the waves!$"
+	.string "Uma criança como você devia estar\n"
+	.string "chapinhando nas ondas!$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
-	.string "That annoying Team Aqua…\n"
-	.string "They always mess with our plans!$"
+	.string "Aquela Team Aqua irritante…\n"
+	.string "Eles sempre atrapalham nossos planos!$"
 
 MtChimney_Text_MeteoritesPackAmazingPower:
-	.string "Meteorites pack amazing power!$"
+	.string "Meteorites têm um poder incrível!$"
 
 MtChimney_Text_YouBetterNotMessWithUs:
-	.string "You'd better not mess with us!\p"
-	.string "We're trying to awaken that thing\n"
-	.string "for the benefit of everyone!$"
+	.string "É melhor não se meter conosco!\p"
+	.string "Tentamos despertar aquela coisa\n"
+	.string "para o bem de todos!$"
 
 MtChimney_Text_AquasNameSimilar:
-	.string "We're Team Magma!\p"
-	.string "They're Team Aqua!\p"
-	.string "It totally annoys me that they'd\n"
-	.string "use a name like ours!$"
+	.string "Somos a Team Magma!\p"
+	.string "Eles são a Team Aqua!\p"
+	.string "Me irrita muito que eles usem\n"
+	.string "um nome como o nosso!$"
 
 MtChimney_Text_DouseThemInFire:
-	.string "Yeah!\n"
-	.string "Douse them in fire!$"
+	.string "Isso!\n"
+	.string "Cubram-nos de fogo!$"
 
 MtChimney_Text_KeepMakingMoreLand:
-	.string "We're going to keep making more land!$"
+	.string "Vamos continuar criando mais terra!$"
 
 MtChimney_Text_Bufoh:
 	.string "Bufoh!$"
 
 MtChimney_Text_ArchieGoStopTeamMagma:
 	.string "Archie: Grr, {PLAYER}!\n"
-	.string "I should've guessed you'd show up!\p"
-	.string "See for yourself what the fanatics\n"
-	.string "of Team Magma are up to!\p"
-	.string "They're trying to inject the stolen\n"
-	.string "Meteorite's power into the volcano!\p"
-	.string "Doing something like that will cause\n"
-	.string "the volcano's eruption!$"
+	.string "Eu devia ter adivinhado que viria!\p"
+	.string "Veja com seus próprios olhos o que os\n"
+	.string "fanáticos da Team Magma estão fazendo!\p"
+	.string "Estão tentando injetar o poder do\n"
+	.string "Meteorite roubado no vulcão!\p"
+	.string "Fazer algo assim causará\n"
+	.string "a erupção do vulcão!$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull:
 	.string "Archie: Grrr…\p"
-	.string "I want to stop that Maxie,\n"
-	.string "but I can't!\p"
-	.string "Not when I have my hands full battling\n"
-	.string "three opponents at once!$"
+	.string "Quero deter aquele Maxie,\n"
+	.string "mas não posso!\p"
+	.string "Não com as mãos cheias batalhando\n"
+	.string "contra três oponentes de uma vez!$"
 
 MtChimney_Text_ArchieThankYou:
 	.string "Archie: {PLAYER}!\n"
-	.string "Thank you!\p"
-	.string "With your help, we thwarted Team\n"
-	.string "Magma's destructive plan!\p"
-	.string "But… You…\n"
-	.string "Whose side are you on?\p"
-	.string "Ah, it doesn't matter.\p"
-	.string "We will remain vigilant and keep up\n"
-	.string "our pursuit of Team Magma.\p"
-	.string "{PLAYER}, we shall meet again!$"
+	.string "Obrigado!\p"
+	.string "Com sua ajuda, frustramos o plano\n"
+	.string "destrutivo da Team Magma!\p"
+	.string "Mas… Você…\n"
+	.string "De que lado você está?\p"
+	.string "Ah, não importa.\p"
+	.string "Continuaremos vigilantes e seguiremos\n"
+	.string "perseguindo a Team Magma.\p"
+	.string "{PLAYER}, nos encontraremos de novo!$"
 
 MtChimney_Text_MagmaOutnumbersUs:
-	.string "Darn… Team Magma outnumbers us!\n"
-	.string "We can't keep up with them!$"
+	.string "Droga… A Team Magma nos supera em\n"
+	.string "número! Não conseguimos acompanhar!$"
 
 MtChimney_Text_LessHabitatForWaterPokemon:
-	.string "If they expand the land, there'll be\n"
-	.string "less habitats for Water Pokémon!$"
+	.string "Se expandirem a terra, haverá\n"
+	.string "menos habitat para Pokémon de Água!$"
 
 MtChimney_Text_MagmasNameSimilar:
-	.string "We're Team Aqua!\p"
-	.string "They're Team Magma!\p"
-	.string "It burns me up that they'd use such\n"
-	.string "a confusing name!$"
+	.string "Somos a Team Aqua!\p"
+	.string "Eles são a Team Magma!\p"
+	.string "Me ferve que eles usem um nome\n"
+	.string "tão confuso!$"
 
 MtChimney_Text_Bushaa:
 	.string "Bushaa!$"
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "Lava Cookies are Mt. Chimney's local\n"
-	.string "specialty.\p"
-	.string "Try one. It's just ¥200.$"
+	.string "Lava Cookies são a especialidade\n"
+	.string "local do Mt. Chimney.\p"
+	.string "Experimente um. É só ¥200.$"
 
 MtChimney_Text_ThankYouDear:
-	.string "Thank you, dear!$"
+	.string "Obrigada, querido!$"
 
 MtChimney_Text_YouveNotGotTheMoney:
-	.string "Oh, dear. You can't buy a thing if\n"
-	.string "you've not got the money.$"
+	.string "Oh, querido. Você não pode comprar\n"
+	.string "nada se não tiver dinheiro.$"
 
 MtChimney_Text_OhFineThen:
-	.string "Oh, fine then.$"
+	.string "Oh, tudo bem então.$"
 
 MtChimney_Text_MetoriteFittedOnMachine:
-	.string "A Meteorite is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "The machine seems to be storing\n"
-	.string "energy in the Meteorite.$"
+	.string "Um Meteorite está encaixado numa\n"
+	.string "máquina misteriosa…\p"
+	.string "A máquina parece estar armazenando\n"
+	.string "energia no Meteorite.$"
 
 MtChimney_Text_RemoveTheMeteorite:
-	.string "A Meteorite is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "Do you want to remove the Meteorite?$"
+	.string "Um Meteorite está encaixado numa\n"
+	.string "máquina misteriosa…\p"
+	.string "Quer remover o Meteorite?$"
 
 MtChimney_Text_PlayerRemovedMeteorite:
-	.string "{PLAYER} removed the Meteorite from\n"
-	.string "the mysterious machine.$"
+	.string "{PLAYER} removeu o Meteorite da\n"
+	.string "máquina misteriosa.$"
 
 MtChimney_Text_PlayerLeftMeteorite:
-	.string "{PLAYER} left the Meteorite where\n"
-	.string "it was.$"
+	.string "{PLAYER} deixou o Meteorite onde\n"
+	.string "estava.$"
 
 MtChimney_Text_MachineMakesNoResponse:
-	.string "This mysterious machine…\n"
-	.string "It makes no response whatsoever.$"
+	.string "Esta máquina misteriosa…\n"
+	.string "Ela não responde de forma alguma.$"
 
 MtChimney_Text_RouteSign:
 	.string "{DOWN_ARROW} Jagged Path\n"
-	.string "Lavaridge Town Ahead$"
+	.string "Lavaridge Town adiante$"
 
 MtChimney_Text_ShelbyIntro:
-	.string "I've been to the hot springs and\n"
-	.string "refreshed my tired bones.\l"
-	.string "Right now I'm feeling strong!$"
+	.string "Fui às fontes termais e\n"
+	.string "refresquei meus ossos cansados.\l"
+	.string "Agora estou me sentindo forte!$"
 
 MtChimney_Text_ShelbyDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+	.string "Oh, meu Deus.\n"
+	.string "Ora, você é mesmo algo!$"
 
 MtChimney_Text_ShelbyPostBattle:
-	.string "Well, well, I've lost. I can't call\n"
-	.string "myself an Expert now, can I?$"
+	.string "Bem, bem, eu perdi. Não posso me\n"
+	.string "chamar de Expert agora, posso?$"
 
 MtChimney_Text_ShelbyRegister:
-	.string "Thank you, child. It was fun, as if\n"
-	.string "I were battling my own grandchild.\p"
-	.string "Please, come see me again for\n"
-	.string "a rematch.$"
+	.string "Obrigada, criança. Foi divertido, como\n"
+	.string "se eu batalhasse com meu neto.\p"
+	.string "Por favor, venha me ver de novo para\n"
+	.string "uma revanche.$"
 
 MtChimney_Text_ShelbyRematchIntro:
-	.string "If you can mesh your heart with those\n"
-	.string "of your Pokémon, why, you should be\l"
-	.string "able to achieve great things.$"
+	.string "Se você unir seu coração aos\n"
+	.string "dos seus Pokémon, deve\l"
+	.string "conseguir grandes coisas.$"
 
 MtChimney_Text_ShelbyRematchDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+	.string "Oh, meu Deus.\n"
+	.string "Ora, você é mesmo algo!$"
 
 MtChimney_Text_ShelbyPostRematch:
-	.string "Perhaps your heart has become one\n"
-	.string "with the hearts of your Pokémon.$"
+	.string "Talvez seu coração tenha se tornado um\n"
+	.string "com os corações dos seus Pokémon.$"
 
 MtChimney_Text_MelissaIntro:
-	.string "I've got the fire in me, baby.\n"
-	.string "I can't stand it! I have to battle!$"
+	.string "Estou com fogo dentro de mim, querido.\n"
+	.string "Não aguento! Preciso batalhar!$"
 
 MtChimney_Text_MelissaDefeat:
-	.string "Ooh, that was a scorching-hot match!$"
+	.string "Ooh, foi uma partida escaldante!$"
 
 MtChimney_Text_MelissaPostBattle:
-	.string "The heat of Mt. Chimney warms\n"
-	.string "me up, baby!$"
+	.string "O calor do Mt. Chimney me\n"
+	.string "aquece, querido!$"
 
 MtChimney_Text_SheilaIntro:
-	.string "I've finally made it to Mt. Chimney.\n"
-	.string "I want to make my Pokémon battle!$"
+	.string "Finalmente cheguei ao Mt. Chimney.\n"
+	.string "Quero fazer meus Pokémon batalharem!$"
 
 MtChimney_Text_SheilaDefeat:
-	.string "The way you battle…\n"
-	.string "It's like a Mt. Chimney eruption!$"
+	.string "Do jeito que você batalha…\n"
+	.string "É como uma erupção do Mt. Chimney!$"
 
 MtChimney_Text_SheilaPostBattle:
-	.string "Like I said, I've finally made it to\n"
-	.string "Mt. Chimney. It would be a shame if\l"
-	.string "I only do a little sightseeing…\p"
-	.string "I want to get in some battles and buy\n"
-	.string "Cookies as souvenirs.$"
+	.string "Como eu disse, finalmente cheguei ao\n"
+	.string "Mt. Chimney. Seria uma pena se\l"
+	.string "eu só fizesse um pouco de turismo…\p"
+	.string "Quero participar de batalhas e comprar\n"
+	.string "Cookies como lembranças.$"
 
 MtChimney_Text_ShirleyIntro:
-	.string "Since I bathed in the hot springs,\n"
-	.string "I've been feeling great!\l"
-	.string "I'm sure I'm going to win!$"
+	.string "Desde que tomei banho nas fontes\n"
+	.string "termais, me sinto ótima!\l"
+	.string "Tenho certeza de que vou vencer!$"
 
 MtChimney_Text_ShirleyDefeat:
-	.string "Yowch!\n"
-	.string "I'm getting a chill out of the water.$"
+	.string "Ai!\n"
+	.string "Estou sentindo um frio fora da água.$"
 
 MtChimney_Text_ShirleyPostBattle:
-	.string "I'll have to take another dip in the\n"
-	.string "hot springs. Want to join me?\p"
-	.string "Just joking!$"
+	.string "Vou ter que mergulhar de novo nas\n"
+	.string "fontes termais. Quer se juntar?\p"
+	.string "Brincadeira!$"
 
 MtChimney_Text_SawyerIntro:
-	.string "This is one fine mountain! Plenty of\n"
-	.string "hot people around for company!$"
+	.string "Que montanha fina! Muitas\n"
+	.string "pessoas quentes por perto!$"
 
 MtChimney_Text_SawyerDefeat:
-	.string "Oh, you're a real firebrand, too!$"
+	.string "Oh, você também é um fogaréu!$"
 
 MtChimney_Text_SawyerPostBattle:
-	.string "I think I need a dip in Lavaridge\n"
-	.string "Hot Spring with the locals!$"
+	.string "Acho que preciso mergulhar na fonte\n"
+	.string "termal de Lavaridge com os locais!$"
 
 MtChimney_Text_SawyerRegister:
-	.string "I like little fireballs like you.\n"
-	.string "Let me register you in my PokéNav.$"
+	.string "Gosto de foguinhos como você.\n"
+	.string "Deixe-me cadastrá-lo no meu POKéNAV.$"
 
 MtChimney_Text_SawyerRematchIntro:
-	.string "I'm happily surrounded by hot people\n"
-	.string "around these parts. I won't lose!$"
+	.string "Estou feliz cercado de pessoas quentes\n"
+	.string "por aqui. Não vou perder!$"
 
 MtChimney_Text_SawyerRematchDefeat:
-	.string "Gosh, you're still the same\n"
-	.string "firebrand as before!$"
+	.string "Nossa, você continua o mesmo\n"
+	.string "fogaréu de antes!$"
 
 MtChimney_Text_SawyerPostRematch:
-	.string "Actually, it really is hot here.\n"
-	.string "I'm overdressed for these parts.$"
+	.string "Na verdade, faz calor aqui.\n"
+	.string "Estou com roupa demais para cá.$"

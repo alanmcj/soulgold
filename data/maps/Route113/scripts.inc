@@ -132,33 +132,33 @@ Route113_EventScript_Wyatt::
 	end
 
 Route113_Text_AshCanBeFashionedIntoGlass:
-	.string "Wahahaha! Today's technology is a\n"
-	.string "wondrous thing!\p"
-	.string "Take this volcanic ash here.\n"
-	.string "It can be fashioned into glass.$"
+	.string "Wahahaha! A tecnologia de hoje é\n"
+	.string "uma coisa maravilhosa!\p"
+	.string "Pegue estas cinzas vulcânicas aqui.\n"
+	.string "Elas podem virar vidro.$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "It's fun walking through the volcano's\n"
-	.string "ashes on the ground and grass.\p"
-	.string "You can see where you walked--it's\n"
-	.string "really neat!$"
+	.string "É divertido andar pelas cinzas do\n"
+	.string "vulcão no chão e na grama.\p"
+	.string "Dá para ver por onde você andou.\n"
+	.string "É bem legal!$"
 
 Route113_Text_RouteSign111:
-	.string "Route 113\n"
-	.string "{RIGHT_ARROW} Route 111$"
+	.string "ROTA 113\n"
+	.string "{RIGHT_ARROW} ROTA 111$"
 
 Route113_Text_RouteSignFallarbor:
-	.string "Route 113\n"
+	.string "ROTA 113\n"
 	.string "{LEFT_ARROW} Fallarbor Town$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "Trainer Tips\p"
-	.string "You may register one of the Key Items\n"
-	.string "in your Bag as Select.\p"
-	.string "Simply press Select to use\n"
-	.string "the registered item conveniently.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Você pode registrar um dos Itens-Chave\n"
+	.string "da sua Mochila no Select.\p"
+	.string "Basta apertar Select para usar\n"
+	.string "o item registrado com comodidade.$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "Glass Workshop\n"
-	.string "“Turning Volcanic Ash into Glass Items”$"
+	.string "Oficina de Vidro\n"
+	.string "“Cinzas Vulcânicas Viram Vidro”$"
 
