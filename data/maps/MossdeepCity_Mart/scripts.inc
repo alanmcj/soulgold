@@ -37,22 +37,22 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "Revive is fantastic!\p"
-	.string "Give it to a fainted Pokémon,\n"
-	.string "and the Pokémon will arise.\p"
-	.string "But be careful, Revive doesn't restore\n"
-	.string "the used-up PP of moves.$"
+	.string "Revive é fantástico!\p"
+	.string "Dê a um Pokémon desmaiado,\n"
+	.string "e o Pokémon ressuscitará.\p"
+	.string "Mas cuidado, Revive não restaura o\n"
+	.string "PP usado dos movimentos.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "Max Repel keeps all weak Pokémon away.\p"
-	.string "Out of all the Repel sprays, it lasts\n"
-	.string "the longest.$"
+	.string "Max Repel afasta os Pokémon fracos.\p"
+	.string "De todos os sprays Repel, é o que\n"
+	.string "dura mais.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The Net and Dive Balls are rare Poké\n"
-	.string "Balls that are only made in Mossdeep.\p"
-	.string "A Net Ball is effective against\n"
-	.string "Bug-type and Water-type Pokémon.\p"
-	.string "A Dive Ball works best on Pokémon\n"
-	.string "at the bottom of the sea.$"
+	.string "A Net Ball e a Dive Ball são Poké\n"
+	.string "Balls raras feitas só em Mossdeep.\p"
+	.string "A Net Ball é eficaz contra\n"
+	.string "Pokémon do tipo Inseto e Água.\p"
+	.string "A Dive Ball funciona melhor em Pokémon\n"
+	.string "no fundo do mar.$"
 

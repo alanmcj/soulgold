@@ -147,66 +147,66 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "Steven: {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the Hidden Machine Dive.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
+	.string "Como pode ver, não há muito aqui,\n"
+	.string "mas esta é a minha casa.\p"
+	.string "Obrigado por tudo que fez.\p"
+	.string "Isto é meu gesto de agradecimento.\n"
+	.string "É a Máquina Oculta Dive.\p"
+	.string "Não precisa hesitar—você merece\n"
+	.string "esta HM.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "Steven: While you're using Surf, you\n"
-	.string "should notice dark patches of water.\p"
-	.string "Use Dive if you come to deep water\n"
-	.string "like it. You'll drop to the seafloor.\p"
-	.string "When you want to come back up, use\n"
-	.string "Dive again.\p"
-	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+	.string "Steven: Enquanto usa Surf, você\n"
+	.string "deve notar manchas escuras na água.\p"
+	.string "Use Dive se chegar a água profunda\n"
+	.string "assim. Você cairá até o fundo do mar.\p"
+	.string "Quando quiser voltar, use\n"
+	.string "Dive de novo.\p"
+	.string "Em alguns lugares, não será possível\n"
+	.string "emergir, no entanto.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "Steven: Apparently, there's an\n"
-	.string "underwater cavern between\l"
-	.string "Mossdeep and Sootopolis.\p"
-	.string "You know, the one that Capt. Stern\n"
-	.string "found in his submarine.$"
+	.string "Steven: Aparentemente, há uma\n"
+	.string "caverna submarina entre\l"
+	.string "Mossdeep e Sootopolis.\p"
+	.string "Sabe, aquela que o Capt. Stern\n"
+	.string "encontrou em seu submarino.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the Poké Ball.\p"
-	.string "It contained the Pokémon\n"
+	.string "{PLAYER} verificou a Poké Ball.\p"
+	.string "Ela continha o Pokémon\n"
 	.string "Beldum.\p"
-	.string "Take the Poké Ball?$"
+	.string "Pegar a Poké Ball?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a Beldum.$"
+	.string "{PLAYER} obteve um Beldum.$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another Pokémon.$"
+	.string "Não há espaço para outro Pokémon.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} left the Poké Ball where\n"
-	.string "it was.$"
+	.string "{PLAYER} deixou a Poké Ball onde\n"
+	.string "estava.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "It's a letter.\p"
+	.string "É uma carta.\p"
 	.string "… … … … … …\p"
-	.string "To {PLAYER}{KUN}…\p"
-	.string "I've decided to do a little soul-\n"
-	.string "searching and train on the road.\p"
-	.string "I don't plan to return home for some\n"
-	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the Poké Ball on\n"
-	.string "the desk.\p"
-	.string "Inside it is a Beldum, my favorite\n"
-	.string "Pokémon.\p"
-	.string "I'm counting on you.\p"
-	.string "May our paths cross someday.\p"
+	.string "Para {PLAYER}{KUN}…\p"
+	.string "Decidi fazer uma pequena introspecção\n"
+	.string "e treinar na estrada.\p"
+	.string "Não pretendo voltar para casa por um\n"
+	.string "tempo.\p"
+	.string "Tenho um favor a lhe pedir.\p"
+	.string "Quero que pegue a Poké Ball sobre\n"
+	.string "a mesa.\p"
+	.string "Dentro dela está um Beldum, meu\n"
+	.string "Pokémon favorito.\p"
+	.string "Estou contando com você.\p"
+	.string "Que nossos caminhos se cruzem um dia.\p"
 	.string "Steven Stone$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by Steven.$"
+	.string "É uma coleção de pedras e minas\n"
+	.string "raras reunidas por Steven.$"
 
