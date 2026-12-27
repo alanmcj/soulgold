@@ -10,12 +10,12 @@ LilycoveCity_House4_EventScript_Man2::
 	end
 
 LilycoveCity_House4_Text_MysteriesAtBottomOfSea:
-	.string "This planet's biggest mysteries are\n"
-	.string "at the bottom of the sea.\p"
-	.string "Somebody said that, but I don't know…$"
+	.string "Os maiores mistérios deste planeta\n"
+	.string "estão no fundo do mar.\p"
+	.string "Alguém disse isso, mas eu não sei…$"
 
 LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis:
-	.string "There's a deep underwater trench\n"
-	.string "between Mossdeep and Sootopolis.\p"
-	.string "That's what someone told me, anyway.$"
+	.string "Há uma profunda fenda submarina\n"
+	.string "entre Mossdeep e Sootopolis.\p"
+	.string "Foi o que alguém me disse, enfim.$"
 

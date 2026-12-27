@@ -18,11 +18,11 @@ LilycoveCity_House2_EventScript_ReceivedRest::
 	end
 
 LilycoveCity_House2_Text_NotAwakeYetHaveThis:
-	.string "Huh? What? What's that?\p"
-	.string "I'm not near awake yet…\n"
-	.string "You can have this…$"
+	.string "Hã? O quê? O que foi?\p"
+	.string "Ainda não estou nem perto de acordar…\n"
+	.string "Pode ficar com isso…$"
 
 LilycoveCity_House2_Text_SleepIsEssential:
-	.string "Yawn…\p"
-	.string "Sleep is essential for good health…\n"
-	.string "Sleep and regain health…$"
+	.string "Que sono…\p"
+	.string "O sono é essencial para a boa\n"
+	.string "saúde… Dormir recupera a saúde…$"

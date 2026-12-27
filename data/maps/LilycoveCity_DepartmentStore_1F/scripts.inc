@@ -139,45 +139,45 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 	end
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Welcome to Lilycove Department Store.$"
+	.string "Bem-vindo ao Depósito de Lilycove.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Whenever I come to the Department\n"
-	.string "Store, I always end up buying all sorts\l"
-	.string "of things because it's so fun.$"
+	.string "Sempre que venho ao Depósito,\n"
+	.string "acabo comprando todo tipo de coisas\l"
+	.string "porque é muito divertido.$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Today, my mom is going to buy me some\n"
-	.string "nice furniture.$"
+	.string "Hoje, minha mãe vai comprar para mim\n"
+	.string "uma mobília legal.$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "I'm buying something for my Azumarill\n"
-	.string "as a reward for winning a Contest.$"
+	.string "Estou comprando algo para o meu\n"
+	.string "Azumarill, como prêmio de Concurso.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
 	.string "Azumarill: Maririroo!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: Service Counter\n"
-	.string "    Lottery Corner\p"
-	.string "2F: Trainer's Zone\p"
-	.string "3F: Battle Collection\p"
-	.string "4F: TM Corner\p"
-	.string "5F: Poké Doll Floor\p"
-	.string "Rooftop: Rooftop Plaza$"
+	.string "1F: Balcão de Atendimento\n"
+	.string "    Loteria\p"
+	.string "2F: Zona dos TREINADORES\p"
+	.string "3F: Coleção de Batalhas\p"
+	.string "4F: Seção de TMs\p"
+	.string "5F: Andar dos Pokémon Dolls\p"
+	.string "Telhado: Praça do Telhado$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn't it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren't possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn't before.\p"
-	.string "I think it's going to be exciting!$"
+	.string "A Comunicação Sem Fio é muito\n"
+	.string "divertida, não é?\p"
+	.string "Acho que permite fazer coisas que\n"
+	.string "não eram possíveis antes.\p"
+	.string "Por exemplo, agora você pode trocar\n"
+	.string "com pessoas que não conseguia antes.\p"
+	.string "Acho que vai ser emocionante!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+	.string "Quero divulgar o quanto é\n"
+	.string "divertida a Comunicação Sem Fio.$"
 
