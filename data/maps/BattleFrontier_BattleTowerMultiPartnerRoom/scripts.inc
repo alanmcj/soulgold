@@ -277,1530 +277,1530 @@ BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_Partner8::
 	end
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner:
-	.string "Please find a partner from out of\n"
-	.string "the Trainers gathered here.$"
+	.string "Por favor, encontre um parceiro entre\n"
+	.string "$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner:
-	.string "{PLAYER}, you have not found a partner\n"
-	.string "for your tag team.\p"
-	.string "Would you like to quit looking and\n"
-	.string "return to the reception counter?$"
+	.string "{PLAYER}, não achou um parceiro\n"
+	.string "para o seu time de dupla.\p"
+	.string "Quer desistir de procurar e\n"
+	.string "voltar para o balcão de recepção?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2:
-	.string "Then, please find a partner from\n"
-	.string "the Trainers gathered here.$"
+	.string "Então, por favor, encontre um parceiro\n"
+	.string "$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner::
-	.string "Thank you for choosing a partner.\p"
-	.string "I will now show you to your\n"
-	.string "Multi Battle Room.$"
+	.string "Obrigado por escolher um parceiro.\p"
+	.string "Agora vou levá-lo à sua\n"
+	.string "Sala de Batalha Múltipla.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "You can call me {STR_VAR_3}!$"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz.\n"
+	.string "Pode me chamar de {STR_VAR_3}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1::
-	.string "On {STR_VAR_1}'s advice, I brought\n"
-	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
+	.string "Segui o conselho de {STR_VAR_1} e trouxe\n"
+	.string "um {STR_VAR_3} com {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Please, let me join you as a tag team.$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Por favor, deixe-me ser seu parceiro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept::
-	.string "Thank you!\n"
-	.string "I'll go register right now.$"
+	.string "Obrigado!\n"
+	.string "Vou me registrar agora mesmo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject::
-	.string "I really wanted to form a tag team\n"
-	.string "with you, {PLAYER}…$"
+	.string "Queria muito formar uma dupla\n"
+	.string "com você, {PLAYER}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro::
-	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "My name is {STR_VAR_3}.$"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz.\n"
+	.string "Meu nome é {STR_VAR_3}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1::
-	.string "I got advice from {STR_VAR_1} and chose\n"
-	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
+	.string "Segui o conselho de {STR_VAR_1}\n"
+	.string "um {STR_VAR_3} com {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Please, let's form a tag team!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Por favor, vamos formar uma dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept::
-	.string "Thank you very much!\n"
-	.string "I'll be done with registration quickly!$"
+	.string "Muito obrigado!\n"
+	.string "Farei o registro rapidinho!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject::
-	.string "{PLAYER}, I was hoping that I could\n"
-	.string "partner up with you…$"
+	.string "{PLAYER}, eu esperava poder\n"
+	.string "me associar a você…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro::
-	.string "Um, my name's {STR_VAR_3}, and I'm\n"
-	.string "{STR_VAR_1}'s no. {STR_VAR_2} apprentice.\p"
-	.string "Snivel…\p"
-	.string "I'm sorry!\n"
-	.string "This tension is making me cry…$"
+	.string "Hum, meu nome é {STR_VAR_3} e sou\n"
+	.string "o {STR_VAR_1} n. {STR_VAR_2} aprendiz.\p"
+	.string "Choramingo…\p"
+	.string "Desculpe!\n"
+	.string "Esta tensão está me fazendo chorar…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon1::
-	.string "{STR_VAR_3} advised me, so I have\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "{STR_VAR_3} me aconselhou, então tenho\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Snivel…\n"
-	.string "Please, please team up with me!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Choramingo…\n"
+	.string "Por favor, faça dupla comigo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept::
-	.string "Oh, really? You will?\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Oh… I'm sorry…\n"
-	.string "I'm so happy, I'm crying…\p"
-	.string "I'll go register right away.\n"
-	.string "Please don't go away!$"
+	.string "Ah, sério? Você aceitou?\n"
+	.string "Incrível! Alternativo! Auauau!\p"
+	.string "Ah… desculpe…\n"
+	.string "Estou tão feliz que estou chorando…\p"
+	.string "Vou me registrar logo.\n"
+	.string "Por favor, não vá embora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject::
-	.string "Oh, b-but…\n"
-	.string "Sob… Waaaaah!$"
+	.string "Ah, a-mas…\n"
+	.string "Choro… Waaaaah!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Intro::
-	.string "Hi, there! I'm {STR_VAR_3}!\n"
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
+	.string "Olá! Eu sou {STR_VAR_3}!\n"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon1::
-	.string "{STR_VAR_3} recommended my crew.\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "{STR_VAR_3} recomendou meu time.\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1},\n"
-	.string "that's what I have! Cool, huh?\p"
-	.string "So come on!\n"
-	.string "Let's form a tag team!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1},\n"
+	.string "é o que eu tenho! Legal, né?\p"
+	.string "Então venha!\n"
+	.string "Vamos formar um time de dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Accept::
-	.string "Yay! Great!\n"
-	.string "Okay, I'll go register, okay?$"
+	.string "Uau! Ótimo!\n"
+	.string "Certo, vou me registrar, está bem?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Reject::
-	.string "Aww, why?\n"
-	.string "I wanted to team up, {PLAYER}!$"
+	.string "Ah, que pena!\n"
+	.string "Eu queria fazer dupla, {PLAYER}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Intro::
-	.string "I'm {STR_VAR_3}, the no. {STR_VAR_2} apprentice\n"
-	.string "of the famous {STR_VAR_1}!$"
+	.string "Sou {STR_VAR_3}, aprendiz n. {STR_VAR_2}\n"
+	.string "do famoso {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon1::
-	.string "I looked to {STR_VAR_3} for advice.\n"
-	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Pedi conselho a {STR_VAR_3}.\n"
+	.string "Um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon2Ask::
-	.string "and one {STR_VAR_2} with {STR_VAR_1},\n"
-	.string "that's my pair.\p"
-	.string "Please, will you join me in\n"
-	.string "a tag team?$"
+	.string "e um {STR_VAR_2} com {STR_VAR_1},\n"
+	.string "é a minha dupla.\p"
+	.string "Por favor, você faria dupla\n"
+	.string "comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Accept::
-	.string "Thank you!\n"
-	.string "I'll register right away!$"
+	.string "Obrigado!\n"
+	.string "Vou me registrar logo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Reject::
-	.string "{PLAYER}, I had been hoping to join\n"
-	.string "you in a tag team…$"
+	.string "{PLAYER}, eu esperava poder entrar\n"
+	.string "com você em uma dupla…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Intro::
-	.string "Um… I'm sincerely happy that you\n"
-	.string "would take the time to talk to me.\p"
-	.string "I'm {STR_VAR_3}.\n"
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice…$"
+	.string "Hum… fico sinceramente feliz que você\n"
+	.string "tenha tempo para falar comigo.\p"
+	.string "Eu sou {STR_VAR_3}.\n"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon1::
-	.string "{STR_VAR_3} gave me advice.\n"
-	.string "I'm very grateful for it.\p"
-	.string "I have a team of one {STR_VAR_2}\n"
-	.string "with {STR_VAR_1} and$"
+	.string "{STR_VAR_3} me deu um conselho.\n"
+	.string "Sou muito grato por isso.\p"
+	.string "Tenho um time com um {STR_VAR_2}\n"
+	.string "que usa {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
-	.string "I know I'm asking a lot…\p"
-	.string "I don't think you'll be willing to,\n"
-	.string "but may I join you as a partner?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\n"
+	.string "Sei que estou pedindo muito…\p"
+	.string "Não acho que você queira,\n"
+	.string "mas posso ser seu parceiro?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept::
-	.string "Really? I can't believe it!\n"
-	.string "I can't believe you'll let me join you!\l"
-	.string "I… I won't let you down!\p"
-	.string "Um… If it's really okay, I'll go register\n"
-	.string "right this instant!$"
+	.string "Sério? Não acredito!\n"
+	.string "Não acredito que você me deixa entrar!\l"
+	.string "Eu… não vou decepcioná-lo!\p"
+	.string "Hum… se estiver tudo bem, registro-me\n"
+	.string "neste instante!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject::
-	.string "Oh…\n"
-	.string "I didn't think I was good enough…$"
+	.string "Ah…\n"
+	.string "Não achei que fosse bom o suficiente…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro::
-	.string "Hi, I'm {STR_VAR_3}.\n"
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
+	.string "Olá, eu sou {STR_VAR_3}.\n"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon1::
-	.string "{STR_VAR_3} told me that it would be\n"
-	.string "good to make this team:\l"
-	.string "one {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "{STR_VAR_3} me disse que seria\n"
+	.string "bom montar este time:\l"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon2Ask::
-	.string "and one {STR_VAR_2} that knows how\n"
-	.string "to use {STR_VAR_1}.\p"
-	.string "Not bad, huh?\n"
-	.string "Want me to team up with you?$"
+	.string "e um {STR_VAR_2} que sabe\n"
+	.string "usar {STR_VAR_1}.\p"
+	.string "Nada mau, hein?\n"
+	.string "Quer que eu faça dupla com você?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Accept::
-	.string "Okay, glad to join you!\n"
-	.string "I hope you won't mess things up for me!\l"
-	.string "I'll do my registration now.$"
+	.string "Certo, feliz em entrar!\n"
+	.string "Espero que não atrapalhe para mim!\l"
+	.string "Vou fazer meu registro agora.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject::
-	.string "Huh? Why did you turn me down?\n"
-	.string "You're no judge of character!$"
+	.string "Hã? Por que me rejeitou?\n"
+	.string "Você não julga bem o caráter!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro::
-	.string "I'm {STR_VAR_3} and I'm a Triathlete.\n"
-	.string "I'm busy every day what with jogging,\l"
-	.string "training, and rapping.\p"
-	.string "I also happen to be {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice.$"
+	.string "Eu sou {STR_VAR_3} e sou Triatleta.\n"
+	.string "Estou ocupado todo dia com corrida,\l"
+	.string "treino e rap.\p"
+	.string "Também sou o {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1::
-	.string "This is what {STR_VAR_3} recommended.\n"
-	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Isto é o que {STR_VAR_3} recomendou.\n"
+	.string "Um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
+	.string "e um {STR_VAR_1}-usador\n"
 	.string "{STR_VAR_2}.\p"
-	.string "I put a lot of effort into raising\n"
-	.string "them, even though I'm busy.\p"
-	.string "Let's form a tag team\n"
-	.string "and give it a go!$"
+	.string "Eduquei eles com muito esforço,\n"
+	.string "mesmo ocupado.\p"
+	.string "Vamos formar uma dupla\n"
+	.string "e tentar a sorte!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Accept::
-	.string "Thanks, that's the spirit!\n"
-	.string "Hang tight while I go register, okay?$"
+	.string "Obrigado, esse é o espírito!\n"
+	.string "Aguarde enquanto me registro, certo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Reject::
-	.string "I took time from my busy schedule\n"
-	.string "to be here! Give me a break!$"
+	.string "Tirei tempo da minha agenda cheia\n"
+	.string "para estar aqui! Tenha paciência!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro::
-	.string "Hi!\n"
-	.string "How's it going?\p"
-	.string "I'm {STR_VAR_3}, {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice. Glad to meet you!$"
+	.string "Olá!\n"
+	.string "Tudo bem?\p"
+	.string "Eu sou {STR_VAR_3}, do {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz. Muito prazer!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1::
-	.string "Listen, listen! You have to hear about\n"
-	.string "the Pokémon {STR_VAR_3} recommended.\l"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Ouça, ouça! Precisa saber dos\n"
+	.string "Pokémon que {STR_VAR_3} recomendou.\l"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
-	.string "Of course I raised them superbly!\p"
-	.string "So, want to team up?\n"
-	.string "I'm sure it'll be a great combo!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\n"
+	.string "Claro que os criei com excelência!\p"
+	.string "Então, quer fazer dupla?\n"
+	.string "Será ótimo, tenho certeza!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Accept::
-	.string "Yay, I think this will be fun!\n"
-	.string "I'll go register!$"
+	.string "Uau, acho que será divertido!\n"
+	.string "Vou me registrar!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Reject::
-	.string "Oh, you're mean!\n"
-	.string "I come recommended, you know.$"
+	.string "Ah, você é maldoso!\n"
+	.string "Eu venho recomendado, sabe.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Intro::
-	.string "Please let me introduce myself.\n"
-	.string "I am {STR_VAR_3}.\p"
-	.string "I serve as {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice.$"
+	.string "Permiti-me apresentá-lo.\n"
+	.string "Eu sou {STR_VAR_3}.\p"
+	.string "Atuo como o {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon1::
-	.string "I sought the sage advice of\n"
-	.string "{STR_VAR_3} and raised my team\l"
-	.string "of one {STR_VAR_2} with {STR_VAR_1}$"
+	.string "Busquei o conselho perspicaz de\n"
+	.string "{STR_VAR_3} e criei meu time\l"
+	.string "de um {STR_VAR_2} com {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon2Ask::
-	.string "and one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Please agree to a tag team with me!$"
+	.string "e um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Por favor, aceite fazer dupla comigo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Accept::
-	.string "Oh… I'm delighted!\n"
-	.string "I promise to give you my best!\p"
-	.string "Of course I will register us!\n"
-	.string "Please wait!$"
+	.string "Ah… estou encantado!\n"
+	.string "Prometo lhe dar o meu melhor!\p"
+	.string "Claro que vou nos registrar!\n"
+	.string "Por favor, aguarde!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Reject::
-	.string "I had been hoping to join you,\n"
+	.string "Eu esperava entrar com você,\n"
 	.string "{PLAYER}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Intro::
-	.string "Eek! You spoke to me!\n"
-	.string "I… I'm overjoyed!\p"
-	.string "I'm {STR_VAR_3}! I'm {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice!$"
+	.string "Eita! Você falou comigo!\n"
+	.string "E-estou radiante!\p"
+	.string "Eu sou {STR_VAR_3}! Sou o {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon1::
-	.string "On {STR_VAR_3}'s advice, I trained\n"
-	.string "one {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Segui o conselho de {STR_VAR_3} e treinei\n"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
+	.string "e um {STR_VAR_1}-usador\n"
 	.string "{STR_VAR_2}.\p"
-	.string "Please, can you grant me my wish?\n"
-	.string "I want to be your tag-team partner!$"
+	.string "Pode me realizar meu desejo?\n"
+	.string "Quero ser seu parceiro de dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept::
-	.string "Eek! I… I feel giddy!\n"
-	.string "Thank you so much!\l"
-	.string "I'll go register us right away!$"
+	.string "Eita! E-estou animado!\n"
+	.string "Muito obrigado!\l"
+	.string "Vou nos registrar logo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject::
-	.string "Waaah! Don't you feel any pity?\n"
-	.string "But that makes you cooler…$"
+	.string "Waaah! Não sente nenhuma piedade?\n"
+	.string "Mas isso deixa você mais legal…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro::
-	.string "Yeehaw! I'm {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice!\p"
-	.string "{STR_VAR_3}'s my name, hello, hello!$"
+	.string "Iêe! Sou o {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz!\p"
+	.string "{STR_VAR_3} é meu nome, olá, olá!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon1::
-	.string "My mentor {STR_VAR_3} recommended\n"
-	.string "one {STR_VAR_1}-master {STR_VAR_2}$"
+	.string "Meu mentor {STR_VAR_3} recomendou\n"
+	.string "um {STR_VAR_1}-mestre {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask::
-	.string "and one {STR_VAR_1}-master\n"
+	.string "e um {STR_VAR_1}-mestre\n"
 	.string "{STR_VAR_2}.\p"
-	.string "Good stuff, huh?\n"
-	.string "You'll partner with me, won't you?$"
+	.string "Bom, né?\n"
+	.string "Você faz dupla comigo, não faz?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept::
-	.string "Okay, excellent!\n"
-	.string "I'll get the registration done quickly!$"
+	.string "Certo, excelente!\n"
+	.string "Farei o registro rapidamente!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Reject::
 	.string "Gwaaah!\n"
-	.string "You're a calculating one, {PLAYER}!$"
+	.string "Você é calculista, {PLAYER}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Intro::
-	.string "Hey! There's big trouble! This is\n"
-	.string "the Battle Tower's last day!\p"
-	.string "… … … … … …\n"
-	.string "I'm only joking!\p"
-	.string "People call me {STR_VAR_3} and I do, too!\n"
-	.string "I'm {STR_VAR_1}'s 1,000th apprentice!\l"
-	.string "Actually, I'm no. {STR_VAR_2}!$"
+	.string "Ei! Há um grande problema! Hoje é\n"
+	.string "o último dia da Torre de Batalha!\p"
+	.string "… … … … …\n"
+	.string "Estou só brincando!\p"
+	.string "Me chamam de {STR_VAR_3} e eu também!\n"
+	.string "Sou o {STR_VAR_1} milésimo aprendiz!\l"
+	.string "Na verdade, sou o n. {STR_VAR_2}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon1::
-	.string "{STR_VAR_3} gave me some advice.\n"
-	.string "{STR_VAR_2} with {STR_VAR_1} and$"
+	.string "{STR_VAR_3} me deu uns conselhos.\n"
+	.string "{STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask::
-	.string "{STR_VAR_2} with {STR_VAR_1}.\n"
-	.string "I've got ten of each kind!\l"
-	.string "Actually, just one of each!\p"
-	.string "How about it?\n"
-	.string "Want to try tag battles with me?$"
+	.string "{STR_VAR_2} com {STR_VAR_1}.\n"
+	.string "Tenho dez de cada tipo!\l"
+	.string "Na verdade, só um de cada!\p"
+	.string "E aí?\n"
+	.string "Quer tentar batalhas em dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept::
-	.string "Yippee!\n"
-	.string "I'll give you a Pokémon as my thanks!\p"
-	.string "Just joking! But I will really go do\n"
-	.string "the registration, okay?$"
+	.string "Iêe!\n"
+	.string "Dou um Pokémon como agradecimento!\p"
+	.string "Só brincando! Mas vou mesmo fazer\n"
+	.string "o registro, está bem?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject::
-	.string "Oh, that's so cold! I'll have to wreck\n"
-	.string "the Battle Tower for that!\p"
-	.string "Of course I won't!$"
+	.string "Ah, isso é frio! Destruirei\n"
+	.string "a Torre de Batalha por isso!\p"
+	.string "Claro que não vou!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro::
-	.string "Hey, there, I'm rockin' and a-rollin'!\n"
-	.string "Pokémon, I be controllin'!\p"
-	.string "I'm {STR_VAR_3} the rappin' Sailor.\n"
-	.string "Don't be mistakin' me for no wailer!\p"
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Me, you shouldn't be quick to dismiss!$"
+	.string "Ei, estou balanço e rolante!\n"
+	.string "Pokémon, eu mando neles!\p"
+	.string "Sou {STR_VAR_3}, o Marinheiro rapper.\n"
+	.string "Não me confunda com nenhum fraco!\p"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz.\n"
+	.string "Não devia descartar tão rápido!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon1::
-	.string "With the advice of {STR_VAR_3} I did\n"
-	.string "abide, put together my team of pride!\l"
-	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Segui o conselho de {STR_VAR_3},\n"
+	.string "montei meu time de orgulho!\l"
+	.string "Um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
+	.string "e um {STR_VAR_1}-usador\n"
 	.string "{STR_VAR_2}!\p"
-	.string "Our meeting we should commemorate,\n"
-	.string "with a tag-team victory to celebrate!$"
+	.string "Nosso encontro devemos comemorar,\n"
+	.string "com vitória em dupla para celebrar!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Accept::
-	.string "Hey, hey, I like your style!\n"
-	.string "Our registration, I will go file!$"
+	.string "Ei, ei, gostei do seu estilo!\n"
+	.string "Vou filedar o nosso registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject::
-	.string "Oh, hey, {PLAYER}, now that's cold!\n"
-	.string "If I may be so bold!$"
+	.string "Ah, ei, {PLAYER}, isso é frio!\n"
+	.string "Permita-me a ousadia!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro::
-	.string "Yippee-yahoo!\n"
-	.string "Oh, don't run! I was just having fun!\p"
-	.string "Howdy! I'm {STR_VAR_3}!\n"
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
+	.string "Iê-iê-iá!\n"
+	.string "Ah, não fuja! Só estava me divertindo!\p"
+	.string "Olá! Eu sou {STR_VAR_3}!\n"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon1::
-	.string "{STR_VAR_3} told me what to do.\n"
-	.string "So one {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "{STR_VAR_3} me disse o que fazer.\n"
+	.string "Então um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
-	.string "{STR_VAR_2}, I did choose.\p"
-	.string "So, what do you say?\n"
-	.string "Come on, make my day!\p"
-	.string "Please, I'm begging you!\n"
-	.string "Let me join you, don't leave me blue!$"
+	.string "e um {STR_VAR_1}-usador\n"
+	.string "{STR_VAR_2}, eu escolhi.\p"
+	.string "Então, o que me diz?\n"
+	.string "Vamos, faça meu dia!\p"
+	.string "Por favor, estou implorando!\n"
+	.string "Deixe-me entrar, não me deixe triste!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Accept::
-	.string "Yeahah! Luck is with me!\n"
-	.string "It sure makes me happy!\p"
-	.string "Before we go join the fray,\n"
-	.string "I'll go register right away!$"
+	.string "Iê! A sorte está comigo!\n"
+	.string "Isso me deixa feliz!\p"
+	.string "Antes de irmos ao combate,\n"
+	.string "vou me registrar logo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject::
-	.string "You're turning me down?\n"
-	.string "{PLAYER}, you're making me frown!$"
+	.string "Você vai me rejeitar?\n"
+	.string "{PLAYER}, está me deixando triste!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro::
-	.string "Cough!\p"
-	.string "Oh, sorry, I have a cold.\n"
-	.string "My Pokémon are fine, though.\p"
-	.string "My name's {STR_VAR_3}, {STR_VAR_1}'s\n"
-	.string "no. {STR_VAR_2} apprentice. Cough!$"
+	.string "Tosse!\p"
+	.string "Ah, desculpe, estou resfriado.\n"
+	.string "Meus Pokémon estão bem, contudo.\p"
+	.string "Meu nome é {STR_VAR_3}, do {STR_VAR_1}\n"
+	.string "n. {STR_VAR_2} aprendiz. Tosse!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon1::
-	.string "I took {STR_VAR_3}'s advice to heart\n"
-	.string "and put together my team of\l"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Levei a sério o conselho de {STR_VAR_3}\n"
+	.string "e montarei meu time\l"
+	.string "de um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "I trained them every day,\n"
-	.string "even in wind and rain.\p"
-	.string "That's why I have this cold,\n"
-	.string "I think.\p"
-	.string "That's what I'm about.\n"
-	.string "Want to be my tag partner?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Treinei eles todo dia,\n"
+	.string "mesmo sob vento e chuva.\p"
+	.string "É por isso que estou resfriado,\n"
+	.string "acho.\p"
+	.string "É isso mesmo.\n"
+	.string "Quer ser meu parceiro de dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept::
-	.string "Thanks, I appreciate this!\n"
-	.string "Cough, cough!\l"
-	.string "Hang on while I go register.$"
+	.string "Obrigado, aprecio isso!\n"
+	.string "Tosse, tosse!\l"
+	.string "Aguarde enquanto me registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject::
-	.string "Oh, you won't?\n"
-	.string "{PLAYER}, I think we'd make a good pair.$"
+	.string "Ah, não quer?\n"
+	.string "{PLAYER}, seríamos um bom par.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro::
-	.string "Oh, hello!\n"
-	.string "This is nerve-racking.\p"
-	.string "I'm {STR_VAR_3}.\n"
-	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}.$"
+	.string "Ah, olá!\n"
+	.string "Isso está enervante.\p"
+	.string "Eu sou {STR_VAR_3}.\n"
+	.string "Sou aprendiz n. {STR_VAR_2} do {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon1::
-	.string "{STR_VAR_3} said this team'll be good--\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "{STR_VAR_3} disse que este time é bom--\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "I'm feeling self-conscious about this,\n"
-	.string "but will you let me join you?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Estou inseguro sobre isso,\n"
+	.string "mas você me deixa entrar?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept::
-	.string "Oh, gee, thank you!\n"
-	.string "I feel bashful, but I'll do my best!\p"
-	.string "I'll go get the registration done.$"
+	.string "Ah, nossa, obrigado!\n"
+	.string "Estou tímido, mas farei o melhor!\p"
+	.string "Vou cuidar do registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject::
-	.string "Oh, please don't say no!\n"
-	.string "I feel self-conscious enough already…$"
+	.string "Ah, por favor, não diga não!\n"
+	.string "Já estou inseguro o suficiente…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro::
-	.string "I am {STR_VAR_3}, and that's no lie.\n"
-	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice.$"
+	.string "Eu sou {STR_VAR_3}, e não é mentira.\n"
+	.string "Sou o {STR_VAR_1} n. {STR_VAR_2} aprendiz.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon1::
-	.string "{STR_VAR_3} recommended my team.\p"
-	.string "Since the advice sounded sincere,\n"
-	.string "I decided to bring with me\l"
-	.string "my {STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "{STR_VAR_3} recomendou meu time.\p"
+	.string "Como o conselho soou sincero,\n"
+	.string "decidi trazer comigo\l"
+	.string "meu {STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask::
-	.string "my {STR_VAR_1}-using {STR_VAR_2}.\p"
-	.string "If possible, I would like you to accept\n"
-	.string "me as your tag-team partner.$"
+	.string "meu {STR_VAR_1}-usador {STR_VAR_2}.\p"
+	.string "Se possível, gostaria que me aceitasse\n"
+	.string "como seu parceiro de dupla.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept::
-	.string "You really will accept me?\n"
-	.string "It would be too terrible otherwise.\p"
-	.string "But since you've agreed, this is fine.\n"
-	.string "I shall go register the both of us.$"
+	.string "Você vai mesmo me aceitar?\n"
+	.string "De outro modo seria terrível.\p"
+	.string "Mas como concordou, está bom.\n"
+	.string "Irei registrar nós dois.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject::
-	.string "Hm? Now why would you refuse?\n"
-	.string "Is this your idea of a joke?$"
+	.string "Hm? E por que recusaria?\n"
+	.string "É essa a sua ideia de brincadeira?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro::
-	.string "I'm {STR_VAR_1}, and I'm a Lass!$"
+	.string "Eu sou {STR_VAR_1} e sou uma Garota!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1::
-	.string "What I have are one {STR_VAR_2}\n"
-	.string "that uses {STR_VAR_1} and one$"
+	.string "O que tenho é um {STR_VAR_2}\n"
+	.string "que usa {STR_VAR_1} e um$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon2Ask::
-	.string "{STR_VAR_2} that uses {STR_VAR_1}.\n"
-	.string "Those are what I have with me.\p"
-	.string "Will you be my partner?$"
+	.string "{STR_VAR_2} que usa {STR_VAR_1}.\n"
+	.string "É o que tenho comigo.\p"
+	.string "Você será meu parceiro?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassAccept::
-	.string "Thank you!\n"
-	.string "I'll go do the registration!$"
+	.string "Obrigado!\n"
+	.string "Vou fazer o registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassReject::
-	.string "You don't want to be my partner?\n"
-	.string "You'll regret it later!$"
+	.string "Você não quer ser meu parceiro?\n"
+	.string "Segre depois!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterIntro::
-	.string "Hello!\p"
-	.string "I'm Youngster {STR_VAR_1}!$"
+	.string "Olá!\p"
+	.string "Eu sou o Jovem {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon1::
-	.string "Want to know what I have?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Quer saber o que tenho?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "You'll be my tag-team partner,\n"
-	.string "won't you?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Você será meu parceiro de dupla,\n"
+	.string "não será?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterAccept::
-	.string "Yay!\n"
-	.string "I'll go and register, okay?$"
+	.string "Uau!\n"
+	.string "Vou me registrar, está bem?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterReject::
-	.string "Aww! If you'd form a tag team with\n"
-	.string "my Pokémon, we'd be unstoppable!$"
+	.string "Ah! Se formasse dupla com\n"
+	.string "meus Pokémon, seríamos imparáveis!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerIntro::
-	.string "Yahoo!\n"
-	.string "I'm Hiker {STR_VAR_1}!$"
+	.string "Iêe!\n"
+	.string "Eu sou o Andarilho {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon1::
-	.string "Know what I have with me?\n"
-	.string "My {STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Sabe o que tenho comigo?\n"
+	.string "meu {STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon2Ask::
-	.string "my {STR_VAR_1}-using {STR_VAR_2}!\p"
-	.string "Sounds good, eh?\n"
-	.string "Want to form a tag team?$"
+	.string "meu {STR_VAR_1}-usador {STR_VAR_2}!\p"
+	.string "Parece bom, hein?\n"
+	.string "Quer formar uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerAccept::
-	.string "Yahoo!\n"
-	.string "I'll go do the registering, then.$"
+	.string "Iêe!\n"
+	.string "Vou fazer o registro, então.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerReject::
-	.string "I would've liked to battle with you\n"
-	.string "at my side.$"
+	.string "Gostaria de batalhar com você\n"
+	.string "ao meu lado.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyIntro::
-	.string "Hello!\n"
-	.string "I'm {STR_VAR_1}, and I'm a Beauty!$"
+	.string "Olá!\n"
+	.string "Eu sou {STR_VAR_1} e sou uma Bela!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon1::
-	.string "Do you know what I've been raising?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Sabe o que venho criando?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "What do you think?\n"
-	.string "Want to make a tag team together?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "O que acha?\n"
+	.string "Quer formar uma dupla juntos?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyAccept::
-	.string "Wonderful!\n"
-	.string "I'll get the registration done now!$"
+	.string "Ótimo!\n"
+	.string "Vou cuidar do registro agora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyReject::
-	.string "How disappointing!\p"
-	.string "We two together--we would've been\n"
-	.string "the best!$"
+	.string "Que decepção!\p"
+	.string "Nós duas juntos--teríamos sido\n"
+	.string "as melhores!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro::
-	.string "Yo!\p"
-	.string "You know who I am?\n"
-	.string "I'm {STR_VAR_1} the Fisherman!$"
+	.string "Eia!\p"
+	.string "Sabe quem eu sou?\n"
+	.string "Eu sou {STR_VAR_1}, o Pescador!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1::
-	.string "I've got with me a team of one\n"
-	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Tenho comigo um time de um\n"
+	.string "{STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon2Ask::
-	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
-	.string "So, how about it?\n"
-	.string "Will you battle at my side?$"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}.\p"
+	.string "Então, e aí?\n"
+	.string "Batalharia ao meu lado?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanAccept::
-	.string "Good, good!\n"
-	.string "Leave it up to me!\p"
-	.string "I'll go and register us now.$"
+	.string "Bom, bom!\n"
+	.string "Deixe comigo!\p"
+	.string "Vou nos registrar agora.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanReject::
-	.string "We matched up perfectly, too…$"
+	.string "Combinamos perfeitamente, também…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro::
-	.string "Glad to make your acquaintance.\n"
-	.string "I am {STR_VAR_1}, a Lady.$"
+	.string "Muito prazer em conhecê-lo.\n"
+	.string "Eu sou {STR_VAR_1}, uma Dama.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1::
-	.string "I am accompanied by a team of\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Estou acompanhado por um time de\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "I hope I meet your approval.\n"
-	.string "For I wish to have you as my partner.$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Espero agradá-lo.\n"
+	.string "Pois desejo tê-lo como parceiro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyAccept::
-	.string "I thank you sincerely.\n"
-	.string "I shall handle the registration.$"
+	.string "Agradeço sinceramente.\n"
+	.string "Cuidarei do registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject::
-	.string "I'm sure that you will regret not\n"
-	.string "having me as your partner.$"
+	.string "Tenho certeza de que se arrependerá\n"
+	.string "de não me ter como parceira.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro::
-	.string "I'm Triathlete {STR_VAR_1}!$"
+	.string "Eu sou a Triatleta Ciclista {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1::
-	.string "What I have…\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "O que eu tenho…\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\n"
-	.string "That's my pair!\p"
-	.string "Please?\n"
-	.string "Will you form a tag team with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\n"
+	.string "É a minha dupla!\p"
+	.string "Por favor?\n"
+	.string "Formaria uma dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFAccept::
-	.string "Gee, thanks!\n"
-	.string "I'll go register at the counter.$"
+	.string "Nossa, obrigado!\n"
+	.string "Vou me registrar no balcão.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFReject::
-	.string "We two together, we would've been\n"
-	.string "tough for certain!$"
+	.string "Nós duas juntas, teríamos sido\n"
+	.string "bem duras de bater!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherIntro::
-	.string "Hiya!\n"
-	.string "I'm Bug Catcher {STR_VAR_1}!$"
+	.string "Oiá!\n"
+	.string "Eu sou o Catador de Insetos {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon1::
-	.string "Check out what I have!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Olha o que tenho!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "So, listen!\n"
-	.string "Do you want to form a tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Então, ouça!\n"
+	.string "Quer formar uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept::
-	.string "Gotcha!\p"
-	.string "I'll go do the registration stuff\n"
-	.string "at the counter.$"
+	.string "Entendi!\p"
+	.string "Vou fazer a parte do registro\n"
+	.string "no balcão.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject::
-	.string "Aww, my Pokémon are awesome.\n"
-	.string "I hope you won't regret this!$"
+	.string "Ah, meus Pokémon são incríveis.\n"
+	.string "Espero que não se arrependa!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro::
-	.string "Good day!\n"
-	.string "I'm School Kid {STR_VAR_1}!$"
+	.string "Bom dia!\n"
+	.string "Eu sou o Aluno {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1::
-	.string "What I've been raising are one\n"
-	.string "{STR_VAR_2} that uses {STR_VAR_1}$"
+	.string "O que venho criando é um\n"
+	.string "{STR_VAR_2} que usa {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon2Ask::
-	.string "and one {STR_VAR_2} that uses\n"
+	.string "e um {STR_VAR_2} que usa\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Not too bad, don't you think?\n"
-	.string "Would you care to form a tag team?$"
+	.string "Nada mal, não acha?\n"
+	.string "Gostaria de formar uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMAccept::
-	.string "Thank you very much!\n"
-	.string "I'll get done with the registration.$"
+	.string "Muito obrigado!\n"
+	.string "Vou terminar o registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMReject::
-	.string "That's too bad…\p"
-	.string "I was hoping that I could learn\n"
-	.string "from you as your partner…$"
+	.string "Que pena…\p"
+	.string "Esperava aprender\n"
+	.string "com você como seu parceiro…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyIntro::
-	.string "Yo! Let me tell you who I am!\n"
-	.string "I'm Rich Boy {STR_VAR_1}!$"
+	.string "Eia! Deixe-me dizer quem eu sou!\n"
+	.string "Eu sou o Garoto Rico {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon1::
-	.string "Guess what I got!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Adivinhe o que eu tenho!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "I'm willing to offer you the chance\n"
-	.string "to be in a tag team with me.$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Estou disposto a lhe oferecer a chance\n"
+	.string "de entrar em dupla comigo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyAccept::
-	.string "Smart move!\p"
-	.string "I'll finish up the registration\n"
-	.string "process quick!$"
+	.string "Jogada inteligente!\p"
+	.string "Vou concluir o processo\n"
+	.string "de registro rapidinho!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyReject::
-	.string "You'd turn me of all people down?\n"
-	.string "You'll regret that decision for sure!$"
+	.string "Você rejeita a mim de todos?\n"
+	.string "Segre essa decisão, com certeza!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltIntro::
-	.string "Hiyah!\n"
-	.string "I am Black Belt {STR_VAR_1}.$"
+	.string "Hia!\n"
+	.string "Eu sou o Cinto Preto {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon1::
-	.string "As my companions, I have\n"
-	.string "one {STR_VAR_2} using {STR_VAR_1}$"
+	.string "Como companheiros, tenho\n"
+	.string "um {STR_VAR_2} usando {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon2Ask::
-	.string "and one {STR_VAR_2} using\n"
+	.string "e um {STR_VAR_2} usando\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Please, grant me my wish!\n"
-	.string "Allow me to be your tag partner!$"
+	.string "Por favor, conceda-me meu desejo!\n"
+	.string "Deixe-me ser seu parceiro de dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltAccept::
-	.string "Hiyah!\n"
-	.string "I will go register forthwith!$"
+	.string "Hia!\n"
+	.string "Irei registrar imediatamente!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltReject::
-	.string "I see… I hope for an opportunity\n"
-	.string "the next time we meet…$"
+	.string "Entendo… Espero uma oportunidade\n"
+	.string "na próxima vez que nos encontrarmos…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFIntro::
-	.string "Hi, there!\n"
-	.string "I'm {STR_VAR_1}, and I'm a Tuber!$"
+	.string "Olá!\n"
+	.string "Eu sou {STR_VAR_1} e sou uma Tuber!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon1::
-	.string "I'll tell you what I have.\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Vou lhe dizer o que tenho.\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\n"
-	.string "May I please be on your tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\n"
+	.string "Posso estar no seu time de dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFAccept::
-	.string "Thank you!\n"
-	.string "I'll go register us now!$"
+	.string "Obrigado!\n"
+	.string "Vou nos registrar agora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFReject::
-	.string "If we'd become partners, we could\n"
-	.string "have been so strong!$"
+	.string "Se fôssemos parceiros, poderíamos\n"
+	.string "ter sido tão fortes!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacIntro::
-	.string "Greetings…\n"
-	.string "I am Hex Maniac {STR_VAR_1}…$"
+	.string "Saudações…\n"
+	.string "Eu sou a Maniaca das Hex {STR_VAR_1}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon1::
-	.string "I bear with me one {STR_VAR_1}-using\n"
-	.string "{STR_VAR_2} together with one$"
+	.string "Levo comigo um {STR_VAR_1}-\n"
+	.string "{STR_VAR_2} junto com um$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon2Ask::
-	.string "{STR_VAR_1}-using {STR_VAR_2}…\p"
-	.string "I beseech you…\n"
-	.string "Join me in a tag team…$"
+	.string "{STR_VAR_1}-usador {STR_VAR_2}…\p"
+	.string "Imploro-lhe…\n"
+	.string "Junte-se a mim em uma dupla…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacAccept::
-	.string "I thank you…\n"
-	.string "I shall register us…$"
+	.string "Agradeço…\n"
+	.string "Vou nos registrar…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject::
-	.string "I so longed to join you…$"
+	.string "Desejei tanto entrar com você…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro::
-	.string "How do you do? I'm {STR_VAR_1},\n"
-	.string "and I'm a Pokémon Breeder!$"
+	.string "Como vai? Eu sou {STR_VAR_1},\n"
+	.string "e sou um Criador de Pokémon!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1::
-	.string "I'm raising a couple good ones!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Estou criando uns bons!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "How about it?\n"
-	.string "Feel like making a tag team with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "E aí?\n"
+	.string "Sente vontade de formar dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMAccept::
-	.string "Thank you kindly!\p"
-	.string "I'll go take care of the registration\n"
-	.string "stuff, so you wait right here!$"
+	.string "Obrigado gentilmente!\p"
+	.string "Vou cuidar da parte do registro\n"
+	.string "enquanto você aguarda aqui!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMReject::
-	.string "I was looking forward to being\n"
-	.string "your partner…$"
+	.string "Eu esperava ser\n"
+	.string "seu parceiro…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro::
-	.string "Well, hello!\n"
-	.string "I'm Triathlete {STR_VAR_1}!$"
+	.string "Ora, olá!\n"
+	.string "Eu sou a Triatleta {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1::
-	.string "Want to know what I run with?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Quer saber o que corro com?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Well?\n"
-	.string "Want to be in a tag team with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "E aí?\n"
+	.string "Quer entrar em dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFAccept::
-	.string "Good going!\p"
-	.string "I'll be quick and get the registration\n"
-	.string "all done!$"
+	.string "Boa!\p"
+	.string "Sere rápido e resolverei\n"
+	.string "o registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFReject::
-	.string "You and me, we would've been tops.\n"
-	.string "It's too bad…$"
+	.string "Você e eu teríamos sido os melhores.\n"
+	.string "Que pena…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro::
-	.string "Hey, there! My name's {STR_VAR_1}!\n"
-	.string "I'm a Triathlete!$"
+	.string "Ei! Meu nome é {STR_VAR_1}!\n"
+	.string "Sou um Triatleta!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1::
-	.string "I go on runs with my durable team--\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Corro com meu time resistente--\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Not too shabby, huh?\n"
-	.string "We should be in a tag team together!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Não é nada má, hein?\n"
+	.string "Devíamos entrar em dupla juntos!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMAccept::
-	.string "All right!\n"
-	.string "I'll go register in a flash!$"
+	.string "Certo!\n"
+	.string "Vou me registrar num instante!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMReject::
-	.string "I really wanted to battle as your\n"
-	.string "tag-team partner…$"
+	.string "Queria muito batalhar como seu\n"
+	.string "parceiro de dupla…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlIntro::
-	.string "I'm Battle Girl {STR_VAR_1}!$"
+	.string "Eu sou a Garota da Batalha {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon1::
-	.string "I've been toughening up one\n"
-	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Venho endurecendo um\n"
+	.string "{STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon2Ask::
-	.string "one {STR_VAR_1}-using {STR_VAR_2}!\p"
-	.string "Do you like that combo?\n"
-	.string "How about you and me join up?$"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}!\p"
+	.string "Gostou desse combinado?\n"
+	.string "E se você e eu nos juntamos?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlAccept::
-	.string "Why, thanks!\p"
-	.string "I'll get the registration done\n"
-	.string "right now!$"
+	.string "Ora, obrigada!\p"
+	.string "Vou concluir o registro\n"
+	.string "agora mesmo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlReject::
-	.string "With you, I thought we could form\n"
-	.string "the ultimate tag team…$"
+	.string "Com você, pensei que poderíamos formar\n"
+	.string "a dupla definitiva…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro::
-	.string "I'm Triathlete {STR_VAR_1}!$"
+	.string "Eu sou a Triatleta Ciclista {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1::
-	.string "I've been running with one {STR_VAR_2}\n"
-	.string "that knows how to use {STR_VAR_1}$"
+	.string "Corro com um {STR_VAR_2}\n"
+	.string "que sabe usar {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon2Ask::
-	.string "and one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "We could be in a tag team.\n"
-	.string "Wouldn't that be great?$"
+	.string "e um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Poderíamos estar em dupla.\n"
+	.string "Não seria ótimo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMAccept::
-	.string "Thank you!\p"
-	.string "I'll go register us, and that's\n"
-	.string "right now!$"
+	.string "Obrigado!\p"
+	.string "Vou nos registrar, e\n"
+	.string "agora mesmo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMReject::
-	.string "Aww, that's too bad. We would've been\n"
-	.string "the toughest tag team around!$"
+	.string "Ah, que pena. Teríamos sido\n"
+	.string "a dupla mais dura de todas!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro::
-	.string "Me?\n"
-	.string "I'm Tuber {STR_VAR_1}!$"
+	.string "Eu?\n"
+	.string "Eu sou o Tuber {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1::
-	.string "What do I have with me?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "O que tenho comigo?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Hey?\n"
-	.string "You'll team up with me, right?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Ei?\n"
+	.string "Você faz dupla comigo, certo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept::
-	.string "Okay!\p"
-	.string "I'll go register!\n"
-	.string "Let's be excellent together!$"
+	.string "Certo!\p"
+	.string "Vou me registrar!\n"
+	.string "Vamos ser excelentes juntos!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject::
-	.string "My Pokémon are tough for sure…\n"
-	.string "It's too bad you don't want to team up.$"
+	.string "Meus Pokémon são duros, com certeza…\n"
+	.string "Que pena não querer fazer dupla.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro::
-	.string "Yay-hey!\n"
-	.string "Call me Guitarist {STR_VAR_1}!$"
+	.string "Iê-iê!\n"
+	.string "Chamem-me de Guitarrista {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon1::
-	.string "Check out my entourage!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Olha minha comitiva!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Yay-hey! Pretty wild, huh?\n"
-	.string "We'll have to do a duet in a tag team!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Iê-iê! Bastante selvagem, hein?\n"
+	.string "Teremos que fazer um dueto em dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristAccept::
-	.string "Yay-hey! Right on!\n"
-	.string "I'll do that registration stuff now!$"
+	.string "Iê-iê! Assim!\n"
+	.string "Farei o registro agora!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristReject::
-	.string "My Pokémon rock hard!\n"
-	.string "You'll be sorry, I tell you!$"
+	.string "Meus Pokémon arrastam!\n"
+	.string "Segre, digo-lhe!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanIntro::
-	.string "Pleased to meet you.\n"
-	.string "I am {STR_VAR_1}, a Gentleman.$"
+	.string "Muito prazer.\n"
+	.string "Eu sou {STR_VAR_1}, um Cavalheiro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon1::
-	.string "I am accompanied by my trusted\n"
-	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Estou acompanhado por meu fiel\n"
+	.string "{STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon2Ask::
-	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
-	.string "May I ask you to join me in a tag-team\n"
-	.string "partnership arrangement?$"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}.\p"
+	.string "Posso pedir que se junte a mim num\n"
+	.string "acordo de parceria de dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanAccept::
-	.string "Ah, I thank you for your trust.\n"
-	.string "I shall be done with the registration.$"
+	.string "Ah, agradeço sua confiança.\n"
+	.string "Cuidarei do registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanReject::
-	.string "That is most unfortunate…\p"
-	.string "I shall look forward to the next\n"
-	.string "opportunity…$"
+	.string "Isso é realmente lamentável…\p"
+	.string "Aguardarei a próxima\n"
+	.string "oportunidade…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro::
-	.string "Hello, I'm {STR_VAR_1},\n"
-	.string "and I'm a Pokéfan.$"
+	.string "Olá, eu sou {STR_VAR_1},\n"
+	.string "e sou um Pokéfan.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1::
-	.string "I have with me now one {STR_VAR_2}\n"
-	.string "that knows the move {STR_VAR_1} and$"
+	.string "Tenho agora um {STR_VAR_2}\n"
+	.string "que sabe o movimento {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Do you like what you see?\n"
-	.string "Why don't you be my tag partner?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Gostou do que vê?\n"
+	.string "Por que não é meu parceiro de dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept::
-	.string "Thank you!\n"
-	.string "I'll look after the registration!$"
+	.string "Obrigado!\n"
+	.string "Cuidarei do registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject::
-	.string "My Pokémon are top grade…\n"
-	.string "It's too bad you can't appreciate that.$"
+	.string "Meus Pokémon são de primeira…\n"
+	.string "Que pena não apreciar isso.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro::
 	.string "Hm!\n"
-	.string "I am {STR_VAR_1}, and an Expert am I!$"
+	.string "Eu sou {STR_VAR_1} e sou um Especialista!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1::
-	.string "The Pokémon that I've toughened up are\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Os Pokémon que endureci são\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "What say you to a tag team with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "O que diz de uma dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMAccept::
 	.string "Hm!\n"
-	.string "I shall register us right away!\l"
-	.string "Let us both do our best!$"
+	.string "Registrar-nos-ei logo!\l"
+	.string "Vamos ambos dar o melhor!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMReject::
-	.string "I will hope that your choice is\n"
-	.string "indeed correct…$"
+	.string "Espero que sua escolha esteja\n"
+	.string "de fato correta…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro::
-	.string "Hello, hello.\n"
-	.string "I'm {STR_VAR_1}, and I'm an Expert.$"
+	.string "Olá, olá.\n"
+	.string "Sou {STR_VAR_1} e sou Especialista.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1::
-	.string "I've raised my Pokémon thoroughly.\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Criei meus Pokémon com zelo.\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
-	.string "they're what I have.\p"
-	.string "Wouldn't you like to team up with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}--\n"
+	.string "são o que tenho.\p"
+	.string "Não quer entrar em dupla comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFAccept::
-	.string "Good, good.\n"
-	.string "I'll see to the registration right away.$"
+	.string "Bom, bom.\n"
+	.string "Cuidarei do registro logo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFReject::
-	.string "Perhaps we can form a team the next\n"
-	.string "time we meet.$"
+	.string "Talvez possamos formar um time\n"
+	.string "na próxima vez que nos encontrarmos.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerIntro::
-	.string "I'm Dragon Tamer {STR_VAR_1}!$"
+	.string "Eu sou o Domador de Dragões {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon1::
-	.string "The team I've been toughening up is\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "O time que venho endurecendo é\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "How about it?\n"
-	.string "Want to be my partner?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "E aí?\n"
+	.string "Quer ser meu parceiro?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerAccept::
-	.string "Okay, I'll give it my best!\n"
-	.string "I'll go register now, all right?$"
+	.string "Certo, darei o melhor!\n"
+	.string "Vou me registrar agora, está bem?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerReject::
-	.string "You're not going to find many tougher\n"
-	.string "partners than me!$"
+	.string "Não encontrará muitos parceiros\n"
+	.string "mais duros que eu!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperIntro::
-	.string "I'm Bird Keeper {STR_VAR_1}!$"
+	.string "Sou o Guardião de Pássaros {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon1::
-	.string "What Pokémon do I have?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Que Pokémon eu tenho?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Don't you think we'd make a decent\n"
-	.string "tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Não acha que formaríamos uma\n"
+	.string "dupla razoável?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperAccept::
-	.string "Great, thanks!\n"
-	.string "I'll look after the registration!$"
+	.string "Ótimo, obrigado!\n"
+	.string "Cuidarei do registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperReject::
-	.string "My Pokémon and I are strong.\n"
-	.string "What a letdown.$"
+	.string "Meus Pokémon e eu somos fortes.\n"
+	.string "Que decepção.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro::
-	.string "I'm Ninja Boy {STR_VAR_1}!$"
+	.string "Eu sou o Garoto Ninja {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1::
-	.string "My Pokémon team consists of one\n"
-	.string "{STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Meu time de Pokémon tem um\n"
+	.string "{STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Let's be in a tag team together!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Vamos estar em dupla juntos!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept::
-	.string "Yay!\n"
-	.string "Let me go register!$"
+	.string "Uau!\n"
+	.string "Deixe-me registrar!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject::
-	.string "You'll regret not having my tough\n"
-	.string "Pokémon on your side!$"
+	.string "Segre não ter meus Pokémon\n"
+	.string "duros ao seu lado!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro::
-	.string "Hello!\n"
-	.string "I'm Parasol Lady {STR_VAR_1}!$"
+	.string "Olá!\n"
+	.string "Eu sou a Dama com Sombrilha {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon1::
-	.string "Escorting me now are my {STR_VAR_2}\n"
-	.string "that uses {STR_VAR_1} and$"
+	.string "Acompanhando-me estão meus {STR_VAR_2}\n"
+	.string "que usa {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon2Ask::
-	.string "one {STR_VAR_2} that uses\n"
+	.string "um {STR_VAR_2} que usa\n"
 	.string "{STR_VAR_1}.\p"
-	.string "Aren't they nice?\n"
-	.string "Care to join us in a tag team?$"
+	.string "Não são bons?\n"
+	.string "Gostaria de se juntar a nós em dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyAccept::
-	.string "Thanks a bunch!\p"
-	.string "I'll go register at the counter.\n"
-	.string "Let's not disappoint each other!$"
+	.string "Muito obrigada!\p"
+	.string "Vou me registrar no balcão.\n"
+	.string "Não vamos decepcionar um ao outro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyReject::
-	.string "My Pokémon are tremendously strong.\n"
-	.string "How disappointing…$"
+	.string "Meus Pokémon são tremendamente fortes.\n"
+	.string "Que decepção…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacIntro::
-	.string "Hello.\n"
-	.string "I'm {STR_VAR_1}, and I'm a Bug Maniac!$"
+	.string "Olá.\n"
+	.string "Sou {STR_VAR_1}, Maniaco por Insetos!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon1::
-	.string "I have found my Pokémon, yes.\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Encontrei meus Pokémon, sim.\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
-	.string "they are what I found.\p"
-	.string "Could I interest you in forming\n"
-	.string "a tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}--\n"
+	.string "são o que encontrei.\p"
+	.string "Posso interessá-lo em formar\n"
+	.string "uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept::
-	.string "Okay!\n"
-	.string "Understood!\p"
-	.string "I won't be long with the registration!$"
+	.string "Certo!\n"
+	.string "Entendido!\p"
+	.string "Não demorarei com o registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject::
-	.string "With the Pokémon I found, we wouldn't\n"
-	.string "have lost…$"
+	.string "Com os Pokémon que encontrei, não\n"
+	.string "teríamos perdido…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro::
-	.string "Ahoy, there!\n"
-	.string "I'm Sailor {STR_VAR_1}!$"
+	.string "Ahoy, camarada!\n"
+	.string "Eu sou o Marinheiro {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1::
-	.string "Let me show you my pride and joy!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Deixe-me mostrar meu orgulho!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Of course you're not going to turn\n"
-	.string "me down. We will team up, right?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Claro que não vai me rejeitar.\n"
+	.string "Vamos fazer dupla, certo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept::
-	.string "I didn't expect any less!\n"
-	.string "I'll go register now.$"
+	.string "Não esperava menos!\n"
+	.string "Vou me registrar agora.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorReject::
-	.string "We would've stormed through\n"
-	.string "the opposition! Too bad!$"
+	.string "Teríamos varriddo\n"
+	.string "a oposição! Que pena!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro::
-	.string "Hi, I'm {STR_VAR_1}.\n"
-	.string "I'm a Collector.$"
+	.string "Olá, eu sou {STR_VAR_1}.\n"
+	.string "Sou um Colecionador.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1::
-	.string "The jewels in my collection are\n"
-	.string "my {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "As joias da minha coleção são\n"
+	.string "meu {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Swell, huh?\n"
-	.string "We should be in a team together.$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Legal, hein?\n"
+	.string "Devíamos estar num time juntos.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept::
-	.string "Oh, yeah!\p"
-	.string "Well, let's not waste any time.\n"
-	.string "I'll go register the two of us.$"
+	.string "Ah, sim!\p"
+	.string "Bem, não vamos perder tempo.\n"
+	.string "Vou registrar nós dois.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject::
-	.string "Well, that's upsetting.\n"
-	.string "You don't appreciate my Pokémon.$"
+	.string "Bem, isso é chateo.\n"
+	.string "Você não aprecia meus Pokémon.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro::
-	.string "Howdy, I'm {STR_VAR_1}.\n"
-	.string "I'm a Pokémon Ranger.$"
+	.string "Olá, eu sou {STR_VAR_1}.\n"
+	.string "Sou um Guarda Pokémon.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1::
-	.string "Keeping me company are one\n"
-	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Acompanhando-me está um\n"
+	.string "{STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Don't you think we'd make an impressive\n"
-	.string "tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Não acha que formaríamos uma\n"
+	.string "dupla impressionante?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMAccept::
-	.string "That's super!\n"
-	.string "I'll deal with the registration now.$"
+	.string "Isso é ótimo!\n"
+	.string "Vou resolver o registro agora.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMReject::
-	.string "Next time, choose my Pokémon,\n"
-	.string "will you?$"
+	.string "Na próxima vez, escolha meu Pokémon,\n"
+	.string "ouvirá??$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro::
-	.string "My name's {STR_VAR_1}.\n"
-	.string "I'm a Pokémon Ranger!$"
+	.string "Meu nome é {STR_VAR_1}.\n"
+	.string "Sou uma Guarda Pokémon!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1::
-	.string "Let me tell you about my team. I have\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Vou lhe falar do meu time. Tenho\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "How would you like to form a tag team\n"
-	.string "with my little posse?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Como seria formar uma dupla\n"
+	.string "com minha pequena turma?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFAccept::
-	.string "We'll be at our best!\n"
-	.string "I'll get the registration done quick!$"
+	.string "Estaremos no nosso melhor!\n"
+	.string "Vou concluir o registro rapidinho!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFReject::
-	.string "I hope you'll choose my Pokémon\n"
-	.string "next time.$"
+	.string "Espero que escolha meu Pokémon\n"
+	.string "na próxima vez.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyIntro::
-	.string "Pleased to meet you. I'm {STR_VAR_1}.\n"
-	.string "I consider myself an Aroma Lady.$"
+	.string "Muito prazer. Eu sou {STR_VAR_1}.\n"
+	.string "Sou uma Dama do Aroma.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon1::
-	.string "I travel with one {STR_VAR_2}\n"
-	.string "that uses {STR_VAR_1} and$"
+	.string "Vio comigo um {STR_VAR_2}\n"
+	.string "que usa {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon2Ask::
-	.string "one {STR_VAR_2} that uses\n"
+	.string "um {STR_VAR_2} que usa\n"
 	.string "{STR_VAR_1}.\p"
-	.string "I hope they strike your fancy.\n"
-	.string "Would you care to be my partner?$"
+	.string "Espero que lhe agradem.\n"
+	.string "Gostaria de ser meu parceiro?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyAccept::
-	.string "I'm honored by your acceptance.\n"
-	.string "I will go register right this instant.$"
+	.string "Honro-me com sua aceitação.\n"
+	.string "Irei registrar-me neste instante.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyReject::
-	.string "It would be wonderful if we could form\n"
-	.string "a tag team the next time we meet.$"
+	.string "Seria maravilhoso se pudéssemos formar\n"
+	.string "dupla na próxima vez que nos vermos.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacIntro::
-	.string "Want to know who I am?\n"
-	.string "I'm {STR_VAR_1}, the Ruin Maniac!$"
+	.string "Quer saber quem eu sou?\n"
+	.string "Eu sou {STR_VAR_1}, o Maniaco das Ruínas!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon1::
-	.string "The Pokémon that I have with me are\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Os Pokémon que tenho comigo são\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Intriguing, eh?\n"
-	.string "How about you and I partner up?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Intrigante, hein?\n"
+	.string "E se você e eu fazemos dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacAccept::
-	.string "That's a sound decision!\n"
-	.string "I'll go do the registration paperwork.$"
+	.string "É uma decisão sensata!\n"
+	.string "Vou fazer a papelada do registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacReject::
-	.string "Hmm…\n"
-	.string "I think my Pokémon are tough…$"
+	.string "Hm…\n"
+	.string "Acho que meus Pokémon são duros…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMIntro::
-	.string "I'm Cooltrainer {STR_VAR_1}!$"
+	.string "Eu sou o Treinador Descolado {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon1::
-	.string "The Pokémon I have right now are one\n"
-	.string "{STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Os Pokémon que tenho agora são um\n"
+	.string "{STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\n"
-	.string "Cool, huh?\p"
-	.string "Don't you think it'd be pretty cool\n"
-	.string "if we made a tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\n"
+	.string "Legal, hein?\p"
+	.string "Não acha que seria bem legal\n"
+	.string "se formássemos uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMAccept::
-	.string "Cool!\n"
-	.string "I'll go do the registration in a flash!$"
+	.string "Legal!\n"
+	.string "Vou fazer o registro num instante!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMReject::
-	.string "I thought that we'd make just\n"
-	.string "the greatest team ever.$"
+	.string "Pensei que formaríamos\n"
+	.string "o maior time de todos.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFIntro::
-	.string "I'm Cooltrainer {STR_VAR_1}!$"
+	.string "Sou a Treinadora Descolada {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon1::
-	.string "The team I've been raising has one\n"
-	.string "{STR_VAR_2} with {STR_VAR_1} and$"
+	.string "O time que crio tem um\n"
+	.string "{STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Does that sound okay?\n"
-	.string "How about we become tag partners?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Parece bom?\n"
+	.string "E se nos tornamos parceiros de dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFAccept::
-	.string "Sounds A-Ok!\n"
-	.string "I'd better do the registration.$"
+	.string "Parece ótimo!\n"
+	.string "É melhor eu fazer o registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFReject::
-	.string "I was thinking how we would be\n"
-	.string "one tough team…$"
+	.string "Pensei em como seríamos\n"
+	.string "um time duro…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro::
-	.string "Heyo!\n"
-	.string "I'm {STR_VAR_1}, the Pokémaniac!$"
+	.string "Oiá!\n"
+	.string "Eu sou {STR_VAR_1}, o Pokémaniaco!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1::
-	.string "What does a guy like me have?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "O que um cara como eu tem?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1},\n"
-	.string "that's what!\p"
-	.string "Let's do it!\n"
-	.string "We'll stomp around as a tag team!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1},\n"
+	.string "é isso!\p"
+	.string "Vamos lá!\n"
+	.string "Vamos atropelar em dupla!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept::
-	.string "Good call!\n"
-	.string "I'll register the both of us!$"
+	.string "Boa escolha!\n"
+	.string "Vou registrar nós dois!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject::
-	.string "My Pokémon are brutal!\n"
-	.string "It's not my fault if you regret this!$"
+	.string "Meus Pokémon são brutos!\n"
+	.string "Não é minha culpa se se arrepender!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro::
-	.string "Yo, there!\n"
-	.string "I'm Kindler {STR_VAR_1}!$"
+	.string "Eia, lá!\n"
+	.string "Eu sou o Aquecedor {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1::
-	.string "You know what my training cooked up?\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Sabe o que meu treino produziu?\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Well, what do you say?\n"
-	.string "Want to form a tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "E aí, o que diz?\n"
+	.string "Quer formar uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerAccept::
-	.string "All right!\n"
-	.string "I'll get on with the registration.$"
+	.string "Certo!\n"
+	.string "Vou dar prosseguimento ao registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerReject::
-	.string "Promise you'll partner up with me\n"
-	.string "the next time we run into each other.$"
+	.string "Prometa que fará dupla comigo\n"
+	.string "na próxima vez que nos encontrarmos.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperIntro::
-	.string "I'm {STR_VAR_1}, and I'm a Camper!$"
+	.string "Eu sou {STR_VAR_1} e sou um Acampante!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon1::
-	.string "I've been raising one {STR_VAR_1}-\n"
-	.string "using {STR_VAR_2} and one$"
+	.string "Venho criando um {STR_VAR_1}-\n"
+	.string "usador {STR_VAR_2} e um$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon2Ask::
-	.string "{STR_VAR_1}-using {STR_VAR_2}.\p"
-	.string "Do you think it'd be fun to team up?\n"
-	.string "I bet it would be!$"
+	.string "{STR_VAR_1}-usador {STR_VAR_2}.\p"
+	.string "Acha que seria divertido fazer dupla?\n"
+	.string "Aposto que seria!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperAccept::
-	.string "Yeah!\n"
-	.string "Off I go to register!$"
+	.string "É!\n"
+	.string "Lá vou eu registrar!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperReject::
-	.string "Next time, okay?\n"
-	.string "I want to be on your team.$"
+	.string "Na próxima vez, certo?\n"
+	.string "Quero estar no seu time.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro::
-	.string "Hello!\n"
-	.string "I'm {STR_VAR_1}, and I'm a Picnicker!$"
+	.string "Olá!\n"
+	.string "Sou {STR_VAR_1} e sou Piqueniqueiro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1::
-	.string "The Pokémon I've been taking are\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Os Pokémon que venho levando são\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Are you interested in joining me\n"
-	.string "on a tag team?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Gostaria de se juntar a mim\n"
+	.string "numa dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerAccept::
-	.string "Why, thank you!\n"
-	.string "I will do the registration now.$"
+	.string "Ora, obrigada!\n"
+	.string "Farei o registro agora.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject::
-	.string "It would be nice if I could join you\n"
-	.string "some other time.$"
+	.string "Seria bom se eu pudesse entrar\n"
+	.string "com você outra vez.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro::
-	.string "I'm Psychic {STR_VAR_1}!$"
+	.string "Eu sou o Psíquico {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1::
-	.string "The twosome I've been raising are\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "A dupla que venho criando são\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Would you like to form a tag team\n"
-	.string "with me?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Gostaria de formar uma dupla\n"
+	.string "comigo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMAccept::
-	.string "Sure thing!\n"
-	.string "I'll take care of the registration!$"
+	.string "Com certeza!\n"
+	.string "Cuidarei do registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject::
-	.string "If we meet again, that's when I'd like\n"
-	.string "to team up with you.$"
+	.string "Se nos encontrarmos de novo, é quando\n"
+	.string "gostaria de fazer dupla com você.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro::
-	.string "I'm {STR_VAR_1}.\n"
-	.string "I'm a Psychic.$"
+	.string "Eu sou {STR_VAR_1}.\n"
+	.string "Sou uma Psíquica.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1::
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}--\n"
-	.string "they're my disciples.\p"
-	.string "Doesn't the idea of forming a tag-team\n"
-	.string "partnership intrigue you?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}--\n"
+	.string "são meus discípulos.\p"
+	.string "A ideia de formar um acordo\n"
+	.string "de parceria não o intriga?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFAccept::
-	.string "Thank you.\n"
-	.string "I'll go deal with the registration.$"
+	.string "Obrigado.\n"
+	.string "Vou tratar do registro.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject::
-	.string "I hope there will be another chance\n"
-	.string "to forge an alliance.$"
+	.string "Espero que haja outra chance\n"
+	.string "de formar uma aliança.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro::
-	.string "I'm School Kid {STR_VAR_1}!$"
+	.string "Eu sou a Aluna {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1::
-	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
-	.string "{STR_VAR_2} are my Pokémon pair.\p"
-	.string "May I please be your partner on\n"
-	.string "a tag team?$"
+	.string "e um {STR_VAR_1}-usador\n"
+	.string "{STR_VAR_2} são meu par de Pokémon.\p"
+	.string "Posso ser seu parceiro em\n"
+	.string "uma dupla?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFAccept::
-	.string "Ooh, thank you!\n"
-	.string "I'll register at the counter right away!$"
+	.string "Ah, obrigado!\n"
+	.string "Registrar-me-ei no balcão logo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject::
-	.string "Please?\n"
-	.string "May I join you the next time?$"
+	.string "Por favor?\n"
+	.string "Posso entrar com você na próxima vez?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro::
-	.string "Hiya! The name's {STR_VAR_1}!\n"
-	.string "I'm a Pokémon Breeder!$"
+	.string "Oiá! Meu nome é {STR_VAR_1}!\n"
+	.string "Sou uma Criadora de Pokémon!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1::
-	.string "The Pokémon I've raised are one\n"
-	.string "{STR_VAR_1}-using {STR_VAR_2} and$"
+	.string "Os Pokémon que criei são um\n"
+	.string "{STR_VAR_1}-usador {STR_VAR_2} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon2Ask::
-	.string "one {STR_VAR_1}-using {STR_VAR_2}.\p"
-	.string "Sound interesting?\n"
-	.string "How about we form a tag team, then?$"
+	.string "um {STR_VAR_1}-usador {STR_VAR_2}.\p"
+	.string "Parece interessante?\n"
+	.string "E se formamos uma dupla, então?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFAccept::
-	.string "All righty!\n"
-	.string "You leave the registration to me!$"
+	.string "Com certeza!\n"
+	.string "Deixe o registro comigo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFReject::
-	.string "You have to team up with me next time,\n"
-	.string "all right?$"
+	.string "Você tem que fazer dupla comigo\n"
+	.string "na próxima vez, certo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro::
-	.string "I'm {STR_VAR_1}, and I'm proud to say\n"
-	.string "that I am a Pokéfan.$"
+	.string "Eu sou {STR_VAR_1} e me orgulho de dizer\n"
+	.string "que sou uma Pokéfan.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1::
-	.string "The darling Pokémon I've raised are\n"
-	.string "one {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Os fofos Pokémon que criei são\n"
+	.string "um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Aren't they just the cutest?\n"
-	.string "We ought to make a team!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}.\p"
+	.string "Não são uma graça?\n"
+	.string "Devíamos montar um time!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFAccept::
-	.string "Thank you, dear!\n"
-	.string "I'll be on my way to register!$"
+	.string "Obrigada, querido!\n"
+	.string "Vou a caminho do registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFReject::
-	.string "My darling Pokémon are the best,\n"
-	.string "I'll have you know. How annoying!$"
+	.string "Meus fofos Pokémon são os melhores,\n"
+	.string "saiba. Que irritante!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro::
-	.string "Hi, I'm Swimmer {STR_VAR_1}.$"
+	.string "Olá, eu sou a Nadadora {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1::
-	.string "One {STR_VAR_1}-using {STR_VAR_2}$"
+	.string "Um {STR_VAR_1}-usador {STR_VAR_2}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon2Ask::
-	.string "and one {STR_VAR_1}-using\n"
-	.string "{STR_VAR_2} are what I've trained.\p"
-	.string "You and me, let's make a tag team.$"
+	.string "e um {STR_VAR_1}-usador\n"
+	.string "{STR_VAR_2} são o que treinei.\p"
+	.string "Você e eu, vamos formar uma dupla.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFAccept::
-	.string "That's cool!\n"
-	.string "I'll register the two of us.$"
+	.string "Isso é legal!\n"
+	.string "Vou registrar nós dois.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFReject::
-	.string "If we meet again, you owe me\n"
-	.string "a tag team!$"
+	.string "Se nos encontrarmos de novo, deve\n"
+	.string "uma dupla a mim!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro::
-	.string "What's happening?\n"
-	.string "I'm {STR_VAR_1}, and I'm a Triathlete.$"
+	.string "O que está acontecendo?\n"
+	.string "Eu sou {STR_VAR_1} e sou um Triatleta.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1::
-	.string "I got a couple decent Pokémon.\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Tenho uns Pokémon decentes.\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "It'd be neat if we made a tag team\n"
-	.string "together, so how about it?$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Seria legal se formássemos uma dupla\n"
+	.string "juntos, e aí?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMAccept::
-	.string "Right on!\n"
-	.string "You wait while I register, okay?$"
+	.string "Certo!\n"
+	.string "Aguarde enquanto me registro, certo?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMReject::
-	.string "I expect you'll let me join you\n"
-	.string "next time, how's that?$"
+	.string "Espero que me deixe entrar\n"
+	.string "na próxima vez, e aí?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro::
-	.string "I'm the Triathlete {STR_VAR_1}!$"
+	.string "Eu sou a Triatleta {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1::
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon2Ask::
-	.string "another {STR_VAR_2} that knows how\n"
-	.string "to use {STR_VAR_1}. That's my pair.\p"
-	.string "What do you think?\n"
-	.string "We'd make a good team, I'd say.$"
+	.string "outro {STR_VAR_2} que sabe\n"
+	.string "usar {STR_VAR_1}. É o meu par.\p"
+	.string "O que acha?\n"
+	.string "Formaríamos um bom time, digo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFAccept::
-	.string "I like that answer!\n"
-	.string "I'll get done with registration fast!$"
+	.string "Gostei dessa resposta!\n"
+	.string "Vou terminar o registro rapidinho!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFReject::
-	.string "You'll give me another chance to form\n"
-	.string "a partnership, won't you?$"
+	.string "Você me dará outra chance de formar\n"
+	.string "uma parceria, não dará?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro::
-	.string "Hi, there! Hello!\n"
-	.string "I'm {STR_VAR_1}, and I'm a Swimmer!$"
+	.string "Olá, olá!\n"
+	.string "Eu sou {STR_VAR_1} e sou um Nadador!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1::
-	.string "Check out what I've been raising!\n"
-	.string "One {STR_VAR_2} with {STR_VAR_1} and$"
+	.string "Olha o que venho criando!\n"
+	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}!\p"
-	.string "Sweet, huh?\n"
-	.string "It'd be sweet to form a team, too!$"
+	.string "um {STR_VAR_2} com {STR_VAR_1}!\p"
+	.string "Legal, hein?\n"
+	.string "Seria legal formar um time também!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMAccept::
-	.string "Much obliged!\n"
-	.string "I'll get this registration thing done!$"
+	.string "Muito obrigado!\n"
+	.string "Vou resolver essa questão do registro!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMReject::
-	.string "If we meet again, you have to team up\n"
-	.string "with me. You'll do that, right?$"
+	.string "Se nos encontrarmos de novo, deve\n"
+	.string "fazer dupla comigo. Vai fazer, certo?$"
 
