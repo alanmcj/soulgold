@@ -79,66 +79,66 @@ RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
 	end
 
 RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp:
-	.string "Hello and welcome to the Devon\n"
+	.string "Olá, bem-vindo à Devon\n"
 	.string "Corporation.\p"
-	.string "We're proud producers of items and\n"
-	.string "medicine that enhance your life.$"
+	.string "Temos orgulho de produzir itens e\n"
+	.string "remédios que melhoram sua vida.$"
 
 RustboroCity_DevonCorp_1F_Text_StaffGotRobbed:
-	.string "One of our research staff stupidly\n"
-	.string "got robbed of an important parcel.$"
+	.string "Um dos nossos pesquisadores foi\n"
+	.string "roubado: levaram um pacote importante.$"
 
 RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
-	.string "Hey, those Running Shoes!\n"
-	.string "They're one of our products!\p"
-	.string "It makes me happy when I see someone\n"
-	.string "using something we made.$"
+	.string "Ei, esses Tênis de Corrida!\n"
+	.string "São um dos nossos produtos!\p"
+	.string "Fico feliz quando vejo alguém\n"
+	.string "usando algo que nós fizemos.$"
 
 RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
-	.string "That stolen parcel…\p"
-	.string "Well, sure it's important, but it's not\n"
-	.string "anything that anyone can use.\p"
-	.string "In my estimation, that robber must not\n"
-	.string "have been very bright.$"
+	.string "Aquele pacote roubado…\p"
+	.string "Bem, claro que é importante, mas não\n"
+	.string "é algo que qualquer um possa usar.\p"
+	.string "Na minha opinião, aquele ladrão não\n"
+	.string "devia ser muito esperto.$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
-	.string "It sounds like they've recovered\n"
-	.string "the ripped-off Devon Goods.$"
+	.string "Parece que recuperaram as\n"
+	.string "Devon Goods roubadas.$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
-	.string "I'm sorry, only authorized people\n"
-	.string "are allowed to enter here.$"
+	.string "Desculpe, só pessoas autorizadas\n"
+	.string "podem entrar aqui.$"
 
 RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed:
-	.string "It's beyond stupid.\n"
-	.string "How could we get robbed?$"
+	.string "É burrice demais.\n"
+	.string "Como fomos roubados?$"
 
 RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere:
-	.string "Hi, there!\n"
-	.string "You're always welcome here!$"
+	.string "Olá!\n"
+	.string "Você é sempre bem-vindo aqui!$"
 
 RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
-	.string "Samples of rocks and metal are\n"
-	.string "displayed in the glass case.\p"
-	.string "There's a panel with some writing\n"
-	.string "on it…\p"
-	.string "“Devon Corporation got its start as\n"
-	.string "a producer of stones from quarries.\p"
-	.string "“The company also produced iron from\n"
-	.string "filings in the sand.\p"
-	.string "“From that humble start as a producer\n"
-	.string "of raw materials, Devon developed.\p"
-	.string "“Devon is now a manufacturer of a wide\n"
-	.string "range of industrial products.”$"
+	.string "Amostras de pedras e metal estão\n"
+	.string "expostas na vitrine de vidro.\p"
+	.string "Há um painel com um texto\n"
+	.string "escrito nele…\p"
+	.string "“A Devon Corporation começou como\n"
+	.string "produtora de pedras de pedreiras.\p"
+	.string "“A empresa também produzia ferro a\n"
+	.string "partir de limalhas na areia.\p"
+	.string "“Desse começo humilde como produtora\n"
+	.string "de matérias-primas, a Devon cresceu.\p"
+	.string "“Hoje a Devon fabrica uma grande\n"
+	.string "variedade de produtos industriais.”$"
 
 RustboroCity_DevonCorp_1F_Text_ProductDisplay:
-	.string "Prototypes and test products fill\n"
-	.string "the glass display case.\p"
-	.string "There's a panel with a description…\p"
-	.string "“In addition to industrial products,\n"
-	.string "Devon now markets sundries and\l"
-	.string "pharmaceuticals for better lifestyles.\p"
-	.string "“Recently, Devon has begun marketing\n"
-	.string "tools for Pokémon Trainers, including\l"
-	.string "Poké Balls and PokéNav systems.”$"
+	.string "Protótipos e produtos de teste enchem\n"
+	.string "a vitrine de vidro.\p"
+	.string "Há um painel com uma descrição…\p"
+	.string "“Além de produtos industriais, a\n"
+	.string "Devon agora vende utilidades e\l"
+	.string "remédios para uma vida melhor.\p"
+	.string "“Recentemente, a Devon passou a vender\n"
+	.string "ferramentas para TREINADORES, como\l"
+	.string "Poké Balls e sistemas PokéNav.”$"
 
