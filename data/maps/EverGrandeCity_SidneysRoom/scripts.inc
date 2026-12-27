@@ -65,23 +65,23 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-	.string "Welcome, challenger!\n"
-	.string "I'm Sidney of the Elite Four.\p"
-	.string "I like that look you're giving me.\n"
-	.string "I guess you'll give me a good match.\l"
-	.string "That's good! Looking real good!\p"
-	.string "All right! You and me, let's enjoy\n"
-	.string "a battle that can only be staged\l"
-	.string "here in the Pokémon League!$"
+	.string "Bem-vindo, desafiador!\n"
+	.string "Sou Sidney, da Elite.\p"
+	.string "Gosto do olhar que me lança.\n"
+	.string "Acho que me dará uma boa partida.\l"
+	.string "Isso é bom! Parece muito bom!\p"
+	.string "Certo! Você e eu, vamos desfrutar de\n"
+	.string "uma batalha que só pode ser travada\l"
+	.string "aqui na Liga Pokémon!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-	.string "Well, how do you like that? I lost!\n"
-	.string "Eh, it was fun, so it doesn't matter.$"
+	.string "Bem, gostou? Eu perdi!\n"
+	.string "Eh, foi divertido, então não importa.$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-	.string "Well, listen to what this loser has\n"
-	.string "to say.\p"
-	.string "You've got what it takes to go far.\n"
-	.string "Now, go on to the next room and enjoy\l"
-	.string "your next battle!$"
+	.string "Bem, ouça o que este vencido tem\n"
+	.string "a dizer.\p"
+	.string "Você tem o que precisa para ir longe.\n"
+	.string "Agora, siga para a próxima sala e\l"
+	.string "desfrute da sua próxima batalha!$"
 
