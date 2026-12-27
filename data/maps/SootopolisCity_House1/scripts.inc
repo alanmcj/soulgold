@@ -28,15 +28,15 @@ SootopolisCity_House1_EventScript_Kecleon::
 	end
 
 SootopolisCity_House1_Text_DevelopedThisTM:
-	.string "For thirty years I've remained in\n"
-	.string "Sootopolis honing my skills.\p"
-	.string "I developed a shattering TM.\n"
-	.string "I bequeath it to you!$"
+	.string "Por trinta anos fiquei em\n"
+	.string "Sootopolis lapidando minhas técnicas.\p"
+	.string "Desenvolvi uma MT devastadora.\n"
+	.string "Lhe lego!$"
 
 SootopolisCity_House1_Text_ExplainBrickBreak:
-	.string "TM31 contains Brick Break! It's a move\n"
-	.string "so horrible that I can't describe it.$"
+	.string "A MT31 contém Brick Break! É um\n"
+	.string "um movimento ruim, indescritível.$"
 
 SootopolisCity_House1_Text_Kecleon:
-	.string "Kecleon: Puu puhyaah.$"
+	.string "Kecleon: Pu puhiaa.$"
 
