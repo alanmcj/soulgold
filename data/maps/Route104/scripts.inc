@@ -1043,18 +1043,18 @@ Route104_Text_FlowerShopSellingSaplings:
 	.string "Onde vou guardar tudo?$"
 
 Route104_Text_MrBrineysCottage:
-	.string "Mr. Briney's Cottage$"
+	.string "Cabana do Mr. Briney$"
 
 Route104_Text_RouteSignPetalburg:
-	.string "Route 1O4\n"
+	.string "ROTA 1O4\n"
 	.string "{RIGHT_ARROW} Petalburg City$"
 
 Route104_Text_RouteSignRustboro:
-	.string "Route 1O4\n"
+	.string "ROTA 1O4\n"
 	.string "{UP_ARROW} Rustboro City$"
 
 Route104_Text_PrettyPetalFlowShop:
-	.string "Pretty Petal Flower Shop$"
+	.string "Loja de Flores Pretty Petal$"
 
 Route104_Text_TrainerTipsDoubleBattles:
 	.string "DICAS DE TREINADOR\p"
@@ -1121,8 +1121,8 @@ Route104_Text_BrendanWeShouldRegister:
 	.string "para ficar em contato.$"
 
 Route104_Text_RegisteredBrendan:
-	.string "{PLAYER} registered Brendan\n"
-	.string "in the PokéNav.$"
+	.string "{PLAYER} cadastrou o BRENDAN\n"
+	.string "no POKéNAV.$"
 
 Route104_Text_BrendanHowsYourPokedex:
 	.string "BRENDAN: {PLAYER}, como está a\n"
