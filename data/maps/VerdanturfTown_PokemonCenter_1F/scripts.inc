@@ -25,18 +25,18 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
-	.string "You can't consider yourself a real\n"
-	.string "Trainer if you don't have faith\l"
-	.string "in your Pokémon.\p"
-	.string "Only those people who can believe\n"
-	.string "in their battling Pokémon can win\l"
-	.string "through to the very end.$"
+	.string "Você não pode se considerar um\n"
+	.string "TREINADOR de verdade se não tiver fé\l"
+	.string "nos seus Pokémon.\p"
+	.string "Só quem acredita nos Pokémon com\n"
+	.string "que batalha pode vencer até o\l"
+	.string "fim.$"
 
 VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
-	.string "The reason why anyone would visit\n"
+	.string "O motivo para alguém visitar\n"
 	.string "Verdanturf…\p"
-	.string "It's the Battle Tent. It goes without\n"
-	.string "saying.\p"
-	.string "Or is there somebody here that you\n"
-	.string "came to see?$"
+	.string "É a TENDA DE BATALHA. Nem precisa\n"
+	.string "dizer.\p"
+	.string "Ou há alguém aqui que você\n"
+	.string "veio ver?$"
 
