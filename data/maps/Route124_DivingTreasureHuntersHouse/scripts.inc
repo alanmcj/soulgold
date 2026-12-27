@@ -284,48 +284,48 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "I'm the Diving Treasure Hunter!\p"
-	.string "I'm the awesome dude who makes\n"
-	.string "deep-sea dives to gather treasures\l"
-	.string "resting at the bottom.$"
+	.string "Eu sou o Caçador Submarino!\p"
+	.string "Sou o cara incrível que mergulha no\n"
+	.string "fundo do mar para reunir tesouros\l"
+	.string "que repousam lá embaixo.$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Tell me, have you seen any Shards of\n"
-	.string "tools made in ancient times?$"
+	.string "Diga-me, já viu alguma Esfera de\n"
+	.string "ferramentas feitas em tempos antigos?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "You haven't got any treasures\n"
-	.string "for me…\p"
-	.string "If you see any Shards, like the Red\n"
-	.string "Shard, you've got to trade it with me!$"
+	.string "Não tem tesouros para mim\n"
+	.string "aí…\p"
+	.string "Se vir alguma Esfera, como a\n"
+	.string "Esfera Vermelha, troque comigo!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "Oh, hey! That…\n"
-	.string "That's a Shard! I'm looking for those!\p"
-	.string "Oh, man, you've got to trade that\n"
-	.string "with me! I'll give you something good!$"
+	.string "Ah, hey! Isto…\n"
+	.string "Isto é uma Esfera! Procuro por elas!\p"
+	.string "Ah, cara, precisa trocar isto\n"
+	.string "comigo! Lhe darei algo bom!$"
 
 Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade:
-	.string "What do you want to trade?$"
+	.string "O que quer trocar?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
-	.string "You'll trade your {STR_VAR_1} for\n"
-	.string "my {STR_VAR_2}, then?$"
+	.string "Vai trocar seu {STR_VAR_1} por\n"
+	.string "o meu {STR_VAR_2}, então?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
-	.string "It's a done deal!\n"
-	.string "Use that wisely!$"
+	.string "Combinado!\n"
+	.string "Use isso com sabedoria!$"
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "Do you want to trade something else?$"
+	.string "Quer trocar outra coisa?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
-	.string "Whoops, your Bag's full.\n"
-	.string "Get rid of some items, friend!$"
+	.string "Oops, sua Bolsa está cheia.\n"
+	.string "Livre-se de alguns itens, amigo!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "No? That's a downer.\n"
-	.string "Well, if you change your mind, come back.$"
+	.string "Não? Que pena.\n"
+	.string "Bem, se mudar de ideia, volte.$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
 	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
