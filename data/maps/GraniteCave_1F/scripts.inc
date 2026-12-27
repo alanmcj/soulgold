@@ -17,22 +17,22 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "Hey, you.\n"
-	.string "It gets awfully dark ahead.\l"
-	.string "It'll be tough trying to explore.\p"
-	.string "That guy who came by earlier…\n"
-	.string "Steven, I think it was.\p"
-	.string "He knew how to use Flash, so he ought\n"
-	.string "to be all right, but…\p"
-	.string "Well, for us Hikers, helping out those\n"
-	.string "that we meet is our motto.\p"
-	.string "Here you go, I'll pass this on to you.$"
+	.string "Ei, você.\n"
+	.string "Fica bem escuro mais à frente.\l"
+	.string "Vai ser difícil explorar assim.\p"
+	.string "Aquele cara que passou antes…\n"
+	.string "Acho que era o Steven.\p"
+	.string "Ele sabia usar Flash, então deve\n"
+	.string "estar bem, mas…\p"
+	.string "Bem, para nós Montanhistas, ajudar\n"
+	.string "quem encontramos é nosso lema.\p"
+	.string "Toma, vou passar isto para você.$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "Teach that hidden move Flash to\n"
-	.string "a Pokémon and use it.\p"
-	.string "It lights up even the inky darkness\n"
-	.string "of caves.\p"
-	.string "But, to use it, you need the Gym Badge\n"
-	.string "from Dewford's Pokémon Gym.$"
+	.string "Ensine o golpe oculto Flash a\n"
+	.string "um Pokémon e use-o.\p"
+	.string "Ele ilumina até a escuridão total\n"
+	.string "das cavernas.\p"
+	.string "Mas, para usá-lo, você precisa da\n"
+	.string "Insígnia do Ginásio de DEWFORD.$"
 
