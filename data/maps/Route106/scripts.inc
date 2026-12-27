@@ -41,7 +41,7 @@ Route106_EventScript_Ned::
 	end
 
 Route106_Text_TrainerTips:
-	.string "Trainer Tips\p"
-	.string "Advice on catching Pokémon with a Rod:\n"
-	.string "Press the A Button if you get a bite.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Para pescar Pokémon com uma Vara:\n"
+	.string "aperte o Botão A se fisgar algo.$"
 
