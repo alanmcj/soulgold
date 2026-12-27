@@ -54,15 +54,15 @@ FortreeCity_DecorationShop_PokemartDecor_Chairs:
 	pokemartlistend
 
 FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
-	.string "Merchandise you buy here is sent to\n"
-	.string "your own PC.\p"
-	.string "That's fantastic! I wish they could\n"
-	.string "also deliver me home like that.$"
+	.string "Os produtos que você comprar aqui são\n"
+	.string "enviados para o seu PC.\p"
+	.string "Que ótimo! Quem dera eles pudessem\n"
+	.string "me entregar em casa assim também.$"
 
 FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
-	.string "I'm buying a pretty desk and I'm\n"
-	.string "putting my cute Dolls on it.\p"
-	.string "If I don't, when I decorate my\n"
-	.string "Secret Base, my Dolls will get\l"
-	.string "dirty or poked with splinters.$"
+	.string "Vou comprar uma escrivaninha bonita e\n"
+	.string "por meus Dolls fofinhas nela.\p"
+	.string "Se eu não fizer, quando decoro meu\n"
+	.string "Esconderijo, meus Dolls ficam\l"
+	.string "sujos ou furados por farpas.$"
 

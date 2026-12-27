@@ -133,185 +133,185 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, Champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "Fortree Gym Leader Winona is\n"
-	.string "a master of Flying-type Pokémon.\p"
-	.string "She's waiting at the back of this Gym,\n"
-	.string "behind the rotating doors.\p"
-	.string "She's waiting for new challengers\n"
-	.string "who are trying to take wing!\p"
-	.string "Okay, go for it!$"
+	.string "E aí, como vai, a caminho do\n"
+	.string "título de campeão, {PLAYER}?\p"
+	.string "A Líder de Ginásio de Fortree, Winona,\n"
+	.string "é mestra em Pokémon do tipo Voador.\p"
+	.string "Ela espera no fundo deste Ginásio,\n"
+	.string "atrás das portas giratórias.\p"
+	.string "Ela aguarda novos desafiantes\n"
+	.string "que querem aprender a voar!\p"
+	.string "Vai lá, aproveita!$"
 
 FortreeCity_Gym_Text_GymGuidePostVictory:
-	.string "You did it!\n"
-	.string "You've achieved liftoff!$"
+	.string "Você conseguiu!\n"
+	.string "Você alçou voo!$"
 
 FortreeCity_Gym_Text_JaredIntro:
-	.string "Behold the elegant battle style of\n"
-	.string "Bird Pokémon!$"
+	.string "Contemplem o estilo de batalha\n"
+	.string "elegante dos Pokémon alados!$"
 
 FortreeCity_Gym_Text_JaredDefeat:
-	.string "You…\n"
-	.string "You're strong…$"
+	.string "Você…\n"
+	.string "É forte…$"
 
 FortreeCity_Gym_Text_JaredPostBattle:
-	.string "A Trainer has to be smart to keep\n"
-	.string "up with unexpected turns of events.\p"
-	.string "Do you have the smarts to get to\n"
-	.string "our Leader?$"
+	.string "Um TREINADOR precisa ser inteligente\n"
+	.string "para lidar com imprevistos.\p"
+	.string "Você tem a habilidade para chegar\n"
+	.string "até a nossa Líder?$"
 
 FortreeCity_Gym_Text_EdwardoIntro:
-	.string "The lovers of Bird Pokémon aspire\n"
-	.string "to join this Gym.\p"
-	.string "As a member of the Fortree Gym,\n"
-	.string "I'm not allowed to lose!$"
+	.string "Os amantes de Pokémon alados\n"
+	.string "almejam ingressar neste Ginásio.\p"
+	.string "Como membro do Ginásio de Fortree,\n"
+	.string "não tenho permissão para perder!$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
-	.string "It was too much of a load for me\n"
-	.string "to bear…$"
+	.string "Foi um peso demais para mim\n"
+	.string "suportar…$"
 
 FortreeCity_Gym_Text_EdwardoPostBattle:
-	.string "The world is huge, and there are\n"
-	.string "countless tough Trainers.\p"
-	.string "I'm going to keep training and make\n"
-	.string "myself even stronger.$"
+	.string "O mundo é enorme, e existem\n"
+	.string "incontáveis TREINADORES fortes.\p"
+	.string "Vou continuar treinando e me tornar\n"
+	.string "ainda mais forte.$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "There's no need for Winona, our Gym\n"
-	.string "Leader, to deal with you!\p"
-	.string "I'm plenty good enough for you!$"
+	.string "Não precisa da Winona, nossa Líder\n"
+	.string "de Ginásio, para te enfrentar!\p"
+	.string "Eu sou bom o bastante para você!$"
 
 FortreeCity_Gym_Text_FlintDefeat:
-	.string "Winona, I…\n"
-	.string "I lost!$"
+	.string "Winona, eu…\n"
+	.string "perdi!$"
 
 FortreeCity_Gym_Text_FlintPostBattle:
-	.string "Winona is cute and she's strong.\n"
-	.string "She's the ultimate Leader!\p"
-	.string "Blush…$"
+	.string "A Winona é fofa e é forte.\n"
+	.string "Ela é a Líder máxima!\p"
+	.string "Corando…$"
 
 FortreeCity_Gym_Text_AshleyIntro:
-	.string "Winona taught me personally!\n"
-	.string "You can't beat me easily!$"
+	.string "A Winona me ensinou pessoalmente!\n"
+	.string "Você não vai me vencer com facilidade!$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
-	.string "I was beaten…$"
+	.string "Fui vencido…$"
 
 FortreeCity_Gym_Text_AshleyPostBattle:
-	.string "Thanks to Winona, the people of\n"
-	.string "Fortree can live without fear.$"
+	.string "Graças à Winona, o povo de\n"
+	.string "Fortree vive sem medo.$"
 
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "When Winona takes to battle, her face\n"
-	.string "shines with beautiful determination…\p"
-	.string "I'm not letting you witness that\n"
-	.string "lovely sight!$"
+	.string "Quando a Winona entra em batalha, seu\n"
+	.string "rosto brilha de determinação bela…\p"
+	.string "Não vou deixar você ver\n"
+	.string "essa visão encantadora!$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
-	.string "Urk!\n"
-	.string "I couldn't stop you.$"
+	.string "Ai!\n"
+	.string "Não consegui lhe deter.$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "You'd better watch it!\n"
-	.string "Don't get distracted staring at Winona\l"
-	.string "or you'll go crashing down in a heap!$"
+	.string "É melhor se concentrar!\n"
+	.string "Não se distraia olhando para a Winona\l"
+	.string "ou vai se estatelar no chão!$"
 
 FortreeCity_Gym_Text_DariusIntro:
-	.string "You'd better know that there are all\n"
-	.string "sorts of Flying-type Pokémon.\p"
-	.string "You do know that, right?$"
+	.string "É melhor saber que existem os\n"
+	.string "mais diversos Pokémon do tipo Voador.\p"
+	.string "Você sabe disso, não sabe?$"
 
 FortreeCity_Gym_Text_DariusDefeat:
-	.string "You seem to know your stuff!$"
+	.string "Você parece saber o que faz!$"
 
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "Sure, you beat me all right.\n"
-	.string "But you'd better watch it! Our Leader\l"
-	.string "Winona's Pokémon are all business.$"
+	.string "Tudo bem, você me venceu.\n"
+	.string "Mas é melhor se cuidar! Nossa Líder\l"
+	.string "a Winona tem Pokémon implacáveis.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "I am Winona. I am the Leader of\n"
-	.string "the Fortree Pokémon Gym.\p"
-	.string "I have become one with Bird Pokémon\n"
-	.string "and have soared the skies…\p"
-	.string "However grueling the battle, we have\n"
-	.string "triumphed with grace…\p"
-	.string "Witness the elegant choreography\n"
-	.string "of Bird Pokémon and I!$"
+	.string "Eu sou a Winona. Sou a Líder do\n"
+	.string "Ginásio Pokémon de Fortree.\p"
+	.string "Tornei-me uma com os Pokémon alados\n"
+	.string "e sobrevoei os céus…\p"
+	.string "Por mais árdua que seja a batalha,\n"
+	.string "triunfamos com elegância…\p"
+	.string "Assista à coreografia elegante\n"
+	.string "dos Pokémon alados e de mim!$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
-	.string "Never before have I seen a Trainer\n"
-	.string "command Pokémon with more grace\l"
-	.string "than I…\p"
-	.string "In recognition of your prowess,\n"
-	.string "I present to you this Gym Badge.$"
+	.string "Nunca vi antes um TREINADOR\n"
+	.string "comandar Pokémon com mais elegância\l"
+	.string "do que eu…\p"
+	.string "Em reconhecimento ao seu talento,\n"
+	.string "Eu lhe dou esta Insígnia de Ginásio.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
-	.string "{PLAYER} received the Feather Badge\n"
-	.string "from Winona.$"
+	.string "{PLAYER} recebeu a Feather Badge\n"
+	.string "da Winona.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the Feather Badge, all Pokémon up\n"
-	.string "to Lv 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the HM move Fly outside of battle.\p"
-	.string "And this…\n"
-	.string "This is a gift from me.$"
+	.string "Com a Feather Badge, todos os Pokémon\n"
+	.string "até o Nível 70, mesmo os obtidos por\l"
+	.string "troca, acatarão todos os comandos.\p"
+	.string "Você também poderá usar\n"
+	.string "o golpe de HM Fly fora de batalha.\p"
+	.string "E isto…\n"
+	.string "Isto é um presente de minha parte.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "TM40 contains Aerial Ace.\p"
-	.string "Its speed…\n"
-	.string "No Pokémon should be able to avoid it.\p"
-	.string "… … … … … …$"
+	.string "A TM40 contém Aerial Ace.\p"
+	.string "Sua velocidade…\n"
+	.string "Nenhum Pokémon consegue evitá-la.\p"
+	.string "… … … … …$"
 
 FortreeCity_Gym_Text_RegisteredWinona:
-	.string "Registered Gym Leader Winona\n"
-	.string "in the PokéNav.$"
+	.string "Líder de Ginásio Winona registrada\n"
+	.string "no PokéNav.$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
-	.string "Though I fell to you, I will remain\n"
-	.string "devoted to Bird Pokémon.$"
+	.string "Mesmo derrotada por você, permanecerei\n"
+	.string "devotada aos Pokémon alados.$"
 
 FortreeCity_Gym_Text_GymStatue:
-	.string "Fortree City Pokémon Gym$"
+	.string "Ginásio Pokémon da Cidade de Fortree$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "Fortree City Pokémon Gym\p"
-	.string "Winona's Certified Trainers:\n"
+	.string "Ginásio Pokémon da Cidade de Fortree\p"
+	.string "TREINADORES Certificados da Winona:\n"
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "Winona: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning Champion.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!$"
+	.string "Winona: Nós, humanos, nunca escapamos\n"
+	.string "da gravidade que nos prende ao chão.\p"
+	.string "Mas, ao buscar a excelência,\n"
+	.string "temos o poder de alçar voo!\p"
+	.string "Você escalou o ápice como\n"
+	.string "o atual campeão.\p"
+	.string "Permita-me, então, ver seu poder\n"
+	.string "em pleno voo!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "I failed to reach your height again…$"
+	.string "Não cheguei à sua altura de novo…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
-	.string "Winona: Even though I have lost,\n"
-	.string "the wings of my heart remain unbroken.\p"
-	.string "I can rise and soar again and\n"
-	.string "yet again.\p"
-	.string "I am convinced of it!$"
+	.string "Winona: Mesmo derrotada,\n"
+	.string "as asas do meu coração não se dobram.\p"
+	.string "Posso erguer-me e voar de novo e\n"
+	.string "mais uma vez.\p"
+	.string "Estou convencida disso!$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "Winona: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning Champion.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!\p"
-	.string "Oh, no… Do you have but one\n"
-	.string "Pokémon with you?\p"
-	.string "Please return with two Pokémon\n"
-	.string "at the very least.$"
+	.string "Winona: Nós, humanos, nunca escapamos\n"
+	.string "da gravidade que nos prende ao chão.\p"
+	.string "Mas, ao buscar a excelência,\n"
+	.string "temos o poder de alçar voo!\p"
+	.string "Você escalou o ápice como\n"
+	.string "o atual campeão.\p"
+	.string "Permita-me, então, ver seu poder\n"
+	.string "em pleno voo!\p"
+	.string "Ah, não… Você tem apenas um\n"
+	.string "Pokémon com você?\p"
+	.string "Volte com dois Pokémon,\n"
+	.string "pelo menos.$"
