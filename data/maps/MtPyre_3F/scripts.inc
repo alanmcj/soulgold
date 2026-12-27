@@ -32,67 +32,67 @@ MtPyre_3F_EventScript_RematchGabrielle::
 	end
 
 MtPyre_3F_Text_WilliamIntro:
-	.string "The rich atmosphere of the mountain\n"
-	.string "has elevated my psychic power!\p"
-	.string "A mere child like you…\n"
-	.string "You dream of winning?$"
+	.string "A atmosfera rica da montanha\n"
+	.string "elevou meu poder psíquico!\p"
+	.string "Uma mera criança como você…\n"
+	.string "Você sonha em vencer?$"
 
 MtPyre_3F_Text_WilliamDefeat:
-	.string "I drown in self-pity…$"
+	.string "Mergulho na autopiedade…$"
 
 MtPyre_3F_Text_WilliamPostBattle:
-	.string "My psychic powers have surely\n"
-	.string "grown several times, but…$"
+	.string "Meus poderes psíquicos certamente\n"
+	.string "cresceram várias vezes, mas…$"
 
 MtPyre_3F_Text_KaylaIntro:
 	.string "Ahahahaha!\p"
-	.string "This is no place for children, least\n"
-	.string "of all you!$"
+	.string "Isto não é lugar para crianças, muito\n"
+	.string "menos para você!$"
 
 MtPyre_3F_Text_KaylaDefeat:
-	.string "I lost that cleanly…$"
+	.string "Perdi com clareza…$"
 
 MtPyre_3F_Text_KaylaPostBattle:
-	.string "This means my training is still not\n"
-	.string "enough…\p"
-	.string "I've got to keep working toward the\n"
-	.string "summit…\p"
-	.string "Go, me!$"
+	.string "Isso significa que meu treino ainda\n"
+	.string "não é suficiente…\p"
+	.string "Preciso continuar me esforçando em\n"
+	.string "direção ao cume…\p"
+	.string "Vai, eu!$"
 
 MtPyre_3F_Text_GabrielleIntro:
-	.string "Why have you come here?$"
+	.string "Por que você veio aqui?$"
 
 MtPyre_3F_Text_GabrielleDefeat:
-	.string "That was amazing!\n"
-	.string "You're a very special Trainer.$"
+	.string "Isso foi incrível!\n"
+	.string "Você é um TREINADOR muito especial.$"
 
 MtPyre_3F_Text_GabriellePostBattle:
-	.string "Pokémon no longer of this world.\n"
-	.string "Pokémon that are with you now.\p"
-	.string "And the Pokémon that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "Please remember that.$"
+	.string "Pokémon que já não são deste mundo.\n"
+	.string "Pokémon que estão com você agora.\p"
+	.string "E os Pokémon que você encontrará\n"
+	.string "no futuro…\p"
+	.string "Todos merecem ser acarinhadíssimos.\n"
+	.string "Lembre-se disso.$"
 
 MtPyre_3F_Text_GabrielleRegister:
-	.string "I would like to see your Pokémon\n"
-	.string "when they grow up some more…\p"
-	.string "Please, I need to see your PokéNav.$"
+	.string "Gostaria de ver seus Pokémon\n"
+	.string "quando eles crescerem mais…\p"
+	.string "Por favor, preciso ver seu PokéNav.$"
 
 MtPyre_3F_Text_GabrielleRematchIntro:
-	.string "Oh, it's you…\p"
-	.string "Have you come to show me your grown\n"
-	.string "Pokémon?$"
+	.string "Oh, é você…\p"
+	.string "Você veio me mostrar seus Pokémon\n"
+	.string "crescidos?$"
 
 MtPyre_3F_Text_GabrielleRematchDefeat:
-	.string "How amazing!\n"
-	.string "You are a special person.$"
+	.string "Que incrível!\n"
+	.string "Você é uma pessoa especial.$"
 
 MtPyre_3F_Text_GabriellePostRematch:
-	.string "Pokémon no longer of this world.\n"
-	.string "Pokémon that are with you now.\p"
-	.string "And the Pokémon that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "I see that you've remembered that.$"
+	.string "Pokémon que já não são deste mundo.\n"
+	.string "Pokémon que estão com você agora.\p"
+	.string "E os Pokémon que você encontrará\n"
+	.string "no futuro…\p"
+	.string "Todos merecem ser acarinhadíssimos.\n"
+	.string "Vejo que você se lembrou disso.$"
 
