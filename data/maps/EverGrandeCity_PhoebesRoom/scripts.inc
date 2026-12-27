@@ -60,25 +60,25 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "Ahahaha!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "I did my training on Mt. Pyre.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with Ghost-type Pokémon.\p"
-	.string "Yes, the bond I developed with Pokémon\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my Pokémon!$"
+	.string "Sou Phoebe, da Elite.\n"
+	.string "Treinei no Monte Pyre.\p"
+	.string "Enquanto treinava, adquiri o dom\n"
+	.string "de me comunicar com Pokémon Fantasma.\p"
+	.string "Sim, o vínculo que desenvolvi com os\n"
+	.string "Pokémon é extremamente forte.\p"
+	.string "Então, vamos, tente ver se consegue\n"
+	.string "nem causar dano aos meus Pokémon!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Ah, danos.\n"
+	.string "Perdi.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your Pokémon, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "Há um vínculo definido entre você\n"
+	.string "e seus Pokémon, também.\p"
+	.string "Não o reconheci, então é natural\n"
+	.string "que tenha perdido.\p"
+	.string "Sim, queria ver até onde seu vínculo\n"
+	.string "o levará.\p"
+	.string "Siga, passe para a próxima sala.$"
 

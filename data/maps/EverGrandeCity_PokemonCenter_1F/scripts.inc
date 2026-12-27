@@ -74,26 +74,26 @@ EverGrandeCity_PokemonCenter_1F_Movement_ScottExit:
 	step_end
 
 EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad:
-	.string "The Pokémon League is only a short\n"
-	.string "distance after the Victory Road.\p"
-	.string "If you've come this far, what choice\n"
-	.string "do you have but to keep going?$"
+	.string "A Liga Pokémon fica a uma curta\n"
+	.string "distância após a Estrada da Vitória.\p"
+	.string "Se chegou até aqui, que escolha tem\n"
+	.string "além de continuar?$"
 
 EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon:
-	.string "The long and harrowing Victory Road…\p"
-	.string "It's like reliving the path one has\n"
-	.string "traveled in life…\p"
-	.string "Believe in your Pokémon and give it\n"
-	.string "your very best!$"
+	.string "A implacável Estrada da Vitória…\p"
+	.string "É como reviver o caminho que se\n"
+	.string "percorreu na vida…\p"
+	.string "Acredite em seus Pokémon e faça\n"
+	.string "o seu melhor!$"
 
 EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou:
-	.string "Scott: {PLAYER}{KUN}, you've clawed your\n"
-	.string "way up to face the Pokémon League!\p"
-	.string "I'm happy for you!\n"
-	.string "You made my cheering worthwhile!\p"
-	.string "{PLAYER}{KUN}, if you were to become\n"
-	.string "the Pokémon League Champion…\p"
-	.string "I'll get in touch with you then.\p"
-	.string "Okay, {PLAYER}{KUN}.\n"
-	.string "Go for greatness!$"
+	.string "Scott: {PLAYER}{KUN}, chegou até\n"
+	.string "enfrentar a Liga Pokémon!\p"
+	.string "Fico feliz por você!\n"
+	.string "Meu incentivo valeu a pena!\p"
+	.string "{PLAYER}{KUN}, se for se tornar o\n"
+	.string "Campeão da Liga Pokémon…\p"
+	.string "Lhe procuro, então.\p"
+	.string "Vai, {PLAYER}{KUN}.\n"
+	.string "Alcance a grandeza!$"
 

@@ -24,14 +24,14 @@ EverGrandeCity_EventScript_SetVisitedEverGrande::
 	end
 
 EverGrandeCity_Text_EnteringVictoryRoad:
-	.string "Entering Victory Road$"
+	.string "Entrando na Estrada da Vitória$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-	.string "Entering Pokémon League\n"
-	.string "Center Gate$"
+	.string "Entrando na Liga Pokémon\n"
+	.string "Portão Central$"
 
 EverGrandeCity_Text_CitySign:
-	.string "Ever Grande City\p"
-	.string "“The paradise of flowers, the sea,\n"
-	.string "and Pokémon.”$"
+	.string "Cidade de Ever Grande\p"
+	.string "“O paraíso das flores, do mar,\n"
+	.string "e dos Pokémon.”$"
 
