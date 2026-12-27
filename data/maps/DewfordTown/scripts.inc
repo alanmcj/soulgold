@@ -642,8 +642,8 @@ DewfordTown_Text_GymSign:
 	.string "“Uma grande onda na luta!”$"
 
 DewfordTown_Text_HallSign:
-	.string "Dewford Hall\n"
-	.string "“Everyone's information exchange!”$"
+	.string "Salão de DEWFORD\n"
+	.string "“A troca de informações de todos!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
 	.string "MR. BRINEY: Ahoy!\n"
