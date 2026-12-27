@@ -244,71 +244,71 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_ScientistsFaceBattle::
 	return
 
 BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn:
-	.string "Hey, hey!\n"
-	.string "Get a move on!$"
+	.string "Ei, ei!\n"
+	.string "Ande logo!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
-	.string "Hey, my name's Noland!\n"
-	.string "I'm basically in charge of this place,\l"
-	.string "which is why I'm the Factory Head!\p"
-	.string "I had a look at your Battle Swap data.\p"
-	.string "You seem to have the right idea,\n"
-	.string "but you're still square in your head!\p"
-	.string "Listen up, okay? Knowledge isn't only\n"
-	.string "about reading books or doing desk work.\p"
-	.string "Just doing that sort of thing…\n"
-	.string "It may as well be useless!\p"
-	.string "You have to experience things with\n"
-	.string "your heart and your body, understand?\p"
-	.string "I'll take you on under the same\n"
-	.string "conditions as you.\p"
-	.string "I'll be using rental Pokémon, too!$"
+	.string "Ei, meu nome é Noland!\n"
+	.string "Sou basicamente o chefe desse lugar,\l"
+	.string "por isso sou o Chefe da Fábrica!\p"
+	.string "Vi seus dados da Troca de Batalha.\p"
+	.string "Parece que você tem a ideia certa,\n"
+	.string "mas ainda é rígido na mente!\p"
+	.string "Ouça, certo? Conhecimento não é só\n"
+	.string "ler livros ou trabalho de escritório.\p"
+	.string "Só fazer esse tipo de coisa…\n"
+	.string "Pode ser inútil!\p"
+	.string "Você tem que viver as coisas com\n"
+	.string "o coração e o corpo, entendeu?\p"
+	.string "Vou enfrentá-lo nas mesmas\n"
+	.string "condições que você.\p"
+	.string "Também usarei Pokémon de aluguel!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
-	.string "Shake out every last bit of your\n"
-	.string "knowledge and bring it on!$"
+	.string "Extraia todo o seu conhecimento\n"
+	.string "e venha com tudo!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass:
-	.string "Noland: Smart going!\n"
-	.string "Let's see your Frontier Pass.$"
+	.string "Noland: Boa!\n"
+	.string "Vamos ver seu Passaporte da Fronteira.$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol:
-	.string "The Knowledge Symbol was embossed\n"
-	.string "on the Frontier Pass!$"
+	.string "O Símbolo do Conhecimento\n"
+	.string "foi carimbado no Passaporte!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
-	.string "Heh…\n"
-	.string "You're a pretty bright spark…\p"
-	.string "Next time, I'll come after you hard.\n"
-	.string "No holds barred, understand?\p"
-	.string "You keep up your studies!$"
+	.string "Hã…\n"
+	.string "Você é bem perspicaz…\p"
+	.string "Na próxima, vou avançar sobre você.\n"
+	.string "Sem contemplações, entendeu?\p"
+	.string "Continue com os estudos!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime:
-	.string "Noland: Hey, hey! How's it going?\n"
-	.string "You keeping up with your studies?\p"
-	.string "…Oh?\p"
-	.string "You've taken on a harder look than\n"
-	.string "the last time I saw you.\p"
-	.string "Now, this should be fun!\n"
-	.string "I'm getting excited, hey!$"
+	.string "Noland: Ei, ei! E aí?\n"
+	.string "Está em dia com os estudos?\p"
+	.string "…Hã?\p"
+	.string "Você ficou com um olhar mais forte\n"
+	.string "que da última vez que vi você.\p"
+	.string "Agora, isto deve ser divertido!\n"
+	.string "Estou animado, hein!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn:
-	.string "All right!\n"
-	.string "Bring it on!$"
+	.string "Muito bem!\n"
+	.string "Venha com tudo!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass:
-	.string "Noland: What the…\n"
-	.string "You're getting out of my league!\p"
-	.string "Sheesh!\n"
-	.string "Let's see that Frontier Pass!$"
+	.string "Noland: O que…\n"
+	.string "Você está ficando fora do meu nível!\p"
+	.string "Puxa!\n"
+	.string "Vamos ver o Passaporte!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine:
-	.string "The Knowledge Symbol took on\n"
-	.string "a golden shine!$"
+	.string "O Símbolo do Conhecimento adquiriu\n"
+	.string "um brilho dourado!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou:
-	.string "Pfft, man!\p"
-	.string "That's absolutely the last time\n"
-	.string "I lose to you!\p"
-	.string "We have to do this again, hey?$"
+	.string "Pfft, cara!\p"
+	.string "Essa é a última vez, sem dúvida,\n"
+	.string "que perco para você!\p"
+	.string "Temos que fazer isso de novo, hein?$"
 
