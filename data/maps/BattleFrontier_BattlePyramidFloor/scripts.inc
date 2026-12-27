@@ -138,603 +138,603 @@ BattleFacility_TrainerBattle_PlaceholderText:
 	.string "This is a sample message.$"
 
 gText_BattlePyramidConfirmRest::
-	.string "Your Battle Pyramid quest will be\n"
-	.string "saved so that you may quit for now.\l"
-	.string "Is that okay?$"
+	.string "Sua jornada na Pirâmide será\n"
+	.string "salva para que possa desistir por\l"
+	.string "enquanto. Está bem?$"
 
 gText_BattlePyramidConfirmRetire::
-	.string "Are you sure you want to quit your\n"
-	.string "Pyramid quest?$"
+	.string "Tem certeza de que quer desistir\n"
+	.string "da sua jornada na Pirâmide?$"
 
 BattlePyramid_Text_ExitHintUp1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {UP_ARROW}$"
+	.string "A saída deste andar é para\n"
+	.string "aquela direção: {UP_ARROW}}$"
 
 BattlePyramid_Text_ExitHintLeft1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {LEFT_ARROW}$"
+	.string "A saída deste andar é para\n"
+	.string "aquela direção: {LEFT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintRight1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {RIGHT_ARROW}$"
+	.string "A saída deste andar é para\n"
+	.string "aquela direção: {RIGHT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintDown1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {DOWN_ARROW}$"
+	.string "A saída deste andar é para\n"
+	.string "aquela direção: {DOWN_ARROW}}$"
 
 BattlePyramid_Text_ExitHintUp2::
-	.string "The exit on this floor is in\n"
-	.string "the {UP_ARROW} direction.$"
+	.string "A saída deste andar é para o\n"
+	.string "{UP_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintLeft2::
-	.string "The exit on this floor is in\n"
-	.string "the {LEFT_ARROW} direction.$"
+	.string "A saída deste andar é para o\n"
+	.string "{LEFT_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintRight2::
-	.string "The exit on this floor is in\n"
-	.string "the {RIGHT_ARROW} direction.$"
+	.string "A saída deste andar é para o\n"
+	.string "{RIGHT_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintDown2::
-	.string "The exit on this floor is in\n"
-	.string "the {DOWN_ARROW} direction.$"
+	.string "A saída deste andar é para o\n"
+	.string "{DOWN_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintUp3::
-	.string "The exit is over\n"
-	.string "that {UP_ARROW} way.$"
+	.string "A saída deste andar é ali\n"
+	.string "na direção {UP_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintLeft3::
-	.string "The exit is over\n"
-	.string "that {LEFT_ARROW} way.$"
+	.string "A saída deste andar é ali\n"
+	.string "na direção {LEFT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintRight3::
-	.string "The exit is over\n"
-	.string "that {RIGHT_ARROW} way.$"
+	.string "A saída deste andar é ali\n"
+	.string "na direção {RIGHT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintDown3::
-	.string "The exit is over\n"
-	.string "that {DOWN_ARROW} way.$"
+	.string "A saída deste andar é ali\n"
+	.string "na direção {DOWN_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintUp4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {UP_ARROW} direction.$"
+	.string "A saída deste andar é nesta\n"
+	.string "direção: {UP_ARROW}}$"
 
 BattlePyramid_Text_ExitHintLeft4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {LEFT_ARROW} direction.$"
+	.string "A saída deste andar é nesta\n"
+	.string "direção: {LEFT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintRight4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {RIGHT_ARROW} direction.$"
+	.string "A saída deste andar é nesta\n"
+	.string "direção: {RIGHT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintDown4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {DOWN_ARROW} direction.$"
+	.string "A saída deste andar é nesta\n"
+	.string "direção: {DOWN_ARROW}}$"
 
 BattlePyramid_Text_ExitHintUp5::
-	.string "The exit?\n"
-	.string "It's that {UP_ARROW} way.$"
+	.string "A saída?\n"
+	.string "é na direção {UP_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintLeft5::
-	.string "The exit?\n"
-	.string "It's that {LEFT_ARROW} way.$"
+	.string "A saída?\n"
+	.string "é na direção {LEFT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintRight5::
-	.string "The exit?\n"
-	.string "It's that {RIGHT_ARROW} way.$"
+	.string "A saída?\n"
+	.string "é na direção {RIGHT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintDown5::
-	.string "The exit?\n"
-	.string "It's that {DOWN_ARROW} way.$"
+	.string "A saída?\n"
+	.string "é na direção {DOWN_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintUp6::
-	.string "The exit happens to be in\n"
-	.string "the {UP_ARROW} direction.$"
+	.string "A saída, por fim, é para o\n"
+	.string "{UP_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintLeft6::
-	.string "The exit happens to be in\n"
-	.string "the {LEFT_ARROW} direction.$"
+	.string "A saída, por fim, é para o\n"
+	.string "{LEFT_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintRight6::
-	.string "The exit happens to be in\n"
-	.string "the {RIGHT_ARROW} direction.$"
+	.string "A saída, por fim, é para o\n"
+	.string "{RIGHT_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintDown6::
-	.string "The exit happens to be in\n"
-	.string "the {DOWN_ARROW} direction.$"
+	.string "A saída, por fim, é para o\n"
+	.string "{DOWN_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_EightItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are eight items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há oito itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_SevenItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are seven items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há sete itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_SixItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are six items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há seis itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_FiveItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are five items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há cinco itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_FourItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are four items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há quatro itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_ThreeItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are three items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há três itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_TwoItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are two items left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há dois itens restantes para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_OneItemRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There is one item left to\n"
-	.string "be found.$"
+	.string "Está procurando itens?\p"
+	.string "Há um item restante para\n"
+	.string "ser encontrado.$"
 
 BattlePyramid_Text_ZeroItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There isn't anything left to\n"
-	.string "be found!$"
+	.string "Está procurando itens?\p"
+	.string "Não há mais nada para\n"
+	.string "ser encontrado!$"
 
 BattlePyramid_Text_EightItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are eight items\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há oito itens\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_SevenItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are seven items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há sete itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_SixItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are six items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há seis itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_FiveItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are five items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há cinco itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_FourItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are four items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há quatro itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_ThreeItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are three items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há três itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_TwoItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are two items left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há dois itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_OneItemRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There is just one item\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Há um itens restantes\n"
+	.string "espalhados por aqui.$"
 
 BattlePyramid_Text_ZeroItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There isn't anything left\n"
-	.string "lying around here.$"
+	.string "Já que você venceu, conto um\n"
+	.string "segredo!\p"
+	.string "Não há mais nada\n"
+	.string "espalhado por aqui.$"
 
 BattlePyramid_Text_EightItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are eight items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há oito itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_SevenItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are seven items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há sete itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_SixItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are six items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há seis itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_FiveItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are five items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há cinco itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_FourItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are four items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há quatro itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_ThreeItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are three items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há três itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_TwoItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are two items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há dois itens restantes\n"
+	.string "para serem encontrados neste andar.$"
 
 BattlePyramid_Text_OneItemRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there's but one item left\n"
-	.string "waiting to be found on this floor.$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que há um item restante\n"
+	.string "para ser encontrado neste andar.$"
 
 BattlePyramid_Text_ZeroItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are no more items\n"
-	.string "waiting to be found on this floor.\l"
-	.string "You take care now!$"
+	.string "Como está seu estoque de itens?\p"
+	.string "Acho que não há mais itens\n"
+	.string "para serem encontrados neste andar.\l"
+	.string "Cuide-se bem!$"
 
 BattlePyramid_Text_EightItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be eight more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais oito\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_SevenItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be seven more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais sete\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_SixItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be six more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais seis\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_FiveItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be five more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais cinco\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_FourItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be four more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais quatro\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_ThreeItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be three more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais três\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_TwoItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be two more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há mais dois\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_OneItemRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appears to be only one more\n"
-	.string "item on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que há só mais um\n"
+	.string "item no chão.$"
 
 BattlePyramid_Text_ZeroItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be no more\n"
-	.string "items on the ground.$"
+	.string "Você é forte e merece uma\n"
+	.string "dica!\p"
+	.string "Parece que não há mais\n"
+	.string "itens no chão.$"
 
 BattlePyramid_Text_EightItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are eight items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há oito itens…$"
 
 BattlePyramid_Text_SevenItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are seven items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há sete itens…$"
 
 BattlePyramid_Text_SixItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are six items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há seis itens…$"
 
 BattlePyramid_Text_FiveItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are five items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há cinco itens…$"
 
 BattlePyramid_Text_FourItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are four items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há quatro itens…$"
 
 BattlePyramid_Text_ThreeItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are three items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há três itens…$"
 
 BattlePyramid_Text_TwoItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are two items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há dois itens…$"
 
 BattlePyramid_Text_OneItemRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there is one item…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há um itens…$"
 
 BattlePyramid_Text_ZeroItemsRemaining5::
-	.string "On this floor of the Pyramid,\n"
-	.string "I hear there are no items…$"
+	.string "Neste andar da Pirâmide,\n"
+	.string "ouvi dizer que há nenhum itens…$"
 
 BattlePyramid_Text_EightItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are eight more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há oito itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_SevenItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are seven more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há sete itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_SixItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are six more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há seis itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_FiveItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are five more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há cinco itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_FourItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are four more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há quatro itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_ThreeItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are three more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há três itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_TwoItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are two more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há dois itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_OneItemRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there is one more\n"
-	.string "item on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há um itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_ZeroItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are no more\n"
-	.string "items on this floor.$"
+	.string "Está procurando itens?\p"
+	.string "Ainda há nenhum itens para\n"
+	.string "serem encontrados.$"
 
 BattlePyramid_Text_SevenTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still seven tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há sete TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_SixTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still six tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há seis TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_FiveTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still five tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há cinco TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_FourTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still four tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há quatro TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still three tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há três TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_TwoTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still two tough\n"
-	.string "Trainers other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há dois TREINADORES\n"
+	.string "duros além de mim!$"
 
 BattlePyramid_Text_OneTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there's still one tough\n"
-	.string "Trainer other than me!$"
+	.string "Você foi incrível!\p"
+	.string "Mas ainda há um TREINADOR\n"
+	.string "duro além de mim!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "There's no one left that\n"
-	.string "can beat you!$"
+	.string "Você foi incrível!\p"
+	.string "Não há mais ninguém\n"
+	.string "que possa vencer você!$"
 
 BattlePyramid_Text_SevenTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are seven Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há sete TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_SixTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are six Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há seis TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_FiveTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are five Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há cinco TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_FourTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are four Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há quatro TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are three Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há três TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_TwoTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are two Trainers left!\n"
-	.string "Someone will humble you!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há dois TREINADORES!\n"
+	.string "Alguém vai humilhar você!$"
 
 BattlePyramid_Text_OneTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there's one Trainer left!\n"
-	.string "I'm sure you will be humbled!$"
+	.string "Isto é tão frustrante!\p"
+	.string "Mas ainda há um TREINADOR!\n"
+	.string "Ele vai humilhar você!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are no more Trainers\n"
-	.string "who can engage you!$"
+	.string "Você foi incrível!\p"
+	.string "Não há mais ninguém\n"
+	.string "aqui que possa vencer você!$"
 
 BattlePyramid_Text_SevenTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are seven more Trainers\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há sete TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_SixTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are six more Trainers\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há seis TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_FiveTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are five more Trainers\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há cinco TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_FourTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are four more Trainers\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há quatro TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are three more Trainers\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há três TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_TwoTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are two more Trainers\n"
-	.string "on this floor. Can you beat them both?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há dois TREINADORES\n"
+	.string "restantes. Um deles vai vencer você!$"
 
 BattlePyramid_Text_OneTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there's still one more Trainer\n"
-	.string "on this floor. Can you prevail?$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Mas ainda há um TREINADOR\n"
+	.string "restante. Ele vai vencer você!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "You've gone through all the Trainers\n"
-	.string "on this floor.$"
+	.string "Ah, como isso é decepcionante!\p"
+	.string "Não há mais ninguém\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_SevenTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the seven Trainers left on this floor.$"
+	.string "Ainda há sete TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_SixTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the six Trainers left on this floor.$"
+	.string "Ainda há seis TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_FiveTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the five Trainers left on this floor.$"
+	.string "Ainda há cinco TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_FourTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the four Trainers left on this floor.$"
+	.string "Ainda há quatro TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the three Trainers left on this floor.$"
+	.string "Ainda há três TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_TwoTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the two Trainers left on this floor.$"
+	.string "Ainda há dois TREINADORES\n"
+	.string "aqui que podem vencer você.$"
 
 BattlePyramid_Text_OneTrainersRemaining4::
-	.string "Maybe you could complete your sweep\n"
-	.string "with the one Trainer left on this floor.$"
+	.string "Ainda há um TREINADOR\n"
+	.string "aqui que pode vencer você.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining4::
-	.string "There isn't a single person left who\n"
-	.string "can defeat you now…$"
+	.string "Não há mais ninguém\n"
+	.string "aqui…$"
 
 BattlePyramid_Text_SevenTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the seven expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os sete\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_SixTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the six expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os seis\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_FiveTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the five expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os cinco\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_FourTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the four expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os quatro\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the three expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os três\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_TwoTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the two expert Trainers who remain.$"
+	.string "Você tem jeito de vencer os dois\n"
+	.string "TREINADORES que restam.$"
 
 BattlePyramid_Text_OneTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the one expert Trainer who remains.$"
+	.string "Você tem jeito de vencer o TREINADOR\n"
+	.string "que resta.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining5::
-	.string "Your skills are beyond reproach.\p"
-	.string "There are no more Trainers here\n"
-	.string "who have any chance of beating you.$"
+	.string "Sua habilidade é irrepreensível.\p"
+	.string "Não há mais TREINADORES aqui\n"
+	.string "que tenham chance de vencer você.$"
 
 BattlePyramid_Text_SevenTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the seven remaining Trainers?$"
+	.string "Ainda restam sete TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_SixTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the six remaining Trainers?$"
+	.string "Ainda restam seis TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_FiveTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the five remaining Trainers?$"
+	.string "Ainda restam cinco TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_FourTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the four remaining Trainers?$"
+	.string "Ainda restam quatro TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the three remaining Trainers?$"
+	.string "Ainda restam três TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_TwoTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the two remaining Trainers?$"
+	.string "Ainda restam dois TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_OneTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the last remaining Trainer?$"
+	.string "Ainda restam um TREINADORES\n"
+	.string "aqui.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining6::
-	.string "There aren't any Trainers left that\n"
-	.string "can take you on now…$"
+	.string "Não há mais TREINADORES\n"
+	.string "aqui que possam enfrentar você agora…$"
