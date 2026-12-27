@@ -425,25 +425,25 @@ BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints::
 	.string "nos motivar a tentar mais na próxima!$"
 
 BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints::
-	.string "Oh, yes!\n"
-	.string "Hello there, champ!\p"
-	.string "I knew you could!\n"
-	.string "I knew you would!\l"
-	.string "We're both big winners!\p"
-	.string "I'll return your Battle Points and,\n"
-	.string "of course, a little extra from me!$"
+	.string "Ah, sim!\\n"
+	.string "Olá, campeão!\\p"
+	.string "Sabia que você conseguiria!\\n"
+	.string "Sabia que você faria!\\l"
+	.string "Somos ambos grandes vencedores!\\p"
+	.string "Devolvo seus Pontos de Batalha e,\\n"
+	.string "claro, um extra meu!$"
 
 BattleFrontier_Lounge3_Text_ObtainedBattlePoints::
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_1} Battle Points.$"
+	.string "{PLAYER} obteve\\n"
+	.string "{STR_VAR_1} Pontos de Batalha.$"
 
 BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
-	.string "If you're up for another challenge,\n"
-	.string "please do think of me!$"
+	.string "Se topar outro desafio,\\n"
+	.string "lembre-se de mim!$"
 
 BattleFrontier_Lounge3_Text_NotInterested::
-	.string "Not interested?! You shouldn't be\n"
-	.string "so afraid to take a chance!$"
+	.string "Não interessado?! Não deveria\\n"
+	.string "ter tanto medo de tentar!$"
 
 BattleFrontier_Lounge3_Text_Oh::
 	.string "Oh…$"
