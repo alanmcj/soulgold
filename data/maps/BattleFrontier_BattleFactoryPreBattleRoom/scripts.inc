@@ -453,202 +453,202 @@ BattleFrontier_BattleFactoryPreBattleRoom_Movement_AttendantReturnToPlayer:
 	step_end
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection:
-	.string "First, we will hold your Pokémon for\n"
-	.string "safekeeping.\p"
-	.string "You may then choose from our\n"
-	.string "selection of Pokémon.$"
+	.string "Primeiro, guardaremos seus Pokémon\n"
+	.string "com cuidado.\p"
+	.string "Depois, pode escolher entre\n"
+	.string "nossos Pokémon.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons:
-	.string "Thank you for competing!\n"
-	.string "Let us restore your Pokémon!$"
+	.string "Obrigado por competir!\n"
+	.string "Vamos restaurar seus Pokémon!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "The 2nd match is next!\n"
-	.string "Are you ready?$"
+	.string "A partida 2 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "The 3rd match is next!\n"
-	.string "Are you ready?$"
+	.string "A partida 3 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent:
-	.string "The 4th match is next!\n"
-	.string "Are you ready?$"
+	.string "A partida 4 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent:
-	.string "The 5th match is next!\n"
-	.string "Are you ready?$"
+	.string "A partida 5 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent:
-	.string "The 6th match is next!\n"
-	.string "Are you ready?$"
+	.string "A partida 6 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent:
-	.string "Finally, the 7th match is next!\n"
-	.string "Are you ready?$"
+	.string "Finalmente, a partida 7 é a próxima!\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and quit\n"
-	.string "the game?$"
+	.string "Gostaria de salvar e sair\n"
+	.string "do jogo?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Battle Swap challenge?$"
+	.string "Gostaria de se retirar do\n"
+	.string "desafio da Troca de Batalha?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
-	.string "I've conducted a little investigation\n"
-	.string "about your upcoming opponent.$"
+	.string "Fiz uma pequena investigação\n"
+	.string "sobre seu próximo oponente.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Normal type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Normal.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Fire type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Fogo.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Water type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Água.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Electric type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Elétrico.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Grass type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Planta.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Ice type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Gelo.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Fighting type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Luta.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Poison type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Veneno.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Ground type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Terra.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Flying type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Voador.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Psychic type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Psíquico.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Bug type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Inseto.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Rock type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Pedra.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Ghost type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Fantasma.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Dragon type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Dragão.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Dark type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Sombrio.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Fairy type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Fada.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
-	.string "The Trainer is apparently skilled\n"
-	.string "in the handling of the Steel type.$"
+	.string "O TREINADOR domina aparentemente\n"
+	.string "no manejo do tipo Ferro.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
-	.string "The Trainer appears to have no clear\n"
-	.string "favorites when it comes to type.$"
+	.string "O TREINADOR parece não ter\n"
+	.string "favoritos claros quanto ao tipo.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady:
-	.string "The favorite battle style appears to\n"
-	.string "be slow and steady.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser calmo e pausado.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance:
-	.string "The favorite battle style appears to\n"
-	.string "be one of endurance.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser de resistência.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk:
-	.string "The favorite battle style appears to\n"
-	.string "be high risk, high return.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser de alto risco e recompensa.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow:
-	.string "The favorite battle style appears to\n"
-	.string "depend on the battle's flow.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece depender do curso da batalha.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation:
-	.string "The favorite battle style appears to\n"
-	.string "be one based on total preparation.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser de preparação total.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe:
-	.string "The favorite battle style appears\n"
-	.string "to be weakening the foe to start.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece enfraquecer o inimigo antes.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible:
-	.string "The favorite battle style appears to\n"
-	.string "be flexibly adaptable to the situation.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser flexível à situação.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict:
-	.string "The favorite battle style appears to\n"
-	.string "be impossible to predict.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser impossível de prever.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained:
-	.string "The favorite battle style appears to\n"
-	.string "be free-spirited and unrestrained.$"
+	.string "O estilo de batalha favorito\n"
+	.string "parece ser livre e sem freios.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon:
-	.string "Before starting the battle, would you\n"
-	.string "like to swap a Pokémon?$"
+	.string "Antes de começar a batalha, gostaria\n"
+	.string "de trocar um Pokémon?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete:
-	.string "Thank you!\n"
-	.string "Your Pokémon swap is complete.$"
+	.string "Obrigado!\n"
+	.string "Sua troca de Pokémon foi concluída.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay:
-	.string "Right this way, please!$"
+	.string "Por aqui, por favor!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait:
-	.string "I am saving your data.\n"
-	.string "Please wait.$"
+	.string "Estou salvando seus dados.\n"
+	.string "Aguarde, por favor.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle:
-	.string "Would you like to record your latest\n"
-	.string "battle on your Frontier Pass?$"
+	.string "Gostaria de registrar sua última\n"
+	.string "batalha no Passaporte da Fronteira?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments:
-	.string "Excuse me! Excuse me, please!\n"
-	.string "May I get you to wait a few moments?$"
+	.string "Com licença! Com licença, por favor!\n"
+	.string "Pode esperar alguns momentos?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo:
-	.string "…Uh-huh? What?! …Whoa!\n"
-	.string "Understood, sir! Will do!$"
+	.string "…Hã? O quê?! …Epa!\n"
+	.string "Entendido, senhor! Assim será!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
-	.string "Oh, my…\n"
-	.string "Sorry to keep you waiting!\p"
-	.string "I have a message from this facility's\n"
-	.string "boss, the Factory Head.\p"
-	.string "He says, “We're going to do it!\n"
-	.string "Come here right now!”$"
+	.string "Oh, minha…\n"
+	.string "Desculpe a demora!\p"
+	.string "Tenho um recado do chefe\n"
+	.string "desta instalação, o Chefe da Fábrica.\p"
+	.string "Ele diz: “Vamos fazer isso!\n"
+	.string "Venha já para cá!”$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
-	.string "The Factory Head is demanding you.\n"
-	.string "Are you prepared to face him?$"
+	.string "O Chefe da Fábrica o convoca.\n"
+	.string "Está preparado para enfrentá-lo?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
-	.string "I'm terribly sorry, but I can't tell you\n"
-	.string "anything about the Factory Head.$"
+	.string "Lamento muito, mas não posso dizer\n"
+	.string "nada sobre o Chefe da Fábrica.$"
