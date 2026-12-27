@@ -29,20 +29,20 @@ LavaridgeTown_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether:
-	.string "I think Pokémon get closer to their\n"
-	.string "Trainers if they spend time together.\p"
-	.string "The longer the better.\n"
-	.string "That's what I think.$"
+	.string "Acho que Pokémon ficam mais próximos\n"
+	.string "dos TREINADORES passando tempo juntos.\p"
+	.string "Quanto mais tempo, melhor.\n"
+	.string "É o que eu acho.$"
 
 LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate:
-	.string "It's sort of magical how just sitting\n"
-	.string "in a hot-spring pool can invigorate.\p"
-	.string "I wish I could let my Pokémon\n"
-	.string "soak, too.$"
+	.string "É meio mágico como só sentar numa\n"
+	.string "piscina termal pode revigorar.\p"
+	.string "Queria poder deixar meu Pokémon\n"
+	.string "mergulhar também.$"
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersShouldRestToo:
-	.string "Hohoho! Hey, kid, you can reach\n"
-	.string "the hot springs from here.\p"
-	.string "If Pokémon are getting rest, so too\n"
-	.string "should their Trainers.$"
+	.string "Hohoho! Ei, jovem, você pode chegar\n"
+	.string "às fontes termais daqui.\p"
+	.string "Se os Pokémon estão descansando, os\n"
+	.string "TREINADORES deles também devem.$"
 
