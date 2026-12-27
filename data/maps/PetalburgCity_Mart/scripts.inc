@@ -63,20 +63,20 @@ PetalburgCity_Mart_EventScript_Man::
 	end
 
 PetalburgCity_Mart_Text_WeakWillGrowStronger:
-	.string "Even if a Pokémon is weak now,\n"
-	.string "it will grow stronger.\p"
-	.string "The most important thing is love!\n"
-	.string "Love for your Pokémon!$"
+	.string "Mesmo que um Pokémon seja fraco agora,\n"
+	.string "ele vai ficar mais forte.\p"
+	.string "O mais importante é o amor!\n"
+	.string "Amor pelos seus Pokémon!$"
 
 PetalburgCity_Mart_Text_RepelIsUseful:
-	.string "Do you use Repel?\n"
-	.string "It keeps Pokémon away, so it's\l"
-	.string "useful when you're in a hurry.$"
+	.string "Você usa Repel?\n"
+	.string "Ele afasta os Pokémon, então é\l"
+	.string "útil quando você está com pressa.$"
 
 PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou:
-	.string "Do you have any Antidotes with\n"
-	.string "you?\p"
-	.string "If you walk around with a poisoned\n"
-	.string "Pokémon, it will lose Hp until it faints.\l"
-	.string "Take some Antidotes with you.$"
+	.string "Você tem alguns Antidote com\n"
+	.string "você?\p"
+	.string "Se andar com um Pokémon envenenado,\n"
+	.string "ele perde PS até desmaiar.\l"
+	.string "Leve alguns Antidote com você.$"
 

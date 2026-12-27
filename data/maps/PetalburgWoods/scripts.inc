@@ -313,157 +313,157 @@ PetalburgWoods_EventScript_JamesRematch::
 
 PetalburgWoods_Text_NotAOneToBeFound:
 	.string "Hmmm…\n"
-	.string "Not a one to be found…$"
+	.string "Nenhum por aqui…$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "Hello, have you seen any Pokémon\n"
-	.string "called Shroomish around here?\p"
-	.string "I really love that Pokémon.$"
+	.string "Olá, você viu algum Pokémon chamado\n"
+	.string "Shroomish por aqui?\p"
+	.string "Eu amo esse Pokémon.$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
-	.string "I was going to ambush you, but you\n"
-	.string "had to dawdle in Petalburg Woods\l"
-	.string "forever, didn't you?\p"
-	.string "I got sick of waiting, so here I am!$"
+	.string "Eu ia te emboscar, mas você teve que\n"
+	.string "enrolar em Petalburg Woods por uma\l"
+	.string "eternidade, né?\p"
+	.string "Cansei de esperar, então aqui estou!$"
 
 PetalburgWoods_Text_HandOverThosePapers:
-	.string "You! Devon Researcher!\p"
-	.string "Hand over those papers!$"
+	.string "Você! Pesquisador da Devon!\p"
+	.string "Passe esses papéis para cá!$"
 
 PetalburgWoods_Text_YouHaveToHelpMe:
 	.string "Aiyeeeh!\p"
-	.string "You're a Pokémon Trainer, aren't you?\n"
-	.string "You've got to help me, please!$"
+	.string "Você é um TREINADOR Pokémon, né?\n"
+	.string "Você tem que me ajudar, por favor!$"
 
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
-	.string "Hunh? What do you think you're doing?\n"
-	.string "What, you're going to protect him?\p"
-	.string "No one who crosses Team Aqua\n"
-	.string "gets any mercy, not even a kid!\p"
-	.string "Come on and battle me!$"
+	.string "Hunh? O que pensa que está fazendo?\n"
+	.string "Como assim, vai proteger ele?\p"
+	.string "Ninguém que cruza a Team Aqua\n"
+	.string "recebe misericórdia, nem uma criança!\p"
+	.string "Venha batalhar comigo!$"
 
 PetalburgWoods_Text_YoureKiddingMe:
-	.string "You're kidding me! You're tough!$"
+	.string "Você está brincando! Você é durão!$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "Grrr… You've got some nerve\n"
-	.string "meddling with Team Aqua!\l"
-	.string "Come on and battle me again!\p"
-	.string "I wish I could say that, but I'm out of\n"
+	.string "Grrr… Você tem muita coragem de\n"
+	.string "se meter com a Team Aqua!\l"
+	.string "Venha batalhar comigo de novo!\p"
+	.string "Queria poder dizer isso, mas estou sem\n"
 	.string "Pokémon…\p"
-	.string "And, hey, we of Team Aqua are also\n"
-	.string "after something in Rustboro.\p"
-	.string "I'll let you go today!$"
+	.string "E, ei, nós da Team Aqua também estamos\n"
+	.string "atrás de algo em Rustboro.\p"
+	.string "Vou deixar você ir hoje!$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
-	.string "Whew…\n"
-	.string "That was awfully close!\p"
-	.string "Thanks to you, he didn't rob me of\n"
-	.string "these important papers.\p"
-	.string "I know, I'll give you a Great Ball as\n"
-	.string "my thanks!$"
+	.string "Ufa…\n"
+	.string "Essa foi por muito pouco!\p"
+	.string "Graças a você, ele não roubou estes\n"
+	.string "papéis importantes de mim.\p"
+	.string "Já sei, vou te dar uma Great Ball\n"
+	.string "como agradecimento!$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
-	.string "Didn't that Team Aqua thug say\n"
-	.string "they were after something in\l"
-	.string "Rustboro, too?$"
+	.string "Aquele capanga da Team Aqua não disse\n"
+	.string "que eles também estavam atrás de algo\l"
+	.string "em Rustboro?$"
 
 PetalburgWoods_Text_ICantBeWastingTime:
-	.string "Uh-oh! It's a crisis!\n"
-	.string "I can't be wasting time!$"
+	.string "Uh-oh! É uma crise!\n"
+	.string "Não posso perder tempo!$"
 
 PetalburgWoods_Text_YoureLoadedWithItems:
-	.string "You're loaded with items.\n"
-	.string "I can't give you this Great Ball.$"
+	.string "Você está cheio de itens.\n"
+	.string "Não consigo te dar esta Great Ball.$"
 
 PetalburgWoods_Text_GoBugPokemonTeam:
-	.string "I caught a whole bunch of Pokémon!\p"
-	.string "Go, go, go!\n"
-	.string "My Bug Pokémon team!$"
+	.string "Capturei um monte de Pokémon!\p"
+	.string "Vai, vai, vai!\n"
+	.string "Meu time de Pokémon Inseto!$"
 
 PetalburgWoods_Text_ICouldntWin:
-	.string "I have all these Pokémon,\n"
-	.string "but I couldn't win…$"
+	.string "Tenho todos esses Pokémon,\n"
+	.string "mas não consegui vencer…$"
 
 PetalburgWoods_Text_ImOutOfPokeBalls:
-	.string "I caught a bunch of Pokémon.\n"
-	.string "Now I'm out of Poké Balls.$"
+	.string "Capturei um monte de Pokémon.\n"
+	.string "Agora estou sem Poké Balls.$"
 
 PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
-	.string "If you take Bug Pokémon to school,\n"
-	.string "you get to be instantly popular!$"
+	.string "Se levar Pokémon Inseto para a escola,\n"
+	.string "você fica popular na hora!$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
-	.string "I can't be popular if I lose.$"
+	.string "Não dá para ser popular se eu perder.$"
 
 PetalburgWoods_Text_PeopleRespectYou:
-	.string "If you have a big Bug Pokémon,\n"
-	.string "people respect you for it.$"
+	.string "Se você tem um Pokémon Inseto grande,\n"
+	.string "as pessoas te respeitam por isso.$"
 
 PetalburgWoods_Text_IWantRematch1:
-	.string "I want a rematch when my Bug\n"
-	.string "Pokémon grow up!\p"
-	.string "I'm registering you in my PokéNav!$"
+	.string "Quero uma revanche quando meus Pokémon\n"
+	.string "Inseto crescerem!\p"
+	.string "Vou te cadastrar no meu POKéNAV!$"
 
 PetalburgWoods_Text_IWantRematch2:
-	.string "I want a rematch when my Bug \n"
-	.string "Pokémon grow up!\p"
-	.string "I'm registering you in my PokéNav!$"
+	.string "Quero uma revanche quando meus Pokémon\n"
+	.string "Inseto crescerem!\p"
+	.string "Vou te cadastrar no meu POKéNAV!$"
 
 PetalburgWoods_Text_MyPokemonHaveGrown:
-	.string "My Bug Pokémon have grown.\n"
-	.string "I'll be popular again.$"
+	.string "Meus Pokémon Inseto cresceram.\n"
+	.string "Vou ficar popular de novo.$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
-	.string "I can't be popular if I lose.$"
+	.string "Não dá para ser popular se eu perder.$"
 
 PetalburgWoods_Text_IveBeenTrainingHard:
-	.string "You get to be popular if you have\n"
-	.string "strong Pokémon, right?\l"
-	.string "So, I've been training hard.$"
+	.string "Você fica popular se tiver Pokémon\n"
+	.string "fortes, né?\l"
+	.string "Então tenho treinado muito.$"
 
 PetalburgWoods_Text_StayOutOfTallGrass:
-	.string "Yo, there!\n"
-	.string "Your Pokémon doing okay?\p"
-	.string "If your Pokémon are weak and you want\n"
-	.string "to avoid battles, you should stay out\l"
-	.string "of tall grass.$"
+	.string "Ei, você aí!\n"
+	.string "Seus Pokémon estão bem?\p"
+	.string "Se seus Pokémon são fracos e você quer\n"
+	.string "evitar batalhas, fique fora da grama\l"
+	.string "alta.$"
 
 PetalburgWoods_Text_HiddenItemsExplanation:
-	.string "Sometimes, there are things on the\n"
-	.string "ground even if you can't see them.\p"
-	.string "That's why I always check where I'm\n"
-	.string "walking.$"
+	.string "Às vezes, há coisas no chão mesmo que\n"
+	.string "você não consiga vê-las.\p"
+	.string "Por isso sempre confiro onde estou\n"
+	.string "pisando.$"
 
 PetalburgWoods_Text_TryUsingThisItem:
-	.string "Oh, neat!\n"
-	.string "That's the Badge from Rustboro Gym!\p"
-	.string "You must be a Trainer.\n"
-	.string "You should try using this item.$"
+	.string "Oh, legal!\n"
+	.string "É o DISTINTIVO do GINÁSIO de Rustboro!\p"
+	.string "Você deve ser um TREINADOR.\n"
+	.string "Devia tentar usar este item.$"
 
 PetalburgWoods_Text_MiracleSeedExplanation:
-	.string "It's a Miracle Seed.\n"
-	.string "If a Pokémon holds that item, its\l"
-	.string "Grass-type moves become stronger.\p"
-	.string "Besides Miracle Seed, I think there are\n"
-	.string "other convenient items for Pokémon\l"
-	.string "to hold.$"
+	.string "É uma Miracle Seed.\n"
+	.string "Se um Pokémon segurar esse item, seus\l"
+	.string "golpes de Planta ficam mais fortes.\p"
+	.string "Além da Miracle Seed, acho que há\n"
+	.string "outros itens convenientes para os\l"
+	.string "Pokémon segurarem.$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
-	.string "Trainer Tips\p"
-	.string "Any Pokémon that appears even once\n"
-	.string "in a battle is awarded Exp Points.\p"
-	.string "To raise a weak Pokémon, put it at the\n"
-	.string "left of the team list.\p"
-	.string "As soon as a battle starts, switch it\n"
-	.string "out. It will earn Exp Points without\l"
-	.string "being exposed to any harm.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Qualquer Pokémon que apareça uma vez\n"
+	.string "na batalha recebe Pontos de Exp.\p"
+	.string "Para treinar um Pokémon fraco, ponha-o\n"
+	.string "à esquerda da lista da equipe.\p"
+	.string "Assim que a batalha começar, troque-o.\n"
+	.string "Ele ganha Pontos de Exp. sem correr\l"
+	.string "nenhum risco.$"
 
 PetalburgWoods_Text_TrainerTipsPP:
-	.string "Trainer Tips\p"
-	.string "In addition to Hit Points (Hp), Pokémon\n"
-	.string "have Power Points (PP) that are used to\l"
-	.string "make moves during battle.\p"
-	.string "If a Pokémon runs out of PP, it must be\n"
-	.string "taken to a Pokémon Center.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Além dos Pontos de Vida (PS), Pokémon\n"
+	.string "têm Pontos de Poder (PP), usados para\l"
+	.string "usar golpes em batalha.\p"
+	.string "Se um Pokémon ficar sem PP, deve ser\n"
+	.string "levado a um Centro Pokémon.$"
 

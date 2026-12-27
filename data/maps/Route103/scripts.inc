@@ -345,6 +345,6 @@ Route103_Text_ShortcutToOldale:
 	.string "Fufufu, útil, não é?$"
 
 Route103_Text_RouteSign:
-	.string "Route 103\n"
-	.string "{DOWN_ARROW} Oldale Town$"
+	.string "ROTA 103\n"
+	.string "{DOWN_ARROW} Vila OLDALE$"
 

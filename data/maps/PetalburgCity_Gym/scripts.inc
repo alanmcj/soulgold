@@ -1151,8 +1151,8 @@ PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon:
 	.string "Estou ansioso para ver!$"
 
 PetalburgCity_Gym_Text_WallyIdLikeAPokemon:
-	.string "Um… I…\n"
-	.string "I'd like to get a Pokémon, please…$"
+	.string "Um… Eu…\n"
+	.string "Eu queria um Pokémon, por favor…$"
 
 PetalburgCity_Gym_Text_DadOhYoureWallyRight:
 	.string "PAI: Hm? Você é… Uh… Ah, sim.\n"
@@ -1545,11 +1545,11 @@ PetalburgCity_Gym_Text_EnterGymLeadersRoom:
 	.string "Quer passar?$"
 
 PetalburgCity_Gym_Text_GymStatue:
-	.string "Petalburg City Pokémon Gym$"
+	.string "GINÁSIO Pokémon da Cidade PETALBURG$"
 
 PetalburgCity_Gym_Text_GymStatueCertified:
-	.string "Petalburg City Pokémon Gym\p"
-	.string "Norman's Certified Trainers:\n"
+	.string "GINÁSIO Pokémon da Cidade PETALBURG\p"
+	.string "TREINADORES certificados do NORMAN:\n"
 	.string "{PLAYER}$"
 
 PetalburgCity_Gym_Text_NormanPreRematch:
