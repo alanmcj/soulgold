@@ -691,130 +691,130 @@ Route110_TrickHouseEntrance_EventScript_DoHidingSpotSparkle::
 	return
 
 Route110_TrickHouseEntrance_Text_YoureBeingWatched:
-	.string "You're being watched…$"
+	.string "Você está sendo observado…$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beneath this desk? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "embaixo desta mesa? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindTree:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "behind this tree? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "atrás desta árvore? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInDresser:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this dresser? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "nesta cômoda? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConealedBeyondWindow:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beyond this window? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "além desta janela? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInPlanter:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this planter? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "neste vaso? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInCupboard:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "in this cupboard? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "neste armário? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindWindow:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "behind this window? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "atrás desta janela? Você é esperto!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion:
 	.string "Hah? Grrr…\p"
-	.string "How did you know I concealed myself\n"
-	.string "beneath this cushion? You're sharp!$"
+	.string "Como soube que me escondi\n"
+	.string "embaixo desta almofada? Esperto!$"
 
 Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
-	.string "Behold!\p"
-	.string "For I am the greatest living mystery\n"
-	.string "of a man in all of Hoenn!\l"
-	.string "They call me…\p"
-	.string "The Trick Master!\n"
-	.string "Wahahaha! Glad to meet you!$"
+	.string "Contemple!\p"
+	.string "Pois sou o maior mistério vivo\n"
+	.string "de homem em toda Hoenn!\l"
+	.string "Eles me chamam de…\p"
+	.string "O Trick Master!\n"
+	.string "Wahahaha! Prazer em conhecê-lo!$"
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
-	.string "You, you've come to challenge\n"
-	.string "my Trick House, haven't you?\p"
-	.string "That's why you're here, isn't it?\n"
-	.string "Yes, it is!\p"
-	.string "Consider your challenge accepted!\p"
-	.string "Enter through the scroll there,\n"
-	.string "and let your challenge commence!\p"
-	.string "I shall be waiting in the back!$"
+	.string "Você veio desafiar minha\n"
+	.string "Trick House, não foi?\p"
+	.string "É por isso que está aqui, não é?\n"
+	.string "Sim, é!\p"
+	.string "Considere seu desafio aceito!\p"
+	.string "Entre pelo pergaminho ali e\n"
+	.string "que seu desafio comece!\p"
+	.string "Estarei esperando nos fundos!$"
 
 Route110_TrickHouseEntrance_Text_ItsAScroll:
-	.string "It's a scroll.$"
+	.string "É um pergaminho.$"
 
 Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
-	.string "There is a big hole behind the scroll!\p"
-	.string "Want to go in?$"
+	.string "Há um buraco atrás do pergaminho!\p"
+	.string "Quer entrar?$"
 
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
-	.string "There is a note affixed to the scroll…\p"
-	.string "“I am leaving on a journey.\n"
-	.string "Don't look for me. Trick Master”$"
+	.string "Há um bilhete preso ao pergaminho…\p"
+	.string "“Estou partindo em uma jornada.\n"
+	.string "Não me procure. Trick Master”$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
-	.string "For the next time, I'll use this trick,\n"
-	.string "and that scheme, and those ruses…\p"
-	.string "Mufufufu… If I may say so, it's\n"
-	.string "brilliantly difficult, even for me!$"
+	.string "Da próxima vez, usarei este truque,\n"
+	.string "aquele esquema e aquelas artimanhas…\p"
+	.string "Mufufufu… Se posso dizer, é\n"
+	.string "brilhantemente difícil, até para mim!$"
 
 Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges:
-	.string "Hah? What?!\n"
-	.string "Oh, it's you!\p"
-	.string "I'm in the midst of devising new tricky\n"
-	.string "challenges!\p"
-	.string "It's not too much to ask for a bit more\n"
-	.string "time for me to think, is it now?\l"
-	.string "You wouldn't begrudge me that?\l"
-	.string "Come back in a little while!$"
+	.string "Hah? O quê?!\n"
+	.string "Oh, é você!\p"
+	.string "Estou criando novos desafios\n"
+	.string "complicados!\p"
+	.string "Não é pedir demais um pouco mais\n"
+	.string "de tempo para pensar, é?\l"
+	.string "Você não se importaria, né?\l"
+	.string "Volte daqui a pouco!$"
 
 Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
-	.string "Ah, it's you! You're here to accept the\n"
-	.string "reward from before, isn't that right?\l"
-	.string "Yes, right I am!\p"
-	.string "Here!\n"
-	.string "I'll give it to you now!$"
+	.string "Ah, é você! Veio receber a\n"
+	.string "recompensa de antes, não é?\l"
+	.string "Sim, é isso mesmo!\p"
+	.string "Aqui!\n"
+	.string "Vou te dar agora!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "Hah?\n"
-	.string "Did you not come to claim your reward?$"
+	.string "Você não veio buscar sua recompensa?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "Mechadoll 5 I AM!\n"
-	.string "If Reward Is Not Taken By You,\l"
-	.string "Then Trick Master You Cannot Follow.\p"
-	.string "Red Tent Or Blue Tent,\n"
-	.string "Which Do You Prefer?$"
+	.string "Mechadoll 5 EU SOU!\n"
+	.string "Se Recompensa Não Pegar,\l"
+	.string "Trick Master Não Pode Seguir.\p"
+	.string "Red Tent Ou Blue Tent,\n"
+	.string "Qual Você Prefere?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "Then Farewell.$"
+	.string "Então Adeus.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
-	.string "Your PC Status: Full Again.\n"
-	.string "Mean, You Are.$"
+	.string "Status Do PC: Cheio De Novo.\n"
+	.string "Mau, Você É.$"
 
 Route110_TrickHousePuzzle_Text_FoundAScroll:
-	.string "{PLAYER} found a scroll.$"
+	.string "{PLAYER} achou um pergaminho.$"
 
 Route110_TrickHousePuzzle_Text_MemorizedSecretCode:
-	.string "{PLAYER} memorized the secret code\n"
-	.string "written on the scroll.$"
+	.string "{PLAYER} memorizou o código secreto\n"
+	.string "escrito no pergaminho.$"
 
 Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
-	.string "A secret code is written on it.$"
+	.string "Um código secreto está escrito nele.$"
 
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
-	.string "The door is locked.\p"
-	.string "…On closer inspection, this is written\n"
-	.string "on it: “Write the secret code here.”$"
+	.string "A porta está trancada.\p"
+	.string "…Olhando de perto, está escrito\n"
+	.string "nela: “Escreva o código secreto aqui.”$"

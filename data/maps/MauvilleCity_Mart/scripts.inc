@@ -36,16 +36,16 @@ MauvilleCity_Mart_EventScript_Man::
 	end
 
 MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
-	.string "There are items that temporarily\n"
-	.string "elevate the stats of Pokémon.\p"
-	.string "The ones I know you use in battle\n"
-	.string "are X Attack and X Defend…\p"
-	.string "I do believe that there are others\n"
-	.string "like them.$"
+	.string "Há itens que elevam os atributos\n"
+	.string "dos Pokémon temporariamente.\p"
+	.string "Os que conheço para usar em\n"
+	.string "batalha são X Attack e X Defend…\p"
+	.string "Acredito que existam outros\n"
+	.string "parecidos.$"
 
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
-	.string "Use a certain move, or use an item\n"
-	.string "instead…\p"
-	.string "The Trainer's decisions determine how\n"
-	.string "battles turn out, I think.$"
+	.string "Usar um certo golpe, ou usar um\n"
+	.string "item em vez disso…\p"
+	.string "As decisões do TREINADOR definem\n"
+	.string "o rumo da batalha, eu acho.$"
 
