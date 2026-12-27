@@ -58,123 +58,123 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 	end
 
 MeteorFalls_1F_2R_Text_NicolasIntro:
-	.string "This is where we Dragon users do our\n"
-	.string "training.\p"
-	.string "The Champion even visits.\n"
-	.string "Now do you see how special it is here?$"
+	.string "É aqui que nós, usuários de Dragão,\n"
+	.string "treinamos.\p"
+	.string "O campeão até visita este lugar.\n"
+	.string "Agora vê como aqui é especial?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
 	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+	.string "Não esperava que você fosse tão forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "The road ahead remains long and harsh.\p"
-	.string "When will my Pokémon and I become\n"
-	.string "the best?$"
+	.string "O caminho à frente segue longo e duro.\p"
+	.string "Quando meus Pokémon e eu seremos\n"
+	.string "os melhores?$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
-	.string "I want to know more about your power.\n"
-	.string "Let me register you in my PokéNav.$"
+	.string "Quero saber mais sobre o seu poder.\n"
+	.string "Registrarei você no meu POKéNAV.$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchIntro:
-	.string "Since we met, we have trained hard\n"
-	.string "with our sights on number one.\p"
-	.string "Help us see how much stronger we've\n"
-	.string "become!$"
+	.string "Desde que nos vimos, treinamos duro\n"
+	.string "com os olhos no primeiro lugar.\p"
+	.string "Ajude-nos a ver o quanto ficamos\n"
+	.string "mais fortes!$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
 	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+	.string "Não esperava que você fosse tão forte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
-	.string "You've obviously kept up your\n"
-	.string "Pokémon training.\p"
-	.string "So long as you remain strong, I, too,\n"
-	.string "can become stronger!$"
+	.string "Você obviamente continuou treinando\n"
+	.string "seus Pokémon.\p"
+	.string "Enquanto você continuar forte, eu\n"
+	.string "também poderei ficar mais forte!$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "John: We've always battled Pokémon\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+	.string "John: Sempre batalhamos com Pokémon\n"
+	.string "juntos, como uma dupla.\l"
+	.string "Temos confiança em nós mesmos.$"
 
 MeteorFalls_1F_2R_Text_JohnDefeat:
-	.string "John: Oh, my.\n"
-	.string "We've lost, dear wife.$"
+	.string "John: Ah, nossa.\n"
+	.string "Perdemos, querida esposa.$"
 
 MeteorFalls_1F_2R_Text_JohnPostBattle:
-	.string "John: We've been married for\n"
-	.string "fifty years.\p"
-	.string "Come to think of it, I've yet to beat\n"
-	.string "my dear wife in a battle.$"
+	.string "John: Somos casados há\n"
+	.string "cinquenta anos.\p"
+	.string "Pensando bem, ainda não venci minha\n"
+	.string "querida esposa numa batalha.$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "John: Well, well, what a young Trainer!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more Pokémon.$"
+	.string "John: Ora, ora, que TREINADOR jovem!\p"
+	.string "Você batalhará conosco? Se sim, terá\n"
+	.string "que voltar com mais Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
-	.string "John: Young Trainer, if the chance\n"
-	.string "arises, will you battle with us again?$"
+	.string "John: Jovem TREINADOR, se surgir a\n"
+	.string "chance, batalhará conosco de novo?$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "Jay: We've been married for\n"
-	.string "fifty years.\p"
-	.string "The bond we share as a couple could\n"
-	.string "never be broken.$"
+	.string "Jay: Somos casados há\n"
+	.string "cinquenta anos.\p"
+	.string "O laço que compartilhamos como casal\n"
+	.string "nunca poderia ser quebrado.$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "Jay: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+	.string "Jay: Ah, querido.\n"
+	.string "Perdemos, meu querido marido.$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "Jay: Fifty years of marriage…\p"
-	.string "If we ever argued, we always settled\n"
-	.string "it with a Pokémon battle…$"
+	.string "Jay: Cinquenta anos de casamento…\p"
+	.string "Se alguma vez discutimos, sempre\n"
+	.string "resolvemos com uma batalha Pokémon…$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "Jay: Well, well, aren't you a young\n"
-	.string "Trainer?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more Pokémon.$"
+	.string "Jay: Ora, ora, você não é um jovem\n"
+	.string "TREINADOR?\p"
+	.string "Se quiser batalhar conosco, terá\n"
+	.string "que voltar com mais Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "John: We've always battled Pokémon\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+	.string "John: Sempre batalhamos com Pokémon\n"
+	.string "juntos, como uma dupla.\l"
+	.string "Temos confiança em nós mesmos.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchDefeat:
-	.string "John: Oh, my.\n"
-	.string "We've lost, dear wife.$"
+	.string "John: Ah, nossa.\n"
+	.string "Perdemos, querida esposa.$"
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
-	.string "John: Married for fifty years…\p"
-	.string "On reflection, the dear wife and I,\n"
-	.string "we battled day in and day out…$"
+	.string "John: Casados há cinquenta anos…\p"
+	.string "Pensando bem, minha esposa e eu\n"
+	.string "batalhamos dia após dia…$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
-	.string "John: Well, well, what a young Trainer!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more Pokémon.$"
+	.string "John: Ora, ora, que TREINADOR jovem!\p"
+	.string "Você batalhará conosco? Se sim, terá\n"
+	.string "que voltar com mais Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "Jay: We've been married for\n"
-	.string "fifty years.\p"
-	.string "We've supported each other all that\n"
-	.string "time. We've made ourselves strong.$"
+	.string "Jay: Somos casados há\n"
+	.string "cinquenta anos.\p"
+	.string "Apoiamos um ao outro durante todo esse\n"
+	.string "tempo. Ficamos fortes.$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "Jay: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+	.string "Jay: Ah, querido.\n"
+	.string "Perdemos, meu querido marido.$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "Jay: Fifty years of marriage…\n"
-	.string "Many things have happened.\p"
-	.string "I hope that we will continue to make\n"
-	.string "happy memories together.$"
+	.string "Jay: Cinquenta anos de casamento…\n"
+	.string "Muitas coisas aconteceram.\p"
+	.string "Espero que continuemos criando\n"
+	.string "memórias felizes juntos.$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "Jay: Well, well, aren't you a young\n"
-	.string "Trainer?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more Pokémon.$"
+	.string "Jay: Ora, ora, você não é um jovem\n"
+	.string "TREINADOR?\p"
+	.string "Se quiser batalhar conosco, terá\n"
+	.string "que voltar com mais Pokémon.$"
 
