@@ -79,40 +79,40 @@ GraniteCave_StevensRoom_Movement_StevenExitSouth:
 	step_end
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
-	.string "My name is Steven.\p"
-	.string "I'm interested in rare stones,\n"
-	.string "so I travel here and there.\p"
+	.string "Meu nome é Steven.\p"
+	.string "Tenho interesse em pedras raras,\n"
+	.string "então viajo para todo lado.\p"
 	.string "Oh?\n"
-	.string "A Letter for me?$"
+	.string "Uma Letter para mim?$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
-	.string "Steven: Okay, thank you.\p"
-	.string "You went through all this trouble to\n"
-	.string "deliver that. I need to thank you.\p"
-	.string "Let me see…\n"
-	.string "I'll give you this TM.\p"
-	.string "It contains my favorite move,\n"
+	.string "Steven: Certo, obrigado.\p"
+	.string "Você teve todo esse trabalho para\n"
+	.string "entregar isso. Preciso agradecer.\p"
+	.string "Deixe-me ver…\n"
+	.string "Vou te dar esta TM.\p"
+	.string "Ela contém meu golpe favorito,\n"
 	.string "Steel Wing.$"
 
 GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
-	.string "Steven: Your Pokémon appear quite\n"
-	.string "capable.\p"
-	.string "If you keep training, you could even\n"
-	.string "become the Champion of the Pokémon\l"
-	.string "League one day. That's what I think.\p"
-	.string "I know, since we've gotten to know each\n"
-	.string "other, let's register one another in\l"
-	.string "our PokéNavs.\p"
+	.string "Steven: Seus Pokémon parecem bem\n"
+	.string "capazes.\p"
+	.string "Se continuar treinando, pode até\n"
+	.string "se tornar o campeão da Liga\l"
+	.string "Pokémon um dia. É o que acho.\p"
+	.string "Já sei, já que nos conhecemos,\n"
+	.string "vamos registrar um ao outro nos\l"
+	.string "nossos PokéNavs.\p"
 	.string "… … … … … …$"
 
 GraniteCave_StevensRoom_Text_RegisteredSteven:
-	.string "Registered Steven\n"
-	.string "in the PokéNav.$"
+	.string "Registrou Steven\n"
+	.string "no PokéNav.$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "Now, I've got to hurry along.$"
+	.string "Agora, preciso ir depressa.$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
-	.string "Oh, your Bag is full…\n"
-	.string "That's too bad, then.$"
+	.string "Oh, sua Mochila está cheia…\n"
+	.string "Que pena, então.$"
 
