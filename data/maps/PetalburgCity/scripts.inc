@@ -741,21 +741,21 @@ PetalburgCity_Text_CitySign:
 	.string "“Onde o povo convive com a natureza.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "Wally's House$"
+	.string "Casa do Wally$"
 
 PetalburgCity_Text_AreYouATrainer:
-	.string "Excuse me!\p"
-	.string "Let me guess, from the way you're\n"
-	.string "dressed, are you a Pokémon Trainer?$"
+	.string "Com licença!\p"
+	.string "Deixe-me adivinhar, pelo seu jeito de\n"
+	.string "se vestir, é um TREINADOR Pokémon?$"
 
 PetalburgCity_Text_WellMaybeNot:
 	.string "… … … … … …\p"
-	.string "Well, maybe not.\n"
-	.string "Your clothes aren't all that dirty.\p"
-	.string "You're either a rookie Trainer,\n"
-	.string "or maybe you're just an ordinary kid.$"
+	.string "Bem, talvez não.\n"
+	.string "Suas roupas nem estão tão sujas.\p"
+	.string "Ou você é um TREINADOR novato,\n"
+	.string "ou só uma criança comum.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
-	.string "I'm roaming the land in search of\n"
-	.string "talented Trainers.\p"
-	.string "I'm sorry to have taken your time.$"
+	.string "Estou viajando pela terra em busca de\n"
+	.string "TREINADORES talentosos.\p"
+	.string "Desculpe ter tomado seu tempo.$"

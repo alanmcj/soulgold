@@ -52,7 +52,7 @@ InsideOfTruck_EventScript_MovingBox::
 	end
 
 InsideOfTruck_Text_BoxPrintedWithMonLogo:
-	.string "The box is printed with a Pokémon logo.\p"
-	.string "It's a Pokémon brand moving and\n"
-	.string "delivery service.$"
+	.string "A caixa tem um logo Pokémon impresso.\p"
+	.string "É de um serviço de mudança e\n"
+	.string "entrega da marca Pokémon.$"
 
