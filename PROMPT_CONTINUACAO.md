@@ -257,9 +257,14 @@ ambas corrigidas aqui:
   `gcc -fsyntax-only x.gen.c`. Precisa gerar antes os headers derivados
   (`jsonproc` para `region_map_sections.h`/`heal_locations.h`, `trainerproc`
   para `src/data/trainers.h`).
-- Workflow `pt-br-bps` agora: recusa publicar patch < 1 KB (delta vazio),
-  publica nomes fixos `pt-br-build-latest.bps` / `pt-br-retail-latest.bps` /
-  `pt-br-latest.gba` e poda a release com `dev_scripts/ptbr/release_assets.py`
-  (mantém 3 por família).
+- Workflow `pt-br-bps` agora: publica nomes fixos `pt-br-retail-latest.bps` /
+  `pt-br-build-latest.bps` / `pt-br-latest.gba`, exige patch de build >= 1 KB e
+  poda a release com `dev_scripts/ptbr/release_assets.py` (3 por família).
+- **Em push para a master, base e PT-BR são o mesmo commit**: o delta daria
+  29 bytes (patch vazio) e a build da base era desperdício de ~8 min. Agora o
+  build da base é pulado quando os commits coincidem e o patch da build só é
+  gerado quando existe ROM de base diferente. O patch que interessa — o de
+  varejo (`retail.zip` -> ROM PT-BR) — é sempre gerado e validado com
+  `bps.py check --base ... --out` + `cmp` contra a ROM compilada.
 
 Guia para compilar/gerar o patch no PC: `docs/GERAR_PATCH_PTBR.md`.
