@@ -70,7 +70,7 @@ def placeholders(line):
     m = STR_RE.match(line)
     if not m:
         return []
-    return re.findall(r'\{[A-Za-z_0-9_]+\}', m.group(2))
+    return re.findall(r'\{[^{}]+\}', m.group(2))
 
 
 def visible_len(line):
@@ -79,8 +79,11 @@ def visible_len(line):
         return 0
     body = m.group(2)
     vis = re.sub(r'\\[nlp]|\$', '', body)
-    vis = re.sub(r'\{[A-Za-z_0-9_]+\}', '', vis)
-    return len(vis) + 8 * len(re.findall(r'\{[A-Za-z_0-9_]+\}', body))
+    # {CLEAR_TO x}/{LEFT_ARROW} etc. are zero-width layout codes
+    vis = re.sub(r'\{[^{}]+\}', '', vis)
+    # nomes de variáveis (ex.: {PLAYER}) contam como ~8 colunas; setas são layout
+    return len(vis) + 8 * len([x for x in re.findall(r'\{[A-Za-z_0-9_]+\}', body)
+                               if 'ARROW' not in x])
 
 
 def en_ref_for(path):
