@@ -26,16 +26,16 @@ Gate_RuinsOfAlph_Route36_EventScript_Youngster::
 	end
 
 Gate_RuinsOfAlph_Route36_Text_Officer:
-	.string "Ruins Of Alph\p"
-	.string "A Look-and-Touch Tourist Site\p"
-	.string "Try the sliding stone panels!$"
+	.string "Ruínas de Alph\p"
+	.string "Ponto turístico de ver e tocar\p"
+	.string "Tente deslizar as placas!$"
 
 Gate_RuinsOfAlph_Route36_Text_PokefanM:
-	.string "You're studying the Ruins?\p"
-	.string "I see a scientist in the making.$"
+	.string "Você estuda as Ruínas?\p"
+	.string "Vejo um cientista surgindo.$"
 
 Gate_RuinsOfAlph_Route36_Text_Youngster:
-	.string "There are drawings on stone\n"
-	.string "panels.\p"
-	.string "I tried moving them.\n"
-	.string "I wonder what they are.$"
+	.string "Há desenhos nas placas\n"
+	.string "de pedra.\p"
+	.string "Tentei movê-las.\n"
+	.string "Fico pensando o que são.$"

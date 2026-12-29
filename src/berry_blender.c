@@ -252,9 +252,9 @@ static const u16 sBlenderOuter_Pal[] = INCBIN_U16("graphics/berry_blender/outer.
 static const u16 sUnused_Pal[] = INCBIN_U16("graphics/berry_blender/unused.gbapal");
 static const u16 sEmpty_Pal[16 * 14] = {0};
 
-static const u8 sText_BerryBlenderStart[] = _("Starting up the BERRY BLENDER.\pPlease select a BERRY from your BAG\nto put in the BERRY BLENDER.\p");
+static const u8 sText_BerryBlenderStart[] = _("Iniciando o Triturador de Bagas.\pEscolha uma Baga na Bolsa\npara pôr no Triturador.\p");
 static const u8 sText_NewParagraph[] = _("\p");
-static const u8 sText_WasMade[] = _(" was made!");
+static const u8 sText_WasMade[] = _(" foi feito!");
 
 static const u8 *const sBlenderOpponentsNames[] =
 {
@@ -266,29 +266,29 @@ static const u8 *const sBlenderOpponentsNames[] =
     [BLENDER_MISS]   = COMPOUND_STRING("MISS"),
 };
 
-static const u8 sText_CommunicationStandby[] = _("Communication standby…");
-static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Would you like to blend another Berry?");
-static const u8 sText_RunOutOfBerriesForBlending[] = _("You've run out of Berries for\nblending in the Berry Blender.\p");
-static const u8 sText_YourPokeblockCaseIsFull[] = _("Your {POKEBLOCK} Case is full.\p");
-static const u8 sText_HasNoBerriesToPut[] = _(" has no Berries to put in\nthe Berry Blender.");
-static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("'s {POKEBLOCK} CASE is full.\p");
-static const u8 sText_BlendingResults[] = _("Results of Blending");
-static const u8 sText_SpaceBerry[] = _(" Berry");
+static const u8 sText_CommunicationStandby[] = _("Aguardando comunicação…");
+static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Quer triturar outra Baga?");
+static const u8 sText_RunOutOfBerriesForBlending[] = _("Suas Bagas para triturar no\nTriturador acabaram.\p");
+static const u8 sText_YourPokeblockCaseIsFull[] = _("Sua Caixa de {POKEBLOCK} está cheia.\p");
+static const u8 sText_HasNoBerriesToPut[] = _(" não tem Bagas para pôr\nno Triturador.");
+static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _(" está com a Caixa de\n{POKEBLOCK} cheia.\p");
+static const u8 sText_BlendingResults[] = _("Resultado da Trituração");
+static const u8 sText_SpaceBerry[] = _(" Baga");
 static const u8 sText_Time[] = _("Time:");
 static const u8 sText_Min[] = _(" min. ");
 static const u8 sText_Sec[] = _(" sec.");
-static const u8 sText_MaximumSpeed[] = _("Maximum Speed");
+static const u8 sText_MaximumSpeed[] = _("Velocidade Máxima");
 static const u8 sText_RPM[] = _(" RPM");
 static const u8 sText_Dot[] = _(".");
 static const u8 sText_NewLine[] = _("\n");
-static const u8 sText_Ranking[] = _("Ranking");
-static const u8 sText_TheLevelIs[] = _("The level is ");
-static const u8 sText_TheFeelIs[] = _(", and the feel is ");
+static const u8 sText_Ranking[] = _("Classificação");
+static const u8 sText_TheLevelIs[] = _("Nível: ");
+static const u8 sText_TheFeelIs[] = _(", e o sabor é ");
 static const u8 sText_Dot2[] = _(".");
 
-static const u8 sText_SavingDontTurnOff2[] = _("Saving…\nDon't turn off the power.");
-static const u8 sText_BlenderMaxSpeedRecord[] = _("Berry blender\nmaximum speed record!");
-static const u8 sText_234Players[] = _("2 Players\n3 Players\n4 Players");
+static const u8 sText_SavingDontTurnOff2[] = _("Salvando…\nNão desligue.");
+static const u8 sText_BlenderMaxSpeedRecord[] = _("Recorde de velocidade\ndo Triturador de Bagas!");
+static const u8 sText_234Players[] = _("2 Jogadores\n3 Jogadores\n4 Jogadores");
 
 static const struct BgTemplate sBgTemplates[3] =
 {

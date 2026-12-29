@@ -261,7 +261,7 @@ BerryTree_Text_ItsSoftLoamySoil:
 
 BerryTree_Text_WantToPlant:
 	.string "É terra macia e fofa.\n"
-	.string "Quer plantar uma Berry?$"
+	.string "Quer plantar uma Baga?$"
 
 BerryTree_Text_PlantedOneBerry:
 	.string "{PLAYER} plantou {STR_VAR_1}\n"
@@ -321,7 +321,7 @@ BerryTree_Text_PickedTheBerry:
 
 BerryTree_Text_PutAwayBerry:
 	.string "{PLAYER} guardou {STR_VAR_1}\n"
-	.string "no bolso Berries da Bolsa.\p"
+	.string "no bolso Bagas da Bolsa.\p"
 	.string "O solo voltou a ficar macio\n"
 	.string "e fofo.$"
 
@@ -401,7 +401,7 @@ BerryTree_Text_PickedTheBerry_Mutation:
 BerryTree_Text_PutAwayBerry_Mutation:
 	.string "{PLAYER} guardou {STR_VAR_1}\n"
 	.string "e a {STR_VAR_3} no bolso\l"
-	.string "Berries da Bolsa.\p"
+	.string "Bagas da Bolsa.\p"
 	.string "O solo voltou a ficar macio\n"
 	.string "e fofo.$"
 .endif

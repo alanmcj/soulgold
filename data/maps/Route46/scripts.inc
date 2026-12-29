@@ -35,52 +35,52 @@ Route46_EventScript_Item_Revive::
 	end
 
 Route46_Text_HikerBaileySeen:
-	.string "Awright! I'll show you the\n"
-	.string "power of mountain Pokémon!$"
+	.string "Certo! Vou te mostrar o\n"
+	.string "poder dos Pokémon da serra!$"
 
 Route46_Text_HikerBaileyBeaten:
-	.string "Mercy! You showed me your\n"
-	.string "power!$"
+	.string "Nossa! Você mostrou o seu\n"
+	.string "poder!$"
 
 Route46_Text_HikerBaileyAfterBattle:
-	.string "It's over. I don't mind.\n"
-	.string "We Hikers are like that.$"
+	.string "Acabou. Não tem problema.\n"
+	.string "Hikings são assim mesmo.$"
 
 Route46_Text_CamperTedSeen:
-	.string "I'm raising Pokémon too!\p"
-	.string "Will you battle with me?$"
+	.string "Também treino Pokémon!\p"
+	.string "Quer lutar comigo?$"
 
 Route46_Text_CamperTedBeaten:
-	.string "Wha…?$"
+	.string "Quê…?$"
 
 Route46_Text_CamperTedAfterBattle:
-	.string "I did my best but came up\n"
-	.string "short.\p"
-	.string "No excuses--I admit I lost.$"
+	.string "Dei o meu melhor, mas\n"
+	.string "não deu.\p"
+	.string "Sem desculpa: eu perdi.$"
 
 Route46_Text_PicnickerErinSeen:
-	.string "I raise Pokémon too!\p"
-	.string "Will you battle with me?$"
+	.string "Também crio Pokémon!\p"
+	.string "Quer lutar comigo?$"
 
 Route46_Text_PicnickerErinBeaten:
-	.string "Oh, rats!$"
+	.string "Droga!$"
 
 Route46_Text_PicnickerErinAfterBattle:
-	.string "I've been to many Gyms, but the\n"
-	.string "Gym in Goldenrod is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "Já fui em muitos Ginásios, mas\n"
+	.string "o de Goldenrod é meu favorito.\p"
+	.string "É cheio de flores lindas!$"
 
 Route46_Text_PicnickerErin2Beaten:
-	.string "Aww… I keep losing all the time!\p"
-	.string "I'll just have to try harder!\n"
-	.string "Anyway, thanks for battling\n"
-	.string "me again and again.\p"
-	.string "Here's that present from the\n"
-	.string "other time.$"
+	.string "Aaah… eu só perco!\p"
+	.string "Vou ter que me esforçar mais!\n"
+	.string "De qualquer jeito, valeu por\n"
+	.string "lutar comigo de novo.\p"
+	.string "Aqui está o presente da\n"
+	.string "outra vez.$"
 
 Route46_Text_Sign:
-	.string "Route 46\n"
-	.string "Mountain Rd. Ahead$"
+	.string "Rota 46\n"
+	.string "Estrada da Serra à frente$"
 
 Route46_ConfusedBugCatcher::
 	lock
@@ -91,6 +91,6 @@ Route46_ConfusedBugCatcher::
 
 
 Route46_ConfusedBugCatcher_Text_0:
-	.string "Huh, I was hoping to get to Blackthorn\n"
-	.string "City from here. I guess there's no way\l"
-	.string "to climb those ledges...$"
+	.string "Hã, eu queria chegar em Blackthorn\n"
+	.string "por aqui. Acho que não dá para\l"
+	.string "subir essas beiradas...$"
