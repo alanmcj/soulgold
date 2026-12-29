@@ -58,102 +58,102 @@ VioletCity_Gym_EventScript_Falkner_Defeated::
 	end
 
 VioletGym_Text_Falkner_Intro:
-	.string "I'm Falkner, the Violet Pokémon\n"
-	.string "Gym leader!\p"
-	.string "People say you can clip\n"
-	.string "Flying-type Pokémon's wings\p"
-	.string "with a jolt of electricity…\n"
-	.string "I won't allow such insults to bird\l"
-	.string "Pokémon!\p"
-	.string "I'll show you the real power\n"
-	.string "of the magnificent bird Pokémon!$"
+	.string "Sou Falkner, Líder do Ginásio\n"
+	.string "Pokémon de Violet City!\p"
+	.string "Dizem que dá para cortar as asas\n"
+	.string "dos Pokémon do tipo Voador\p"
+	.string "com uma descarga elétrica…\n"
+	.string "Não vou tolerar tais insultos aos\l"
+	.string "Pokémon-pássaro!\p"
+	.string "Vou mostrar o verdadeiro poder\n"
+	.string "dos magníficos Pokémon-pássaro!$"
 
 VioletGym_Text_Falkner_WinLoss:
-	.string "…Darn! My dad's cherished bird\n"
-	.string "Pokémon…\p"
-	.string "All right. Take this.\p"
-	.string "It's the official Pokémon League\n"
-	.string "Zephyrbadge.$"
+	.string "…Droga! Os queridos Pokémon-pássaro\n"
+	.string "do meu pai…\p"
+	.string "Tudo bem. Pegue isto.\p"
+	.string "É o Zephyrbadge oficial da\n"
+	.string "Liga Pokémon.$"
 
 VioletGym_Text_ReceivedZephyrBadge:
-	.string "{PLAYER} received Zephyrbadge.$"
+	.string "{PLAYER} recebeu o Zephyrbadge.$"
 
 VioletGym_Text_Falkner_BadgeExplain:
-	.string "Zephyrbadge allows Pokémon to\n"
-	.string "use Flash, if they can\l"
-	.string "learn it, anytime.\p"
-	.string "Here--take this too.$"
+	.string "O Zephyrbadge permite que Pokémon\n"
+	.string "usem Flash, se puderem\l"
+	.string "aprender, a qualquer momento.\p"
+	.string "Tome, pegue este também.$"
 
 
 
 VioletGym_Text_Falkner_AfterFight:
-	.string "There are Pokémon Gyms in cities\n"
-	.string "and towns ahead.\p"
-	.string "You should test your skills at\n"
-	.string "these Gyms.\p"
-	.string "I'm going to train harder to\n"
-	.string "become the greatest bird master!$"
+	.string "Há Ginásios Pokémon nas cidades\n"
+	.string "e vilarejos à frente.\p"
+	.string "Você deve testar suas habilidades\n"
+	.string "nesses Ginásios.\p"
+	.string "Vou treinar com mais afinco para\n"
+	.string "me tornar o maior mestre de pássaros!$"
 
 VioletGym_Text_Falkner_Rematch:
-	.string "Congratulations on defeating\n"
-	.string "the Elite 4!\p"
-	.string "I've been training my\n"
-	.string "Flying-type Pokémon even harder.\p"
-	.string "Think you can take on the power\n"
-	.string "of the skies again?$"
+	.string "Parabéns por derrotar a\n"
+	.string "Elite Four!\p"
+	.string "Venho treinando meus Pokémon\n"
+	.string "do tipo Voador ainda mais duro.\p"
+	.string "Acha que consegue enfrentar o poder\n"
+	.string "dos céus de novo?$"
 
 VioletGym_Text_Falkner_RematchLoss:
-	.string "Wow… You beat me again.\p"
-	.string "I'm going to train harder to\n"
-	.string "become the greatest bird master!$"
+	.string "Uau… Você me venceu de novo.\p"
+	.string "Vou treinar com mais afinco para\n"
+	.string "me tornar o maior mestre de pássaros!$"
 
 VioletGym_Text_BirdKeeperRod_Seen:
-	.string "The keyword is guts!\p"
-	.string "Those here are training night and\n"
-	.string "day to become bird Pokémon masters.\p"
-	.string "Come on!$"
+	.string "A palavra-chave é coragem!\p"
+	.string "Os que estão aqui treinam dia e noite\n"
+	.string "para virar mestres de pássaros.\p"
+	.string "Vamos!$"
 
 VioletGym_Text_BirdKeeperRod_Beaten:
-	.string "Gaaah!$"
+	.string "Aaaah!$"
 
 VioletGym_Text_BirdKeeperRod_After:
-	.string "Falkner's skills are for real!\p"
-	.string "Don't get cocky just because\n"
-	.string "you beat me!$"
+	.string "As habilidades de Falkner são reais!\p"
+	.string "Não se gabe só porque\n"
+	.string "me venceu!$"
 
 VioletGym_Text_BirdKeeperAbe_Seen:
-	.string "Let me see if you are good\n"
-	.string "enough to face Falkner!$"
+	.string "Deixe-me ver se você é bom o\n"
+	.string "bastante para enfrentar o Falkner!$"
 
 VioletGym_Text_BirdKeeperAbe_Beaten:
-	.string "This can't be true!$"
+	.string "Não pode ser verdade!$"
 
 VioletGym_Text_BirdKeeperAbe_After:
-	.string "This is pathetic, losing to some\n"
-	.string "rookie trainer…$"
+	.string "Que vergonha, perder para um\n"
+	.string "treinador novato…$"
 
 VioletGym_Text_GymGuide_Intro:
-	.string "Hey! What's up? I'm no trainer,\n"
-	.string "but I can give some advice!\p"
-	.string "Believe me! If you believe, a\n"
-	.string "championship dream can come true.\p"
-	.string "You believe? Then listen.\p"
-	.string "Falkner's ace is a bulky bird\n"
-	.string "that loves to eat Berries.\p"
-	.string "While it's not the strongest,\n"
-	.string "it can take a lot of hits.\p"
-	.string "You can hurt it with Electric \n"
-	.string "and Rock-type moves, but watch out\l"
-	.string "for Mud-Slap!\p"
-	.string "If you want more help, go visit the\n"
-	.string "Pokémon Academy.\p"
-	.string "The students there really know\n"
-	.string "their stuff!$"
+	.string "Ei! Tudo bem? Não sou treinador,\n"
+	.string "mas posso dar alguns conselhos!\p"
+	.string "Acredite! Se você acreditar, um\n"
+	.string "sonho de campeonato pode se realizar.\p"
+	.string "Acredita? Então escute.\p"
+	.string "O trunfo de Falkner é um pássaro\n"
+	.string "robusto que adora comer Berries.\p"
+	.string "Não é o mais forte,\n"
+	.string "mas aguenta muitos golpes.\p"
+	.string "Dá para causar dano com golpes\n"
+	.string "Elétricos e Pedra, mas cuidado\l"
+	.string "com o Mud-Slap!\p"
+	.string "Se quiser mais ajuda, visite a\n"
+	.string "Academia Pokémon.\p"
+	.string "Os alunos de lá sabem\n"
+	.string "muito bem do que falam!$"
 
 VioletGym_Text_GymGuide_Win:
-	.string "Nice battle! Keep it up,\n"
-	.string "and you'll be the Champ in no\l"
-	.string "time at all!$"
+	.string "Boa batalha! Continue assim,\n"
+	.string "e você será o Campeão em\l"
+	.string "um piscar de olhos!$"
 
 VioletCity_Gym_EventScript_Statue::
 	lock
@@ -170,11 +170,11 @@ VioletCity_Gym_EventScript_Statue2::
 	end
 
 VioletCity_Gym_Text_GymStatue:
-	.string "Violet City Pokémon Gym$"
+	.string "Ginásio Pokémon de Violet City$"
 
 VioletCity_Gym_Text_GymStatueCertified:
-	.string "Violet City Pokémon Gym\p"
-	.string "Falkner's Certified Trainers:\n"
+	.string "Ginásio Pokémon de Violet City\p"
+	.string "Treinadores certificados de Falkner:\n"
 	.string "{PLAYER}$"
 
 violetExplainTm::
@@ -183,10 +183,10 @@ violetExplainTm::
 
 
 violetExplainTm_Text_0:
-	.string "Pokémon can learn new moves with TMs.\p"
-	.string "This one contains Roost, which restores\n"
-	.string "HP to Flying-type Pokémon.\p"
-	.string "You may use it as many times as you\n"
-	.string "want.\p"
-	.string "Your next stop should be Azalea Town.\n"
-	.string "Good luck.$"
+	.string "Pokémon aprendem golpes com TMs.\p"
+	.string "Esta contém Roost, que restaura os\n"
+	.string "PS de Pokémon do tipo Voador.\p"
+	.string "Pode usá-la quantas vezes\n"
+	.string "quiser.\p"
+	.string "Seu próximo destino é Azalea Town.\n"
+	.string "Boa sorte.$"
