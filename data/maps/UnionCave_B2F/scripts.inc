@@ -38,38 +38,38 @@ UnionCave_B2F_EventScript_LaprasRan::
 
 
 UnionCave_B2F_Text_CooltrainermNickSeen:
-	.string "There are two kinds of people.\p"
-	.string "Those who have style, and those\n"
-	.string "who don't.\p"
-	.string "What kind of person are you?$"
+	.string "Existem dois tipos de pessoas.\p"
+	.string "As que têm estilo, e as que\n"
+	.string "não têm.\p"
+	.string "Que tipo de pessoa você é?$"
 
 UnionCave_B2F_Text_CooltrainermNickBeaten:
-	.string "You've got dazzling style!$"
+	.string "Você tem um estilo deslumbrante!$"
 
 UnionCave_B2F_Text_CooltrainermNickAfter:
-	.string "Your Pokémon style is stunning and\n"
-	.string "colorful, I admit.\p"
-	.string "You'll just keep getting better!$"
+	.string "Seu estilo com os Pokémon é incrível\n"
+	.string "e colorido, admito.\p"
+	.string "Você só vai melhorar cada vez mais!$"
 
 UnionCave_B2F_Text_CooltrainerfGwenSeen:
-	.string "I'm in training. Care for a round?$"
+	.string "Estou treinando. Quer uma batalha?$"
 
 UnionCave_B2F_Text_CooltrainerfGwenBeaten:
-	.string "Aww, no! You're too good for me.$"
+	.string "Ah, não! Você é bom demais para mim.$"
 
 UnionCave_B2F_Text_CooltrainerfGwenAfter:
-	.string "I'm going to train by myself until I\n"
-	.string "improve.$"
+	.string "Vou treinar sozinha até\n"
+	.string "melhorar.$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaSeen:
-	.string "If the Pokémon I liked were there,\n"
-	.string "I'd go anywhere.\p"
-	.string "That's what a real trainer does.$"
+	.string "Se os Pokémon de que gosto\n"
+	.string "estivessem lá, iria a qualquer lugar.\p"
+	.string "Isso é o que um treinador faz.$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaBeaten:
-	.string "I'd rather pet my babies than this!$"
+	.string "Prefiro cuidar dos meus bichinhos!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter:
-	.string "Just once a week, a Pokémon comes to\n"
-	.string "the water's edge.\p"
-	.string "I wanted to see that Pokémon…$"
+	.string "Uma vez por semana, um Pokémon vem\n"
+	.string "até a beira da água.\p"
+	.string "Eu queria ver esse Pokémon…$"
