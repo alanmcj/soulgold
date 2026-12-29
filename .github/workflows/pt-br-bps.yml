@@ -105,6 +105,13 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
+          # Num push para a master, base e ptbr são o MESMO commit: o delta dá
+          # 29 bytes (patch vazio). Era isso que enchia a release de lixo e
+          # gastava ~8 min de build à toa. Nesse caso só a ROM PT-BR importa.
+          if [ "$(git rev-parse HEAD)" = "$(git -C ../ptbr rev-parse HEAD)" ]; then
+            echo "base == ptbr ($(git rev-parse --short HEAD)): build da base dispensado" | tee /tmp/base-build.log
+            exit 0
+          fi
           make -j"$(nproc)" -O all > /tmp/base-build.log 2>&1 || echo "BASE_BUILD_FAILED" >> /tmp/base-build.log
 
       - name: Build PT-BR ROM
@@ -154,45 +161,57 @@ jobs:
         working-directory: ptbr
         run: |
           set -euo pipefail
+          exec > >(tee /tmp/create.log) 2>&1
           grep -q BASE_BUILD_FAILED /tmp/base-build.log && { echo "base não compilou"; exit 1; }
           grep -q PTBR_BUILD_FAILED /tmp/ptbr-build.log && { echo "pt-br não compilou"; exit 1; }
-          BASE_ROM=$(find ../base -maxdepth 1 -name "*.gba" -printf "%p\n" | head -1)
-          NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
-          if [ -z "$BASE_ROM" ] || [ -z "$NEW_ROM" ]; then
-            echo "ROM não encontrada (base='$BASE_ROM' ptbr='$NEW_ROM')"; exit 1
-          fi
-          echo "base=$BASE_ROM  ptbr=$NEW_ROM"
-          mkdir -p patches
-          tools/flips/flips --create "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
-          python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
-            --base "$BASE_ROM" --out /tmp/roundtrip.gba
-          cmp /tmp/roundtrip.gba "$NEW_ROM"
-          # Patch de 29 bytes = delta vazio: a "build PT-BR" saiu idêntica à
-          # base (build que não compilou, ROM velha em cache). Já foram
-          # publicados cinco desses; aqui viram falha explícita.
-          TAM=$(stat -c%s patches/pt-br-latest.bps)
-          echo "tamanho do patch da build: $TAM bytes"
-          if [ "$TAM" -lt 1024 ]; then
-            echo "patch da build tem só $TAM bytes — delta vazio, não publica"
-            exit 1
-          fi
-          python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
 
-          # Segundo patch: contra a Emerald de varejo versionada no zip da raiz,
-          # para quem patcheia a própria cópia sem buildar nada.
+          NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
+          [ -n "$NEW_ROM" ] || { echo "ROM PT-BR não encontrada"; exit 1; }
+          mkdir -p patches
+          echo "ptbr=$NEW_ROM"
+
+          # ---------------------------------------------------------------
+          # 1) Patch de varejo: é o artefato que interessa para jogar.
+          #    Base = Emerald de varejo versionada no zip da raiz.
+          # ---------------------------------------------------------------
           ZIP="$(cd ../base && pwd)/$(git -C ../base ls-files | grep -i '\.zip$' | head -1)"
           {
             echo "zip candidato: $ZIP"
             if [ -f "$ZIP" ]; then echo "existe: sim ($(stat -c%s "$ZIP") bytes)"; else echo "existe: NAO"; fi
           } > /tmp/retail.log
-          if [ -f "$ZIP" ]; then
-            rm -rf /tmp/retail && unzip -o -q -d /tmp/retail "$ZIP"
-            RETAIL=$(find /tmp/retail -iname "*.gba" | head -1)
-            echo "retail rom: $RETAIL ($(stat -c%s "$RETAIL") bytes)" >> /tmp/retail.log
-            tools/flips/flips --create --bps "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
-            python3 dev_scripts/ptbr/bps.py check /tmp/pt-br-retail.bps --base "$RETAIL" --out /tmp/retail-rt.gba >> /tmp/retail.log 2>&1
-            cmp /tmp/retail-rt.gba "$NEW_ROM" && echo "patch retail validado OK" >> /tmp/retail.log
-            echo "tamanho do patch: $(stat -c%s /tmp/pt-br-retail.bps) bytes" >> /tmp/retail.log
+          if [ ! -f "$ZIP" ]; then
+            echo "zip da ROM de varejo ausente no checkout da base"; exit 1
+          fi
+          rm -rf /tmp/retail && unzip -o -q -d /tmp/retail "$ZIP"
+          RETAIL=$(find /tmp/retail -iname "*.gba" | head -1)
+          [ -n "$RETAIL" ] || { echo "zip sem .gba"; exit 1; }
+          echo "retail rom: $RETAIL ($(stat -c%s "$RETAIL") bytes)" >> /tmp/retail.log
+          tools/flips/flips --create --bps "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
+          python3 dev_scripts/ptbr/bps.py check /tmp/pt-br-retail.bps --base "$RETAIL" --out /tmp/retail-rt.gba >> /tmp/retail.log 2>&1
+          cmp /tmp/retail-rt.gba "$NEW_ROM"
+          echo "patch de varejo validado: $(stat -c%s /tmp/pt-br-retail.bps) bytes" >> /tmp/retail.log
+          python3 dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps >> "$GITHUB_STEP_SUMMARY"
+
+          # ---------------------------------------------------------------
+          # 2) Patch contra a build em inglês: só faz sentido quando a base é
+          #    outro commit. Em push para a master base == ptbr, o delta daria
+          #    29 bytes (patch vazio) — era o lixo que poluía a release.
+          # ---------------------------------------------------------------
+          BASE_ROM=$(find ../base -maxdepth 1 -name "*.gba" -printf "%p\n" | head -1)
+          if [ -z "$BASE_ROM" ]; then
+            echo "sem build da base (mesmo commit) — patch da build dispensado"
+          elif cmp -s "$BASE_ROM" "$NEW_ROM"; then
+            echo "base e pt-br idênticas — patch da build dispensado"
+          else
+            echo "base=$BASE_ROM"
+            tools/flips/flips --create --bps "$BASE_ROM" "$NEW_ROM" patches/pt-br-latest.bps
+            python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
+              --base "$BASE_ROM" --out /tmp/roundtrip.gba
+            cmp /tmp/roundtrip.gba "$NEW_ROM"
+            TAM=$(stat -c%s patches/pt-br-latest.bps)
+            echo "patch da build: $TAM bytes"
+            [ "$TAM" -ge 1024 ] || { echo "delta de $TAM bytes: build saiu igual à base"; exit 1; }
+            python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
           fi
 
       # A cada rodada: ROM + patch + checksums numa release rolável, e um
@@ -214,9 +233,14 @@ jobs:
           # Nomes com o SHA: histórico, um par por rodada. Nomes -latest:
           # links fixos, é isso que a página da release deve mostrar primeiro.
           cp "$NEW_ROM" "/tmp/pt-br-$SHORT.gba"
-          cp ptbr/patches/pt-br-latest.bps "/tmp/pt-br-build-$SHORT.bps"
-          cp ptbr/patches/pt-br-latest.bps /tmp/pt-br-build-latest.bps
-          ASSETS=("/tmp/pt-br-build-$SHORT.bps" "/tmp/pt-br-build-latest.bps")
+          ASSETS=()
+          TEM_BUILD_PATCH=false
+          if [ -s ptbr/patches/pt-br-latest.bps ]; then
+            cp ptbr/patches/pt-br-latest.bps "/tmp/pt-br-build-$SHORT.bps"
+            cp ptbr/patches/pt-br-latest.bps /tmp/pt-br-build-latest.bps
+            ASSETS+=("/tmp/pt-br-build-$SHORT.bps" /tmp/pt-br-build-latest.bps)
+            TEM_BUILD_PATCH=true
+          fi
 
           # Notas: links estáveis na frente, detalhes técnicos (bps.py info) depois.
           DOWNLOAD=https://github.com/$GITHUB_REPOSITORY/releases/download/pt-br-latest
@@ -226,9 +250,8 @@ jobs:
             if [ -f /tmp/pt-br-retail.bps ]; then
               echo "- **Para jogar** — aplique na Emerald de varejo (16 MB):"
               echo "  [$DOWNLOAD/pt-br-retail-latest.bps]($DOWNLOAD/pt-br-retail-latest.bps)"
-              echo "- Patch contra a build em inglês deste repositório:"
-              echo "  [$DOWNLOAD/pt-br-build-latest.bps]($DOWNLOAD/pt-br-build-latest.bps)"
-            else
+            fi
+            if [ "$TEM_BUILD_PATCH" = "true" ]; then
               echo "- Patch contra a build em inglês deste repositório:"
               echo "  [$DOWNLOAD/pt-br-build-latest.bps]($DOWNLOAD/pt-br-build-latest.bps)"
             fi
@@ -241,9 +264,13 @@ jobs:
             echo "(ficam as 3 rodadas mais recentes); \`checksums.txt\` traz os sha256."
             echo
             echo '```'
-            python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps
             if [ -f /tmp/pt-br-retail.bps ]; then
+              echo "# patch de varejo"
               python3 ptbr/dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps
+            fi
+            if [ "$TEM_BUILD_PATCH" = "true" ]; then
+              echo "# patch da build em inglês"
+              python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps
             fi
             echo '```'
           } > /tmp/patch-info.txt
@@ -300,7 +327,7 @@ jobs:
           {
             echo "## pt-br-bps: falha em \`$GITHUB_RUN_ID\` ($GITHUB_SHA)"
             echo
-            for log in /tmp/publish.log /tmp/retail.log /tmp/flips.log; do
+            for log in /tmp/publish.log /tmp/create.log /tmp/retail.log /tmp/flips.log; do
               if [ -f "$log" ]; then
                 echo "### $log"
                 echo '```'
