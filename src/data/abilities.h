@@ -278,39 +278,38 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SHADOW_TAG] =
     {
         .name = _("Shadow Tag"),
-        .description = COMPOUND_STRING("Prevents the foe's escape."),
-        .longDescription = COMPOUND_STRING("Opponents cannot switch\n"
-                                           "out of battle. Does not\n"
-                                           #if B_SHADOW_TAG_ESCAPE < GEN_4
-                                           "affect Ghost Pokémon."),
-                                           #else
-                                           "affect Ghost Pokémon.\n"
-                                           "Negated if opponents\n"
-                                           "also have Shadow Tag."),
-                                           #endif
+        .description = COMPOUND_STRING("Impede a fuga do alvo."),
+        .longDescription = COMPOUND_STRING("Oponentes não podem\n"
+                                           "fugir da batalha. Não\n"
+#if B_SHADOW_TAG_ESCAPE < GEN_4
+                                           "afeta Pokémon Fantasma."),
+#else
+                                           "afeta Pokémon Fantasma.\n"
+                                           "Anulado se o oponente\n"
+                                           "também tiver Shadow Tag."),
+#endif
         .aiRating = 10,
     },
 
     [ABILITY_ROUGH_SKIN] =
     {
         .name = _("Rough Skin"),
-        .description = COMPOUND_STRING("Hurts to touch."),
-        .longDescription = COMPOUND_STRING("When the Pokémon is hit\n"
-                                           "by a contact move, the\n"
-                                           "attacker takes damage\n"
-                                           "equal to 1/8 of its\n"
-                                           "max HP."),
+        .description = COMPOUND_STRING("Machuca quem encosta."),
+        .longDescription = COMPOUND_STRING("Quando o Pokémon recebe\n"
+                                           "golpe de contato, o\n"
+                                           "atacante perde 1/8 do\n"
+                                           "HP máximo."),
         .aiRating = 6,
     },
 
     [ABILITY_WONDER_GUARD] =
     {
         .name = _("Wonder Guard"),
-        .description = COMPOUND_STRING("Only “Supereffective” hits."),
-        .longDescription = COMPOUND_STRING("Moves can only deal\n"
-                                           "Supereffective damage.\n"
-                                           "Indirect damage is\n"
-                                           "unaffected."),
+        .description = COMPOUND_STRING("Só golpes super efetivos."),
+        .longDescription = COMPOUND_STRING("Golpes só causam dano\n"
+                                           "super efetivo.\n"
+                                           "Dano indireto não é\n"
+                                           "afetado."),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -320,12 +319,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_LEVITATE] =
     {
         .name = _("Levitate"),
-        .description = COMPOUND_STRING("Not hit by Ground attacks."),
-        .longDescription = COMPOUND_STRING("The Pokémon is immune to\n"
-                                           "Ground-type moves, as\n"
-                                           "well as the Spikes,\n"
-                                           "Toxic Spikes, and\n"
-                                           "Sticky Web statuses."),
+        .description = COMPOUND_STRING("Imune a golpes de Terra."),
+        .longDescription = COMPOUND_STRING("O Pokémon é imune a\n"
+                                           "golpes do tipo Terra,\n"
+                                           "além de Spikes, Toxic\n"
+                                           "Spikes e Sticky Web."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -333,40 +331,39 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EFFECT_SPORE] =
     {
         .name = _("Effect Spore"),
-        .description = COMPOUND_STRING("Leaves spores on contact."),
-        .longDescription = COMPOUND_STRING("When hit by a move that\n"
-                                           #if B_ABILITY_TRIGGER_CHANCE < GEN_4
-                                           "makes contact, has a 33%\n"
-                                           #else
-                                           "makes contact, has a 30%\n"
-                                           #endif
-                                           "chance to inflict\n"
-                                           "poison, sleep,\n"
-                                           "or paralysis."),
+        .description = COMPOUND_STRING("Solta esporos no contato."),
+        .longDescription = COMPOUND_STRING("Ao levar golpe de\n"
+                                           "contato, tem\n"
+#if B_ABILITY_TRIGGER_CHANCE < GEN_4
+                                           "33% de chance de\n"
+#else
+                                           "30% de chance de\n"
+#endif
+                                           "causar envenenamento,\n"
+                                           "sono ou paralisia."),
         .aiRating = 4,
     },
 
     [ABILITY_SYNCHRONIZE] =
     {
         .name = _("Synchronize"),
-        .description = COMPOUND_STRING("Passes on status problems."),
-        .longDescription = COMPOUND_STRING("Copies paralysis, poison,\n"
-                                           "or burn statuses onto\n"
-                                           "the Pokémon inflicting\n"
-                                           "them. When first in the\n"
-                                           "party, wild pokemon will\n"
-                                           "have a matching nature."),
+        .description = COMPOUND_STRING("Repassa status ruins."),
+        .longDescription = COMPOUND_STRING("Copia paralisia, veneno\n"
+                                           "ou queimadura em quem\n"
+                                           "os causou. Liderando, a\n"
+                                           "natureza dos selvagens\n"
+                                           "fica igual."),
         .aiRating = 4,
     },
 
     [ABILITY_CLEAR_BODY] =
     {
         .name = _("Clear Body"),
-        .description = COMPOUND_STRING("Prevents ability reduction."),
-        .longDescription = COMPOUND_STRING("The Pokémon's stats\n"
-                                           "cannot be lowered by\n"
-                                           "other Pokémon's moves or\n"
-                                           "Abilities."),
+        .description = COMPOUND_STRING("Impede queda de atributos."),
+        .longDescription = COMPOUND_STRING("Os atributos do Pokémon\n"
+                                           "não podem ser reduzidos\n"
+                                           "por golpes de outros\n"
+                                           "Pokémon nem Habilidades."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -374,23 +371,23 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_NATURAL_CURE] =
     {
         .name = _("Natural Cure"),
-        .description = COMPOUND_STRING("Heals upon switching out."),
-        .longDescription = COMPOUND_STRING("The Pokémon's status\n"
-                                           "conditions are cured\n"
-                                           "when it switches out of\n"
-                                           "battle."),
+        .description = COMPOUND_STRING("Cura ao sair da batalha."),
+        .longDescription = COMPOUND_STRING("Os problemas de status\n"
+                                           "do Pokémon são curados\n"
+                                           "quando ele sai da\n"
+                                           "batalha."),
         .aiRating = 7,
     },
 
     [ABILITY_LIGHTNING_ROD] =
     {
         .name = _("Lightning Rod"),
-        .description = COMPOUND_STRING("Draws electrical moves."),
-        .longDescription = COMPOUND_STRING("Draws Electric moves to\n"
-                                           "raise Sp. Atk by 1 stage.\n"
-                                           "When first in the party,\n"
-                                           "Electric Pokemon appear\n"
-                                           "more often."),
+        .description = COMPOUND_STRING("Atrai golpes Elétricos."),
+        .longDescription = COMPOUND_STRING("Atrai golpes Elétricos\n"
+                                           "e sobe o Ataque Esp.\n"
+                                           "em 1 nível. Liderando\n"
+                                           "o time, Pokémon\n"
+                                           "Elétricos surgem mais."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -398,46 +395,46 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SERENE_GRACE] =
     {
         .name = _("Serene Grace"),
-        .description = COMPOUND_STRING("Promotes added effects."),
-        .longDescription = COMPOUND_STRING("Doubles the likelihood\n"
-                                           "of additional effects\n"
-                                           "occurring when the\n"
-                                           "Pokémon uses its moves."
-                                           #if B_SERENE_GRACE_BOOST < GEN_5
-                                           "\nKing's Rock and Razor\n"
-                                           "Fang are excluded."
-                                           #endif
-                                           ),
+        .description = COMPOUND_STRING("Potencializa efeitos."),
+        .longDescription = COMPOUND_STRING("Dobra a chance de\n"
+                                           "efeitos extras dos\n"
+#if B_SERENE_GRACE_BOOST < GEN_5
+                                           "golpes do Pokémon.\n"
+                                           "King's Rock e Razor\n"
+                                           "Fang não contam."),
+#else
+                                           "golpes do Pokémon."),
+#endif
         .aiRating = 8,
     },
 
     [ABILITY_SWIFT_SWIM] =
     {
         .name = _("Swift Swim"),
-        .description = COMPOUND_STRING("Raises Speed in rain."),
-        .longDescription = COMPOUND_STRING("Doubles the Pokémon's\n"
-                                           "Speed stat in rain."),
+        .description = COMPOUND_STRING("Dobra Velocidade na chuva."),
+        .longDescription = COMPOUND_STRING("Dobra a Velocidade do\n"
+                                           "Pokémon sob chuva."),
         .aiRating = 6,
     },
 
     [ABILITY_CHLOROPHYLL] =
     {
         .name = _("Chlorophyll"),
-        .description = COMPOUND_STRING("Raises Speed in sunshine."),
-        .longDescription = COMPOUND_STRING("Doubles the Pokémon's\n"
-                                           "Speed stat in harsh\n"
-                                           "sunlight."),
+        .description = COMPOUND_STRING("Dobra Velocidade no sol."),
+        .longDescription = COMPOUND_STRING("Dobra a Velocidade do\n"
+                                           "Pokémon sob sol forte."),
         .aiRating = 6,
     },
 
     [ABILITY_ILLUMINATE] =
     {
         .name = _("Illuminate"),
-        .description = COMPOUND_STRING("Encounter rate increases."),
-        .longDescription = COMPOUND_STRING("Doubles wild encounter\n"
-                                           "rate. In battle, ignores\n"
-                                           "foes' evasion and blocks\n"
-                                           "accuracy drops."),
+        .description = COMPOUND_STRING("Aumenta encontros."),
+        .longDescription = COMPOUND_STRING("Dobra os encontros.\n"
+                                           "Na batalha, ignora a\n"
+                                           "evasão dos oponentes e\n"
+                                           "bloqueia quedas de\n"
+                                           "precisão."),
         .aiRating = 0,
         .breakable = TRUE,
     },
@@ -445,12 +442,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TRACE] =
     {
         .name = _("Trace"),
-        .description = COMPOUND_STRING("Copies special ability."),
-        .longDescription = COMPOUND_STRING("When the Pokémon enters\n"
-                                           "a battle, it changes its \n"
-                                           "Ability to match that of\n"
-                                           "an opponent with some\n"
-                                           "exceptions."),
+        .description = COMPOUND_STRING("Copia Habilidade do alvo."),
+        .longDescription = COMPOUND_STRING("Ao entrar na batalha, o\n"
+                                           "Pokémon copia a\n"
+                                           "Habilidade de um\n"
+                                           "oponente, com algumas\n"
+                                           "exceções."),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE, //B_UPDATED_ABILITY_DATA >= GEN_4
@@ -459,42 +456,39 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HUGE_POWER] =
     {
         .name = _("Huge Power"),
-        .description = COMPOUND_STRING("Raises Attack."),
-        .longDescription = COMPOUND_STRING("Doubles the power of\n"
-                                           "the Pokémon's physical\n"
-                                           "moves.\n"),
+        .description = COMPOUND_STRING("Dobra o Ataque."),
+        .longDescription = COMPOUND_STRING("Dobra o poder dos golpes\n"
+                                           "físicos do Pokémon."),
         .aiRating = 10,
     },
 
     [ABILITY_POISON_POINT] =
     {
         .name = _("Poison Point"),
-        .description = COMPOUND_STRING("Poisons foe on contact."),
-        .longDescription = COMPOUND_STRING("When the Pokémon is hit\n"
-                                           "by a contact move,\n"
-                                           #if B_ABILITY_TRIGGER_CHANCE < GEN_4
-                                           "the attacker has a 33%\n"
-                                           #else
-                                           "the attacker has a 30%\n"
-                                           #endif
-                                           "chance of being\n"
-                                           "poisoned."),
+        .description = COMPOUND_STRING("Envenena quem encostar."),
+        .longDescription = COMPOUND_STRING("Quando o Pokémon recebe\n"
+                                           "golpe de contato, o\n"
+#if B_ABILITY_TRIGGER_CHANCE < GEN_4
+                                           "atacante tem 33% de\n"
+#else
+                                           "atacante tem 30% de\n"
+#endif
+                                           "chance de ser\n"
+                                           "envenenado."),
         .aiRating = 4,
     },
 
     [ABILITY_INNER_FOCUS] =
     {
         .name = _("Inner Focus"),
-        .description = COMPOUND_STRING("Prevents flinching."),
-        .longDescription = COMPOUND_STRING("The Pokémon never\n"
-                                           #if B_UPDATED_INTIMIDATE < GEN_8
-                                           "flinches when attacked.),"
-                                           #else
-                                           "flinches when attacked\n"
-                                           "and is unaffected by\n"
-                                           "Intimidate."),
-                                           #endif
-
+        .description = COMPOUND_STRING("Impede hesitação."),
+        .longDescription = COMPOUND_STRING("O Pokémon nunca hesita\n"
+#if B_UPDATED_INTIMIDATE < GEN_8
+                                           "ao ser atacado."),
+#else
+                                           "ao ser atacado e não é\n"
+                                           "afetado por Intimidate."),
+#endif
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -502,10 +496,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MAGMA_ARMOR] =
     {
         .name = _("Magma Armor"),
-        .description = COMPOUND_STRING("Prevents freezing."),
-        .longDescription = COMPOUND_STRING("Prevents freezing. Eggs\n"
-                                           "hatch faster while this\n"
-                                           "Pokemon is in the party."),
+        .description = COMPOUND_STRING("Impede congelamento."),
+        .longDescription = COMPOUND_STRING("Impede congelamento.\n"
+                                           "Ovos eclodem mais rápido\n"
+                                           "enquanto este Pokémon\n"
+                                           "estiver no time."),
         .aiRating = 1,
         .breakable = TRUE,
     },
@@ -513,10 +508,10 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WATER_VEIL] =
     {
         .name = _("Water Veil"),
-        .description = COMPOUND_STRING("Prevents burns."),
-        .longDescription = COMPOUND_STRING("The Pokémon's water veil\n"
-                                           "prevents it from being\n"
-                                           "burned."),
+        .description = COMPOUND_STRING("Impede queimaduras."),
+        .longDescription = COMPOUND_STRING("O véu de água do Pokémon\n"
+                                           "impede que ele seja\n"
+                                           "queimado."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -524,22 +519,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MAGNET_PULL] =
     {
         .name = _("Magnet Pull"),
-        .description = COMPOUND_STRING("Traps Steel-type Pokémon."),
-        .longDescription = COMPOUND_STRING("Prevents adjacent\n"
-                                           "Steel-type foes from\n"
-                                           "fleeing or switching.\n"
-                                           "In the lead party slot,\n"
-                                           "Steel Pokemon appear\n"
-                                           "more often."),
+        .description = COMPOUND_STRING("Prende Pokémon tipo Aço."),
+        .longDescription = COMPOUND_STRING("Impede adversários tipo\n"
+                                           "Aço adjacentes de fugir\n"
+                                           "ou trocar. Liderando o\n"
+                                           "time, Pokémon de Aço\n"
+                                           "surgem mais."),
         .aiRating = 9,
     },
 
     [ABILITY_SOUNDPROOF] =
     {
         .name = _("Soundproof"),
-        .description = COMPOUND_STRING("Avoids sound-based moves."),
-        .longDescription = COMPOUND_STRING("The Pokémon is immune to\n"
-                                           "sound-based moves."),
+        .description = COMPOUND_STRING("Evita golpes sonoros."),
+        .longDescription = COMPOUND_STRING("O Pokémon é imune a\n"
+                                           "golpes sonoros."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -547,30 +541,32 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_RAIN_DISH] =
     {
         .name = _("Rain Dish"),
-        .description = COMPOUND_STRING("Slight HP recovery in rain."),
-        .longDescription = COMPOUND_STRING("Restores 1/16 max HP\n"
-                                           "at the end of each turn\n"
-                                           "while rain is active."),
+        .description = COMPOUND_STRING("Recupera HP na chuva."),
+        .longDescription = COMPOUND_STRING("Recupera 1/16 do HP\n"
+                                           "máximo no fim de cada\n"
+                                           "turno sob chuva."),
         .aiRating = 3,
     },
 
     [ABILITY_SAND_STREAM] =
     {
         .name = _("Sand Stream"),
-        .description = COMPOUND_STRING("Summons a sandstorm."),
-        .longDescription = COMPOUND_STRING("Summons a sandstorm for\n"
-                                           "5 turns when the Pokémon\n"
-                                           "enters a battle."),
+        .description = COMPOUND_STRING("Invoca tempestade de areia."),
+        .longDescription = COMPOUND_STRING("Invoca tempestade de\n"
+                                           "areia por 5 turnos ao\n"
+                                           "o Pokémon entrar na\n"
+                                           "batalha."),
         .aiRating = 9,
     },
 
     [ABILITY_PRESSURE] =
     {
         .name = _("Pressure"),
-        .description = COMPOUND_STRING("Raises foe's PP usage."),
-        .longDescription = COMPOUND_STRING("Opponents use 2 PP per\n"
-                                           "move used against the\n"
-                                           "Pokémon instead of 1."),
+        .description = COMPOUND_STRING("Gasta mais PP do alvo."),
+        .longDescription = COMPOUND_STRING("Oponentes gastam 2 PP\n"
+                                           "a cada golpe usado\n"
+                                           "contra o Pokémon em vez\n"
+                                           "de 1."),
         .aiRating = 5,
     },
 
