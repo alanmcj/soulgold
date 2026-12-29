@@ -4181,12 +4181,13 @@ static void BufferStatRoseMessage(enum Stat statIdx)
     StringCopy(gBattleTextBuff1, gStatNamesTable[sStatsToRaise[statIdx]]);
     if (B_X_ITEMS_BUFF >= GEN_7)
     {
+        // PT-BR: o verbo está no template ("subiu{B_BUFF2}!"), então o buff
+        // carrega só o advérbio (" muito").
         StringCopy(gBattleTextBuff2, gText_StatSharply);
-        StringAppend(gBattleTextBuff2, gText_StatRose);
     }
     else
     {
-        StringCopy(gBattleTextBuff2, gText_StatRose);
+        gBattleTextBuff2[0] = EOS;
     }
     BattleStringExpandPlaceholdersToDisplayedString(gText_DefendersStatRose);
 }

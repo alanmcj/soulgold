@@ -224,31 +224,31 @@ EWRAM_DATA static u8 sOptionScrollArrowTaskId = 0;
 EWRAM_DATA static u8 sOptionDrawY = 0;
 EWRAM_DATA static bool8 sFastHMs = FALSE;
 
-static const u8 gText_Option[]             = _("Options");
+static const u8 gText_Option[]             = _("Opções");
 static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
-static const u8 gText_TextSpeedFaster[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Fast");
+static const u8 gText_TextSpeedFaster[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Rápido");
 static const u8 gText_TextSpeedInstant[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Inst");
-static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Shift");
-static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Set");
+static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Troca");
+static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Fixo");
 static const u8 gText_SoundMono[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Mono");
-static const u8 gText_SoundStereo[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Stereo");
-static const u8 gText_FrameType[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Type");
+static const u8 gText_SoundStereo[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Estéreo");
+static const u8 gText_FrameType[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Tipo");
 static const u8 gText_FrameTypeNumber[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}");
 static const u8 gText_ButtonTypeNormal[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
 static const u8 gText_ButtonTypeLR[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}LR");
 static const u8 gText_ButtonTypeLEqualsA[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A");
-static const u8 gText_AutorunOn[]            = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_AutorunOff[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
+static const u8 gText_AutorunOn[]            = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_AutorunOff[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
 
-static const u8 gText_NoCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}None");
-static const u8 gText_SoftCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Soft");
-static const u8 gText_HardCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Hard");
-static const u8 gText_ScalingOff[]         = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_ScalingOn[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
+static const u8 gText_NoCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Nenhum");
+static const u8 gText_SoftCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Leve");
+static const u8 gText_HardCaps[]             = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Difícil");
+static const u8 gText_ScalingOff[]         = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_ScalingOn[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
 static const u8 gText_DifficultyNormal[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
-static const u8 gText_DifficultyHard[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Hard");
+static const u8 gText_DifficultyHard[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Difícil");
 static const u8 gText_OverworldSpeed1x[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}1x");
 static const u8 gText_OverworldSpeed2x[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}2x");
 static const u8 gText_OverworldSpeed3x[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}3x");
@@ -256,41 +256,41 @@ static const u8 gText_OverworldSpeed4x[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN
 static const u8 gText_BattleSpeed1x[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}1x");
 static const u8 gText_BattleSpeed2x[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}2x");
 static const u8 gText_BattleSpeed3x[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}3x");
-static const u8 gText_IntroSlideOn[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_IntroSlideOff[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_BattleUiLight[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Light");
-static const u8 gText_BattleUiDark[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Dark");
+static const u8 gText_IntroSlideOn[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_IntroSlideOff[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_BattleUiLight[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Claro");
+static const u8 gText_BattleUiDark[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Escuro");
 static const u8 *const sShinyRateLabels[SHINY_RATE_COUNT] = {
         [SHINY_RATE_256] = COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}<1/256>"),
         [SHINY_RATE_512] = COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}<1/512>"),
         [SHINY_RATE_1024] = COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}<1/1024>"),
     };
 
-static const u8 gText_FastMegasOn[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_FastMegasOff[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_FastWeatherOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_FastWeatherOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_SurfMusicOn[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-static const u8 gText_SurfMusicOff[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-static const u8 gText_BattleMusicDefault[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<Default>");
+static const u8 gText_FastMegasOn[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_FastMegasOff[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_FastWeatherOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_FastWeatherOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_SurfMusicOn[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Sim");
+static const u8 gText_SurfMusicOff[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Não");
+static const u8 gText_BattleMusicDefault[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<Padrão>");
 static const u8 gText_BattleMusicHgssKanto[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<Kanto>");
 static const u8 gText_BattleMusicFrlg[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<FRLG>");
 static const u8 gText_BattleMusicRse[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<RSE>");
 static const u8 gText_BattleMusicDppt[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<D/P/Pt>");
-static const u8 gText_BattleMusicRandom[]  = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<Random>");
-static const u8 gText_PartyMenuCustom[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Custom");
+static const u8 gText_BattleMusicRandom[]  = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}<Aleat.>");
+static const u8 gText_PartyMenuCustom[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Próprio");
 static const u8 gText_PartyMenuHGSS[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}HGSS");
 static const u8 gText_PartyMenuBW[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}BW");
-static const u8 gText_BattleFormatDefault[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Default");
-static const u8 gText_BattleFormatSingles[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Singles");
-static const u8 gText_BattleFormatDoubles[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Doubles");
-static const u8 sText_OptionHelp[]           = _("Options guide");
-static const u8 sText_CloseHelp[]            = _("{SELECT_BUTTON} Close");
-static const u8 sText_OpenHelp[]             = _("{SELECT_BUTTON} Help");
-static const u8 sText_Close[]                = _("Close");
+static const u8 gText_BattleFormatDefault[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Padrão");
+static const u8 gText_BattleFormatSingles[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Simples");
+static const u8 gText_BattleFormatDoubles[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Duplas");
+static const u8 sText_OptionHelp[]           = _("Guia de opções");
+static const u8 sText_CloseHelp[]            = _("{SELECT_BUTTON} Fechar");
+static const u8 sText_OpenHelp[]             = _("{SELECT_BUTTON} Ajuda");
+static const u8 sText_Close[]                = _("Fechar");
 static const u8 sText_CloseDescription[]     = _(
-    "Saves the current settings and\n"
-    "returns to the previous screen.");
+    "Salva os ajustes atuais e volta\n"
+    "para a tela anterior.");
 
 static const u16 sOptionMenuText_Pal[] = INCBIN_U16("graphics/interface/option_menu_text.gbapal");
 #define OPTION_GUIDE_TEXT_COLOR_DARK_GRAY  8
@@ -311,173 +311,218 @@ static const u8 sEqualSignGfx[] = INCBIN_U8("graphics/interface/option_menu_equa
 
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
-    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("Text speed"),
-    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("Battle scene"),
-    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("Battle style"),
-    [MENUITEM_SOUND]       = COMPOUND_STRING("Sound"),
-    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("Button mode"),
-    [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("Frame"),
-    [MENUITEM_LEVELCAPS]   = COMPOUND_STRING("Level caps"),
+    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("Vel. texto"),
+    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("Cena de luta"),
+    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("Estilo luta"),
+    [MENUITEM_SOUND]       = COMPOUND_STRING("Som"),
+    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("Modo botões"),
+    [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("Moldura"),
+    [MENUITEM_LEVELCAPS]   = COMPOUND_STRING("Limite nível"),
 };
 
 static const u8 *const sOptionMenuItemsNames_Pg2[MENUITEM_COUNT_PG2] =
 {
     [MENUITEM_FOLLOWERS]        = gText_Followers,
-    [MENUITEM_AUTORUN]         = COMPOUND_STRING("Autorun"),
-    [MENUITEM_OVERWORLD_SPEEDUP] = COMPOUND_STRING("OW speed"),
-    [MENUITEM_BATTLE_SPEED] = COMPOUND_STRING("Battle speed"),
-    [MENUITEM_TRAINER_LEVEL_SCALING] = COMPOUND_STRING("Trainer scaling"),
-    [MENUITEM_WILD_LEVEL_SCALING] = COMPOUND_STRING("Wild scaling"),
-    [MENUITEM_DIFFICULTY] = COMPOUND_STRING("Difficulty"),
+    [MENUITEM_AUTORUN]         = COMPOUND_STRING("Auto-corrida"),
+    [MENUITEM_OVERWORLD_SPEEDUP] = COMPOUND_STRING("Vel. mapa"),
+    [MENUITEM_BATTLE_SPEED] = COMPOUND_STRING("Vel. batalha"),
+    [MENUITEM_TRAINER_LEVEL_SCALING] = COMPOUND_STRING("Nível trein."),
+    [MENUITEM_WILD_LEVEL_SCALING] = COMPOUND_STRING("Nível selv."),
+    [MENUITEM_DIFFICULTY] = COMPOUND_STRING("Dificuldade"),
 };
 
 static const u8 *const sOptionMenuItemsNames_Pg3[MENUITEM_COUNT_PG3] =
 {
-    [MENUITEM_INTRO_SLIDE] = COMPOUND_STRING("Battle intro"),
-    [MENUITEM_UI_ANIMATIONS] = COMPOUND_STRING("UI animations"),
-    [MENUITEM_DARK_BATTLE_UI] = COMPOUND_STRING("Battle/Bag UI"),
-    [MENUITEM_OW_LIGHTING] = COMPOUND_STRING("OW lighting"),
-    [MENUITEM_BATTLE_LIGHTING] = COMPOUND_STRING("Battle lighting"),
-    [MENUITEM_FOLLOWER_MEGA] = COMPOUND_STRING("Follower Mega"),
-    [MENUITEM_SHINY_RATE] = COMPOUND_STRING("Shiny odds"),
-    [MENUITEM_FAST_MEGAS] = COMPOUND_STRING("Fast megas"),
-    [MENUITEM_FAST_WEATHER] = COMPOUND_STRING("Fast weather"),
-    [MENUITEM_FAST_HMS] = COMPOUND_STRING("Fast HMs"),
-    [MENUITEM_SURF_MUSIC] = COMPOUND_STRING("Surf music"),
-    [MENUITEM_BATTLE_MUSIC] = COMPOUND_STRING("Battle music"),
-    [MENUITEM_PARTY_MENU] = COMPOUND_STRING("Party menu"),
-    [MENUITEM_BATTLE_FORMAT] = COMPOUND_STRING("Trainer format"),
+    [MENUITEM_INTRO_SLIDE] = COMPOUND_STRING("Intro de luta"),
+    [MENUITEM_UI_ANIMATIONS] = COMPOUND_STRING("Animações UI"),
+    [MENUITEM_DARK_BATTLE_UI] = COMPOUND_STRING("UI de luta"),
+    [MENUITEM_OW_LIGHTING] = COMPOUND_STRING("Luz no mapa"),
+    [MENUITEM_BATTLE_LIGHTING] = COMPOUND_STRING("Luz na luta"),
+    [MENUITEM_FOLLOWER_MEGA] = COMPOUND_STRING("Mega seguidor"),
+    [MENUITEM_SHINY_RATE] = COMPOUND_STRING("Chance shiny"),
+    [MENUITEM_FAST_MEGAS] = COMPOUND_STRING("Mega rápida"),
+    [MENUITEM_FAST_WEATHER] = COMPOUND_STRING("Clima rápido"),
+    [MENUITEM_FAST_HMS] = COMPOUND_STRING("HMs rápidas"),
+    [MENUITEM_SURF_MUSIC] = COMPOUND_STRING("Mús. no Surf"),
+    [MENUITEM_BATTLE_MUSIC] = COMPOUND_STRING("Mús. de luta"),
+    [MENUITEM_PARTY_MENU] = COMPOUND_STRING("Menu do time"),
+    [MENUITEM_BATTLE_FORMAT] = COMPOUND_STRING("Formato luta"),
 };
 
 static const u8 *const sOptionMenuHelpTexts[MENUITEM_COUNT] =
 {
     [MENUITEM_TEXTSPEED] = COMPOUND_STRING(
-        "Controls how quickly dialogue\n"
-        "appears. Normal uses standard\n"
-        "speed, Fast is quicker, and Inst\n"
-        "shows text immediately."),
+        "Controla a rapidez do diálogo.\n"
+        "Normal é o padrão, Rápido é\n"
+        "mais veloz e Inst mostra o\n"
+        "texto na hora."
+    ),
     [MENUITEM_BATTLESCENE] = COMPOUND_STRING(
-        "Controls move animations in\n"
-        "battle. On plays them normally.\n"
-        "Off skips most move animations."),
+        "Controla as animações dos\n"
+        "golpes na batalha. Sim as\n"
+        "exibe normalmente; Não pula\n"
+        "a maioria delas."
+    ),
     [MENUITEM_BATTLESTYLE] = COMPOUND_STRING(
-        "Shift offers a free switch when\n"
-        "an opposing Pokémon faints. Set\n"
-        "sends the next foe in without a\n"
-        "free switch."),
+        "Troca dá uma troca grátis\n"
+        "quando o adversário desmaia.\n"
+        "Fixo envia o próximo sem\n"
+        "troca grátis."
+    ),
     [MENUITEM_SOUND] = COMPOUND_STRING(
-        "Mono mixes audio for one speaker.\n"
-        "Stereo separates some sounds\n"
-        "between the left and right\n"
-        "speakers."),
+        "Mono mistura o áudio para um\n"
+        "alto-falante. Estéreo separa\n"
+        "sons entre os canais\n"
+        "esquerdo e direito."
+    ),
     [MENUITEM_BUTTONMODE] = COMPOUND_STRING(
-        "Normal uses standard controls.\n"
-        "LR makes L/R act as left/right\n"
-        "in some menus. L=A also lets L\n"
-        "confirm like the A Button."),
+        "Normal usa os controles\n"
+        "padrão. LR faz L/R agir como\n"
+        "esquerda/direita em alguns\n"
+        "menus. L=A faz L confirmar\n"
+        "como o botão A."
+    ),
     [MENUITEM_FRAMETYPE] = COMPOUND_STRING(
-        "Changes dialogue and text-window\n"
-        "borders. This is purely visual\n"
-        "and does not affect gameplay."),
+        "Muda a moldura das janelas\n"
+        "de texto e diálogo. É só\n"
+        "visual, não afeta o jogo."
+    ),
     [MENUITEM_LEVELCAPS] = COMPOUND_STRING(
-        "None gives full EXP at all\n"
-        "levels. Soft sharply reduces EXP\n"
-        "at the level cap. Hard gives no\n"
-        "EXP at the cap."),
+        "Nenhum dá EXP total em todos\n"
+        "os níveis. Leve reduz muito o\n"
+        "EXP no limite. Difícil não dá\n"
+        "EXP no limite."
+    ),
 };
 
 static const u8 *const sOptionMenuHelpTexts_Pg2[MENUITEM_COUNT_PG2] =
 {
     [MENUITEM_FOLLOWERS] = COMPOUND_STRING(
-        "Shows your first usable Pokémon\n"
-        "behind you in the overworld.\n"
-        "Some maps and scenes may hide it."),
+        "Mostra seu primeiro Pokémon\n"
+        "utilizável atrás de você no\n"
+        "mapa. Alguns mapas e cenas\n"
+        "podem escondê-lo."
+    ),
     [MENUITEM_AUTORUN] = COMPOUND_STRING(
-        "On runs automatically once\n"
-        "running is unlocked. Hold B to\n"
-        "walk while On, or run while Off."),
+        "Sim corre sozinho assim que\n"
+        "correr é liberado. Segure B\n"
+        "para andar com Sim, ou para\n"
+        "correr com Não."
+    ),
     [MENUITEM_OVERWORLD_SPEEDUP] = COMPOUND_STRING(
-        "Sets overworld movement and\n"
-        "animation speed. Hold R for 1x.\n"
-        "If R starts DexNav, use Select\n"
-        "there to unbind the target."),
+        "Define a velocidade de\n"
+        "movimento e das animações no\n"
+        "mapa. Segure R para 1x. Se R\n"
+        "abrir o DexNav, use Select lá\n"
+        "para desvincular o alvo."
+    ),
     [MENUITEM_BATTLE_SPEED] = COMPOUND_STRING(
-        "Sets battle animation and delay\n"
-        "speed. Move selection remains at\n"
-        "normal speed. Hold L for 1x."),
+        "Define a velocidade das\n"
+        "animações e pausas da luta.\n"
+        "A escolha de golpes continua\n"
+        "normal. Segure L para 1x."
+    ),
     [MENUITEM_TRAINER_LEVEL_SCALING] = COMPOUND_STRING(
-        "On scales trainer levels to trail\n"
-        "your party's average level.\n"
-        "Off uses each trainer's curated\n"
-        "levels."),
+        "Sim ajusta o nível dos\n"
+        "treinadores ao nível médio do\n"
+        "seu time. Não usa os níveis\n"
+        "definidos para cada um."
+    ),
     [MENUITEM_WILD_LEVEL_SCALING] = COMPOUND_STRING(
-        "On scales wild Pokémon levels to\n"
-        "trail 8-10 levels behind your party.\n"
-        "Never scales below the nonscaled\n"
-        "wild encounter levels."),
+        "Sim ajusta o nível dos\n"
+        "Pokémon selvagens para ficar\n"
+        "8-10 níveis abaixo do seu\n"
+        "time. Nunca fica abaixo do\n"
+        "nível original do local."
+    ),
     [MENUITEM_DIFFICULTY] = COMPOUND_STRING(
-        "Normal uses standard trainer teams.\n"
-        "Hard uses tougher teams for Gym\n"
-        "battles, the Elite Four and\n"
-        "makes them Doubles.\n"),
+        "Normal usa times padrão.\n"
+        "Difícil usa times mais fortes\n"
+        "nos Ginásios e na Elite dos 4\n"
+        "e os torna Duplas."
+    ),
 };
 
 static const u8 *const sOptionMenuHelpTexts_Pg3[MENUITEM_COUNT_PG3] =
 {
     [MENUITEM_INTRO_SLIDE] = COMPOUND_STRING(
-        "On plays the sliding entrance.\n"
-        "Off skips it to begin battles\n"
-        "more quickly."),
+        "Sim exibe a entrada\n"
+        "deslizante. Não pula essa\n"
+        "cena para a batalha começar\n"
+        "mais rápido."
+    ),
     [MENUITEM_UI_ANIMATIONS] = COMPOUND_STRING(
-        "On animates dialogue boxes and\n"
-        "the pause menu. Off makes these\n"
-        "interfaces appear immediately."),
+        "Sim anima as caixas de\n"
+        "diálogo e o menu de pausa.\n"
+        "Não faz essas interfaces\n"
+        "aparecerem na hora."
+    ),
     [MENUITEM_DARK_BATTLE_UI] = COMPOUND_STRING(
-        "Light uses the standard UI. Dark\n"
-        "uses dark healthboxes, battle\n"
-        "menus, and Bag screens."),
+        "Claro usa a interface\n"
+        "padrão. Escuro usa caixas de\n"
+        "PS, menus de batalha e da\n"
+        "bolsa escuros."
+    ),
     [MENUITEM_OW_LIGHTING] = COMPOUND_STRING(
-        "On applies day/night visuals in\n"
-        "the overworld. Off keeps daytime\n"
-        "colors. Time-based encounters and\n"
-        "events are unaffected by this."),
+        "Sim aplica visual de dia e\n"
+        "noite no mapa. Não mantém as\n"
+        "cores do dia. Encontros e\n"
+        "eventos de horário não mudam."
+    ),
     [MENUITEM_BATTLE_LIGHTING] = COMPOUND_STRING(
-        "On applies day/night effects to\n"
-        "battle backgrounds, Pokémon,\n"
-        "Trainers, and other sprites."),
+        "Sim aplica efeito de dia e\n"
+        "noite nos fundos de batalha,\n"
+        "nos Pokémon, treinadores e\n"
+        "outros sprites."
+    ),
     [MENUITEM_FOLLOWER_MEGA] = COMPOUND_STRING(
-        "Show Mega forms on follower\n"
-        "instead of base form when equipped\n"
-        "with Mega Stone. Some newer Megas\n"
-        "lack overworld sprites currently."),
+        "Mostra a forma Mega no\n"
+        "seguidor, em vez da base, se\n"
+        "estiver com a Mega Pedra.\n"
+        "Algumas Megas novas ainda não\n"
+        "têm sprite no mapa."
+    ),
     [MENUITEM_SHINY_RATE] = COMPOUND_STRING(
-        "Odds of finding shiny Pokémon."),
+        "Chance de encontrar Pokémon\n"
+        "shiny."
+    ),
     [MENUITEM_FAST_MEGAS] = COMPOUND_STRING(
-        "On uses a near-instant Mega\n"
-        "Evolution animation. Off plays\n"
-        "the full animation."),
+        "Sim usa uma animação quase\n"
+        "instantânea de Mega Evolução.\n"
+        "Não exibe a animação inteira."
+    ),
     [MENUITEM_FAST_WEATHER] = COMPOUND_STRING(
-        "On skips repeated weather text\n"
-        "and animations."),
+        "Sim pula o texto e as\n"
+        "animações repetidas de clima."
+    ),
     [MENUITEM_FAST_HMS] = COMPOUND_STRING(
-        "On skips the yes/no prompt when\n"
-        "using HMs."),
+        "Sim pula a pergunta de\n"
+        "sim/não ao usar HMs."
+    ),
     [MENUITEM_SURF_MUSIC] = COMPOUND_STRING(
-        "On plays the Surf theme while\n"
-        "surfing. Off keeps the map music."),
+        "Sim toca o tema de Surf\n"
+        "enquanto você surfa. Não\n"
+        "mantém a música do mapa."
+    ),
     [MENUITEM_BATTLE_MUSIC] = COMPOUND_STRING(
-        "Changes wild, Trainer, and Gym\n"
-        "battle music."),
+        "Muda a música de batalha\n"
+        "contra selvagens, treinadores\n"
+        "e Ginásios."
+    ),
     [MENUITEM_PARTY_MENU] = COMPOUND_STRING(
-        "Custom uses the redesigned screen.\n"
-        "HGSS and BW use their respective\n"
-        "DS-style layouts."),
+        "Próprio usa a tela\n"
+        "redesenhada. HGSS e BW usam\n"
+        "os layouts no estilo DS."
+    ),
     [MENUITEM_BATTLE_FORMAT] = COMPOUND_STRING(
-        "Default uses curated formats.\n"
-        "Singles/Doubles override eligible\n"
-        "trainers; Doubles needs 2 Pokémon.\n"
-        "Wild/facility/partner/multi\n"
-        "battles keep their own format."),
+        "Padrão usa formatos\n"
+        "definidos. Simples/Duplas\n"
+        "alteram treinadores elegíveis;\n"
+        "Duplas precisa de 2 Pokémon.\n"
+        "Selvagens, instalações,\n"
+        "parceiros e multi mantêm o\n"
+        "formato próprio."
+    ),
 };
 
 static const struct WindowTemplate sOptionMenuWinTemplates[] =
