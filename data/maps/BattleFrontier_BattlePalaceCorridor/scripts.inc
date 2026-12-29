@@ -120,30 +120,30 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "Pessoas e Pokémon, são\\n"
-	.string "a mesma coisa…\\p"
-	.string "A natureza individual de cada um\\n"
-	.string "os torna hábeis em certas coisas,\\l"
+	.string "Pessoas e Pokémon, são\n"
+	.string "a mesma coisa…\p"
+	.string "A natureza individual de cada um\n"
+	.string "os torna hábeis em certas coisas,\l"
 	.string "e não hábeis em outras.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Em vez de tentar fazer um Pokémon\\n"
-	.string "fazer o que não gosta, deixe-o fazer\\l"
-	.string "o que gosta e em que é bom.\\p"
-	.string "Coloque-se no lugar do Pokémon\\n"
+	.string "Em vez de tentar fazer um Pokémon\n"
+	.string "fazer o que não gosta, deixe-o fazer\l"
+	.string "o que gosta e em que é bom.\p"
+	.string "Coloque-se no lugar do Pokémon\n"
 	.string "e pense nos movimentos que ele gosta.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A natureza de um Pokémon é algo\\n"
-	.string "notável…\\p"
-	.string "Alguns Pokémon agem de modo\\n"
+	.string "A natureza de um Pokémon é algo\n"
+	.string "notável…\p"
+	.string "Alguns Pokémon agem de modo\n"
 	.string "diferente ao serem encurralados.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Está começando a entender como\\n"
+	.string "Está começando a entender como\n"
 	.string "a natureza faz o Pokémon agir?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… Vejo um laço forte e sincero\\n"
+	.string "Ah… Vejo um laço forte e sincero\n"
 	.string "entre você e seus Pokémon…$"
 

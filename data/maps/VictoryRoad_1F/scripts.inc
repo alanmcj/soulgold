@@ -200,7 +200,7 @@ VictoryRoad_1F_Text_QuincyDefeat:
 	.string "Bom trabalho!$"
 
 VictoryRoad_1F_Text_QuincyPostBattle:
-	.string "Passar por aqui em segurança—esse é\n"
+	.string "Passar por aqui em segurança-esse é\n"
 	.string "o teste final para qualquer TREINADOR\l"
 	.string "que almeja se tornar Campeão Pokémon.\p"
 	.string "É por isso que se chama Estrada\n"

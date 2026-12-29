@@ -706,13 +706,13 @@ BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
-	.string "…Ah…\\n"
+	.string "…Ah…\n"
 	.string "Sua Bolsa parece estar cheia.\p"
 	.string "Volte depois de organizar\n"
 	.string "os conteúdos da sua Bolsa.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
-	.string "Que decepção para você…\\p"
+	.string "Que decepção para você…\p"
 	.string "Aqui está a Bolsa que guardamos\n"
 	.string "para você.\p"
 	.string "{PLAYER} recuperou a Bolsa.$"
@@ -729,124 +729,124 @@ BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
 	.string "da Pirâmide.$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait:
-	.string "Bem-vindo…\\p"
+	.string "Bem-vindo…\p"
 	.string "Terei o prazer de lhe dizer quais\n"
 	.string "infortúnios aguardam na Pirâmide…$"
 
 BattleFrontier_BattlePyramidLobby_Text_Aah:
-	.string "… … … … … \\n"
-	.string "… … … … … \\p"
-	.string "… … … … … \\n"
+	.string "… … … … … \n"
+	.string "… … … … … \p"
+	.string "… … … … … \n"
 	.string "Aah!$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintParalysis:
-	.string "Vejo uma chuva de faíscas…\\p"
+	.string "Vejo uma chuva de faíscas…\p"
 	.string "…E, nela, vejo seu Pokémon\n"
 	.string "lutando com paralisia…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPoison:
-	.string "Vejo veneno…\\p"
+	.string "Vejo veneno…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "dos efeitos do veneno…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBurn:
-	.string "Vejo chamas vermelhas e brilhantes…\\p"
+	.string "Vejo chamas vermelhas e brilhantes…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com queimaduras…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
 	.string "Sinto a tremenda pressão da\n"
-	.string "raiva não correspondida…\\p"
-	.string "É uma maldição…\\p"
+	.string "raiva não correspondida…\p"
+	.string "É uma maldição…\p"
 	.string "…E vejo seu Pokémon exaurido de\n"
 	.string "Pontos de Poder, sem recurso\l"
 	.string "além de usar Struggle…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintLevitate:
-	.string "Vejo Pokémon elevados no ar…\\p"
+	.string "Vejo Pokémon elevados no ar…\p"
 	.string "…E vejo seu Pokémon frustrado\n"
 	.string "por movimentos do tipo Terra…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility:
 	.string "Sinto uma energia tremenda subindo\n"
-	.string "do chão abaixo…\\p"
+	.string "do chão abaixo…\p"
 	.string "…E vejo seu Pokémon incapaz de\n"
 	.string "escapar das garras do poder…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintIce:
-	.string "Vejo Pokémon do tipo Gelo…\\p"
+	.string "Vejo Pokémon do tipo Gelo…\p"
 	.string "…E vejo seu Pokémon lutando\n"
 	.string "contra os efeitos congelantes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintExplosion:
 	.string "Vejo uma enxurrada de movimentos\n"
-	.string "que ameaçam o usuário…\\p"
+	.string "que ameaçam o usuário…\p"
 	.string "…E vejo seu Pokémon caindo\n"
 	.string "ante eles…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic:
-	.string "Vejo Pokémon do tipo Psíquico…\\p"
+	.string "Vejo Pokémon do tipo Psíquico…\p"
 	.string "…E vejo seu Pokémon em tormento\n"
 	.string "por movimentos Psíquicos…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock:
-	.string "Vejo Pokémon do tipo Pedra…\\p"
+	.string "Vejo Pokémon do tipo Pedra…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos de Pedra…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFighting:
-	.string "Vejo Pokémon do tipo Luta…\\p"
+	.string "Vejo Pokémon do tipo Luta…\p"
 	.string "…E vejo seu Pokémon sendo castigado\n"
 	.string "por movimentos de Luta…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWeather:
-	.string "Chuva Dançante… Dia Ensolarado…\\n"
-	.string "Tempestade de Areia… Granizo…\\p"
+	.string "Chuva Dançante… Dia Ensolarado…\n"
+	.string "Tempestade de Areia… Granizo…\p"
 	.string "Vejo Pokémon que se tornam mais\n"
-	.string "fortes com o clima…\\p"
+	.string "fortes com o clima…\p"
 	.string "…E vejo seu Pokémon confuso\n"
 	.string "por diferentes tipos de movimentos…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBug:
-	.string "Vejo Pokémon do tipo Inseto…\\p"
+	.string "Vejo Pokémon do tipo Inseto…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "de diferentes tipos de ataques…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintDark:
-	.string "Vejo Pokémon do tipo Sombrio…\\p"
+	.string "Vejo Pokémon do tipo Sombrio…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos do tipo Sombrio…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWater:
-	.string "Vejo Pokémon do tipo Água…\\p"
+	.string "Vejo Pokémon do tipo Água…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos do tipo Água…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintGhost:
-	.string "Vejo Pokémon do tipo Fantasma…\\p"
+	.string "Vejo Pokémon do tipo Fantasma…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos do tipo Fantasma…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintSteel:
-	.string "Vejo Pokémon do tipo Metálico…\\p"
+	.string "Vejo Pokémon do tipo Metálico…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos de poder imenso…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon:
-	.string "Vejo Pokémon voadores…\\p"
+	.string "Vejo Pokémon voadores…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos de poder imenso…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve:
 	.string "Vejo os que evoluíram pelo\n"
-	.string "poder das pedras…\\p"
+	.string "poder das pedras…\p"
 	.string "Também sinto fogo, água,\n"
-	.string "e eletricidade…\\p"
+	.string "e eletricidade…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com esses três poderes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintNormal:
-	.string "Vejo Pokémon do tipo Normal…\\p"
+	.string "Vejo Pokémon do tipo Normal…\p"
 	.string "…E vejo seu Pokémon sofrendo\n"
 	.string "com movimentos de poder imenso…$"
 
@@ -865,20 +865,20 @@ BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning:
 	.string "por eles com cautela e silêncio.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems:
-	.string "Awaaaaaaarrrrgh!\\p"
+	.string "Awaaaaaaarrrrgh!\p"
 	.string "Tinha muitos itens, mas perdi\n"
-	.string "todos quando perdi!\\p"
+	.string "todos quando perdi!\p"
 	.string "Awaaaaaaarrrrgh!$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing:
-	.string "Bem-vindo de volta!\\n"
-	.string "Fez o impensável!\\p"
+	.string "Bem-vindo de volta!\n"
+	.string "Fez o impensável!\p"
 	.string "Derrotou o Rei da Pirâmide\n"
 	.string "e conquistou a Pirâmide de Batalha!$"
 
 BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints:
-	.string "Jovem explorador!\\n"
-	.string "Em reconhecimento à sua coragem,\\l"
+	.string "Jovem explorador!\n"
+	.string "Em reconhecimento à sua coragem,\l"
 	.string "lhe damos estes Ponto(s) de Batalha!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed:
@@ -912,13 +912,13 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules:
 	.string "A Bolsa de Batalha serve como sua\n"
-	.string "Bolsa dentro da Pirâmide.\\p"
-	.string "Há duas Bolsas de Batalha separadas--\\n"
-	.string "uma para as aventuras Clássica e\\l"
-	.string "Caos.\\p"
-	.string "Cada uma pode guardar até 99 unidades\\n"
-	.string "de dez tipos de itens.\\p"
-	.string "O conteúdo da Bolsa de Batalha é\\n"
+	.string "Bolsa dentro da Pirâmide.\p"
+	.string "Há duas Bolsas de Batalha separadas--\n"
+	.string "uma para as aventuras Clássica e\l"
+	.string "Caos.\p"
+	.string "Cada uma pode guardar até 99 unidades\n"
+	.string "de dez tipos de itens.\p"
+	.string "O conteúdo da Bolsa de Batalha é\n"
 	.string "perdido se falhar na missão.$"
 
 PyramidLobbyBPVendor::

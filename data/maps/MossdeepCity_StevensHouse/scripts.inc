@@ -152,7 +152,7 @@ MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "Obrigado por tudo que fez.\p"
 	.string "Isto é meu gesto de agradecimento.\n"
 	.string "É a Máquina Oculta Dive.\p"
-	.string "Não precisa hesitar—você merece\n"
+	.string "Não precisa hesitar-você merece\n"
 	.string "esta HM.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:

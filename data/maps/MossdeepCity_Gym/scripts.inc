@@ -425,7 +425,7 @@ MossdeepCity_Gym_Text_BlakePostBattle:
 MossdeepCity_Gym_Text_HannahIntro:
 	.string "Quando perder para mim, não seja muito\n"
 	.string "duro consigo mesmo.\p"
-	.string "Não é que você seja fraco—sou\n"
+	.string "Não é que você seja fraco-sou\n"
 	.string "forte demais!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
@@ -434,7 +434,7 @@ MossdeepCity_Gym_Text_HannahDefeat:
 MossdeepCity_Gym_Text_HannahPostBattle:
 	.string "Não vou me abater por ter perdido.\n"
 	.string "Só preciso treinar mais.\p"
-	.string "Pensamento positivo—é meu ponto\n"
+	.string "Pensamento positivo-é meu ponto\n"
 	.string "forte!$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:

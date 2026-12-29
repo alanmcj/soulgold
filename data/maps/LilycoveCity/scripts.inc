@@ -502,7 +502,7 @@ LilycoveCity_Text_BrendanWontBeBeaten:
 LilycoveCity_Text_BrendanDefeat:
 	.string "Hmpf…\n"
 	.string "Você criou bastante.\p"
-	.string "Isso dói um pouco—eu tinha vantagem\n"
+	.string "Isso dói um pouco-eu tinha vantagem\n"
 	.string "sobre você como TREINADOR…$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
@@ -523,7 +523,7 @@ LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
 	.string "{PLAYER}, o que você vai fazer?\p"
 	.string "Já que você é tão forte, vai\n"
 	.string "aceitar o desafio da Liga Pokémon?\p"
-	.string "Heh, até eu—se treinasse meus Pokémon\n"
+	.string "Heh, até eu-se treinasse meus Pokémon\n"
 	.string "um pouco mais, seria mais forte que\l"
 	.string "você, {PLAYER}.\p"
 	.string "Enfim, continue assim!$"

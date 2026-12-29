@@ -130,7 +130,7 @@ PokemonLeague_KarensRoom_Text_Defeat:
     .string "devem vencer com seus favoritos.\p"
     .string "Gosto do seu estilo. Você entende\n"
     .string "o que é importante.\p"
-    .string "Siga—o Campeão está à espera.$"
+    .string "Siga-o Campeão está à espera.$"
 
 PokemonLeague_KarensRoom_Text_DefeatPostgame:
     .string "Pokémon fortes.\p"
@@ -141,4 +141,4 @@ PokemonLeague_KarensRoom_Text_DefeatPostgame:
     .string "devem vencer com seus favoritos.\p"
     .string "Gosto do seu estilo. Você entende\n"
     .string "o que é importante.\p"
-    .string "Siga—o Desafiante vai chegar.$"
+    .string "Siga-o Desafiante vai chegar.$"

@@ -19,7 +19,7 @@ PacifidlogTown_House1_Text_RegiStory:
 	.string "um garotinho.$"
 
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
-	.string "“Seis pontos abrem três portas.”\\p"
+	.string "“Seis pontos abrem três portas.”\p"
 	.string "Vovô costumava dizer isso, mas não\n"
 	.string "sei o que queria dizer.$"
 

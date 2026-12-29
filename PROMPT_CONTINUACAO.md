@@ -1,0 +1,145 @@
+# PROMPT — Continuação do Projeto de Localização PT-BR (soulgold)
+
+Use este prompt para dar continuidade ao trabalho de localização do repositório
+**alanmcj/soulgold** (Pokémon SoulGold, modificação de mapas).
+
+---
+
+## Objetivo
+
+Continuar traduzindo para o **Português do Brasil (PT-BR)** os blocos de texto
+ainda não localizados em `data/maps/*/scripts.inc`, **um arquivo (mapa) por vez**.
+
+Já foram localizados os **Lotes 1 a 8** (incluindo toda a região **Battle Frontier**
+→ **Fronteira de Batalha**). Antes de começar um novo lote, **rode o teste de
+localização** (abaixo) para confirmar que tudo o que já está traduzido está intacto.
+
+## Arquivo-alvo e estrutura
+
+- Cada mapa tem `data/maps/<NomeDoMapa>/scripts.inc`.
+- O arquivo contém **blocos de texto** identificados por label, exemplo:
+
+```
+BattleFrontier_BattleArenaLobby_Text_NPC1:
+	.string "Olá, treinador!"
+	.string "Como posso ajudá-lo?$"
+```
+
+- Linhas `.string` são o **texto traduzível**; tudo o mais é **código** e
+  **nunca deve ser alterado**.
+- A tradução é **apenas o conteúdo entre as aspas** de cada `.string`.
+
+## Regras de tradução (OBRIGATÓRIAS)
+
+1. **Estrutura intacta**: cada bloco traduzido deve ter **exatamente o mesmo
+   número de linhas** do bloco original em inglês, e cada linha deve manter os
+   **caracteres de controle** no final: `\n`, `\l`, `\p`, `$` — na mesma posição.
+   (O `$` marca fim de frase; `\n` quebra de linha; `\l` e `\p` são quebras
+   especiais de caixa de texto.)
+2. **Placeholders**: `{0}`, `{1}`, etc., devem ser mantidos **exatamente** como estão.
+3. **Não use os caracteres `º` e `ª`** (proibidos pelo validador). Use
+   "primeiro/segundo/terceiro" ou omita o marcador ordinal.
+4. **Comprimento**: cada linha traduzida deve ter **no máximo 38 caracteres visíveis**
+   (excluindo os caracteres de controle e as aspas). Reescreva/recortar a frase
+   para caber, mantendo o sentido.
+5. **Código intacto**: a única diferença entre o arquivo original e o traduzido
+   deve ser o conteúdo das linhas `.string`. Nenhuma linha de código, label,
+   marcador ou formatação pode ser alterada, adicionada ou removida.
+6. **Termos consolidados** (use sempre assim):
+   - Battle Frontier → **Fronteira de Batalha**
+   - Frontier Brains → **Cérebros da Fronteira**
+   - Battle Point(s) → **Ponto(s) de Batalha**
+   - TRAINER → **TREINADOR / TREINADORA**
+   - Pokegear → **Pokégear**
+   - Bolsa (Bag) → **Bolsa**
+   - hold item → **item de porte**
+   - Símbolos: Ability → **Aptidão**, Knowledge → **Conhecimento**,
+     Tactics → **Tática**, Guts → **Garra**, Bravery → **Bravura**,
+     Spirits → **Espíritos**, Luck → **Sorte**
+   - Nomes de cidades, S.S. Tidal, itens, ataques, HM/TM e movimentos
+     (incluindo "Struggle") **permanecem em inglês**. Grunt permanece em inglês.
+   - Nomes dos tipos (Normal, Fogo, Água, Elétrico, Planta, Gelo, Luta, Veneno,
+     Terra, Voador, Psíquico, Inseto, Pedra, Fantasma, Dragão, Sombrio, Fada, Ferro).
+   - Sinais de cidade usam aspas **“”**. Onomatopeias ficam **verbatim**.
+7. **Não deixe texto em inglês** nos blocos traduzidos (procure por palavras
+   comuns como "the, and, you, is, are, this, that, will, have" — exceto
+   quando forem nomes próprios/movimentos legítimos em inglês).
+
+## Fluxo de trabalho (por arquivo)
+
+1. **Leia** o arquivo em inglês original:
+   `git show <ref-inglês>:data/maps/<Mapa>/scripts.inc`
+   (para achar o ref: `git log --reverse --format=%H %s -- <caminho>` e pegue o
+   commit *antes* do primeiro "Traduzir" que tocou o arquivo).
+2. **Escreva a tradução** em `/tmp/<arquivo>.txt` com os blocos
+   `label:\n\t.string "..."` (use **tab** para indentar, igual ao original).
+3. **Aplique** a tradução com o script `/tmp/replace_strings.py`:
+   `python3 /tmp/replace_strings.py data/maps/<Mapa>/scripts.inc /tmp/<arquivo>.txt`
+4. **Valide** com `/tmp/validate.py`:
+   `python3 /tmp/validate.py <arquivo> <arquivo> "<Prefixo>_Text_"`
+   (roda uma vez por prefixo de label; exemplo: `BattleFrontier_..._Text_`).
+   Expecta: `VALIDATION OK ... blocks, ... lines`.
+5. **Verifique o código intacto** com diff excluindo `.string`:
+   `git diff HEAD -- <arquivo>` e confirme que só as linhas `.string` mudaram.
+6. **Faça uma varredura** de inglês restante no arquivo final.
+7. **Commite**: `git add <arquivo> && git commit -m "Traduzir Lote N: <Mapa>"`
+   (use `&&` entre os comandos — **nunca** `;` antes do commit).
+8. **Envie e funda** o PR:
+   `gh pr create --base master --head <branch>`
+   `gh pr merge <N> --merge`
+
+## Scripts auxiliares (recriá-los se o /tmp foi limpo)
+
+Os scripts `/tmp/replace_strings.py` (aplica tradução) e `/tmp/validate.py`
+(validador estrutural) vivem em `/tmp` e podem ser apagados. Se não existirem,
+recrie-os com esta lógica:
+
+- **replace_strings.py**: para cada bloco no `/tmp/<arquivo>.txt`, substitui o
+  conteúdo do bloco correspondente no `scripts.inc`. Indenção: **apenas tab**.
+  Se um bloco PT tem mais linhas que o EN, aplica só as primeiras N e avisa
+  (`WARN`). Sempre compare a contagem de linhas.
+- **validate.py**: valida contagem de blocos/linhas, caracteres de controle,
+  placeholders, caracteres proibidos e comprimento máximo.
+
+## Teste de localização (o patch entregado)
+
+O arquivo **`test_localizacao.py`** (entregue como patch `test_localizacao.patch`)
+testa **todos** os `data/maps/*/scripts.inc` já localizados:
+
+- recupera a versão em inglês a partir do git history;
+- checa estrutura (blocos, controles, placeholders, `º`/`ª`, linha ≤ 38);
+- verifica que o código (fora das `.string`) está intacto;
+- faz varredura de palavras-chave em inglês (apenas alerta para revisão).
+
+**Rodar antes e depois de cada lote:**
+
+```
+python3 test_localizacao.py
+```
+
+Resultado esperado: `RESULTADO: TODOS OS ARQUIVOS LOCALIZADOS EM CONDIÇÕES`
+(`PASS` = tudo certo; `SKIP` = arquivo sem blocos traduzíveis).
+
+## Situação atual (para calibrar)
+
+- `master` contém os Lotes 1–8 (PRs #14–#21). O último merge: Lote 8
+  (Battle Frontier), commit `601bb931`.
+- Branch de trabalho: `arena/33edf288-soulgold` (tem o teste + correções dos
+  blocos `Reparations*` de OutsideWest/OutsideEast).
+- **41 arquivos com blocos traduzidos** — todos PASSANDO no teste.
+- Próximo passo natural: identificar mapas **ainda não traduzidos** (fora da
+  Battle Frontier) e iniciar o **Lote 9**, repetindo o fluxo acima.
+
+## Como achar mapas não traduzidos
+
+```
+# arquivos com .string cujo texto ainda é em inglês (heurística rápida):
+for f in data/maps/*/scripts.inc; do
+  if grep -q '^[[:space:]]*\.string' "$f"; then
+    git log --reverse --format=%H -- "$f" | head -1
+  fi
+done
+```
+
+Mapas que **nunca** tiveram um commit "Traduzir" ainda estão em inglês —
+esses são os candidatos ao próximo lote.

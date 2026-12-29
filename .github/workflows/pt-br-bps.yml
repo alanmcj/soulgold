@@ -306,7 +306,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f patches/pt-br-latest.bps
+          # Patch da Emerald de varejo: grava na branch para o sandbox de
+          # tradução aplicar localmente e gerar a ROM final sem toolchain ARM.
+          if [ -f /tmp/pt-br-retail.bps ]; then
+            cp /tmp/pt-br-retail.bps patches/pt-br-retail.bps
+            git add -f patches/pt-br-retail.bps
+          fi
           git diff --cached --quiet || {
-            git commit -m "patches: regenera pt-br-latest.bps (CI, $GITHUB_SHA)"
+            git commit -m "patches: regenera pt-br-latest.bps + pt-br-retail.bps (CI, $GITHUB_SHA)"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           }

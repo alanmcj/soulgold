@@ -296,7 +296,7 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "Isso é mais que impressionante!\n"
 	.string "Você é duro, como eu suspeitava!\p"
 	.string "Normalmente, eu não faria algo\n"
-	.string "assim — momento muito especial!\p"
+	.string "assim - momento muito especial!\p"
 	.string "Quero que fique com isto.\n"
 	.string "E sei que dará o uso adequado.$"
 

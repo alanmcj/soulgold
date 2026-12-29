@@ -78,7 +78,7 @@ PokemonLeague_KogasRoom_Text_Before:
     .string "técnica sinistra!\p"
     .string "Fwahahahaha!\p"
     .string "Pokémon não se trata apenas de força\n"
-    .string "bruta—irá ver muito em breve!$"
+    .string "bruta-irá ver muito em breve!$"
 
 PokemonLeague_KogasRoom_Text_Beaten:
     .string "Ah!\n"

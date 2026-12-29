@@ -418,10 +418,10 @@ PokemonLeague_ChampionsRoom_Text_Noisy:
     .string "{PLAYER}, pode vir comigo?$"
 
 PokemonLeague_ChampionsRoom_Text_MaryNoInterview:
-    .string "Mary: Ah, espere! Ainda não fizemos\\n"
+    .string "Mary: Ah, espere! Ainda não fizemos\n"
     .string "a entrevista!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchMaryNoInterview:
-    .string "Mary: Vamos! Não pode fugir da\\n"
+    .string "Mary: Vamos! Não pode fugir da\n"
     .string "entrevista de novo!$"
 
