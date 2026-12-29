@@ -31,23 +31,23 @@ SlowpokeTrade_NotRequested::
 
 Azalea_SlowpokeTrade_Text_0:
 # 7 "data/maps/AzaleaTown_House2/scripts.pory"
-	.string "Have you been amassing more slowpoke?$"
+	.string "Você tem coletado mais Slowpoke?$"
 
 Azalea_SlowpokeTrade_Text_1:
 # 9 "data/maps/AzaleaTown_House2/scripts.pory"
-	.string "I love Slowpoke! They are adorable,\n"
-	.string "cuddly, cute, sweet, amazing and\l"
-	.string "awesome! How about I prove it to you?\l"
-	.string "I'll give you one of my finest slowpoke\l"
-	.string "if you give me one of yours.$"
+	.string "Eu amo Slowpoke! São adoráveis,\n"
+	.string "aconchegantes, fofos, doces e\l"
+	.string "maravilhosos! Que tal eu provar isso?\l"
+	.string "Eu dou um dos meus melhores Slowpoke\l"
+	.string "se você me der um dos seus.$"
 
 Azalea_SlowpokeTrade_Text_2:
-	.string "Another one joins the cult of slowpoke.$"
+	.string "Mais um entra para o culto Slowpoke.$"
 
 SlowpokeTrade_Declined_Text_0:
-	.string "Huh? Don't you understand how amazing\n"
-	.string "slowpoke are?!?$"
+	.string "Hã? Você não entende o quanto\n"
+	.string "os Slowpoke são incríveis?!?$"
 
 SlowpokeTrade_NotRequested_Text_0:
-	.string "Hey! That's not a real slowpoke! Are you\n"
-	.string "trying to offer me an inferior Pokémon?$"
+	.string "Ei! Esse não é um Slowpoke de verdade!\n"
+	.string "Quer me oferecer um Pokémon inferior?$"

@@ -11,10 +11,10 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	end
 
 AzaleaMart_Text_BugCatcher:
-	.string "A Great Ball is better for catch-\n"
-	.string "ing Pokémon than a Poké Ball.\p"
-	.string "But Kurt's might be better some-\n"
-	.string "times.$"
+	.string "Uma Great Ball é melhor para capturar\n"
+	.string "Pokémon do que uma Poké Ball.\p"
+	.string "Mas a do Kurt pode ser melhor\n"
+	.string "às vezes.$"
 
 AzaleaTownMart2::
 	lock
@@ -69,23 +69,23 @@ AzaleaTownMartNpc_2:
 
 
 AzaleaTownMart2_Text_0:
-	.string "We're out of Galarica wreaths\n"
-	.string "and cuffs currently.\p"
-	.string "We hope to have them restocked soon.\n"
-	.string "Regardless, welcome!$"
+	.string "Estamos sem Galarica Wreath\n"
+	.string "e Galarica Cuff no momento.\p"
+	.string "Esperamos reabastecer em breve.\n"
+	.string "De qualquer forma, bem-vindo!$"
 
 AzaleaTownMart2_Text_1:
-	.string "Come back again soon!$"
+	.string "Volte em breve!$"
 
 AzaleaTownMart2_Text_2:
-	.string "Welcome! The Galarian items back \n"
-	.string "in stock!$"
+	.string "Bem-vindo! Os itens de Galar já\n"
+	.string "estão em estoque!$"
 
 AzaleaTownMartNpc_Text_0:
-	.string "Galarian evolution items are back in\n"
-	.string "stock!$"
+	.string "Os itens de evolução de Galar já\n"
+	.string "estão em estoque!$"
 
 AzaleaTownMartNpc_Text_1:
-	.string "Apparently the Team Rocket had taken \n"
-	.string "all evolution items specifically for\l"
-	.string "Galarian Slowpoke.$"
+	.string "Aparentemente a Team Rocket pegou\n"
+	.string "todos os itens de evolução só para\l"
+	.string "o Slowpoke de Galar.$"

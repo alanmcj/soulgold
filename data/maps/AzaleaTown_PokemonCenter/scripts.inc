@@ -33,24 +33,24 @@ AzaleaPokeCenter_EventScript_PokefanF::
 	end
 
 AzaleaPokecenter_Text_Gentleman:
-	.string "Do your Pokémon know HM moves?\p"
-	.string "Those moves can be used even if\n"
-	.string "your Pokémon has fainted.$"
+	.string "Seus Pokémon conhecem golpes de HM?\p"
+	.string "Esses golpes podem ser usados mesmo se\n"
+	.string "o Pokémon estiver desmaiado.$"
 
 AzaleaPokecenter_Text_UnusedPCExplanation:
-	.string "This Bill guy created the system\n"
-	.string "for storing Pokémon in a PC.\p"
-	.string "Bill's PC can store up to 30\n"
-	.string "Pokémon per Box.$"
+	.string "Esse tal de Bill criou o sistema\n"
+	.string "para guardar Pokémon no PC.\p"
+	.string "O PC do Bill pode guardar até 30\n"
+	.string "Pokémon por Box.$"
 
 AzaleaPokecenter_Text_FishingGuru:
-	.string "Bill's PC can store up to 30\n"
-	.string "Pokémon per Box.$"
+	.string "O PC do Bill pode guardar até 30\n"
+	.string "Pokémon por Box.$"
 
 AzaleaPokecenter_Text_PokefanF:
-	.string "Do you know about Berries?\p"
-	.string "Crack one open, hollow it out and\n"
-	.string "fit it with a special device.\p"
-	.string "Then you can catch Pokémon with it.\p"
-	.string "Before Poké Balls were invented,\n"
-	.string "everyone used Berries.$"
+	.string "Você conhece as Berries?\p"
+	.string "Abra uma delas, esvazie e\n"
+	.string "encaixe um dispositivo especial.\p"
+	.string "Assim dá para capturar Pokémon.\p"
+	.string "Antes das Poké Balls serem criadas,\n"
+	.string "todo mundo usava Berries.$"

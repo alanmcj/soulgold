@@ -354,113 +354,113 @@ AzaleaTown_Movement_KurtLeave:
 	step_end
 
 AzaleaTown_Text_RivalBefore:
-	.string "…Tell me something.\p"
-	.string "Is it true that Team Rocket\n"
-	.string "has returned?\p"
-	.string "What? You beat them? Hah! Quit\n"
-	.string "lying.\p"
-	.string "You're not joking?\n"
-	.string "Then let's see how good you are.$"
+	.string "…Me diga uma coisa.\p"
+	.string "É verdade que a Team Rocket\n"
+	.string "voltou?\p"
+	.string "Como? Você os venceu? Hah! Pare de\n"
+	.string "mentir.\p"
+	.string "Não está brincando?\n"
+	.string "Então vamos ver o quão bom você é.$"
 
 AzaleaTown_Text_RivalWin:
-	.string "…Humph! Useless Pokémon!\p"
-	.string "Listen, you. You only won because\n"
-	.string "my Pokémon were weak.$"
+	.string "…Hunf! Pokémon inúteis!\p"
+	.string "Ouça, você só venceu porque\n"
+	.string "meus Pokémon estavam fracos.$"
 
 AzaleaTown_Text_RivalAfter:
-	.string "I hate the weak.\p"
-	.string "Pokémon, trainers. It doesn't\n"
-	.string "matter who or what.\p"
-	.string "I'm going to be strong and wipe\n"
-	.string "out the weak.\p"
-	.string "That goes for Team Rocket too.\p"
-	.string "They act big and tough in a group.\p"
-	.string "But get them alone, and they're weak.\n"
-	.string "I hate them all.\p"
-	.string "You stay out of my way. A weakling\n"
-	.string "like you is only a distraction.$"
+	.string "Odeio os fracos.\p"
+	.string "Pokémon, treinadores. Não importa\n"
+	.string "quem ou o quê.\p"
+	.string "Vou ser forte e acabar\n"
+	.string "com os fracos.\p"
+	.string "Isso vale para a Team Rocket também.\p"
+	.string "Eles se fazem de grandes em grupo.\p"
+	.string "Mas sozinhos, são fracos.\n"
+	.string "Eu odeio todos eles.\p"
+	.string "Fique fora do meu caminho. Um fracote\n"
+	.string "como você só atrapalha.$"
 
 AzaleaTown_Text_RivalLoss:
-	.string "…Humph! I knew you were lying.$"
+	.string "…Hunf! Sabia que você mentia.$"
 
 AzaleaTown_Text_Rocket1:
-	.string "It's unsafe to go in there,\n"
-	.string "so I'm standing guard.\p"
-	.string "Aren't I a good Samaritan?$"
+	.string "É perigoso entrar ali,\n"
+	.string "então estou de guarda.\p"
+	.string "Não sou um bom samaritano?$"
 
 AzaleaTown_Text_Rocket2:
-	.string "Do you know about Slowpoketail?\n"
-	.string "I heard it's tasty!\p"
-	.string "Aren't you glad I told you that?$"
+	.string "Você conhece o Slowpoke Tail?\n"
+	.string "Ouvi dizer que é saboroso!\p"
+	.string "Não está feliz por eu ter contado?$"
 
 AzaleaTown_Text_GrampsBefore:
-	.string "The Slowpoke have disappeared\n"
-	.string "from town…\p"
-	.string "I heard their Tails are being\n"
-	.string "sold somewhere.$"
+	.string "Os Slowpoke sumiram\n"
+	.string "da cidade…\p"
+	.string "Ouvi dizer que as caudas deles estão\n"
+	.string "sendo vendidas em algum lugar.$"
 
 AzaleaTown_Text_GrampsAfter:
-	.string "The Slowpoke have returned.\p"
-	.string "Knowing them, they could've just\n"
-	.string "been goofing off somewhere.$"
+	.string "Os Slowpoke voltaram.\p"
+	.string "Conhecendo eles, podem ter\n"
+	.string "só ido vadiar em algum lugar.$"
 
 AzaleaTown_Text_Teacher:
-	.string "Did you come to get Kurt to make\n"
-	.string "some Balls?\p"
-	.string "A lot of people do just that.$"
+	.string "Veio pegar o Kurt para fazer\n"
+	.string "algumas Balls?\p"
+	.string "Muita gente faz isso.$"
 
 AzaleaTown_Text_Youngster:
-	.string "Cut through Azalea and you'll be\n"
-	.string "in Ilex Forest.\p"
-	.string "But these skinny trees make it\n"
-	.string "impossible to get through.\p"
-	.string "The Charcoal Man's Pokémon\n"
-	.string "can Cut down trees.$"
+	.string "Atravesse Azalea e você chegará\n"
+	.string "à Ilex Forest.\p"
+	.string "Mas essas árvores finas tornam\n"
+	.string "impossível passar.\p"
+	.string "O Pokémon do Homem do Carvão\n"
+	.string "pode usar Cut nas árvores.$"
 
 AzaleaTown_Text_Slowpoke1:
 	.string "Slowpoke:..........\p"
 	.string "...............Yawn?$"
 
 AzaleaTown_Text_Kurt1:
-	.string "Ilex Forest is restless!\p"
-	.string "What is going on?$"
+	.string "Ilex Forest está inquieta!\p"
+	.string "O que está acontecendo?$"
 
 AzaleaTown_Text_Kurt2:
-	.string "{PLAYER}, here's your GS Ball back!$"
+	.string "{PLAYER}, aqui está sua GS Ball!$"
 
 AzaleaTown_Text_Kurt3:
-	.string "Could you go see why Ilex Forest\n"
-	.string "is so restless?$"
+	.string "Você poderia ver por que a\n"
+	.string "Ilex Forest está tão inquieta?$"
 
 AzaleaTown_Text_Sign:
 	.string "Azalea Town\n"
-	.string "Where People and Pokémon Live in\l"
-	.string "Happy Harmony.$"
+	.string "Onde Pessoas e Pokémon vivem em\l"
+	.string "feliz harmonia.$"
 
 AzaleaTown_Text_KurtsHouseSign:
-	.string "Kurt's House$"
+	.string "Casa do Kurt$"
 
 AzaleaTown_Text_GymSign:
 	.string "Azalea Town\n"
-	.string "Pokémon Gym\p"
-	.string "Leader: Bugsy\p"
-	.string "The Walking Bug Pokémon\n"
-	.string "Encyclopedia$"
+	.string "Ginásio Pokémon\p"
+	.string "Líder: Bugsy\p"
+	.string "A Enciclopédia Ambulante\n"
+	.string "de Pokémon-inseto$"
 
 AzaleaTown_Text_SlowpokeWellSign:
-	.string "Slowpoke Well\p"
-	.string "Also known as the Rainmaker Well.\p"
-	.string "Locals believe that a Slowpoke's\n"
-	.string "yawn summons rain.\p"
-	.string "Records show that a Slowpoke's\n"
-	.string "yawn ended a drought 400 years ago.$"
+	.string "Poço Slowpoke\p"
+	.string "Também conhecido como Poço da Chuva.\p"
+	.string "Os moradores acreditam que o bocejo\n"
+	.string "de um Slowpoke invoca chuva.\p"
+	.string "Registros dizem que um bocejo de\n"
+	.string "Slowpoke pôs fim a seca há 400 anos.$"
 
 AzaleaTown_Text_CharcoalKilnSign:
-	.string "Charcoal Kiln$"
+	.string "Forno de Carvão$"
 
 AzaleaTown_Text_IlexForestSign:
 	.string "Ilex Forest\p"
-	.string "Enter through the gate.$"
+	.string "Entre pelo portão.$"
 
 AzaleaTownKid::
 	msgbox AzaleaTownKid_Text_0, MSGBOX_NPC
@@ -478,8 +478,8 @@ AzaleaTownVulpix::
 
 
 AzaleaTownKid_Text_0:
-	.string "That Vulpix keeps taunting me from up\n"
-	.string "there... If only I could use Rock Climb.$"
+	.string "Aquele Vulpix fica me provocando lá\n"
+	.string "em cima... Se eu soubesse Rock Climb.$"
 
 AzaleaTownVulpix_Text_0:
 	.string "Vulpix: Vul!$"
