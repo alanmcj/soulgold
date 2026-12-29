@@ -119,130 +119,130 @@ GoldenrodCity_Gym_EventScript_Statue2::
 	end
 
 GoldenrodCity_Gym_Text_GymStatue:
-	.string "Goldenrod Pokémon Gym$"
+	.string "Ginásio Pokémon de Goldenrod$"
 
 GoldenrodCity_Gym_Text_GymStatueCertified:
-	.string "Goldenrod City Pokémon Gym\p"
-	.string "Whitney's Certified Trainers:\n"
+	.string "Ginásio Pokémon de Goldenrod City\p"
+	.string "Treinadores Certificados da Whitney:\n"
 	.string "{PLAYER}$"
 
 GoldenrodCity_Gym_Text_WhitneyBefore:
-    .string "Hi! I'm Whitney!\p"
-    .string "Everyone was into Pokémon, so I got\n"
-    .string "into it too!\p"
-    .string "Pokémon are super-cute!\p"
-    .string "You want to battle? I'm warning\n"
-    .string "you- I'm good!$"
+    .string "Oi! Eu sou a Whitney!\p"
+    .string "Todo mundo curtia Pokémon, então\n"
+    .string "eu também entrei nessa!\p"
+    .string "Pokémon são superfofos!\p"
+    .string "Quer batalhar? Já aviso:\n"
+    .string "eu sou boa!$"
 
 GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious:
-    .string "Sob…\p"
-    .string "…Waaaaaaah! You're mean!\p"
-    .string "You shouldn't be so serious! You…\n"
-    .string "you child, you!$"
+    .string "Buá…\p"
+    .string "…Buaaaaah! Que maldade!\p"
+    .string "Não precisa ser tão sério! Seu…\n"
+    .string "seu criançola!$"
 
 GoldenrodCity_Gym_Text_WhitneyYouMeanie:
-    .string "Waaaaah!\p"
-    .string "Waaaaah!\p"
-    .string "…Snivel, hic… …You meanie!$"
+    .string "Buaaah!\p"
+    .string "Buaaah!\p"
+    .string "…Snif, hic… …Mau!$"
 
 GoldenrodCity_Gym_Text_WhitneyWhatDoYouWant:
-    .string "…Sniff…\p"
-    .string "What? What do you want? A Badge?\p"
-    .string "Oh, right. I forgot. Here's\n"
+    .string "…Snif…\p"
+    .string "O quê? O que quer? A Insígnia?\p"
+    .string "Ah, é. Esqueci. Toma aqui a\n"
     .string "Plainbadge.$"
 
 GoldenrodCity_Gym_Text_PlayerReceivedPlainBadge:
-    .string "{PLAYER} received Plainbadge.$"
+    .string "{PLAYER} recebeu a Plainbadge.$"
 
 GoldenrodCity_Gym_Text_WhitneyPlainBadge:
-    .string "Plainbadge lets your Pokémon use\n"
-    .string "Strength outside of battle.\p"
-    .string "Oh, you can have this too!$"
+    .string "A Plainbadge deixa seus Pokémon\n"
+    .string "usarem Strength fora de batalha.\p"
+    .string "Ah, pode ficar com isto também!$"
 
 GoldenrodCity_Gym_Text_WhitneyAttract:
-    .string "It's Attract! It makes full use of a\n"
-    .string "Pokémon's charm.\p"
-    .string "Isn't it just perfect for a cutie\n"
-    .string "like me?$"
+    .string "É Attract! Usa todo o charme do\n"
+    .string "Pokémon.\p"
+    .string "Não é perfeito para uma fofa\n"
+    .string "como eu?$"
 
 GoldenrodCity_Gym_Text_WhitneyGoodCry:
-    .string "Ah, that was a good cry!$"
+    .string "Ah, foi bom chorar!$"
 
 GoldenrodCity_Gym_Text_WhitneyRematch:
-    .string "Hi! It's you!\p"
-    .string "Wow, Johto Champion now?\p"
-    .string "You really are amazing!\p"
-    .string "I want to see how strong you are.\p"
-    .string "Want to have a rematch with me?$"
+    .string "Oi! É você!\p"
+    .string "Uau, já é Campeão de Johto?\p"
+    .string "Você é mesmo incrível!\p"
+    .string "Quero ver o quanto você é forte.\p"
+    .string "Quer uma revanche comigo?$"
 
 GoldenrodCity_Gym_Text_WhitneyRematchDefeat:
-    .string "Waaaaah!\p"
-    .string "Waaaaah!\p"
-    .string "…Snivel, hic… …You meanie!$"
+    .string "Buaaah!\p"
+    .string "Buaaah!\p"
+    .string "…Snif, hic… …Mau!$"
 
 GoldenrodCity_Gym_Text_LassCarrieSeen:
-    .string "Don't let my Pokémon's cute looks\n"
-    .string "fool you.\p"
-    .string "They can whip you!$"
+    .string "Não se deixe enganar pela cara\n"
+    .string "fofa dos meus Pokémon.\p"
+    .string "Eles podem te dar uma surra!$"
 
 GoldenrodCity_Gym_Text_LassCarrieBeaten:
-    .string "Darn… I thought you were weak…$"
+    .string "Droga… Achei que era fraco…$"
 
 GoldenrodCity_Gym_Text_LassCarrieAfter:
-    .string "Do my Pokémon think I'm cute?$"
+    .string "Meus Pokémon me acham fofa?$"
 
 GoldenrodCity_Gym_Text_LassBridgetSeen:
-    .string "I like cute Pokémon better than\n"
-    .string "strong Pokémon.\p"
-    .string "But I have strong and cute Pokémon!$"
+    .string "Gosto mais de Pokémon fofos\n"
+    .string "do que de fortes.\p"
+    .string "Mas os meus são fortes e fofos!$"
 
 GoldenrodCity_Gym_Text_LassBridgetBeaten:
-    .string "Oh, no, no, no!$"
+    .string "Ah, não, não, não!$"
 
 GoldenrodCity_Gym_Text_LassBridgetAfter:
-    .string "I'm trying to beat Whitney, but…\n"
-    .string "It's depressing.\p"
-    .string "I'm okay! If I lose, I'll just try\n"
-    .string "harder next time!$"
+    .string "Tento vencer a Whitney, mas…\n"
+    .string "É deprimente.\p"
+    .string "Tudo bem! Se eu perder, vou\n"
+    .string "me esforçar mais na próxima!$"
 
 GoldenrodCity_Gym_Text_BridgetWhitneyCries:
-    .string "Oh, no. You made Whitney cry.\p"
-    .string "It's Ok. She'll stop soon. She\n"
-    .string "always cries when she loses.$"
+    .string "Ah, não. Você fez a Whitney chorar.\p"
+    .string "Tudo bem. Ela para logo. Ela\n"
+    .string "sempre chora quando perde.$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaSeen:
-    .string "Oh, you are a cute little trainer!\p"
-    .string "I like you, but I won't hold back!$"
+    .string "Ah, você é um treinador fofinho!\p"
+    .string "Você é fofo, mas não vou pegar leve!$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaBeaten:
-    .string "Let's see… Oops, it's over?$"
+    .string "Vamos ver… Opa, já acabou?$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaAfter:
-    .string "Wow, you must be good to beat me!\n"
-    .string "Keep it up!$"
+    .string "Uau, você é bom para me vencer!\n"
+    .string "Continue assim!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaSeen:
-    .string "Give it your best shot, or I'll take\n"
-    .string "you down!$"
+    .string "Dê o seu melhor, ou eu vou\n"
+    .string "te derrubar!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten:
-    .string "No! Oh, Meowth, I'm so sorry!$"
+    .string "Não! Ah, Meowth, desculpe!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter:
-    .string "I taught Meowth moves for taking on\n"
-    .string "any type…$"
+    .string "Ensinei golpes ao Meowth para\n"
+    .string "enfrentar qualquer tipo…$"
 
 GoldenrodCity_Gym_Text_GymGuide:
-    .string "Yo! Champ in making!\p"
-    .string "This Gym is home to Whitney, the\n"
-    .string "master of Normal-type Pokémon.\p"
-    .string "Be cautious of her cute team.\p"
-    .string "Check Route 34 if you need a\n"
-    .string "Fighting-type Pokémon.$"
+    .string "E aí, futuro campeão!\p"
+    .string "Este Ginásio é o lar da Whitney,\n"
+    .string "mestre dos Pokémon tipo Normal.\p"
+    .string "Cuidado com o time fofo dela.\p"
+    .string "Passe na Rota 34 se precisar de\n"
+    .string "Pokémon do tipo Luta.$"
 
 GoldenrodCity_Gym_Text_GymGuideWin:
-    .string "You won? Great! I was busy admiring\n"
-    .string "the ladies here.$"
+    .string "Você venceu? Ótimo! Eu estava\n"
+    .string "admirando as moças aqui.$"
 
 `
 
@@ -250,7 +250,7 @@ script WhitneyMiltank {
     lock
     faceplayer
     playmoncry(SPECIES_MILTANK, CRY_MODE_NORMAL)
-    msgbox("Mooo!")
+    msgbox("Muuu!")
     waitmoncry
     release
     end

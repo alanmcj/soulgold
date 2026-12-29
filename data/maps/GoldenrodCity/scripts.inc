@@ -277,25 +277,25 @@ GoldenrodCity_EventScript_Beauty::
 	end
 
 GoldenrodCity_Text_Beauty:
-	.string "This is the Goldenrod Gym!\p"
-	.string "Our leader Whitney is not here\n"
-	.string "right now. She might be at the\l"
+	.string "Este é o Ginásio de Goldenrod!\p"
+	.string "Nossa líder Whitney não está\n"
+	.string "aqui agora. Ela deve estar na\l"
 	.string "Radio Tower.$"
 
 GoldenrodCity_Text_Woman:
-	.string "I used to train in Whitney's Gym,\n"
-	.string "but all her crying gave me a\l"
-	.string "headache.$"
+	.string "Eu treinava no Ginásio da Whitney,\n"
+	.string "mas o choro dela me dava\l"
+	.string "dor de cabeça.$"
 
 GoldenrodCity_Text_HikerDay:
-	.string "When I went into the Game Corner\n"
-	.string "it was night time... How long was I\l"
-	.string "in there?!$"
+	.string "Quando entrei no Game Corner\n"
+	.string "era noite… Quanto tempo eu\l"
+	.string "fiquei lá?!$"
 
 GoldenrodCity_Text_HikerNight:
-	.string "When I went into the Game Corner\n"
-	.string "it was day time... How long was I\l"
-	.string "in there?!$"
+	.string "Quando entrei no Game Corner\n"
+	.string "era dia… Quanto tempo eu\l"
+	.string "fiquei lá?!$"
 
 GoldenrodCity_Text_Snubbull:
 	.string "Audino: Audiiinii!$"
@@ -304,158 +304,158 @@ GoldenrodCity_Text_MrMime:
 	.string "............................$"
 
 GoldenrodCity_Text_ElmCall:
-	.string "Elm: Hello, {PLAYER}?\n"
-	.string "Has that egg hatched yet?\p"
-	.string "Once it hatches, don't forget to\n"
-	.string "bring it by the lab! I need to\l"
-	.string "see it!$"
+	.string "Elm: Olá, {PLAYER}?\n"
+	.string "O ovo já chocou?\p"
+	.string "Quando chocar, não esqueça de\n"
+	.string "trazer ao laboratório! Preciso\l"
+	.string "ver o Pokémon!$"
 
 GoldenrodCity_Text_PokefanM:
-	.string "They built the new Radio Tower\n"
-	.string "to replace the old creaky one.$"
+	.string "Construíram a nova Radio Tower\n"
+	.string "no lugar da antiga, toda velha.$"
 
 GoldenrodCity_Text_Youngster1:
-	.string "I know there's a new Bike Shop,\n"
-	.string "but I can't find it anywhere.$"
+	.string "Sei que há uma Bike Shop nova,\n"
+	.string "mas não acho de jeito nenhum.$"
 
 GoldenrodCity_Text_CooltrainerF1:
-	.string "Is that man in black dressed up\n"
-	.string "like a Team Rocket member?\p"
-	.string "How silly!$"
+	.string "Aquele homem de preto está\n"
+	.string "vestido de Team Rocket?\p"
+	.string "Que bobagem!$"
 
 GoldenrodCity_Text_CooltrainerF1_Cleared:
-	.string "Was that man in black really part\n"
-	.string "of Team Rocket? I can't believe it!$"
+	.string "Aquele homem de preto era mesmo\n"
+	.string "da Team Rocket? Não acredito!$"
 
 GoldenrodCity_Text_CooltrainerF2:
-	.string "The Radio Tower in Goldenrod City\n"
-	.string "is quite the landmark.\p"
-	.string "They're running a campaign now.\p"
-	.string "They'll give you a shiny new\n"
-	.string "Radio if you can pass their quiz.$"
+	.string "A Radio Tower de Goldenrod City\n"
+	.string "é um marco da cidade.\p"
+	.string "Estão fazendo uma campanha.\p"
+	.string "Dão um Radio novinho de graça\n"
+	.string "se você passar no quiz deles.$"
 
 GoldenrodCity_Text_CooltrainerF2_GotCard:
-	.string "Oh, your Pokégear already works\n"
-	.string "as a radio!$"
+	.string "Ah, seu Pokégear já funciona\n"
+	.string "como rádio!$"
 
 GoldenrodCity_Text_Youngster2:
 	.string "E-he-he-he…\p"
-	.string "I got in trouble for playing in\n"
-	.string "the Dept.Store basement.$"
+	.string "Levei bronca por brincar no\n"
+	.string "subsolo do Dept.Store.$"
 
 GoldenrodCity_Text_Lass:
-	.string "That man inside rates your\n"
-	.string "Pokémon nicknames.\p"
-	.string "He can even rename them.$"
+	.string "O homem lá dentro avalia o\n"
+	.string "apelido dos Pokémon.\p"
+	.string "Ele até pode renomeá-los.$"
 
 GoldenrodCity_Text_Gramps:
-	.string "Whew! This city is so big,\n"
-	.string "I can't find anything at all.$"
+	.string "Ufa! Esta cidade é tão grande\n"
+	.string "que não acho nada de jeito.$"
 
 GoldenrodCity_Text_RocketScout1:
-	.string "So this is the Radio Tower…$"
+	.string "Então esta é a Radio Tower…$"
 
 GoldenrodCity_Text_RocketScout2:
-	.string "What do you want, pest?\n"
-	.string "Scram already!$"
+	.string "O que você quer, pestinha?\n"
+	.string "Cai fora daqui!$"
 
 GoldenrodCity_Text_Rocket1:
-	.string "Stay out of the way!\n"
-	.string "Beat it, kid!$"
+	.string "Saia do caminho!\n"
+	.string "Dá o fora, moleque!$"
 
 GoldenrodCity_Text_Rocket2:
-	.string "Take over the Radio Tower…\p"
-	.string "What? It's none of your business!$"
+	.string "Tomar a Radio Tower…\p"
+	.string "O quê? Não é da sua conta!$"
 
 GoldenrodCity_Text_Rocket3:
-	.string "Pokémon? They're just tools\n"
-	.string "we use to make money!$"
+	.string "Pokémon? São só ferramentas\n"
+	.string "que usamos para lucrar!$"
 
 GoldenrodCity_Text_Rocket4:
-	.string "Our dream will soon come true…\p"
-	.string "It was a long, hard struggle…$"
+	.string "Nosso sonho logo será real…\p"
+	.string "Foi uma luta longa e difícil…$"
 
 GoldenrodCity_Text_Rocket5:
-	.string "Hey, brat! You don't belong here!\n"
-	.string "Get lost already!$"
+	.string "Ei, pirralho! Você não devia\n"
+	.string "estar aqui! Cai fora!$"
 
 GoldenrodCity_Text_Rocket6:
-	.string "Come and taste the terror of\n"
+	.string "Venha provar o terror da\n"
 	.string "Team Rocket!$"
 
 GoldenrodCity_Text_StationSign:
-	.string "Goldenrod City Station$"
+	.string "Estação de Goldenrod City$"
 
 GoldenrodCity_Text_RadioTowerSign:
-	.string "Goldenrod City Radio Tower$"
+	.string "Radio Tower de Goldenrod City$"
 
 GoldenrodCity_Text_DeptStoreSign:
-	.string "Full Selection of Pokémon Goods!\p"
-	.string "Goldenrod City Dept.Store$"
+	.string "Tudo em Artigos Pokémon!\p"
+	.string "Dept.Store de Goldenrod City$"
 
 GoldenrodCity_Text_GymSign:
-	.string "Goldenrod City Pokémon Gym\n"
-	.string "Leader: Whitney\p"
-	.string "The Incredibly Pretty Girl!$"
+	.string "Ginásio Pokémon de Goldenrod City\n"
+	.string "Líder: Whitney\p"
+	.string "A Garota Incrivelmente Bonita!$"
 
 GoldenrodCity_Text_CitySign:
 	.string "Goldenrod City\p"
-	.string "The Festive City of Opulent Charm$"
+	.string "A Cidade Festiva do Charme Opulento$"
 
 GoldenrodCity_Text_BikeShopSign:
-	.string "The World is a Cycle Path!\n"
+	.string "O Mundo é uma Ciclovia!\n"
 	.string "Bike Shop$"
 
 GoldenrodCity_Text_GameCornerSign:
-	.string "Your Playground!\p"
-	.string "Goldenrod City Game Corner$"
+	.string "Seu Quintal de Diversão!\p"
+	.string "Game Corner de Goldenrod City$"
 
 GoldenrodCity_Text_NameRaterSign:
-	.string "Name Rater\p"
-	.string "Get Your Pokémon Nicknames Rated$"
+	.string "Avaliador de Nomes\p"
+	.string "Avalie o Apelido dos seus Pokémon$"
 
 GoldenrodCity_Text_UndergroundNorthSign:
-	.string "Underground Entrance$"
+	.string "Entrada do Subsolo$"
 
 GoldenrodCity_Text_UndergroundSouthSign:
-	.string "Underground Entrance$"
+	.string "Entrada do Subsolo$"
 
 
 GoldenrodCity_Text_FlowerShopSign:
-	.string "Blooming Beautiful Flower Shop$"
+	.string "Floricultura Florida e Bela$"
 
 GoldenrodCity_Text_MoveTutorAsk:
-	.string "I can teach your Pokémon some\n"
-	.string "amazing moves!\p"
-	.string "Should I teach one?$"
+	.string "Posso ensinar golpes incríveis\n"
+	.string "aos seus Pokémon!\p"
+	.string "Quer que eu ensine um?$"
 
 GoldenrodCity_Text_MoveTutorCost:
-	.string "It'll cost you 1000 coins.\n"
-	.string "Okay?$"
+	.string "Vai custar 1000 fichas.\n"
+	.string "Pode ser?$"
 
 GoldenrodCity_Text_MoveTutorDecline:
-	.string "Aww… But these moves are great!$"
+	.string "Ah… Mas esses golpes são ótimos!$"
 
 GoldenrodCity_Text_MoveTutorWhich:
-	.string "Wahahah! You won't regret it!\p"
-	.string "Which move should I teach?$"
+	.string "Wahahah! Você não vai se arrepender!\p"
+	.string "Qual golpe devo ensinar?$"
 
 GoldenrodCity_Text_MoveTutorNoCash:
-	.string "Too bad. Guess I'll need to\n"
-	.string "get some cash from home…$"
+	.string "Que pena. Vou precisar pegar\n"
+	.string "um dinheiro em casa…$"
 
 GoldenrodCity_Text_MoveTutorUnderstand:
-	.string "If you understand this move,\n"
-	.string "you've made it as a trainer.$"
+	.string "Se você entender este golpe,\n"
+	.string "virou mesmo um treinador.$"
 
 GoldenrodCity_Text_MoveTutorFarewell:
-	.string "Wahahah! Farewell, kid!$"
+	.string "Wahahah! Adeus, moleque!$"
 
 GoldenrodCity_Text_MoveTutorBut:
-	.string "B-but…$"
+	.string "M-mas…$"
 
 GoldenrodCity_Text_MoveTutorNotEnoughCoins:
-	.string "…You don't have enough coins…$"
+	.string "…Você não tem fichas o bastante…$"
 
 Goldenrod_OnFrame:: 
 	map_script_2 VAR_RIVAL_STATE, 6, GoldenrodCity_RivalAfterWhitney
@@ -609,12 +609,12 @@ GoldenrodCity_RivalAfterWhitney_Movement_0:
 	step_end
 
 Goldenrod_Daytime_ExpertM_Text_0:
-	.string "This time I will defeat you, Tiffany!\n"
-	.string "We've been training for the whole week!$"
+	.string "Desta vez eu te derroto, Tiffany!\n"
+	.string "Treinamos a semana inteira!$"
 
 Goldenrod_Daytime_ExpertF_Text_0:
-	.string "Hah! If you still have not learned the\n"
-	.string "type-matchups, you will never beat me!$"
+	.string "Hah! Se você ainda não aprendeu\n"
+	.string "as vantagens de tipo, não me vence!$"
 
 Goldenrod_Daytime_Staravia_Text_0:
 	.string "Staa!$"
@@ -623,49 +623,49 @@ Goldenrod_Daytime_Electabuzz_Text_0:
 	.string "Bzz!$"
 
 Goldenrod_Daytime_Bystander_Text_0:
-	.string "Those two have been going on with their\n"
-	.string "rivalry for weeks. The city should build\l"
-	.string "a battle arena just for them.$"
+	.string "Esses dois estão nessa rivalidade\n"
+	.string "há semanas. A cidade devia construir\l"
+	.string "uma arena só para eles.$"
 
 Goldenrod_Nighttime_Burglar_Text_0:
-	.string "The city's rapid development has\n"
-	.string "raised some questions regarding\l"
-	.string "where all the money is coming from.\p"
-	.string "If they knew just how much money\n"
-	.string "changes hands in the underground every\l"
-	.string "day, their eyeballs would pop out.\p"
-	.string "Perhaps one day you too will learn, if\n"
-	.string "you grow strong enough.$"
+	.string "O rápido crescimento da cidade\n"
+	.string "levantou dúvidas sobre de onde\l"
+	.string "vem todo esse dinheiro.\p"
+	.string "Se soubessem quanto dinheiro\n"
+	.string "circula no subsolo todos os dias,\l"
+	.string "os olhos deles saltariam.\p"
+	.string "Talvez um dia você também saiba,\n"
+	.string "se ficar forte o bastante.$"
 
 Goldenrod_Nighttime_Oldlady_Text_0:
-	.string "Smack Down lets you ground any target.\n"
-	.string "It's also very useful against Flying\l"
-	.string "Pokémon.$"
+	.string "Smack Down derruba qualquer alvo\n"
+	.string "no chão. Também é ótimo contra\l"
+	.string "Pokémon Voadores.$"
 
 Goldenrod_Nighttime_Oldlady_Text_1:
-	.string "Some petty thief tried to jump me on a\n"
-	.string "dark alleyway, he was not expecting me\l"
-	.string "to Smack Down him with a good old\l"
-	.string "Ippon seoinage.\p"
-	.string "Here, you should try\n"
-	.string "it too.$"
+	.string "Um ladrãozinho tentou me assaltar\n"
+	.string "num beco escuro. Ele não esperava\l"
+	.string "que eu aplicasse um bom e velho\l"
+	.string "Ippon seoinage nele.\p"
+	.string "Aqui, você devia\n"
+	.string "tentar também.$"
 
 GoldenrodCity_RivalAfterWhitney_Text_0:
-	.string "Hey {PLAYER}! \n"
-	.string "How did the battle with Whitney go? \p"
-	.string "Her Miltank made short work of \n"
-	.string "my team a while ago!$"
+	.string "Ei, {PLAYER}! \n"
+	.string "Como foi a luta contra a Whitney? \p"
+	.string "O Miltank dela arrasou com \n"
+	.string "meu time outro dia!$"
 
 GoldenrodCity_RivalAfterWhitney_Text_1:
-	.string "Oh, you have got the badge... \p"
-	.string "Congratulations. \p"
-	.string "Another easy victory eh?\n"
-	.string "Just like always.$"
+	.string "Ah, você conseguiu a insígnia... \p"
+	.string "Parabéns. \p"
+	.string "Mais uma vitória fácil, né?\n"
+	.string "Como sempre.$"
 
 GoldenrodCity_RivalAfterWhitney_Text_2:
-	.string "Hey, want to head to\n"
-	.string "Ecruteak together?\p"
-	.string "Actually never mind, you'll probably\n"
-	.string "want to catch more Pokémon, I'll\l"
-	.string "go visit my grandparents instead.\p"
-	.string "Well, see ya!$"
+	.string "Ei, quer ir comigo até\n"
+	.string "Ecruteak?\p"
+	.string "Deixa pra lá, você vai querer\n"
+	.string "capturar mais Pokémon. Eu vou\l"
+	.string "visitar meus avós no lugar.\p"
+	.string "Bem, até mais!$"

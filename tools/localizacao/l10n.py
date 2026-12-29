@@ -84,7 +84,7 @@ def apply_map(path, mapping):
             problems.append(f'controles diferentes: {en!r} -> {pt!r}')
             continue
 
-        if path.endswith('.inc'):
+        if path.endswith(('.inc', '.pory')):
             needle = f'.string "{en}"'
             repl = f'.string "{pt}"'
         else:
