@@ -830,8 +830,8 @@ Ilex_LittleBoy_2:
 
 
 Ilex_HiddenGrotto_Text_0:
-	.string "There seems to be a path behind the\n"
-	.string "trees. Enter?$"
+	.string "Parece haver um caminho atrás das\n"
+	.string "árvores. Entrar?$"
 
 Ilex_LittleBoy_Text_0:
 	.string "A Beckoning Bell renova\n"
