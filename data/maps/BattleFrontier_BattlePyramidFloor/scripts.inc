@@ -148,99 +148,99 @@ gText_BattlePyramidConfirmRetire::
 
 BattlePyramid_Text_ExitHintUp1::
 	.string "A saída deste andar é para\n"
-	.string "aquela direção: {UP_ARROW}$"
+	.string "aquela direção: {UP_ARROW}}$"
 
 BattlePyramid_Text_ExitHintLeft1::
 	.string "A saída deste andar é para\n"
-	.string "aquela direção: {LEFT_ARROW}$"
+	.string "aquela direção: {LEFT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintRight1::
 	.string "A saída deste andar é para\n"
-	.string "aquela direção: {RIGHT_ARROW}$"
+	.string "aquela direção: {RIGHT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintDown1::
 	.string "A saída deste andar é para\n"
-	.string "aquela direção: {DOWN_ARROW}$"
+	.string "aquela direção: {DOWN_ARROW}}$"
 
 BattlePyramid_Text_ExitHintUp2::
 	.string "A saída deste andar é para o\n"
-	.string "{UP_ARROW} naquela direção.$"
+	.string "{UP_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintLeft2::
 	.string "A saída deste andar é para o\n"
-	.string "{LEFT_ARROW} naquela direção.$"
+	.string "{LEFT_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintRight2::
 	.string "A saída deste andar é para o\n"
-	.string "{RIGHT_ARROW} naquela direção.$"
+	.string "{RIGHT_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintDown2::
 	.string "A saída deste andar é para o\n"
-	.string "{DOWN_ARROW} naquela direção.$"
+	.string "{DOWN_ARROW}} naquela direção.$"
 
 BattlePyramid_Text_ExitHintUp3::
 	.string "A saída deste andar é ali\n"
-	.string "na direção {UP_ARROW}.$"
+	.string "na direção {UP_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintLeft3::
 	.string "A saída deste andar é ali\n"
-	.string "na direção {LEFT_ARROW}.$"
+	.string "na direção {LEFT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintRight3::
 	.string "A saída deste andar é ali\n"
-	.string "na direção {RIGHT_ARROW}.$"
+	.string "na direção {RIGHT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintDown3::
 	.string "A saída deste andar é ali\n"
-	.string "na direção {DOWN_ARROW}.$"
+	.string "na direção {DOWN_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintUp4::
 	.string "A saída deste andar é nesta\n"
-	.string "direção: {UP_ARROW}$"
+	.string "direção: {UP_ARROW}}$"
 
 BattlePyramid_Text_ExitHintLeft4::
 	.string "A saída deste andar é nesta\n"
-	.string "direção: {LEFT_ARROW}$"
+	.string "direção: {LEFT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintRight4::
 	.string "A saída deste andar é nesta\n"
-	.string "direção: {RIGHT_ARROW}$"
+	.string "direção: {RIGHT_ARROW}}$"
 
 BattlePyramid_Text_ExitHintDown4::
 	.string "A saída deste andar é nesta\n"
-	.string "direção: {DOWN_ARROW}$"
+	.string "direção: {DOWN_ARROW}}$"
 
 BattlePyramid_Text_ExitHintUp5::
 	.string "A saída?\n"
-	.string "é na direção {UP_ARROW}.$"
+	.string "é na direção {UP_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintLeft5::
 	.string "A saída?\n"
-	.string "é na direção {LEFT_ARROW}.$"
+	.string "é na direção {LEFT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintRight5::
 	.string "A saída?\n"
-	.string "é na direção {RIGHT_ARROW}.$"
+	.string "é na direção {RIGHT_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintDown5::
 	.string "A saída?\n"
-	.string "é na direção {DOWN_ARROW}.$"
+	.string "é na direção {DOWN_ARROW}}.$"
 
 BattlePyramid_Text_ExitHintUp6::
 	.string "A saída, por fim, é para o\n"
-	.string "{UP_ARROW}, naquela direção.$"
+	.string "{UP_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintLeft6::
 	.string "A saída, por fim, é para o\n"
-	.string "{LEFT_ARROW}, naquela direção.$"
+	.string "{LEFT_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintRight6::
 	.string "A saída, por fim, é para o\n"
-	.string "{RIGHT_ARROW}, naquela direção.$"
+	.string "{RIGHT_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_ExitHintDown6::
 	.string "A saída, por fim, é para o\n"
-	.string "{DOWN_ARROW}, naquela direção.$"
+	.string "{DOWN_ARROW}}, naquela direção.$"
 
 BattlePyramid_Text_EightItemsRemaining1::
 	.string "Está procurando itens?\p"
