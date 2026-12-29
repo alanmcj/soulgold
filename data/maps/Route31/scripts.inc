@@ -88,93 +88,93 @@ Route31_EventScript_ItemAntidote::
 	end
 
 Route31_Text_CooltrainerM:
-	.string "Dark Cave…\p"
-	.string "If Pokémon could light it up,\n"
-	.string "I'd explore it.$"
+	.string "Caverna Escura…\p"
+	.string "Se Pokémon pudessem iluminá-la,\n"
+	.string "eu a exploraria.$"
 
 Route31_Text_BugCatcherWade1_Seen:
-	.string "I caught a bunch of Pokémon.\n"
-	.string "Let me battle with you!$"
+	.string "Eu capturei um monte de Pokémon.\n"
+	.string "Deixe-me batalhar com você!$"
 
 Route31_Text_BugCatcherWade1_Beaten:
 	.string "Awwwww…$"
 
 Route31_Text_BugCatcherWade1_After:
-	.string "You can catch Pokémon even if\n"
-	.string "you have six with you.\p"
-	.string "If you catch one, it'll go to\n"
-	.string "your Box automatically.$"
+	.string "Você pode capturar Pokémon mesmo se\n"
+	.string "já tiver seis com você.\p"
+	.string "Se capturar um, ele vai para a\n"
+	.string "sua Box automaticamente.$"
 
 Route31_Text_SleepyMan:
-	.string "… Hnuurg… Huh?\p"
-	.string "I walked too far today looking\n"
-	.string "for Pokémon.\p"
-	.string "My feet hurt and I'm sleepy…\p"
-	.string "If I were a wild Pokémon, I'd\n"
-	.string "be easy to catch…\p"
+	.string "… Hnuurg… Hã?\p"
+	.string "Caminhei longe demais hoje procurando\n"
+	.string "Pokémon.\p"
+	.string "Meus pés doem e estou com sono…\p"
+	.string "Se eu fosse um Pokémon selvagem,\n"
+	.string "seria fácil de capturar…\p"
 	.string "…Zzzz…$"
 
 Route31_Text_SleepyManGotMail:
-	.string "…Zzzz… Huh?\p"
-	.string "What's that? You have Mail\n"
-	.string "for me?$"
+	.string "…Zzzz… Hã?\p"
+	.string "O que é isso? Você tem um Mail\n"
+	.string "para mim?$"
 
 Route31_Text_SleepyManFail:
 	.string "…Zzzz…$"
 
 Route31_Text_HandOverMailMon:
-	.string "{PLAYER} handed over the\n"
-	.string "Pokémon holding the Mail.$"
+	.string "{PLAYER} entregou o Pokémon que\n"
+	.string "estava com o Mail.$"
 
 Route31_Text_ReadingMail:
-	.string "Let's see…\p"
-	.string "Thanks for bringing this to\n"
-	.string "me.\p"
-	.string "My friend's a good guy, and\n"
-	.string "you're swell too!\p"
-	.string "I'd like to do something good\n"
-	.string "in return too!\p"
-	.string "I know! I want you to have\n"
-	.string "this!$"
+	.string "Vamos ver…\p"
+	.string "Obrigado por trazer isto para\n"
+	.string "mim.\p"
+	.string "Meu amigo é um cara legal, e\n"
+	.string "você também é ótimo!\p"
+	.string "Eu gostaria de fazer algo bom\n"
+	.string "em troca também!\p"
+	.string "Já sei! Quero que fique com\n"
+	.string "isto!$"
 
 Route31_Text_DescribeNightmare:
-	.string "That TM contains Torment.\p"
-	.string "It's a wicked move that\n"
-	.string "makes the enemy super nervous and\l"
-	.string "stops them from using the same\p"
-	.string "move multiple times in a row.$"
+	.string "Este TM contém Torment.\p"
+	.string "É um golpe perverso que\n"
+	.string "deixa o inimigo super nervoso e\l"
+	.string "o impede de usar o mesmo\p"
+	.string "golpe várias vezes seguidas.$"
 
 Route31_Text_WrongMail:
-	.string "This Mail isn't for me.$"
+	.string "Este Mail não é para mim.$"
 
 Route31_Text_MissingMail:
-	.string "Why is this Pokémon so special?\p"
-	.string "It doesn't have any Mail.$"
+	.string "Por que este Pokémon é tão especial?\p"
+	.string "Ele não tem nenhum Mail.$"
 
 Route31_Text_DeclinedToHandOverMail:
-	.string "What? You don't want\n"
-	.string "anything?$"
+	.string "O quê? Você não quer\n"
+	.string "nada?$"
 
 Route31_Text_CantTakeLastMon:
-	.string "If I take that Pokémon from\n"
-	.string "you,\p"
-	.string "what are you going to use in\n"
-	.string "battle?$"
+	.string "Se eu tirar esse Pokémon de\n"
+	.string "você,\p"
+	.string "o que você vai usar em\n"
+	.string "batalha?$"
 
 Route31_Text_Youngster:
-	.string "I found a good Pokémon in Dark\n"
-	.string "Cave.\p"
-	.string "I'm going to raise it to take\n"
-	.string "on Falkner.\p"
-	.string "He's the leader of Violet\n"
-	.string "City's Gym.$"
+	.string "Encontrei um bom Pokémon na\n"
+	.string "Caverna Escura.\p"
+	.string "Vou criá-lo para enfrentar\n"
+	.string "o Falkner.\p"
+	.string "Ele é o líder do Ginásio de\n"
+	.string "Violet City.$"
 
 Route31_Text_Sign:
-	.string "Route 31\p"
+	.string "Rota 31\p"
 	.string "Violet City - Cherrygrove City$"
 
 Route31_Text_DarkCaveSign:
-	.string "Dark Cave$"
+	.string "Caverna Escura$"
 
 Route31_Expert::
 	lock
@@ -225,32 +225,32 @@ Route31_Expert_12:
 
 
 Route31_Expert_Text_0:
-	.string "Air Balloon lets a Pokémon avoid \n"
-	.string "Ground-type moves until it \l"
-	.string "takes a hit.\p"
-	.string "It might prove useful in the \n"
-	.string "coming battles.\p"
-	.string "Held items similar to this can\n"
-	.string "be activated once per battle.\p"
-	.string "They will be restored after the\n"
-	.string "battle is over.$"
+	.string "O Air Balloon faz o Pokémon evitar\n"
+	.string "golpes do tipo Terra até\l"
+	.string "ser atingido.\p"
+	.string "Pode ser útil nas próximas\n"
+	.string "batalhas.\p"
+	.string "Itens de porte similares a este\n"
+	.string "ativados uma vez por batalha.\p"
+	.string "Eles serão restaurados após a\n"
+	.string "batalha.$"
 
 Route31_Expert_Text_1:
-	.string "I'm what they call a route expert. \p"
-	.string "If you manage to beat every trainer on \n"
-	.string "Route 30 and 31, come find me again \l"
-	.string "and we will have a battle.\p"
-	.string "I'll make it worth your while,\n"
-	.string "if you manage to win.$"
+	.string "Sou um especialista em rotas.\p"
+	.string "Se você vencer todos os treinadores\n"
+	.string "das Rotas 30 e 31, me procure de\l"
+	.string "novo e teremos uma batalha.\p"
+	.string "Vou fazer valer a pena,\n"
+	.string "se você conseguir vencer.$"
 
 Route31_Expert_Text_2:
-	.string "Oh, you have indeed defeated \n"
-	.string "all the trainers on this route.\p"
-	.string "I will battle you as promised.$"
+	.string "Oh, você realmente derrotou\n"
+	.string "todos os treinadores desta rota.\p"
+	.string "Vou batalhar com você como prometido.$"
 
 Route31_Expert_Text_3:
-	.string "Popped off...$"
+	.string "Já era...$"
 
 Route31_Expert_Text_4:
-	.string "You are better than I had assumed. \p"
-	.string "Take this for your victory.$"
+	.string "Você é melhor do que eu imaginava.\p"
+	.string "Leve isto como prêmio pela vitória.$"

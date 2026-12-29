@@ -157,116 +157,116 @@ MrPokemonHouse_Movement_MrPokemon_Leave:
 	step_end
 
 MrPokemonHouse_Text_Intro1:
-	.string "Hello, hello! You must be\n"
+	.string "Olá, olá! Você deve ser\n"
 	.string "{PLAYER}.\p"
-	.string "Prof. Elm said that you would\n"
-	.string "visit.$"
+	.string "Prof. Elm disse que você viria\n"
+	.string "visitar.$"
 
 MrPokemonHouse_Text_Intro2:
-	.string "This is what I want Prof. Elm\n"
-	.string "to examine.$"
+	.string "Isto é o que quero que o Prof. Elm\n"
+	.string "examine.$"
 
 MrPokemonHouse_Text_GotEgg:
-	.string "{PLAYER} received Mystery Egg.$"
+	.string "{PLAYER} recebeu Mystery Egg.$"
 
 MrPokemonHouse_Text_Intro3:
-	.string "I know a couple who run a\n"
-	.string "Pokémon Day-Care service.\p"
-	.string "They gave me that Egg.\p"
-	.string "I was intrigued, so I sent\n"
-	.string "mail to Prof. Elm.\p"
-	.string "For Pokémon evolution,\n"
-	.string "Prof. Elm is the authority.$"
+	.string "Conheço um casal que administra\n"
+	.string "um serviço de creche Pokémon.\p"
+	.string "Eles me deram aquele Ovo.\p"
+	.string "Fiquei intrigado e enviei uma\n"
+	.string "carta ao Prof. Elm.\p"
+	.string "Sobre evolução de Pokémon,\n"
+	.string "o Prof. Elm é a autoridade.$"
 
 
 MrPokemonHouse_Text_Intro4:
-	.string "Even Prof. Oak here recognizes\n"
-	.string "that.$"
+	.string "Até o Prof. Oak aqui reconhece\n"
+	.string "isso.$"
 
 MrPokemonHouse_Text_Intro5:
-	.string "If my assumption is correct,\n"
-	.string "Prof. Elm will know it.$"
+	.string "Se minha suposição estiver correta,\n"
+	.string "o Prof. Elm vai saber disso.$"
 
 MrPokemonHouse_Text_Heal:
-	.string "You are returning to Prof. Elm?\p"
-	.string "Here. Your Pokémon should have\n"
-	.string "some rest.$"
+	.string "Você está voltando para o Prof. Elm?\p"
+	.string "Aqui. Seus Pokémon precisam\n"
+	.string "descansar um pouco.$"
 
 MrPokemonHouse_Text_DependingOnYou:
-	.string "I'm depending on you!$"
+	.string "Estou contando com você!$"
 
 MrPokemonHouse_Text_AlwaysNewDiscoveries:
-	.string "Life is delightful!\n"
-	.string "Always, new discoveries to be made.$"
+	.string "A vida é encantadora!\n"
+	.string "Sempre há novas descobertas a fazer.$"
 
 MrPokemonHouse_Text_OakIntro:
-	.string "Oak: Aha! So you're {PLAYER}!\p"
-	.string "I'm Oak! A Pokémon researcher.\p"
-	.string "I was just visiting my old friend\n"
-	.string "Mr. Pokémon.\p"
-	.string "I heard you were running an errand\n"
-	.string "for Prof. Elm, so I waited here.\p"
-	.string "Oh! What's this? A rare Pokémon!\p"
-	.string "Let's see…\n"
-	.string "Hm, I see!\p"
-	.string "I understand why Prof. Elm gave\n"
-	.string "you a Pokémon for this errand.\p"
-	.string "To researchers like Prof. Elm and\n"
-	.string "I, Pokémon are our friends.\p"
-	.string "He saw that you would treat your\n"
-	.string "Pokémon with love and care.\p"
+	.string "Oak: Aha! Então você é {PLAYER}!\p"
+	.string "Sou o Oak! Um pesquisador Pokémon.\p"
+	.string "Eu estava visitando meu velho amigo\n"
+	.string "Sr. Pokémon.\p"
+	.string "Soube que você levava uma\n"
+	.string "encomenda do Prof. Elm. Esperei aqui.\p"
+	.string "Oh! O que é isso? Um Pokémon raro!\p"
+	.string "Vamos ver…\n"
+	.string "Hm, entendi!\p"
+	.string "Entendo por que o Prof. Elm lhe deu\n"
+	.string "um Pokémon para esta missão.\p"
+	.string "Para pesquisadores como o Prof. Elm e\n"
+	.string "eu, os Pokémon são nossos amigos.\p"
+	.string "Ele viu que você trataria seus\n"
+	.string "Pokémon com amor e carinho.\p"
 	.string "…Ah!\p"
-	.string "You seem to be dependable. How\n"
-	.string "would you like to help me out?\p"
-	.string "See? This is the latest version of\n"
-	.string "the Pokédex.\p"
-	.string "It automatically records data on\n"
-	.string "Pokémon you've seen or caught.\p"
-	.string "It's a hi-tech encyclopedia!\p"
-	.string "It shows their habitats, how\n"
-	.string "they evolve, and their moves.$"
+	.string "Você parece confiável. Gostaria\n"
+	.string "de me ajudar?\p"
+	.string "Veja! Esta é a versão mais recente\n"
+	.string "da Pokédex.\p"
+	.string "Ela registra automaticamente dados\n"
+	.string "sobre Pokémon vistos ou capturados.\p"
+	.string "É uma enciclopédia de alta tecnologia!\p"
+	.string "Ela mostra o habitat, como\n"
+	.string "evoluem e quais são seus golpes.$"
 
 MrPokemonHouse_Text_GetDex:
-	.string "{PLAYER} received Pokédex!$"
+	.string "{PLAYER} recebeu a Pokédex!$"
 
 MrPokemonHouse_Text_OakParting:
-	.string "Go meet many kinds of Pokémon and\n"
-	.string "complete that Pokédex!\p"
-	.string "But I've stayed too long.\p"
-	.string "I have to get to Goldenrod\n"
-	.string "for my usual radio show.\p"
-	.string "{PLAYER}, I'm counting on you!$"
+	.string "Vá conhecer muitos tipos de Pokémon e\n"
+	.string "complete essa Pokédex!\p"
+	.string "Mas já fiquei tempo demais.\p"
+	.string "Tenho que ir a Goldenrod\n"
+	.string "para meu programa de rádio de sempre.\p"
+	.string "{PLAYER}, estou contando com você!$"
 
 MrPokemonHouse_Text_GimmeTheScale:
-	.string "Hm? That Scale! What's that?\n"
-	.string "A red Gyarados?\p"
-	.string "That's rare! I, I want it…\p"
-	.string "{PLAYER}, would you care to\n"
-	.string "trade it?\p"
-	.string "I can offer this Mega Stone\n"
-	.string "that I got from Prof. Oak.$"
+	.string "Hm? Essa Red Scale! O que é isso?\n"
+	.string "Um Gyarados vermelho?\p"
+	.string "Que raro! Eu, eu quero esse…\p"
+	.string "{PLAYER}, você gostaria de\n"
+	.string "trocá-lo?\p"
+	.string "Posso oferecer esta Mega Stone\n"
+	.string "que ganhei do Prof. Oak.$"
 
 MrPokemonHouse_Text_Disappointed:
-	.string "That's disappointing.\n"
-	.string "That happens to be very rare.$"
+	.string "Que pena.\n"
+	.string "Esse item é muito raro.$"
 
 MrPokemonHouse_Text_ExpShare:
-	.string "I also have a special item\n"
-	.string "for you.$"
+	.string "Também tenho um item especial\n"
+	.string "para você.$"
 
 MrPokemonHouse_Text_ForeignMagazines:
-	.string "It's packed with foreign\n"
-	.string "magazines.\p"
-	.string "Can't even read their titles…$"
+	.string "Está cheia de revistas\n"
+	.string "estrangeiras.\p"
+	.string "Não consigo nem ler os títulos…$"
 
 MrPokemonHouse_Text_BrokenComputer:
-	.string "It's a big computer.\n"
-	.string "Hmm. It's broken.$"
+	.string "É um computador grande.\n"
+	.string "Hmm. Está quebrado.$"
 
 MrPokemonHouse_Text_StrangeCoins:
-	.string "A whole pile of strange coins!\p"
-	.string "Maybe they're from another\n"
-	.string "country…$"
+	.string "Uma pilha de moedas estranhas!\p"
+	.string "Talvez sejam de outro\n"
+	.string "país…$"
 
 MrPokemonHouse_Text_GotExpShare:
-	.string "{PLAYER} received Eviolite!$"
+	.string "{PLAYER} recebeu Eviolite!$"
