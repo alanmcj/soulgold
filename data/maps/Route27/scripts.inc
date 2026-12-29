@@ -71,77 +71,77 @@ Route27_EventScript_TohjoFallsSign::
     end
 
 Route27_Text_FisherHey:
-    .string "Hey!$"
+    .string "Ei!$"
 
 Route27_Text_FisherMessage:
-    .string "Do you know what you just did?\p"
-    .string "You've taken your first step into\n"
+    .string "Você sabe o que acabou de fazer?\p"
+    .string "Você deu seu primeiro passo em\n"
     .string "Kanto.\p"
-    .string "Check your Pokégear Map and see.$"
+    .string "Confira o Mapa do seu Pokégear.$"
 
 Route27_Text_CooltrainermBlakeSeen:
-    .string "You look pretty strong.\n"
-    .string "Let me battle you!$"
+    .string "Você parece bem forte.\n"
+    .string "Deixe-me enfrentar você!$"
 
 Route27_Text_CooltrainermBlakeBeaten:
-    .string "Yow!$"
+    .string "Ai!$"
 
 Route27_Text_CooltrainermBlakeAfter:
-    .string "If you prevail on this harsh trek,\p"
-    .string "the truth will be revealed!\p"
-    .string "Heh, sorry, I just wanted to say\n"
-    .string "something cool.$"
+    .string "Se você enfrentar esta trilha difícil,\p"
+    .string "a verdade será revelada!\p"
+    .string "Ah, desculpe, só queria dizer\n"
+    .string "algo legal.$"
 
 Route27_Text_CooltrainermBrianSeen:
-    .string "Hm? You're good, aren't you?$"
+    .string "Hm? Você é bom, não é?$"
 
 Route27_Text_CooltrainermBrianBeaten:
-    .string "Just as I thought!$"
+    .string "Era o que eu pensava!$"
 
 Route27_Text_CooltrainermBrianAfter:
-    .string "A good trainer can recognize other\n"
-    .string "good trainers.$"
+    .string "Um bom treinador reconhece outros\n"
+    .string "bons treinadores.$"
 
 Route27_Text_CooltrainerfReenaSeen:
-    .string "You shouldn't underestimate the\n"
-    .string "wild Pokémon in these parts.$"
+    .string "Você não deve subestimar os\n"
+    .string "Pokémon selvagens por aqui.$"
 
 Route27_Text_CooltrainerfReenaBeaten:
-    .string "Oh! You're much too strong!$"
+    .string "Oh! Você é forte demais!$"
 
 Route27_Text_CooltrainerfReenaAfter:
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+    .string "Você é só criança, mas também não\n"
+    .string "deve ser subestimado.$"
 
 Route27_Text_CooltrainerfMeganSeen:
-    .string "It's rare to see anyone come here.\p"
-    .string "Are you training on your own?$"
+    .string "É raro ver alguém vir até aqui.\p"
+    .string "Está treinando sozinho?$"
 
 Route27_Text_CooltrainerfMeganBeaten:
-    .string "Oh! You're really strong!$"
+    .string "Oh! Você é muito forte!$"
 
 Route27_Text_CooltrainerfMeganAfter:
-    .string "I'm checking out pre- and post-\n"
-    .string "evolution Pokémon.\p"
-    .string "Evolution really does make\n"
-    .string "Pokémon stronger.\p"
-    .string "But evolved forms also learn\n"
-    .string "moves later on.$"
+    .string "Estou estudando Pokémon antes e\n"
+    .string "depois da evolução.\p"
+    .string "A evolução realmente faz\n"
+    .string "os Pokémon ficarem mais fortes.\p"
+    .string "Mas as formas evoluídas também\n"
+    .string "aprendem golpes mais tarde.$"
 
 Route27_Text_PsychicGilbertSeen:
-    .string "Don't say a thing!\p"
-    .string "Let me guess what you're thinking.\p"
+    .string "Não diga nada!\p"
+    .string "Deixe eu adivinhar seu pensamento.\p"
     .string "Mmmmmmm…\p"
-    .string "I got it! You're on the Pokémon\n"
-    .string "League challenge!$"
+    .string "Já sei! Você está no desafio da\n"
+    .string "Liga Pokémon!$"
 
 Route27_Text_PsychicGilbertBeaten:
-    .string "You're too much!$"
+    .string "Você é demais!$"
 
 Route27_Text_PsychicGilbertAfter:
-    .string "With your skills, you'll do well at\n"
-    .string "the League.\p"
-    .string "That's what my premonition says.$"
+    .string "Com suas habilidades, você vai bem\n"
+    .string "na Liga.\p"
+    .string "É o que minha premonição diz.$"
 
 Route27_Text_BirdKeeperJoseSeen:
     .string "Tweet! Tweet! Tetweet!$"
@@ -150,24 +150,24 @@ Route27_Text_BirdKeeperJoseBeaten:
     .string "Tweet!$"
 
 Route27_Text_BirdKeeperJoseAfter:
-    .string "Bird Keepers like me mimic bird\n"
-    .string "whistles to command Pokémon.$"
+    .string "Tratadores como eu imitam o assobio\n"
+    .string "dos pássaros para comandar Pokémon.$"
 
 TohjoFalls_Text_Sign:
     .string "Tohjo Falls\p"
-    .string "The road to the Indigo Plateau!$"
+    .string "A estrada para o Platô Índigo!$"
 
 Route27_Text_FisherScottSeen:
-    .string "I'm feeling great today!\p"
-    .string "I feel like I could boot even the\n"
-    .string "League Champ!$"
+    .string "Estou me sentindo ótimo hoje!\p"
+    .string "Sinto que poderia derrotar até o\n"
+    .string "Campeão da Liga!$"
 
 Route27_Text_FisherScottBeaten:
-    .string "No! Not in this battle!$"
+    .string "Não! Não nesta batalha!$"
 
 Route27_Text_FisherScottAfter:
-    .string "Just like in fish-ing, it's all over\n"
-    .string "in Pokémon if you give up.$"
+    .string "Assim como na pesca, tudo acaba\n"
+    .string "em Pokémon se você desistir.$"
 
 Route27_RouteExpert::
 	lock
@@ -259,30 +259,30 @@ Route27_RouteExpert_28:
 
 
 Route27_RouteExpert_Text_0:
-	.string "Choice items lock you into one move,\n"
-	.string "but they offset that cost with a\l"
-	.string "big boost to your battling power.$"
+	.string "Itens Choice prendem você a um golpe,\n"
+	.string "mas compensam esse custo com um\l"
+	.string "grande aumento no poder de batalha.$"
 
 Route27_RouteExpert_Text_1:
-	.string "The final stretch before the mighty\n"
-	.string "Elite Four extends before you now.\p"
-	.string "Here you will only find the most\n"
-	.string "skilled trainers in Johto who\l"
-	.string "aspire to take on the challenge.\p"
-	.string "If you can overcome them all, find\n"
-	.string "me again and I shall test you one\l"
-	.string "last time.$"
+	.string "A reta final antes da poderosa\n"
+	.string "Elite Four se estende à sua frente.\p"
+	.string "Aqui só há os treinadores mais\n"
+	.string "habilidosos de Johto que\l"
+	.string "querem enfrentar o desafio.\p"
+	.string "Se vencer todos eles, me procure\n"
+	.string "de novo e testarei você uma\l"
+	.string "última vez.$"
 
 Route27_RouteExpert_Text_2:
-	.string "You cut through every challenge\n"
-	.string "on this long road. Now show me\l"
-	.string "if you really are worthy for the\l"
+	.string "Você atravessou todos os desafios\n"
+	.string "desta longa estrada. Agora mostre\l"
+	.string "se é mesmo digno da\l"
 	.string "Elite Four!$"
 
 Route27_RouteExpert_Text_3:
-	.string "Nothing can stand against you now.$"
+	.string "Nada pode resistir a você agora.$"
 
 Route27_RouteExpert_Text_4:
-	.string "A perfect choice, backed by real\n"
-	.string "conviction. Take this and let it\l"
-	.string "amplify your strongest attacks.$"
+	.string "Uma escolha perfeita, com verdadeira\n"
+	.string "convicção. Leve isto e deixe que\l"
+	.string "ele amplie seus golpes mais fortes.$"
