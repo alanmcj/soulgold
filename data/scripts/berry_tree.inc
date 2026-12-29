@@ -257,91 +257,91 @@ BerryTree_EventScript_PlantBerry::
 	return
 
 BerryTree_Text_ItsSoftLoamySoil:
-	.string "It's soft, loamy soil.$"
+	.string "É terra macia e fofa.$"
 
 BerryTree_Text_WantToPlant:
-	.string "It's soft, loamy soil.\n"
-	.string "Want to plant a Berry?$"
+	.string "É terra macia e fofa.\n"
+	.string "Quer plantar uma Berry?$"
 
 BerryTree_Text_PlantedOneBerry:
-	.string "{PLAYER} planted one {STR_VAR_1} in\n"
-	.string "the soft, loamy soil.$"
+	.string "{PLAYER} plantou {STR_VAR_1}\n"
+	.string "na terra macia e fofa.$"
 
 BerryTree_Text_BerryGrowthStage1:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "This is where you planted the\n{STR_VAR_1}!$"
+	.string "Aqui você plantou\n{STR_VAR_1}!$"
 .else
-	.string "One {STR_VAR_1} was planted here.$"
+	.string "Uma {STR_VAR_1} foi plantada aqui.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage2:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1} is sprouting!$"
+	.string "A {STR_VAR_1} está brotando!$"
 .else
-	.string "{STR_VAR_1} has sprouted.$"
+	.string "A {STR_VAR_1} brotou.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage3:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1}'s seedling is growing well!$"
+	.string "A muda da {STR_VAR_1}\\nestá crescendo bem!$"
 .else
-	.string "This {STR_VAR_1} plant is growing taller.$"
+	.string "A planta de {STR_VAR_1}\\nestá crescendo.$"
 .endif
 
 BerryTree_Text_BerryGrowthStageTrunk:
-	.string "The {STR_VAR_1}'s trunk is getting bigger!$"
+	.string "O tronco da {STR_VAR_1}\\nestá crescendo!$"
 
 BerryTree_Text_BerryGrowthStageBudding:
-	.string "The {STR_VAR_1} tree has buds!$"
+	.string "A árvore de {STR_VAR_1}\\nestá com botões!$"
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1} tree is in bloom!$"
+	.string "A árvore de {STR_VAR_1}\\nestá florida!$"
 .else
-	.string "These {STR_VAR_1} flowers are blooming\n"
+	.string "As flores de {STR_VAR_1}\nestão"
 	.string "{STR_VAR_2}.$"
 .endif
 
 BerryTree_Text_CareAdverbGreat:
-	.string "very beautifully$"
+	.string "lindas$"
 
 BerryTree_Text_CareAdverbPoor:
-	.string "cutely$"
+	.string "fofas$"
 
 BerryTree_Text_CareAdverbGood:
-	.string "prettily$"
+	.string "bonitas$"
 
 BerryTree_Text_WantToPick:
-	.string "You found {STR_VAR_2} {STR_VAR_1}!\p"
-	.string "Do you want to pick the\n"
+	.string "Você achou {STR_VAR_2} {STR_VAR_1}!\p"
+	.string "Quer colher a\n"
 	.string "{STR_VAR_1}?$"
 
 BerryTree_Text_PickedTheBerry:
-	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}.$"
+	.string "{PLAYER} colheu {STR_VAR_2} {STR_VAR_1}.$"
 
 BerryTree_Text_PutAwayBerry:
-	.string "{PLAYER} put away the {STR_VAR_1}\n"
-	.string "in the Bag's Berries Pocket.\p"
-	.string "The soil returned to its soft and\n"
-	.string "loamy state.$"
+	.string "{PLAYER} guardou {STR_VAR_1}\n"
+	.string "no bolso Berries da Bolsa.\p"
+	.string "O solo voltou a ficar macio\n"
+	.string "e fofo.$"
 
 BerryTree_Text_BerryPocketFull:
-	.string "The Bag's Berries Pocket is full.\p"
-	.string "The {STR_VAR_1} couldn't be taken.$"
+	.string "O bolso Berries está cheio.\p"
+	.string "{STR_VAR_1} não pôde ser pega.$"
 
 BerryTree_Text_BerryLeftUnpicked:
-	.string "{PLAYER} left the {STR_VAR_1}\n"
-	.string "unpicked.$"
+	.string "{PLAYER} deixou {STR_VAR_1}\n"
+	.string "sem colher.$"
 
 BerryTree_Text_WantToWater:
-	.string "Want to water the {STR_VAR_1} with the\n"
-	.string "Squirtbottle?$"
+	.string "Quer regar a {STR_VAR_1} com o\n"
+	.string "Borrifador?$"
 
 BerryTree_Text_WateredTheBerry:
-	.string "{PLAYER} watered the {STR_VAR_1}.$"
+	.string "{PLAYER} regou a {STR_VAR_1}.$"
 
 BerryTree_Text_PlantIsDelighted:
-	.string "The plant seems to be delighted.$"
+	.string "A planta parece muito feliz.$"
 
 BerryTree_Text_ExclamationPoint:
 	.string "!$"
@@ -381,29 +381,29 @@ BerryTree_EventScript_PickBerry_Mutation::
 	end
 
 BerryTree_Text_WantToPick_Mutation:
-	.string "You found {STR_VAR_2} {STR_VAR_1}\n"
-	.string "and 1 {STR_VAR_3}!\p"
-	.string "Do you want to pick them?$"
+	.string "Você achou {STR_VAR_2} {STR_VAR_1}\n"
+	.string "e 1 {STR_VAR_3}!\p"
+	.string "Quer colher as duas?$"
 
 BerryTree_Text_BerryLeftUnpicked_Mutation:
-	.string "{PLAYER} left the {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3} unpicked.$"
+	.string "{PLAYER} deixou {STR_VAR_1}\n"
+	.string "e a {STR_VAR_3} sem colher.$"
 
 BerryTree_Text_BerryPocketFull_Mutation:
-	.string "The Bag's Berries Pocket is full.\p"
-	.string "The {STR_VAR_1} and the\n"
-	.string "{STR_VAR_3} couldn't be taken.$"
+	.string "O bolso Berries está cheio.\p"
+	.string "A {STR_VAR_1} e a\n"
+	.string "{STR_VAR_3} não puderam ser pegas.$"
 
 BerryTree_Text_PickedTheBerry_Mutation:
-	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3}.$"
+	.string "{PLAYER} colheu {STR_VAR_2} {STR_VAR_1}\n"
+	.string "e a {STR_VAR_3}.$"
 
 BerryTree_Text_PutAwayBerry_Mutation:
-	.string "{PLAYER} put away the {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3} in the Bag's\l"
-	.string "Berries Pocket.\p"
-	.string "The soil returned to its soft and\n"
-	.string "loamy state.$"
+	.string "{PLAYER} guardou {STR_VAR_1}\n"
+	.string "e a {STR_VAR_3} no bolso\l"
+	.string "Berries da Bolsa.\p"
+	.string "O solo voltou a ficar macio\n"
+	.string "e fofo.$"
 .endif
 
 .if OW_BERRY_MULCH_USAGE == TRUE
@@ -415,12 +415,12 @@ BerryTree_EventScript_UseMulch::
 	return
 
 BerryTree_Text_WantToMulch:
-	.string "It's soft, loamy soil.\n"
-	.string "Put down some fertilizer?$"
+	.string "É terra macia e fofa.\n"
+	.string "Colocar fertilizante?$"
 
 BerryTree_Text_ScatteredMulch:
-	.string "{PLAYER} scattered the {STR_VAR_1}\n"
-	.string "on the soft, loamy soil.$"
+	.string "{PLAYER} espalhou {STR_VAR_1}\n"
+	.string "na terra macia e fofa.$"
 .endif
 
 .if OW_BERRY_WEEDS == TRUE
@@ -442,11 +442,11 @@ BerryTree_EventScript_PullOutWeed::
 	return
 
 BerryTree_Text_WeedIsGrowing:
-	.string "A weed is growing here.\n"
-	.string "Do you want to pull it out?$"
+	.string "Está nascendo mato aqui.\n"
+	.string "Quer arrancar?$"
 
 BerryTree_Text_PulledOutTheWeed:
-	.string "{PLAYER} pulled out the weed!$"
+	.string "{PLAYER} arrancou o mato!$"
 .endif
 
 .if OW_BERRY_PESTS == TRUE
@@ -463,5 +463,5 @@ BerryTree_EventScript_EncounterPests::
 	return
 
 BerryTree_Text_APokemonAppeared:
-	.string "A Pokémon appeared!$"
+	.string "Um Pokémon apareceu!$"
 .endif
