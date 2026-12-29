@@ -229,55 +229,55 @@ NewBarkTown_Movement_FaceDown:
 	step_end
 
 NewBarkTown_Text_LabSign:
-	.string "Prof. Elm's Lab$"
+	.string "Laboratório do Prof. Elm$"
 
 NewBarkTown_Text_Door:
-	.string "The door is locked.$"
+	.string "A porta está trancada.$"
 
 NewBarkTown_Text_Wooper:
 	.string "Wooper: Woooooop.$"
 
 NewBarkTown_Text_FatManState2:
-	.string "Wow, your Pokégear is impressive!\n"
-	.string "Did your mom get it for you?$"
+	.string "Uau, seu Pokégear é impressionante!\n"
+	.string "Sua mãe deu para você?$"
 
 NewBarkTown_Text_FatManState3:
-	.string "Yo, {PLAYER}!\p"
-	.string "I hear Prof. Elm discovered\n"
-	.string "some new Pokémon.$"
+	.string "Ei, {PLAYER}!\p"
+	.string "Ouvi dizer que o Prof. Elm descobriu\n"
+	.string "alguns Pokémon novos.$"
 
 NewBarkTown_Text_LassState2:
-	.string "Wait, {PLAYER}!\p"
-	.string "It's dangerous to go out\n"
-	.string "without a Pokémon!\p"
-	.string "Wild Pokémon jump out of the grass\n"
-	.string "on the way to the next town.$"
+	.string "Espere, {PLAYER}!\p"
+	.string "É perigoso sair\n"
+	.string "sem um Pokémon!\p"
+	.string "Pokémon selvagens saltam da grama\n"
+	.string "no caminho para a próxima cidade.$"
 
 NewBarkTown_Text_LassState3:
-	.string "Oh! Your Pokémon is adorable!\n"
-	.string "I wish I had one!$"
+	.string "Ah! Seu Pokémon é adorável!\n"
+	.string "Queria ter um!$"
 
 NewBarkTown_Text_LassState4:
-	.string "Hi, {PLAYER}! Leaving again?\p"
-	.string "You should tell your mom if\n"
-	.string "you are leaving.$"
+	.string "Oi, {PLAYER}! Está saindo de novo?\p"
+	.string "Você deveria avisar sua mãe se\n"
+	.string "for sair.$"
 
 NewBarkTown_Text_LassState5:
-	.string "Call your mom on your Pokégear\n"
-	.string "to let her know how you're doing.$\p"
+	.string "Ligue para sua mãe pelo Pokégear\n"
+	.string "para contar como você está.$\p"
 
 NewBarkTown_Text_Silver1:
 	.string ". . .\p"
-	.string "So this is the famous Elm\n"
-	.string "Pokémon Lab…$"
+	.string "Então este é o famoso\n"
+	.string "Laboratório Pokémon do Elm…$"
 
 NewBarkTown_Text_Silver2:
-	.string "…What are you staring at?$"
+	.string "…O que está olhando?$"
 
 NewBarkTown_Text_Sign:
 	.string "New Bark Town\p"
-	.string "The Town Where the Winds of\n"
-	.string "a New Beginning Blow$"
+	.string "A Cidade Onde os Ventos de\n"
+	.string "um Novo Começo Sopram$"
 
 NewBarkTown_EventScript_PlayersHouseMailbox::
 	msgbox NewBarkTown_Text_PlayersHouse, MSGBOX_SIGN
@@ -288,10 +288,10 @@ NewBarkTown_EventScript_ElmsHouseMailbox::
 	end
 
 NewBarkTown_Text_PlayersHouse:
-	.string "{PLAYER}'s House$"
+	.string "Casa de {PLAYER}$"
 
 NewBarkTown_Text_ElmsHouse:
-	.string "Prof. Elm's House$"
+	.string "Casa do Prof. Elm$"
 
 NewBarkTown_EventScript_RivalIntro::
 	lock
@@ -538,52 +538,52 @@ NewBarkTown_EventScript_RivalBattle_Text_0:
 	.string "{PLAYER}!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_1:
-	.string "So you picked...\n"
-	.string "a {STR_VAR_1}!$"
+	.string "Então você escolheu…\n"
+	.string "um {STR_VAR_1}!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_2:
-	.string "That's a cute Pokémon you have!$"
+	.string "Que Pokémon fofo você tem!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_3:
-	.string "When you walk with it, it'll become\n"
-	.string "more friendly!$"
+	.string "Quando você andar com ele, ele ficará\n"
+	.string "mais amigável!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_4:
-	.string "You should turn around and talk to it\n"
-	.string "sometimes, too.$"
+	.string "Você deveria se virar e conversar\n"
+	.string "com ele de vez em quando também.$"
 
 NewBarkTown_EventScript_RivalBattle_Text_5:
-	.string "Hey, why don't we have a battle?\n"
-	.string "That's what trainers usually do when\l"
-	.string "they meet!$"
+	.string "Ei, por que não lutamos?\n"
+	.string "É o que treinadores costumam fazer\l"
+	.string "quando se encontram!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_6:
-	.string "You did really well, {PLAYER}!$"
+	.string "Você foi muito bem, {PLAYER}!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_7:
-	.string "That was really fun, and both of our\n"
-	.string "Pokémon did their best!$"
+	.string "Foi muito divertido, e os dois\n"
+	.string "Pokémon deram o melhor de si!$"
 
 NewBarkTown_EventScript_RivalBattle_Text_8:
-	.string "You got a task from Elm right?\n"
-	.string "I'll leave you to it then.\l"
-	.string "See ya!$"
+	.string "Você tem uma tarefa do Elm, né?\n"
+	.string "Vou deixar você com ela, então.\l"
+	.string "Até logo!$"
 
 RivalsMailbox_Text_0:
-	.string "Crystal's house$"
+	.string "Casa de Crystal$"
 
 RivalsMailbox_Text_1:
-	.string "Gold's house$"
+	.string "Casa de Gold$"
 
 NewBarkTown_EventScript_ArcherArcadeCall_Text_0:
-	.string "???: Greetings, {PLAYER}.\p"
-	.string "This is Archer speaking.\p"
-	.string "Archer: I've heard of your victory\n"
-	.string "in the League and would like to \l"
-	.string "offer you an invitation to our \l"
-	.string "newly opened Rocket Arcade.\p"
-	.string "If you are interested in gambling\n"
-	.string "your way to the top, come visit us\l"
-	.string "in the Goldenrod Underground.\p"
-	.string "I assure you no tricks or traps are\n"
-	.string "planned for you this time.$"
+	.string "???: Saudações, {PLAYER}.\p"
+	.string "Aqui é o Archer.\p"
+	.string "Archer: Soube da sua vitória\n"
+	.string "na Liga e gostaria de lhe fazer\l"
+	.string "um convite para nosso novo\l"
+	.string "Rocket Arcade.\p"
+	.string "Se você se interessa por apostas\n"
+	.string "para chegar ao topo, venha nos\l"
+	.string "visitar no Goldenrod Underground.\p"
+	.string "Garanto que não há truques nem\n"
+	.string "armadilhas planejadas desta vez.$"

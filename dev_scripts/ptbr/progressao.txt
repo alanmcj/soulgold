@@ -1,0 +1,59 @@
+# Ordem de progressão da história de Johto (início do jogo -> frente).
+# Regra do projeto: a tradução segue esta ordem. Um mapa só deve ficar em inglês
+# se o jogador ainda não tem como chegar a ele. Traduções feitas fora de ordem
+# (ex.: Route27, Mossdeep, Battle Frontier) são válidas, mas não contam como
+# progresso: o próximo lote é sempre o primeiro pendente desta lista.
+#
+# Uma linha por mapa (nome da pasta em data/maps). Linhas com # são comentários.
+# Capítulo 1 — início: a casa do jogador e New Bark Town (o jogo começa aqui).
+NewBarkTown_PlayersHouse_1F
+NewBarkTown_PlayersHouse_2F
+NewBarkTown
+NewBarkTown_House1
+NewBarkTown_House2
+NewBarkTown_House3
+NewBarkTown_Lab
+# Capítulo 2 — Rota 29 e Cherrygrove.
+Route29
+CherrygroveCity
+CherrygroveCity_House1
+CherrygroveCity_House2
+CherrygroveCity_House3
+CherrygroveCity_Mart
+CherrygroveCity_PokemonCenter
+# Capítulo 3 — Rota 30 e Rota 31 (ida a Violet City).
+Route30
+Route30_House
+Route30_MrPokemonsHouse
+Route31
+Gate_Route31_VioletCity
+# Capítulo 4 — Violet City (Falkner) e Sprout Tower.
+VioletCity
+VioletCity_House1
+VioletCity_House2
+VioletCity_Mart
+VioletCity_PokemonCenter
+VioletCity_TrainerSchool
+VioletCity_Gym
+SproutTower_1F
+SproutTower_2F
+SproutTower_3F
+SproutTower_Basement
+# Capítulo 5 — Rota 32, Union Cave e Rota 33.
+Route32
+Route32_PokemonCenter
+UnionCave_1F
+UnionCave_B1F
+UnionCave_B2F
+Route33
+# Capítulo 6 — Azalea Town (Bugsy) e Kurt.
+AzaleaTown
+AzaleaTown_House1
+AzaleaTown_House2
+AzaleaTown_Mart
+AzaleaTown_PokemonCenter
+AzaleaTown_KurtsHouse
+AzaleaTown_Gym
+# Capítulo 7 — Ilex Forest e Rota 34 (a caminho de Goldenrod).
+IlexForest
+Route34
