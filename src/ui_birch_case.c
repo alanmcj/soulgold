@@ -778,9 +778,9 @@ static void BirchCase_InitWindows(void)
 //
 //  Text Printing Function
 //
-static const u8 sText_ChooseMon[] = _("Release a Pokémon!");
-static const u8 sText_AreYouSure[] = _("Are you sure?    {A_BUTTON} Yes  {B_BUTTON} No");
-static const u8 sText_RecievedMon[] = _("Give your Pokémon a Nickname?   {A_BUTTON} Yes  {B_BUTTON} No");
+static const u8 sText_ChooseMon[] = _("Solte um Pokémon!");
+static const u8 sText_AreYouSure[] = _("Tem certeza?    {A_BUTTON} Sim  {B_BUTTON} Não");
+static const u8 sText_RecievedMon[] = _("Dar apelido ao Pokémon?   {A_BUTTON} Sim  {B_BUTTON} Não");
 static void PrintTextToBottomBar(u8 textId)
 {
     u8 speciesNameArray[16];

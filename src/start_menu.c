@@ -204,7 +204,7 @@ static const u8 sText_MenuDebug[] = _("Debug");
 static const u8 sText_MenuPokegear[] = _("Pokégear");
 static const u8 sText_MenuDocs[] = _("Docs");
 
-static const u8 sText_NewMenu[] = _("My Menu");
+static const u8 sText_NewMenu[] = _("Meu Menu");
 static const struct MenuAction sStartMenuItems[] =
 {
     [MENU_ACTION_POKEDEX]         = {gText_MenuPokedex, {.u8_void = StartMenuPokedexCallback}},

@@ -271,26 +271,26 @@ static const u32 sOakSpeechOakGfx[] = INCBIN_U32("graphics/oak_speech/oak/pic.8b
 #define NEW_GAME_SPEECH_FADE_DELAY 4
 #define NEW_GAME_SPEECH_SCENE_PAUSE 24
 #define NEW_GAME_SPEECH_GENDER_DIM 8
-static const u8 gText_SaveFileCorrupted[] = _("The save file is corrupted. The\nprevious save file will be loaded.");
-static const u8 gText_SaveFileErased[] = _("The save file has been erased\ndue to corruption or damage.");
+static const u8 gText_SaveFileCorrupted[] = _("O arquivo de save está\ncorrompido. O save anterior\nserá carregado.");
+static const u8 gText_SaveFileErased[] = _("O save foi apagado por\ncorrupção ou dano.");
 static const u8 gJPText_No1MSubCircuit[] = _("1Mサブきばんが ささっていません！");
-static const u8 gText_BatteryRunDry[] = _("The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.");
+static const u8 gText_BatteryRunDry[] = _("A bateria interna secou.\nO jogo pode ser jogado.\pMas eventos de relógio não\nacontecerão mais.");
 
-static const u8 gText_MainMenuNewGame[] = _("New Game");
-static const u8 gText_MainMenuContinue[] = _("Continue");
-static const u8 gText_MainMenuOption[] = _("Option");
+static const u8 gText_MainMenuNewGame[] = _("Novo Jogo");
+static const u8 gText_MainMenuContinue[] = _("Continuar");
+static const u8 gText_MainMenuOption[] = _("Opções");
 static const u8 gText_MainMenuVersion[] = _(DISPLAY_VERSION);
 static const u8 gText_MainMenuMysteryGift[] = _("MYSTERY GIFT");
 static const u8 gText_MainMenuMysteryGift2[] = _("MYSTERY GIFT");
 static const u8 gText_MainMenuMysteryEvents[] = _("MYSTERY EVENTS");
-static const u8 gText_WirelessNotConnected[] = _("The Wireless Adapter is not\nconnected.");
-static const u8 gText_MysteryGiftCantUse[] = _("MYSTERY GIFT can't be used while\nthe Wireless Adapter is attached.");
-static const u8 gText_MysteryEventsCantUse[] = _("MYSTERY EVENTS can't be used while\nthe Wireless Adapter is attached.");
+static const u8 gText_WirelessNotConnected[] = _("O Adaptador Wireless não\nestá conectado.");
+static const u8 gText_MysteryGiftCantUse[] = _("PRESENTE MIST. não pode ser\nusado com o Adaptador\nWireless conectado.");
+static const u8 gText_MysteryEventsCantUse[] = _("EVENTOS MIST. não podem ser\nusados com o Adaptador\nWireless conectado.");
 
-static const u8 gText_ContinueMenuPlayer[] = _("Player");
-static const u8 gText_ContinueMenuTime[] = _("Time");
+static const u8 gText_ContinueMenuPlayer[] = _("Jogador");
+static const u8 gText_ContinueMenuTime[] = _("Tempo");
 static const u8 gText_ContinueMenuPokedex[] = _("Pokédex");
-static const u8 gText_ContinueMenuBadges[] = _("Badges");
+static const u8 gText_ContinueMenuBadges[] = _("Insígnias");
 
 #define MENU_LEFT 2
 #define MENU_TOP_WIN0 1
