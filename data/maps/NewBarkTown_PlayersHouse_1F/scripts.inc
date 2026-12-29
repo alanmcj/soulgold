@@ -181,11 +181,11 @@ NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
 	.string "Ah, e não se esqueça do seu\n"
-	.string "Running Shoes!$"
+	.string "Tênis de Corrida!$"
 
 NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} trocou de tênis com os\n"
-	.string "Running Shoes.$"
+	.string "{PLAYER} trocou o seu tênis\n"
+	.string "pelo Tênis de Corrida.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes:
 	.string "Mamãe: Você vai chegar em qualquer\n"
