@@ -11,10 +11,10 @@ Gate_MahoganyTown_Route43_EventScript_CopAfter::
 	end
 
 Route43MahoganyGate_Text_Officer:
-    .string "Only people headed up to Lake Of\n"
-    .string "Rage have been through here lately.$"
+    .string "Ultimamente só passam por aqui\n"
+    .string "quem vai ao Lake of Rage.$"
 
 Route43MahoganyGate_Text_Officer_RocketsCleared:
-    .string "Nobody goes up to Lake Of Rage\n"
-    .string "these days.$"
+    .string "Hoje em dia ninguém vai ao\n"
+    .string "Lake of Rage.$"
 

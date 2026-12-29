@@ -20,12 +20,12 @@ Route34IlexForestGate_EventScript_Butterfree::
 	end
 
 Route34IlexForestGate_Text_Lass:
-	.string "Did you see the shrine honoring\n"
-	.string "the protector?\p"
-	.string "It watches over the Forest from\n"
-	.string "across time.\p"
-	.string "I think that it must be a\n"
-	.string "Grass-type Pokémon.$"
+	.string "Você viu o altar em honra\n"
+	.string "ao protetor?\p"
+	.string "Ele vigia a Floresta através\n"
+	.string "do tempo.\p"
+	.string "Eu acho que deve ser um\n"
+	.string "Pokémon de Planta.$"
 
 Route34IlexForestGate_Text_Butterfree:
 	.string "Butterfree: Freeh!$"

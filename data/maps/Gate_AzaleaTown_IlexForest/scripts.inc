@@ -18,11 +18,11 @@ Gate_AzaleaTown_IlexForest_EventScript_Granny::
 	end
 
 Gate_AzaleaTown_IlexForest_Text_Officer:
-	.string "Ilex Forest is big.\n"
-	.string "Be careful!\n"
-	.string "Don't get lost.$"
+	.string "A Floresta Ilex é grande.\n"
+	.string "Tome cuidado!\n"
+	.string "Não se perca.$"
 
 Gate_AzaleaTown_IlexForest_Text_Granny:
-	.string "The Forest is watched\n"
-	.string "over by its protector.\p"
-	.string "Stay out of mischief!$"
+	.string "A Floresta é vigiada\n"
+	.string "pelo seu protetor.\p"
+	.string "Não faça travessuras!$"
