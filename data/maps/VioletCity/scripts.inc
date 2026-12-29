@@ -392,70 +392,70 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_LiquidJustice:
-	.string "Look around!\p"
-	.string "It's easy to see what Pokémon\n"
-	.string "you can catch in an area without\l"
-	.string "having to run around in tall\l"
-	.string "grass all day!$"
+	.string "Olhe em volta!\p"
+	.string "Dá para ver fácil quais Pokémon\n"
+	.string "você pode capturar em uma área sem\l"
+	.string "ficar correndo na grama alta o dia\l"
+	.string "todo!$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner:
-	.string "Hello!\n"
-	.string "You are trainer?\p"
-	.string "Battle Gym Leader,\n"
-	.string "win you did?$"
+	.string "Olá!\n"
+	.string "Você é treinador?\p"
+	.string "Venceu o Líder de Ginásio,\n"
+	.string "não foi?$"
 
 VioletCity_Text_VeryNiceIndeed:
 	.string "Ooh, la la!\n"
-	.string "Very indeed nice!$"
+	.string "Muito, muito bom mesmo!$"
 
 VioletCity_Text_FollowEarl:
-	.string "Is that so? Then study shall\n"
-	.string "you! Follow me!$"
+	.string "É mesmo? Então vamos estudar!\n"
+	.string "Me siga!$"
 
 VioletCity_Text_HereTeacherIAm:
-	.string "Here, teacher I am.\n"
-	.string "Good it is you study here!$"
+	.string "Aqui, professor eu sou.\n"
+	.string "Bom que você estuda aqui!$"
 
 VioletCity_Text_Lass:
-	.string "Ghosts are rumored to appear\n"
-	.string "in Sprout Tower.\p"
-	.string "They say that Ghost-type\n"
-	.string "moves can bypass the defenses\p"
-	.string "of tough Pokémon like Onix\n"
-	.string "and Geodude.$"
+	.string "Dizem que Fantasmas aparecem\n"
+	.string "na Sprout Tower.\p"
+	.string "Dizem que golpes do tipo Fantasma\n"
+	.string "podem ignorar as defesas\p"
+	.string "de Pokémon resistentes como Onix\n"
+	.string "e Geodude.$"
 
 VioletCity_Text_Boy:
-	.string "Hey, you're a Pokémon trainer?\p"
-	.string "If you head to the Academy,\n"
-	.string "you might learn something new!$"
+	.string "Ei, você é treinador Pokémon?\p"
+	.string "Se for à Academia,\n"
+	.string "pode aprender algo novo!$"
 
 VioletCity_Text_Gramps:
-	.string "Falkner, from the Violet\n"
-	.string "Pokémon Gym, is a fine trainer!\p"
-	.string "He inherited his father's gym\n"
-	.string "and has done a great job with\l"
-	.string "it.$"
+	.string "Falkner, do Ginásio de\n"
+	.string "Violet City, é um ótimo treinador!\p"
+	.string "Ele herdou o ginásio do pai\n"
+	.string "e tem feito um ótimo trabalho\l"
+	.string "com ele.$"
 
 VioletCity_Text_Youngster:
-	.string "I saw a wiggly tree up ahead!\p"
-	.string "If you touch it, it squirms\n"
-	.string "and dances! Cool!$"
+	.string "Vi uma árvore ondulante adiante!\p"
+	.string "Se você tocar nela, ela se contorce\n"
+	.string "e dança! Demais!$"
 
 VioletCity_Text_Sign:
 	.string "Violet City\p"
-	.string "The City of Nostalgic Scents$"
+	.string "A Cidade dos Aromas Nostálgicos$"
 
 VioletCity_Text_GymSign:
-	.string "Violet City Pokémon Gym\p"
-	.string "Leader: Falkner, The Elegant\n"
-	.string "Master of Flying Pokémon$"
+	.string "Ginásio Pokémon de Violet City\p"
+	.string "Líder: Falkner, O Elegante\n"
+	.string "Mestre dos Pokémon Voadores$"
 
 VioletCity_Text_SproutTowerSign:
 	.string "Sprout Tower\p"
-	.string "Experience the Way of Pokémon$"
+	.string "Conheça o Caminho Pokémon$"
 
 VioletCity_Text_EarlsAcademySign:
-	.string "Earl's Pokémon Academy$"
+	.string "Academia Pokémon do Earl$"
 
 VioletCity_Text_Pichu:
 	.string "Pichu: Chuuuu!$"
@@ -467,30 +467,30 @@ VioletCity_Text_Rattata:
 	.string "Rattata: Rattataratta!$"
 
 VioletCity_Text_Elm_Call:
-	.string "Elm: Hello, {PLAYER}? We discovered\n"
-	.string "something about the Egg!\p"
-	.string "My assistant is at the Pokémon\n"
-	.string "Center in Violet City.\p"
-	.string "Could you talk to him?$"
+	.string "Elm: Olá, {PLAYER}? Descobrimos algo\n"
+	.string "sobre o Ovo!\p"
+	.string "Meu assistente está no Centro\n"
+	.string "Pokémon de Violet City.\p"
+	.string "Poderia falar com ele?$"
 
 VioletCity_Text_Kimono_Girl1:
-.string "Me oh my...\n"
-.string "That Egg must be...!$"
+.string "Nossa...\n"
+.string "Esse Ovo deve ser...!$"
 
 VioletCity_Text_Kimono_Girl2:
-.string "I see...\p"
-.string "So it was handed from Mr. Pokémon\n"
-.string "to Prof. Elm, then from \l"
-.string "Prof. Elm to you.\p"
-.string "Now I get it...$"
+.string "Entendo...\p"
+.string "Então ele foi passado do Sr. Pokémon\n"
+.string "para o Prof. Elm, e depois do\l"
+.string "Prof. Elm para você.\p"
+.string "Agora eu entendi...$"
 
 VioletCity_Text_Kimono_Girl3:
-.string "That Egg is truly an important Egg.\p"
-.string "Please do take good care of it\n"
-.string "for me. Is that understood?$"
+.string "Este Ovo é realmente importante.\p"
+.string "Por favor, cuide bem dele\n"
+.string "para mim. Entendeu?$"
 
 VioletCity_Text_Kimono_Girl4:
-.string "I am counting on you.$"
+.string "Conto com você.$"
 
 berrytrader_juggler::
 	lock
@@ -589,10 +589,10 @@ DexnavDude::
 
 
 berrytrader_juggler_Text_0:
-	.string "Yah yah! I'm a huge fan of colored\n"
-	.string "shards. Do you have any to trade for\l"
-	.string "me? I will give you three berries for\l"
-	.string "each shard.$"
+	.string "Yah yah! Sou um grande fã de\n"
+	.string "Shards coloridos. Tem algum para\l"
+	.string "trocar comigo? Eu dou três Berries\l"
+	.string "por cada Shard.$"
 
 berrytrader_juggler_Text_1:
 	.string "Red Shard$"
@@ -607,31 +607,31 @@ berrytrader_juggler_Text_4:
 	.string "Green Shard$"
 
 berrytrader_juggler_Text_5:
-	.string "Cancel$"
+	.string "Cancelar$"
 
 berrytrader_juggler_Text_6:
-	.string "I'll give you my berry set A for that\n"
-	.string "one, yah!$"
+	.string "Vou lhe dar meu conjunto de Berries A\n"
+	.string "por essa, yah!$"
 
 berrytrader_juggler_Text_7:
-	.string "You don't seem to have that shard with\n"
-	.string "you.$"
+	.string "Parece que você não tem esse Shard\n"
+	.string "com você.$"
 
 berrytrader_juggler_Text_8:
-	.string "I'll give you my berry set B for that\n"
-	.string "one, yah!$"
+	.string "Vou lhe dar meu conjunto de Berries B\n"
+	.string "por essa, yah!$"
 
 berrytrader_juggler_Text_9:
-	.string "I'll give you my berry set C for that\n"
-	.string "one, yah!$"
+	.string "Vou lhe dar meu conjunto de Berries C\n"
+	.string "por essa, yah!$"
 
 berrytrader_juggler_Text_10:
-	.string "I'll give you my berry set D for that\n"
-	.string "one, yah!$"
+	.string "Vou lhe dar meu conjunto de Berries D\n"
+	.string "por essa, yah!$"
 
 berrytrader_juggler_Text_11:
-	.string "Not interested huh? Shame...$"
+	.string "Não tem interesse? Que pena...$"
 
 DexnavDude_Text_0:
-	.string "If you have a Pokegéar, you should\n"
-	.string "make use of the Dexnav feature in it.$"
+	.string "Se tiver um Pokégear, você deveria\n"
+	.string "usar o recurso Dexnav nele.$"

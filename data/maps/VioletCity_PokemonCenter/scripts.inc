@@ -80,67 +80,67 @@ VioletCity_PokemonCenter_EventScript_Man::
 	end
 
 VioletCity_PokeCenter_Text_ElmsAideFavor:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "Prof. Elm asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the Pokémon Egg?$"
+	.string "{PLAYER}, há quanto tempo.\p"
+	.string "Prof. Elm pediu para eu achar você.\p"
+	.string "Ele tem outro favor a pedir.\p"
+	.string "Você aceitaria o Ovo Pokémon?$"
 
 VioletCity_PokeCenter_Text_ElmsAideNoRoom:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "Prof. Elm asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the Pokémon Egg?\p"
-	.string "Oh, wait... You need to make room\n"
-	.string "in your party first.$"
+	.string "{PLAYER}, há quanto tempo.\p"
+	.string "Prof. Elm pediu para eu achar você.\p"
+	.string "Ele tem outro favor a pedir.\p"
+	.string "Você aceitaria o Ovo Pokémon?\p"
+	.string "Ah, espere... Precisa abrir espaço\n"
+	.string "na sua equipe primeiro.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveEgg:
-	.string "We discovered that a Pokémon won't\n"
-	.string "hatch until it grows in the Egg.\p"
-	.string "It also has to be with other\n"
-	.string "active Pokémon to hatch.\p"
-	.string "{PLAYER}, you're the only person\n"
-	.string "we can rely on.$"
+	.string "Descobrimos que um Pokémon não\n"
+	.string "eclode antes de crescer no Ovo.\p"
+	.string "Ele também precisa estar com outros\n"
+	.string "Pokémon ativos para eclodir.\p"
+	.string "{PLAYER}, você é a única pessoa\n"
+	.string "em quem podemos confiar.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveItem:
-	.string "Oh, and this might help when it hatches.$"
+	.string "Ah, e isto ajuda quando ele eclodir.$"
 
 VioletCity_PokeCenter_Text_ElmsAideFullParty:
-	.string "Oh, no. You can't carry any more\n"
-	.string "Pokémon with you.\p"
-	.string "I'll wait here while you make\n"
-	.string "room for the Egg.$"
+	.string "Ah, não. Você não pode levar mais\n"
+	.string "Pokémon consigo.\p"
+	.string "Vou esperar aqui enquanto você\n"
+	.string "abre espaço para o Ovo.$"
 
 VioletCity_PokeCenter_Text_ElmsAideRefuse:
-	.string "B-but… Prof. Elm asked for you…$"
+	.string "M-mas… O Prof. Elm pediu por você…$"
 
 VioletCity_PokeCenter_Text_FarawayLink:
-	.string "I've been thinking it'd be great\n"
-	.string "to link up and battle with my\n"
-	.string "friends who live far away.$"
+	.string "Tenho pensado em conectar e batalhar\n"
+	.string "com meus amigos que moram\n"
+	.string "bem longe.$"
 
 VioletCity_PokeCenter_Text_MobileAdapter:
-	.string "I just battled a friend in\n"
-	.string "Cianwood over a link.\p"
-	.string "If you connect a Mobile Adapter,\n"
-	.string "you can link with a friend far\n"
-	.string "away.$"
+	.string "Acabei de batalhar com um amigo de\n"
+	.string "Cianwood por conexão.\p"
+	.string "Se conectar um Adaptador Sem Fio,\n"
+	.string "dá para batalhar com um amigo\n"
+	.string "bem longe.$"
 
 VioletCity_PokeCenter_Text_GameboyKid:
-	.string "A guy named Bill made the\n"
-	.string "Pokémon PC storage system.$"
+	.string "Um cara chamado Bill criou o\n"
+	.string "sistema de armazenamento de Pokémon.$"
 
 VioletCity_PokeCenter_Text_Gentleman:
-	.string "It was around three years ago.\p"
-	.string "Team Rocket was up to no good\n"
-	.string "with Pokémon.\p"
-	.string "But justice prevailed--a young\n"
-	.string "kid broke 'em up.$"
+	.string "Foi há uns três anos.\p"
+	.string "A Team Rocket andava aprontando\n"
+	.string "com os Pokémon.\p"
+	.string "Mas a justiça venceu: um garotinho\n"
+	.string "acabou com eles.$"
 
 VioletCity_PokeCenter_Text_Youngster:
-	.string "Pokémon are smart. They won't\n"
-	.string "obey a trainer they don't respect.\p"
-	.string "Without the right Gym Badges,\n"
-	.string "they will just do as they please.$"
+	.string "Pokémon são inteligentes. Eles não\n"
+	.string "obedecem a quem não os respeita.\p"
+	.string "Sem os Distintivos certos,\n"
+	.string "eles fazem o que bem entendem.$"
 
 VioletPCGiveExpJar::
 	msgbox VioletPCGiveExpJar_Text_0
@@ -150,9 +150,9 @@ VioletPCGiveExpJar::
 
 
 VioletPCGiveExpJar_Text_0:
-	.string "You should also take this for raising\n"
-	.string "more Pokémon.$"
+	.string "Leve isto também por criar\n"
+	.string "mais Pokémon.$"
 
 VioletPCGiveExpJar_Text_1:
-	.string "{PLAYER}, you're the only \n"
-	.string "person we can rely on.$"
+	.string "{PLAYER}, você é a única\n"
+	.string "pessoa em quem podemos confiar.$"

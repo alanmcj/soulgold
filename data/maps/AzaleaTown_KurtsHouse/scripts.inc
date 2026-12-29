@@ -351,7 +351,7 @@ AzaleaTown_KurtsHouse_EventScript_KurtGsBall3::
 	release
 	end
 KurtsHouse_Text_BallAnyway:
-	.string "Anyway, can I make you some Balls?$"
+	.string "Enfim, posso fazer Balls para você?$"
 
 AzaleaTown_KurtsHouse_EventScript_OakPhoto::
 	msgbox KurtsHouse_Text_OakPhoto, MSGBOX_SIGN
@@ -401,123 +401,123 @@ AzaleaTown_KurtsHouse_Movement_KurtWalkDown:
 	step_end
 
 KurtsHouse_Text_KurtGetStarted:
-	.string "Kurt: I'll get started right now!$"
+	.string "Kurt: Vou começar agora mesmo!$"
 
 KurtsHouse_Text_KurtMakingBallsMustWait:
-	.string "Hm? Who are you?\p"
-	.string "{PLAYER}, eh? You want me to make\n"
-	.string "some Balls?\p"
-	.string "Sorry, but that'll have to wait.\p"
-	.string "Do you know Team Rocket?\n"
-	.string "Ah, don't worry.\p"
-	.string "I'll tell you anyhow.\p"
-	.string "Team Rocket's an evil gang that\n"
-	.string "uses Pokémon for their dirty work.\p"
-	.string "They're supposed to have disbanded\n"
-	.string "three years ago.\p"
-	.string "Anyway, they're at the Well,\n"
-	.string "cutting off Slowpoketails to sell!\p"
-	.string "So I'm going to go give them a\n"
-	.string "lesson in pain!\p"
-	.string "Hang on, Slowpoke! Old Kurt\n"
-	.string "is on his way!$"
+	.string "Hm? Quem é você?\p"
+	.string "{PLAYER}, hein? Quer que eu faça\n"
+	.string "algumas Balls?\p"
+	.string "Desculpe, mas terá que esperar.\p"
+	.string "Você conhece a Team Rocket?\n"
+	.string "Ah, não se preocupe.\p"
+	.string "Vou te contar mesmo assim.\p"
+	.string "A Team Rocket é uma gangue maligna que\n"
+	.string "usa Pokémon para o trabalho sujo.\p"
+	.string "Supostamente, eles se dissolveram\n"
+	.string "há três anos.\p"
+	.string "Enfim, eles estão no Poço,\n"
+	.string "cortando caudas de Slowpoke à venda!\p"
+	.string "Então vou dar uma lição de dor\n"
+	.string "neles!\p"
+	.string "Aguente firme, Slowpoke! O velho Kurt\n"
+	.string "está a caminho!$"
 
 KurtsHouse_Text_KurtHonoredToMakeBalls:
-	.string "Kurt: Hi, {PLAYER}!\p"
-	.string "You handled yourself like a\n"
-	.string "real hero at the Well.\p"
-	.string "I like your style!\p"
-	.string "I would be honored to make\n"
-	.string "Balls for a trainer like you.\p"
-	.string "This is all I have now, \n"
-	.string "but take it.$"
+	.string "Kurt: Oi, {PLAYER}!\p"
+	.string "Você agiu como um verdadeiro herói\n"
+	.string "no Poço.\p"
+	.string "Gosto do seu estilo!\p"
+	.string "Seria uma honra fazer\n"
+	.string "Balls para um treinador como você.\p"
+	.string "Isto é tudo o que tenho agora, \n"
+	.string "mas pegue.$"
 
 KurtsHouse_Text_KurtBallsFromApricorns:
-	.string "Kurt: I make Balls from Berries.\p"
-	.string "Collect them from trees and bring\n"
-	.string "'em to me in batches of 5.\p"
-	.string "I'll make Balls out of them.$"
+	.string "Kurt: Faço Balls com Berries.\p"
+	.string "Colha-as das árvores e traga\n"
+	.string "para mim em lotes de 5.\p"
+	.string "Eu faço Balls com elas.$"
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn:
-	.string "Kurt: You have 5 Berries for me?\p"
-	.string "Fine! I'll turn them into Balls.$"
+	.string "Kurt: Você tem 5 Berries para mim?\p"
+	.string "Ótimo! Vou transformá-las em Balls.$"
 
 KurtsHouse_Text_KurtThatsALetdown:
-	.string "Kurt: I don't see 5 {STR_VAR_1}s!$"
+	.string "Kurt: Não vejo 5 {STR_VAR_1}!$"
 
 KurtsHouse_Text_KurtJustFinishedYourBall:
-	.string "Kurt: Ah, {PLAYER}! \p"
-	.string "I just finished your Ball. Here!$"
+	.string "Kurt: Ah, {PLAYER}!\p"
+	.string "Acabei de fazer sua Ball. Aqui!$"
 
 KurtsHouse_Text_KurtTurnedOutGreat:
-	.string "Kurt: That turned out great.\p"
-	.string "Try catching Pokémon with it.$"
+	.string "Kurt: Ficou ótima.\p"
+	.string "Tente capturar Pokémon com ela.$"
 
 KurtsHouse_Text_KurtWhatIsThat:
-	.string "Wh-what is that?\p"
-	.string "I've never seen one before.\p"
-	.string "It looks a like a Poké Ball, but\n"
-	.string "it appears to be something else.\p"
-	.string "Let me check it for you.$"
+	.string "Q-que é isso?\p"
+	.string "Nunca vi nada igual.\p"
+	.string "Parece uma Poké Ball, mas\n"
+	.string "aparenta ser outra coisa.\p"
+	.string "Deixe-me examinar para você.$"
 
 KurtsHouse_Text_KurtImCheckingItNow:
-	.string "I'm checking it now.$"
+	.string "Estou examinando agora.$"
 
 KurtsHouse_Text_KurtAhHaISee:
-	.string "Ah-ha! I see! So…$"
+	.string "Ah-ha! Entendi! Então…$"
 
 KurtsHouse_Text_KurtThisBallStartedToShake:
 	.string "{PLAYER}!\p"
-	.string "This Ball started to shake\n"
-	.string "while I was checking it.\p"
-	.string "There must be something to this!$"
+	.string "Esta Ball começou a tremer\n"
+	.string "enquanto eu a examinava.\p"
+	.string "Deve haver algo nisso!$"
 
 KurtsHouse_Text_Kurt_Whatwasthat:
-	.string "What was that sound?!\p"
-	.string "Let's go outside to investigate!$"
+	.string "Que som foi esse?!\p"
+	.string "Vamos lá fora investigar!$"
 
 KurtsHouse_Text_GranddaughterSlowpokeGone:
-	.string "The Slowpoke are gone… \n"
-	.string "Were they taken away by bad people?$"
+	.string "Os Slowpoke sumiram… \n"
+	.string "Foram levados por gente má?$"
 
 KurtsHouse_Text_GranddaughterLonely:
-	.string "Grandpa's gone… I'm so lonely…$"
+	.string "O vovô foi embora… Estou tão sozinha…$"
 
 KurtsHouse_Text_GranddaughterSlowpokeBack:
-	.string "The Slowpoke my dad gave me came back!\p"
-	.string "Its Tail is growing back too!$"
+	.string "O Slowpoke que meu pai me deu voltou!\p"
+	.string "A cauda dele está crescendo de novo!$"
 
 KurtsHouse_Text_GranddaughterDad:
-	.string "Dad works at Silph where\n"
-	.string "he studies Poké Balls.\p"
-	.string "I have to stay home\n"
-	.string "with Grandpa and Slowpoke.$"
+	.string "Meu pai trabalha na Silph, onde\n"
+	.string "estuda Poké Balls.\p"
+	.string "Tenho que ficar em casa\n"
+	.string "com o vovô e o Slowpoke.$"
 
 KurtsHouse_Text_GranddaughterHelp:
-	.string "I get to help Grandpa now!\p"
-	.string "We'll make good Balls\n"
-	.string "for you, so please wait!$"
+	.string "Agora posso ajudar o vovô!\p"
+	.string "Vamos fazer boas Balls\n"
+	.string "para você, então espere!$"
 
 KurtsHouse_Text_GranddaughterFun:
-	.string "It's fun to make Balls!$"
+	.string "É divertido fazer Balls!$"
 
 KurtsHouse_Text_GranddaughterSound:
-	.string "Did that sound come from\n"
+	.string "Esse som veio da\n"
 	.string "Ilex Forest????$"
 
 KurtsHouse_Text_Forest:
-	.string "Did you check Ilex Forest yet?\n"
-	.string "It sounds very restless.$"
+	.string "Você já verificou a Ilex Forest?\n"
+	.string "Parece muito inquieta.$"
 
 KurtsHouse_Text_Slowpoke:
-	.string "Slowpoke: … Yawn?$"
+	.string "Slowpoke: … Bocejo?$"
 
 KurtsHouse_Text_OakPhoto:
-	.string "…A young Prof. Oak?$"
+	.string "…Um jovem Prof. Oak?$"
 
 KurtsHouse_Text_CelebiStatue:
-	.string "It's a statue of the forest's\n"
-	.string "protector.$"
+	.string "É uma estátua do protetor da\n"
+	.string "floresta.$"
 
 KurtMakesBallsDaily::
 	msgbox KurtMakesBallsDaily_Text_0
@@ -639,18 +639,18 @@ KurtDaily_27:
 
 
 KurtMakesBallsDaily_Text_0:
-	.string "I will give you any surplus Poké Balls\n"
-	.string "I create every day, so stop by!$"
+	.string "Vou dar qualquer Poké Ball excedente\n"
+	.string "que eu criar todo dia. Passe aqui!$"
 
 KurtDaily_Text_0:
-	.string "Come back tomorrow when I have crafted\n"
-	.string "some more.$"
+	.string "Volte amanhã, quando eu tiver feito\n"
+	.string "mais algumas.$"
 
 KurtDaily_Text_1:
-	.string "Here's what I got for you today.\n"
-	.string "Stop by tomorrow again for more.$"
+	.string "Aqui está o que fiz para você hoje.\n"
+	.string "Passe aqui amanhã para mais.$"
 
 KurtDaily_Text_2:
-	.string "This once is a masterpiece!\p"
-	.string "I can hardly believe I managed\n"
-	.string "to craft it.$"
+	.string "Esta é uma verdadeira obra-prima!\p"
+	.string "Mal acredito que consegui\n"
+	.string "fazê-la.$"

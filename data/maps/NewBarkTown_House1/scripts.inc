@@ -18,19 +18,19 @@ NewBarkTown_House1_EventScript_Daughter::
 	end
 
 NewBarkTown_House1_Text_NeighborsDaughter:
-	.string "Pikachu is an evolved Pokémon.\p"
-	.string "I was amazed by Prof. Elm's\n"
-	.string "findings.\p"
-	.string "He's so famous for his research\n"
-	.string "on Pokémon evolution.\p"
-	.string "…sigh…\p"
-	.string "I wish I could be a researcher\n"
-	.string "like him…$"
+	.string "Pikachu é um Pokémon evoluído.\p"
+	.string "Fiquei impressionada com as\n"
+	.string "descobertas do Prof. Elm.\p"
+	.string "Ele é muito famoso por suas pesquisas\n"
+	.string "sobre evolução Pokémon.\p"
+	.string "…Suspiro…\p"
+	.string "Queria poder ser pesquisadora\n"
+	.string "como ele…$"
 
 
 NewBarkTown_House1_Text_Neighbor:
-	.string "My daughter is adamant about\n"
-	.string "becoming Prof. Elm's assistant.\p"
-	.string "She really loves Pokémon!\p"
-	.string "But then, so do I!$"
+	.string "Minha filha está decidida a\n"
+	.string "ser assistente do Prof. Elm.\p"
+	.string "Ela adora Pokémon de verdade!\p"
+	.string "Mas eu também adoro!$"
 

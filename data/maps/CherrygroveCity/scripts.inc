@@ -284,110 +284,110 @@ CherryGroveCity_Silver_AfterBattle::
 	end
 
 CherrygroveCity_Text_GuideGentIntro:
-	.string "You're a rookie trainer,\n"
-	.string "aren't you? I can tell!\p"
-	.string "That's Ok! Everyone is a\n"
-	.string "rookie at some point!\p"
-	.string "If you'd like, I can teach\n"
-	.string "you a few things.$"
+	.string "Você é um treinador novato,\n"
+	.string "não é? Dá para perceber!\p"
+	.string "Tudo bem! Todo mundo já foi\n"
+	.string "novato um dia!\p"
+	.string "Se quiser, posso lhe ensinar\n"
+	.string "algumas coisas.$"
 
 CherrygroveCity_Text_GuideGentTourStart:
-	.string "Ok, then!\n"
-	.string "Follow me!$"
+	.string "Certo, então!\n"
+	.string "Me siga!$"
 
 CherrygroveCity_Text_GuideGentPokecenter:
-	.string "This is a Pokémon Center.\p"
-	.string "They heal your Pokémon in no\n"
-	.string "time at all.\p"
-	.string "You'll be relying on them a lot,\n"
-	.string "so you better learn about them.$"
+	.string "Este é um Centro Pokémon.\p"
+	.string "Eles curam seus Pokémon em um\n"
+	.string "piscar de olhos.\p"
+	.string "Você vai depender muito deles,\n"
+	.string "então é bom aprender sobre eles.$"
 
 CherrygroveCity_Text_GuideGentMart:
-	.string "This is a Pokémon Mart.\p"
-	.string "They sell Balls for catching wild\n"
-	.string "Pokémon and other useful items.$"
+	.string "Esta é uma Loja Pokémon.\p"
+	.string "Eles vendem Poké Balls para\n"
+	.string "capturar Pokémon e itens úteis.$"
 
 CherrygroveCity_Text_GuideGentRoute30:
-	.string "Route 30 is out this way.\p"
-	.string "Trainers will be battling\n"
-	.string "their prized Pokémon there.$"
+	.string "A Rota 30 fica por este lado.\p"
+	.string "Treinadores vão batalhar\n"
+	.string "com seus Pokémon mais valiosos ali.$"
 
 CherrygroveCity_Text_GuideGentSea:
-	.string "This is the sea, as you can see.\p"
-	.string "Some Pokémon are found only in\n"
-	.string "in water.$"
+	.string "Este é o mar, como você pode ver.\p"
+	.string "Alguns Pokémon só são encontrados\n"
+	.string "na água.$"
 
 CherrygroveCity_Text_GuideGentMap:
-	.string "Here…\p"
-	.string "It's my house! Thanks for\n"
-	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the Map on your Pokégear!\p"
-	.string "I wish you luck on your journey!$"
+	.string "Aqui…\p"
+	.string "É a minha casa! Obrigado pela\n"
+	.string "companhia.\p"
+	.string "Ah, e se você se perder, confira\n"
+	.string "o Mapa no seu Pokégear!\p"
+	.string "Desejo boa sorte na sua jornada!$"
 
 CherrygroveCity_Text_GuideGentDecline:
-	.string "Oh… It's something I enjoy\n"
-	.string "doing…\p"
-	.string "Fine. Come see me whenever\n"
-	.string "you like.$"
+	.string "Ah… É algo que eu gosto\n"
+	.string "de fazer…\p"
+	.string "Tudo bem. Venha me ver sempre\n"
+	.string "que quiser.$"
 
 CherrygroveCity_Text_RivalSeen:
 	.string "… … … … … … … …\p"
-	.string "You got a Pokémon at the Lab.\p"
-	.string "What a waste.\n"
-	.string "A wimp like you.\p"
+	.string "Você pegou um Pokémon no Laboratório.\p"
+	.string "Que desperdício.\n"
+	.string "Um fracote como você.\p"
 	.string "… … … … … … … …\p"
-	.string "Don't you get what I'm saying?\n"
-	.string "Well, I too, have a good Pokémon.\p"
-	.string "I'll show you what I mean!$"
+	.string "Não entendeu o que quero dizer?\n"
+	.string "Bem, eu também tenho um bom Pokémon.\p"
+	.string "Vou te mostrar o que quero dizer!$"
 
 CherrygroveCity_Text_SilverWin:
-	.string "Humph. Are you happy you won?$"
+	.string "Hunf. Você está feliz por ter vencido?$"
 
 CherrygroveCity_Text_RivalAfter:
 	.string "… … … … … … … …\p"
-	.string "Do you want to know who I am?\p"
-	.string "I'm going to be the world's\n"
-	.string "greatest Pokémon trainer.$"
+	.string "Quer saber quem eu sou?\p"
+	.string "Vou ser o maior treinador\n"
+	.string "Pokémon do mundo.$"
 
 CherrygroveCity_Text_RivalID:
-	.string "Give it back!\n"
-	.string "That's my Trainer Card!\p"
-	.string "Oh no!\n"
-	.string "You saw my name...$"
+	.string "Devolva isso!\n"
+	.string "Esse é o meu Trainer Card!\p"
+	.string "Ah não!\n"
+	.string "Você viu meu nome...$"
 
 CherrygroveCity_Text_TeacherHaveMapCard:
-	.string "When you're with Pokémon,\n"
-	.string "going anywhere is fun.$"
+	.string "Quando você está com Pokémon,\n"
+	.string "ir a qualquer lugar é divertido.$"
 
 CherrygroveCity_Text_YoungsterNoPokedex:
-	.string "Mr. Pokémon's house is still\n"
-	.string "farther up ahead.$"
+	.string "A casa do Sr. Pokémon fica mais\n"
+	.string "adiante.$"
 
 CherrygroveCity_Text_YoungsterHavePokedex:
-	.string "I battled the trainers on the\n"
-	.string "road.\p"
-	.string "My Pokémon lost. They're a\n"
-	.string "mess! I must take them to a\l"
-	.string "Pokémon Center.$"
+	.string "Enfrentei os treinadores da\n"
+	.string "estrada.\p"
+	.string "Meus Pokémon perderam. Estão\n"
+	.string "em péssimo estado! Preciso levá-los\l"
+	.string "ao Centro Pokémon.$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore:
-	.string "A Pokémon I caught had an\n"
-	.string "item.\p"
-	.string "I think it's Mystic Water.\p"
-	.string "I don't need it, so do you\n"
-	.string "want it?$"
+	.string "Um Pokémon que capturei tinha um\n"
+	.string "item de porte.\p"
+	.string "Acho que é a Mystic Water.\p"
+	.string "Eu não preciso dele, então você\n"
+	.string "quer ficar com ele?$"
 
 CherrygroveCity_Text_MysticWaterGuyAfter:
-	.string "Back to fishing for me, then.$"
+	.string "Então, de volta à pesca para mim.$"
 
 CherrygroveCity_Text_CitySign:
 	.string "Cherrygrove City\p"
-	.string "The City of Cute, Fragrant\n"
-	.string "Flowers$"
+	.string "A Cidade das Flores Fofas e\n"
+	.string "Perfumadas$"
 
 CherrygroveCity_Text_GuideGentsHouseSign:
-	.string "Guide Gent's House$"
+	.string "Casa do Guide Gent$"
 
 CherryGroveCity_Text_Staryu:
 	.string "Staryu: Yuuuuuuuu.$"
@@ -725,46 +725,46 @@ Cherrygrove_FriendlyTrader_12:
 
 
 Cherrygrove_FadedSign_Text_0:
-	.string "Cherrygrove inn...\n"
-	.string "The text is too faded to read.$"
+	.string "Pousada de Cherrygrove...\n"
+	.string "O texto está apagado demais para ler.$"
 
 Cherrygrove_DarkraiEventDoor_Text_0:
-	.string "Darkrai might be residing in this \n"
-	.string "old inn.\p"
-	.string "It would be best to prepare for\n"
-	.string "anything.$"
+	.string "Darkrai pode estar morando nesta \n"
+	.string "velha pousada.\p"
+	.string "É melhor se preparar para\n"
+	.string "qualquer coisa.$"
 
 Cherrygrove_DarkraiEventDoor_Text_1:
-	.string "You should also bring Cresselia with \n"
-	.string "you.$"
+	.string "Você também deveria trazer Cresselia\n"
+	.string "com você.$"
 
 Cherrygrove_DarkraiEventDoor_Text_2:
-	.string "Are you absolutely sure you are ready?$"
+	.string "Tem certeza de que está pronto?$"
 
 Cherrygrove_DarkraiEventDoor_Text_3:
-	.string "Prepare first$"
+	.string "Preparar-se primeiro$"
 
 Cherrygrove_DarkraiEventDoor_Text_4:
-	.string "Go in$"
+	.string "Entrar$"
 
 Cherrygrove_DarkraiEventDoor_Text_5:
-	.string "You grab the door handle and-$"
+	.string "Você segura a maçaneta e-$"
 
 Cherrygrove_DarkraiEventDoor_Text_6:
-	.string "Best to prepare first.$"
+	.string "Melhor se preparar primeiro.$"
 
 Cherrygrove_DarkraiEventDoor_Text_7:
-	.string "The door won't budge. It seems\n"
-	.string "to be stuck.$"
+	.string "A porta não se mexe. Parece que\n"
+	.string "está emperrada.$"
 
 Cherrygrove_Littlegirl_Text_0:
-	.string "I saw you dozing off in front of the\n"
-	.string "old inn's door. Are you okay?$"
+	.string "Vi você cochilando em frente à porta\n"
+	.string "da velha pousada. Você está bem?$"
 
 Cherrygrove_Littlegirl_Text_1:
-	.string "That inn... I don't think it\n"
-	.string "has ever been open. My mom said it was\l"
-	.string "abandoned even in her youth.$"
+	.string "Aquela pousada... Acho que ela\n"
+	.string "nunca abriu. Minha mãe disse que\l"
+	.string "já estava abandonada quando jovem.$"
 
 Cherrygrove_Zigzagoon_Text_0:
 	.string "Zig!$"
@@ -773,17 +773,17 @@ Cherrygrove_Rattata_Text_0:
 	.string "Rat!$"
 
 Cherrygrove_FriendlyTrader_Text_0:
-	.string "Hi! Has my Pokémon been helpful?$"
+	.string "Oi! Meu Pokémon tem sido útil?$"
 
 Cherrygrove_FriendlyTrader_Text_1:
-	.string "Hello! Are you a new trainer per chance?\p"
-	.string "Listen, I received two exotic Pokémon\n"
-	.string "as a gift from my uncle in the Safari\l"
-	.string "Zone, but I can't keep both. \p"
-	.string "Would you be willing to take one of \n"
-	.string "them with you?\p"
-	.string "I'm sure either one would love to go on\n"
-	.string "an adventure with you!$"
+	.string "Olá! Você é um novo treinador?\p"
+	.string "Escute, ganhei dois Pokémon exóticos\n"
+	.string "do meu tio, no Safari Zone, mas\l"
+	.string "não posso ficar com os dois. \p"
+	.string "Você aceitaria levar um deles\n"
+	.string "com você?\p"
+	.string "Tenho certeza de que qualquer um iria\n"
+	.string "adorar uma aventura com você!$"
 
 Cherrygrove_FriendlyTrader_Text_2:
 	.string "Zigzagoon$"
@@ -792,19 +792,19 @@ Cherrygrove_FriendlyTrader_Text_3:
 	.string "Rattata$"
 
 Cherrygrove_FriendlyTrader_Text_4:
-	.string "No thanks$"
+	.string "Não, obrigado$"
 
 Cherrygrove_FriendlyTrader_Text_5:
-	.string "Take good care of my {STR_VAR_1}!\p"
-	.string "Say hi to my uncle, Baoba if you are\n"
-	.string "ever visiting the Safari Zone!$"
+	.string "Cuide bem do meu {STR_VAR_1}!\p"
+	.string "Dê um oi ao meu tio, Baoba, se for\n"
+	.string "visitar o Safari Zone!$"
 
 Cherrygrove_FriendlyTrader_Text_6:
-	.string "Oh... That's a shame...$"
+	.string "Ah… Que pena…$"
 
 Cherrygrove_FriendlyTrader_Text_7:
-	.string "Hey! Can I ask you a favour? \p"
-	.string "Wait... You don't have any\n"
+	.string "Ei! Posso lhe pedir um favor? \p"
+	.string "Espere... Você não tem nenhuma\n"
 	.string "Poké Balls...\p"
-	.string "Sorry,\n"
-	.string "I thought you were a trainer.$"
+	.string "Desculpe,\n"
+	.string "achei que você fosse um treinador.$"

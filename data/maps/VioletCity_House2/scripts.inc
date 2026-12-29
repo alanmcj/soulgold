@@ -28,13 +28,13 @@ VioletCity_House2_EventScript_Pidgey::
 	end
 
 VioletCity_NicknameHouse_Text_Teacher:
-	.string "She uses the names of her\n"
-	.string "favorite things to eat.\p"
-	.string "For the nicknames she gives to\n"
-	.string "her Pokémon, I mean.$"
+	.string "Ela usa os nomes das suas\n"
+	.string "comidas favoritas.\p"
+	.string "Para os apelidos que ela dá aos\n"
+	.string "seus Pokémon, quero dizer.$"
 
 VioletCity_NicknameHouse_Text_Lass:
-	.string "I call my Pidgey Strawberry!$"
+	.string "Eu chamo meu Pidgey de Morango!$"
 
 VioletCity_NicknameHouse_Text_Bird:
-	.string "Strawberry: Pijji!$"
+	.string "Morango: Pijji!$"

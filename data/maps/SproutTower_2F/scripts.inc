@@ -24,27 +24,27 @@ SproutTower_2F_EventScript_Statue::
 	end
 
 SproutTower_Text_SageNico_Seen:
-	.string "However hard we battle,\n"
-	.string "the Tower will stand strong.$"
+	.string "Por mais que lutemos,\n"
+	.string "a Torre continuará firme.$"
 
 SproutTower_Text_SageNico_Beaten:
-	.string "I fought hard but I'm too weak.$"
+	.string "Lutei com afinco, mas sou fraco.$"
 
 SproutTower_Text_SageNico_AfterBattle:
-	.string "The flexible pillar protects the\n"
-	.string "Tower, even from earthquakes.$"
+	.string "O pilar flexível protege a\n"
+	.string "Torre, até de terremotos.$"
 
 SproutTower_Text_SageEdmond_Seen:
-	.string "…Sway like leaves in the wind…$"
+	.string "…Balançando como folhas ao vento…$"
 
 SproutTower_Text_SageEdmond_Beaten:
-	.string "Oh, I'm weak!$"
+	.string "Ah, sou fraco!$"
 
 SproutTower_Text_SageEdmond_AfterBattle:
-	.string "I tried to copy Bellsprout's\n"
-	.string "gentle movements for battle…\p"
-	.string "But I didn't train well enough.$"
+	.string "Tentei copiar os movimentos suaves\n"
+	.string "do Bellsprout para batalhar…\p"
+	.string "Mas não treinei o suficiente.$"
 
 SproutTower_Text_2F_Statue:
-	.string "A Pokémon statue…\p"
-	.string "It looks very distinguished.$"
+	.string "Uma estátua de Pokémon…\p"
+	.string "Parece muito distinta.$"

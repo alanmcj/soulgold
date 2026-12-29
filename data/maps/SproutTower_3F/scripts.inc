@@ -166,97 +166,97 @@ SproutTower_3F_Movement_EscapeRope:
 	step_end
 
 SproutTower_Text_ElderLecturesRival:
-	.string "Elder: You are indeed skilled\n"
-	.string "as a trainer.\p"
-	.string "As promised, here is your HM.\p"
-	.string "But let me say this: You should\n"
-	.string "treat your Pokémon better.\p"
-	.string "The way you battle is far too\n"
-	.string "harsh.\p"
-	.string "Pokémon are not tools of war…$"
+	.string "Ancião: Você é realmente habilidoso\n"
+	.string "como treinador.\p"
+	.string "Como prometido, aqui está o seu HM.\p"
+	.string "Mas deixe-me dizer: trate melhor\n"
+	.string "seus Pokémon.\p"
+	.string "A forma como você batalha é dura\n"
+	.string "demais.\p"
+	.string "Pokémon não são armas de guerra…$"
 
 SproutTower_Text_RivalOnlyCaresStrong:
 	.string "…\n"
-	.string "…Humph!\p"
-	.string "He claims to be the Elder but\n"
-	.string "he's weak.\p"
-	.string "It stands to reason.\p"
-	.string "I'd never lose to fools who babble\n"
-	.string "about being nice to Pokémon.\p"
-	.string "I only care about strong\n"
-	.string "Pokémon that can win.\p"
-	.string "I really couldn't care less\n"
-	.string "about weak Pokémon.$"
+	.string "…Hunf!\p"
+	.string "Ele diz ser o Ancião, mas\n"
+	.string "é fraco.\p"
+	.string "É lógico.\p"
+	.string "Nunca perderia para bobos que\n"
+	.string "falam em tratar bem os Pokémon.\p"
+	.string "Só me importo com Pokémon\n"
+	.string "fortes que possam vencer.\p"
+	.string "Eu realmente não ligo\n"
+	.string "para Pokémon fracos.$"
 
 SproutTower_Text_RivalUsedEscapeRope:
-	.string "{RIVAL} used an Escape Rope!$"
+	.string "{RIVAL} usou uma Escape Rope!$"
 
 SproutTower_Text_SageLi_Seen:
-	.string "So good of you to come here!\p"
-	.string "Sprout Tower is a place of\n"
-	.string "training.\p"
-	.string "People and Pokémon test their\n"
-	.string "bonds to build a bright future\l"
-	.string "together.\p"
-	.string "I am the final test.\p"
-	.string "Allow me to check the ties\n"
-	.string "between your Pokémon and you!$"
+	.string "Que bom que você veio até aqui!\p"
+	.string "A Sprout Tower é um lugar de\n"
+	.string "treino.\p"
+	.string "Pessoas e Pokémon testam seus\n"
+	.string "laços para um futuro brilhante\l"
+	.string "juntos.\p"
+	.string "Eu sou o teste final.\p"
+	.string "Deixe-me verificar os laços\n"
+	.string "entre seus Pokémon e você!$"
 
 SproutTower_Text_SageLi_Beaten:
-	.string "Ah, excellent!$"
+	.string "Ah, excelente!$"
 
 SproutTower_Text_SageLi_TakeFlash:
-	.string "You and your Pokémon should\n"
-	.string "have no problem using this move.\p"
-	.string "Take this Flash HM.$"
+	.string "Você e seus Pokémon não deverão\n"
+	.string "ter problemas para usar este golpe.\p"
+	.string "Pegue este Flash HM.$"
 
 SproutTower_Text_SageLi_FlashExplain:
-	.string "Flash illuminates even the\n"
-	.string "darkest of all places.\p"
-	.string "But to use it out of battle, you\n"
-	.string "need the Badge from Violet's Gym.$"
+	.string "Flash ilumina até os lugares\n"
+	.string "mais escuros de todos.\p"
+	.string "Mas para usá-lo fora de batalha, você\n"
+	.string "precisa do Distintivo de Violet.$"
 
 SproutTower_Text_SageLi_AfterBattle:
-	.string "I hope you learn and grow from\n"
-	.string "your journey.$"
+	.string "Espero que você aprenda e cresça\n"
+	.string "com a sua jornada.$"
 
 SproutTower_Text_SageJin_Seen:
-	.string "I train to find enlightenment\n"
-	.string "in Pokémon!$"
+	.string "Treino para encontrar iluminação\n"
+	.string "nos Pokémon!$"
 
 SproutTower_Text_SageJin_Beaten:
-	.string "My training is incomplete…$"
+	.string "Meu treino ainda está incompleto…$"
 
 SproutTower_Text_SageJin_AfterBattle:
-	.string "As Pokémon grow stronger,\n"
-	.string "so does the trainer.\p"
-	.string "No, wait. As the trainer\n"
-	.string "grows stronger, so do the\l"
-	.string "Pokémon.$"
+	.string "Conforme os Pokémon se fortalecem,\n"
+	.string "o treinador também se fortalece.\p"
+	.string "Não, espere. Conforme o treinador\n"
+	.string "se fortalece, os Pokémon também\l"
+	.string "ficam mais fortes.$"
 
 SproutTower_Text_SageTroy_Seen:
-	.string "Let me see how much you trust\n"
-	.string "your Pokémon.$"
+	.string "Deixe-me ver o quanto você confia\n"
+	.string "nos seus Pokémon.$"
 
 SproutTower_Text_SageTroy_Beaten:
-	.string "Yes, your trust is real!$"
+	.string "Sim, sua confiança é real!$"
 
 SproutTower_Text_SageTroy_AfterBattle:
-	.string "It is not far to the Elder.$"
+	.string "Não está longe do Ancião.$"
 
 SproutTower_Text_SageNeal_Seen:
-	.string "The Elder's HM lights even\n"
-	.string "pitch-black darkness.$"
+	.string "O HM do Ancião ilumina até a\n"
+	.string "escuridão mais profunda.$"
 
 SproutTower_Text_SageNeal_Beaten:
-	.string "It is my head that is bright!$"
+	.string "Quem brilha é a minha cabeça!$"
 
 SproutTower_Text_SageNeal_AfterBattle:
-	.string "Let there be light on your\n"
-	.string "journey.$"
+	.string "Que haja luz na sua\n"
+	.string "jornada.$"
 
 SproutTower_Text_3F_Painting:
-	.string "It's a powerful painting of a\n"
+	.string "É um quadro poderoso de um\n"
 	.string "Bellsprout.$"
 
 SageLiPostBadges::
@@ -281,31 +281,31 @@ SageLiPostBadges_2:
 
 SageLiPostBadges_Text_0:
 	.string "{PLAYER}!\p"
-	.string "I have heard of your triumphs across\n"
-	.string "Johto!\p"
-	.string "I am overjoyed to see how far the bonds\n"
-	.string "between Trainers and Pokémon can go.\p"
-	.string "To that end, I would like to test you\n"
-	.string "once again. \p"
-	.string "This time I won't be holding back.$"
+	.string "Ouvi falar de suas conquistas por\n"
+	.string "toda Johto!\p"
+	.string "Fico feliz em ver até onde os laços\n"
+	.string "entre treinador e Pokémon vão longe.\p"
+	.string "Para isso, gostaria de testar você\n"
+	.string "mais uma vez. \p"
+	.string "Desta vez, não vou me segurar.$"
 
 SageLiPostBadges_Text_1:
-	.string "Prepare yourself!$"
+	.string "Prepare-se!$"
 
 SageLiPostBadges_Text_2:
-	.string "Future generations shine brighter than\n"
-	.string "ever! Walk this path, young Trainer.$"
+	.string "As futuras gerações brilham mais\n"
+	.string "do que nunca! Siga, jovem Treinador.$"
 
 SageLiPostBadges_Text_3:
-	.string "A marvelous display of skill!\p"
-	.string "I believe the borders of Johto won't\n"
-	.string "be enough for you at your current pace.\p"
-	.string "I will allow you access to this tower's\n"
-	.string "basement floor.\p"
-	.string "A strong Pokémon resides there.\p"
-	.string "Guarding it has been one of our\n"
-	.string "tasks for a very long time.$"
+	.string "Que demonstração de habilidade!\p"
+	.string "Acredito que as fronteiras de Johto\n"
+	.string "não bastam para você neste ritmo.\p"
+	.string "Vou liberar o acesso ao andar do\n"
+	.string "subsolo desta torre.\p"
+	.string "Um Pokémon poderoso mora lá.\p"
+	.string "Protegê-lo tem sido uma das\n"
+	.string "nossas tarefas há muito tempo.$"
 
 SageLiPostBadges_Text_4:
-	.string "I look forward to hearing where your\n"
-	.string "journey next takes you.$"
+	.string "Estou ansioso para saber para onde\n"
+	.string "sua jornada vai levá-lo em seguida.$"

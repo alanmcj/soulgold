@@ -162,55 +162,55 @@ NewBarkTown_PlayersHouse_1F_MovementFaceLeft:
 	step_end
 
 NewBarkTown_PlayersHouse_1F_Text_ElmsLookingForYou:
-	.string "Oh, {PLAYER}…! Our neighbor,\n"
-	.string "Prof. Elm, was looking for you.\p"
-	.string "He said he wanted you to do\n"
-	.string "something for him.\p"
-	.string "Oh! I almost forgot! Your Pokégear\n"
-	.string "is back from the repair shop.\p"
-	.string "Here you go!$"
+	.string "Ah, {PLAYER}…! Nosso vizinho,\n"
+	.string "o Prof. Elm estava procurando você.\p"
+	.string "Ele disse que queria que você\n"
+	.string "fizesse algo por ele.\p"
+	.string "Ah! Quase esqueci! Seu Pokégear\n"
+	.string "voltou da assistência técnica.\p"
+	.string "Aqui está!$"
 
 NewBarkTown_PlayersHouse_1F_Text_ObtainedPokeGear:
-	.string "{PLAYER} obtained the Pokégear.$"
+	.string "{PLAYER} obteve o Pokégear.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
-	.string "Mom: Phone numbers are stored\n"
-	.string "in memory.\p"
-	.string "Just choose a name you want to call.\p"
-	.string "Gee, isn't that convenient?$"
+	.string "Mamãe: Os números ficam salvos\n"
+	.string "na memória.\p"
+	.string "Basta escolher o nome que quer ligar.\p"
+	.string "Não é prático?$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
-	.string "Oh, and don't forget your\n"
+	.string "Ah, e não se esqueça do seu\n"
 	.string "Running Shoes!$"
 
 NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
+	.string "{PLAYER} trocou de tênis com os\n"
 	.string "Running Shoes.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes:
-	.string "Mom: You'll get everywhere faster\n"
-	.string "with them!$"
+	.string "Mamãe: Você vai chegar em qualquer\n"
+	.string "lugar mais rápido com eles!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting:
-	.string "Mom: Prof. Elm is waiting for you.\p"
-	.string "Hurry up, baby!$"
+	.string "Mamãe: O Prof. Elm está esperando.\p"
+	.string "Vá logo, meu bem!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomsFriend:
-	.string "Hi, {PLAYER}!\p"
-	.string "I'm visiting!\p"
-	.string "Have you heard?\p"
-	.string "My daughter is adamant about\n"
-	.string "becoming Prof. Elm's assistant.\p"
-	.string "She really loves Pokémon!$"
+	.string "Oi, {PLAYER}!\p"
+	.string "Estou fazendo uma visita!\p"
+	.string "Você já ficou sabendo?\p"
+	.string "Minha filha está decidida a\n"
+	.string "ser assistente do Prof. Elm.\p"
+	.string "Ela adora Pokémon de verdade!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomLeaving:
-	.string "Mom: Wow, that's a cute Pokémon.\n"
-	.string "Where did you get it?\p"
+	.string "Mamãe: Uau, que Pokémon fofo.\n"
+	.string "Onde você o conseguiu?\p"
 	.string "…\p"
-	.string "So, you're leaving on an adventure...\n"
-	.string "That does sound challenging...\p"
-	.string "Just be careful.\p"
-	.string "Pokémon are your friends.\n"
-	.string "You need to work as a team.\p"
-	.string "Now, go on!\n"
-	.string "I'm behind you all the way!$"
+	.string "Então, você vai em uma aventura…\n"
+	.string "Parece um desafio e tanto…\p"
+	.string "Só tome cuidado.\p"
+	.string "Pokémon são seus amigos.\n"
+	.string "Vocês precisam trabalhar em equipe.\p"
+	.string "Agora, vá!\n"
+	.string "Estou torcendo por você!$"

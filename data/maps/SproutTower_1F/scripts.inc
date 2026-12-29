@@ -40,40 +40,40 @@ SproutTower_1F_EventScript_Teacher::
 	end
 
 SproutTower_Text_SageChow_Seen:
-	.string "We stand guard in this tower.\p"
-	.string "Here, we express our gratitude\n"
-	.string "to honor all Pokémon.$"
+	.string "Montamos guarda nesta torre.\p"
+	.string "Aqui, expressamos nossa gratidão\n"
+	.string "para honrar todos os Pokémon.$"
 
 SproutTower_Text_SageChow_Beaten:
-	.string "Th-Thank you!$"
+	.string "Ob-Obrigado!$"
 
 SproutTower_Text_SageChow_AfterBattle:
-	.string "All living beings coexist\n"
-	.string "through cooperation.\p"
-	.string "We must always be thankful\n"
-	.string "for this.$"
+	.string "Todos os seres vivos coexistem\n"
+	.string "por meio da cooperação.\p"
+	.string "Devemos sempre ser gratos\n"
+	.string "por isso.$"
 
 SproutTower_Text_1F_Sage1:
-	.string "Only if you reach the top will\n"
-	.string "you obtain an HM.$"
+	.string "Só se você chegar ao topo\n"
+	.string "poderá obter um HM.$"
 
 SproutTower_Text_1F_Sage2:
-	.string "Sprout Tower was built long ago\n"
-	.string "as a place for Pokémon training.$"
+	.string "A Sprout Tower foi erguida há muito\n"
+	.string "tempo como local de treino Pokémon.$"
 
 SproutTower_Text_1F_Granny:
-	.string "A Bellsprout over 100 feet\n"
-	.string "tall…\p"
-	.string "People say that it became the\n"
-	.string "center pillar here.$"
+	.string "Um Bellsprout com mais de 30 metros\n"
+	.string "de altura…\p"
+	.string "Dizem que ele se tornou o\n"
+	.string "pilar central daqui.$"
 
 SproutTower_Text_1F_Teacher:
-	.string "See the pillar shaking?\p"
-	.string "People are training upstairs.$"
+	.string "Viu o pilar tremendo?\p"
+	.string "As pessoas estão treinando lá em cima.$"
 
 SproutTower_Text_1F_Statue:
-	.string "A Pokémon statue…\p"
-	.string "It looks very distinguished.$"
+	.string "Uma estátua de Pokémon…\p"
+	.string "Parece muito distinta.$"
 
 SproutTower_1F_Guard::
 	lock
@@ -90,11 +90,11 @@ SproutTower_1F_Guard_2:
 
 
 SproutTower_1F_Guard_Text_0:
-	.string "My apologies, but the entry to the lower\n"
-	.string "floors is restricted. Only those\l"
-	.string "approved by the Sage may enter.$"
+	.string "Desculpe, mas a entrada para os\n"
+	.string "andares inferiores é restrita. Só quem\l"
+	.string "for aprovado pelo Sábio pode entrar.$"
 
 SproutTower_1F_Guard_Text_1:
-	.string "Greetings, {PLAYER}.\n"
-	.string "Elder Li would like to speak with you.\p"
-	.string "Please see him on the top floor.$"
+	.string "Saudações, {PLAYER}.\n"
+	.string "Ancião Li quer falar com você.\p"
+	.string "Por favor, procure-o no último andar.$"

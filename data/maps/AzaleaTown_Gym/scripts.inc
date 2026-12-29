@@ -669,150 +669,150 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatue:
-	.string "Azalea Pokémon Gym$"
+	.string "Ginásio Pokémon de Azalea$"
 
 AzaleaTown_Gym_Text_GymStatueCertified:
-	.string "Azalea Town Pokémon Gym\p"
-	.string "Bugsy's Certified Trainers:\n"
+	.string "Ginásio Pokémon de Azalea Town\p"
+	.string "Treinadores certificados do Bugsy:\n"
 	.string "{PLAYER}$"
 
 AzaleaTown_Gym_Text_BugsyIntro:
-	.string "I'm Bugsy!\p"
-	.string "I never lose when it comes\n"
-	.string "to bug Pokémon.\p"
-	.string "My research is going to make me the\n"
-	.string "authority on bug Pokémon!\p"
-	.string "Let me demonstrate all I've\n"
-	.string "learned from my studies.$"
+	.string "Sou o Bugsy!\p"
+	.string "Nunca perco quando o assunto\n"
+	.string "são Pokémon-inseto.\p"
+	.string "Minhas pesquisas vão me tornar a\n"
+	.string "autoridade em Pokémon-inseto!\p"
+	.string "Deixe-me demonstrar tudo que\n"
+	.string "aprendi com meus estudos.$"
 
 AzaleaTown_Gym_Text_BugsyBeaten:
-	.string "Whoa, amazing! You're an\n"
-	.string "expert on Pokémon!\p"
-	.string "My research isn't complete\n"
-	.string "yet.\p"
-	.string "Ok, you win. Take this\n"
-	.string "Badge.$"
+	.string "Uau, incrível! Você é um\n"
+	.string "especialista em Pokémon!\p"
+	.string "Minhas pesquisas ainda não\n"
+	.string "estão completas.\p"
+	.string "Tudo bem, você venceu. Pegue este\n"
+	.string "Distintivo.$"
 
 AzaleaTown_Gym_Text_ReceivedHiveBadge:
-	.string "{PLAYER} received Hivebadge.$"
+	.string "{PLAYER} recebeu o Hivebadge.$"
 
 AzaleaTown_Gym_Text_HiveBadgeSpeech:
-	.string "Do you know the benefits\n"
-	.string "of Hivebadge?\p"
-	.string "If you have it, Pokémon up\n"
-	.string "to L30 will obey you,\l"
-	.string "even traded ones.\p"
-	.string "Pokémon that know Cut will be able\n"
-	.string "to use it outside of battle too.\p"
-	.string "Here, I also want you to\n"
-	.string "have this.$"
+	.string "Você conhece os benefícios\n"
+	.string "do Hivebadge?\p"
+	.string "Se você o tiver, Pokémon até o\n"
+	.string "nível 30 vão obedecer a você,\l"
+	.string "mesmo os trocados.\p"
+	.string "Pokémon que conhecem Cut poderão\n"
+	.string "usá-lo fora de batalha também.\p"
+	.string "Aqui, também quero que você\n"
+	.string "fique com isto.$"
 
 AzaleaTown_Gym_Text_FuryCutterSpeech:
-	.string "TM89 contains U-Turn.\p"
-	.string "It lets you attack and swap to\n"
-	.string "another Pokémon.\p"
-	.string "Isn't that great?\n"
-	.string "I discovered it!$"
+	.string "A TM89 contém U-Turn.\p"
+	.string "Ela permite atacar e trocar para\n"
+	.string "outro Pokémon.\p"
+	.string "Não é incrível?\n"
+	.string "Fui eu que descobri!$"
 
 AzaleaTown_Gym_Text_BugsyAdvice:
-	.string "Bug Pokémon are deep. There are\n"
-	.string "many mysteries to be explored.\p"
-	.string "Study your favorites thoroughly.$"
+	.string "Pokémon-inseto são profundos. Há\n"
+	.string "muitos mistérios a serem explorados.\p"
+	.string "Estude seus favoritos com afinco.$"
 
 AzaleaTown_Gym_Text_BugsyRematch:
-	.string "Wow, you're the Johto Champion now!\p"
-	.string "Your skills are truly impressive!\p"
-	.string "I've been busy with my research.\p"
-	.string "I'm ready to show you my new\n"
-	.string "findings.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Uau, agora você é o Campeão de Johto!\p"
+	.string "Suas habilidades impressionam!\p"
+	.string "Estive ocupado com minhas pesquisas.\p"
+	.string "Estou pronto para mostrar minhas\n"
+	.string "novas descobertas.\p"
+	.string "Quer uma revanche comigo?$"
 
 AzaleaTown_Gym_Text_BugsyRematchDefeat:
-	.string "Wow, you must be an expert trainer.\n"
-	.string "My research must not be complete...$"
+	.string "Uau, você é um treinador experiente.\n"
+	.string "Minha pesquisa não está pronta...$"
 
 AzaleaTown_Gym_Text_BugCatcherBennySeen:
-	.string "Bug Pokémon evolve young. So they\n"
-	.string "get stronger that much faster.$"
+	.string "Pokémon-inseto evoluem cedo, então\n"
+	.string "ficam mais fortes muito mais rápido.$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyBeaten:
-	.string "Just evolving isn't enough!$"
+	.string "Só evoluir não basta!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyAfter:
-	.string "Pokémon become stronger\n"
-	.string "if they evolve. Really!$"
+	.string "Pokémon ficam mais fortes\n"
+	.string "quando evoluem. De verdade!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlSeen:
-	.string "Bug Pokémon are cool and tough!\n"
-	.string "I'll prove it to you!$"
+	.string "Pokémon-inseto são legais e fortes!\n"
+	.string "Vou provar isso para você!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlBeaten:
-	.string "You proved how tough you are…$"
+	.string "Você provou o quanto é forte…$"
 
 AzaleaTown_Gym_Text_BugCatcherAlAfter:
-	.string "They're so cool, but most girls\n"
-	.string "don't like bug Pokémon.\p"
-	.string "I don't know why…$"
+	.string "Eles são tão legais, mas a maioria\n"
+	.string "das garotas não gosta deles.\p"
+	.string "Não sei por quê…$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshSeen:
-	.string "You saved all the Slowpoke?\n"
-	.string "Whew, you're mighty!\p"
-	.string "But my grown-up Pokémon are\n"
-	.string "pretty tough too!$"
+	.string "Você salvou todos os Slowpoke?\n"
+	.string "Uau, você é poderoso!\p"
+	.string "Mas meus Pokémon adultos são\n"
+	.string "bem durões também!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshBeaten:
 	.string "Urrgggh!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshAfter:
-	.string "I guess I should teach them\n"
-	.string "better moves…$"
+	.string "Acho que devo ensinar golpes\n"
+	.string "melhores para eles…$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen:
-	.string "Amy: Hi! Are you challenging\n"
-	.string "the Leader? No way!$"
+	.string "Amy: Oi! Você vai desafiar\n"
+	.string "o Líder? Nem pensar!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Beaten:
-	.string "Amy & May: Oh, double\n"
-	.string "goodness!$"
+	.string "Amy & May: Ai, céus!\n"
+	.string "Que dupla!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After:
-	.string "Amy: You're really strong!\p"
-	.string "But Bugsy's even stronger!\n"
-	.string "His Scyther's U-Turn almost\l"
-	.string "always makes turns the tide!$"
+	.string "Amy: Você é mesmo forte!\p"
+	.string "Mas o Bugsy é ainda mais forte!\n"
+	.string "O U-Turn do Scyther dele quase\l"
+	.string "sempre vira o jogo!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen:
-	.string "May: You want to see the\n"
-	.string "Leader? Good luck!\p"
-	.string "Bugsy is so strong!\n"
-	.string "His Scyther's U-turn always\l"
-	.string "seems to turn tides!$"
+	.string "May: Quer ver o\n"
+	.string "Líder? Boa sorte!\p"
+	.string "O Bugsy é muito forte!\n"
+	.string "O U-Turn do Scyther dele sempre\l"
+	.string "parece virar o jogo!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Beaten:
-	.string "Amy & May: Oh, double\n"
-	.string "goodness!$"
+	.string "Amy & May: Ai, céus!\n"
+	.string "Que dupla!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2After:
-	.string "May: Our bug Pokémon lost!\n"
-	.string "Oh, what a shame.\p"
-	.string "Bugsy's won't lose though!\p"
-	.string "His Scyther makes short work\n"
-	.string "of Rock-type Pokémon!$"
+	.string "May: Nossos Pokémon-inseto perderam!\n"
+	.string "Ah, que pena.\p"
+	.string "Mas o Bugsy não vai perder!\p"
+	.string "O Scyther dele dá conta fácil\n"
+	.string "dos Pokémon do tipo Pedra!$"
 
 AzaleaTown_Gym_Text_GymGuide:
-	.string "Yo, challenger!\p"
-	.string "Bugsy's young, but his knowledge\n"
-	.string "of bug Pokémon is for real.\p"
-	.string "It's going to be tough\n"
-	.string "without my advice.\p"
-	.string "Let's see… Bugsy's Mantis Pokémon\n"
-	.string "knows a move that covers its\l"
-	.string "escape while attacking.\p"
-	.string "Oh, and don't forget about those\n"
-	.string "nasty critical hits! Good luck!$"
+	.string "E aí, desafiante!\p"
+	.string "Bugsy é jovem, mas o conhecimento\n"
+	.string "de Pokémon-inseto é de verdade.\p"
+	.string "Vai ser difícil\n"
+	.string "sem os meus conselhos.\p"
+	.string "Vamos ver… O Pokémon Mantis do Bugsy\n"
+	.string "conhece um golpe que protege sua\l"
+	.string "fuga enquanto ataca.\p"
+	.string "Ah, e não esqueça desses\n"
+	.string "críticos terríveis! Boa sorte!$"
 
 AzaleaTown_Gym_Text_GymGuideWin:
-	.string "Well done! That was a great\n"
-	.string "clash of talented young trainers.\p"
-	.string "With people like you, the\n"
-	.string "future of Pokémon is bright!$"
+	.string "Muito bem! Foi um grande\n"
+	.string "confronto de jovens talentosos.\p"
+	.string "Com pessoas como você, o\n"
+	.string "futuro dos Pokémon é brilhante!$"
