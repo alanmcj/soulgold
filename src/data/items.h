@@ -127,11 +127,11 @@ static const u8 sLucarioniteDesc[] = _("Esta pedra faz\n"
 
 static const u8 sSeaIncenseDesc[] = _("Item que sobe um\n"
                                           "pouco golpes de\n"
-                                          "Água.");
+                                          "Water.");
 
 static const u8 sOddIncenseDesc[] = _("Item que sobe\n"
                                           "golpes do tipo\n"
-                                          "Psíquico.");
+                                          "Psychic.");
 
 static const u8 sRockIncenseDesc[] = _("Item que sobe\n"
                                           "o poder de golpes\n"
@@ -143,7 +143,7 @@ static const u8 sFullIncenseDesc[] = _("Item que faz o\n"
 
 static const u8 sRoseIncenseDesc[] = _("Item que sobe\n"
                                           "o poder de golpes\n"
-                                          "tipo Planta.");
+                                          "tipo Grass.");
 
 static const u8 sLuckIncenseDesc[] = _("Dobra o dinheiro\n"
                                           "na batalha se o\n"
@@ -373,8 +373,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 500,
         .description = COMPOUND_STRING(
             "Ball boa para\n"
-            "Pokémon de Água\n"
-            "e Inseto."),
+            "Pokémon de Water\n"
+            "e Bug."),
         .pocket = POCKET_POKE_BALLS,
         .heldSlot = 0,
         .type = ITEM_USE_BAG_MENU,
@@ -662,7 +662,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Ball especial do\n"
             "Concurso de\n"
-            "Insetos."),
+            "Bug."),
         .pocket = POCKET_POKE_BALLS,
         .heldSlot = 0,
         .type = ITEM_USE_BAG_MENU,
@@ -4642,7 +4642,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_STONE] =
     {
-        .name = ITEM_NAME("Pedra de Fogo"),
+        .name = ITEM_NAME("Pedra Fire"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = sEvolutionStoneDesc,
         .pocket = POCKET_ITEMS,
@@ -4658,7 +4658,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_STONE] =
     {
-        .name = ITEM_NAME("Pedra d'Água"),
+        .name = ITEM_NAME("Pedra Water"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = sEvolutionStoneDesc,
         .pocket = POCKET_ITEMS,
@@ -4706,7 +4706,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_STONE] =
     {
-        .name = ITEM_NAME("Pedra de Gelo"),
+        .name = ITEM_NAME("Pedra Ice"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = sEvolutionStoneDesc,
         .pocket = POCKET_ITEMS,
@@ -4930,7 +4930,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Escama estranha\n"
             "que Pokémon de\n"
-            "Dragão seguram."),
+            "Dragon seguram."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .heldSlot = 0,
@@ -5360,7 +5360,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Fogo."),
+            "tipo Fire."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5381,7 +5381,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Água."),
+            "tipo Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5395,14 +5395,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZAP_PLATE] =
     {
-        .name = ITEM_NAME("Placa Elétrica"),
+        .name = ITEM_NAME("Placa Electric"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Elétrico."),
+            "tipo Electric."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5423,7 +5423,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Planta."),
+            "tipo Grass."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5437,14 +5437,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICICLE_PLATE] =
     {
-        .name = ITEM_NAME("Placa Gelo"),
+        .name = ITEM_NAME("Placa Ice"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Gelo."),
+            "tipo Ice."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5486,7 +5486,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Venenoso."),
+            "tipo Poison."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5507,7 +5507,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Terra."),
+            "tipo Ground."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5528,7 +5528,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Voador."),
+            "tipo Flying."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5549,7 +5549,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Psíquico."),
+            "tipo Psychic."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5563,14 +5563,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_INSECT_PLATE] =
     {
-        .name = ITEM_NAME("Placa Inseto"),
+        .name = ITEM_NAME("Placa Bug"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Inseto."),
+            "tipo Bug."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5612,7 +5612,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Fantasma."),
+            "tipo Ghost."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5633,7 +5633,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Dragão."),
+            "tipo Dragon."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5654,7 +5654,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Sombrio."),
+            "tipo Dark."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5675,7 +5675,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Aço."),
+            "tipo Steel."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5689,14 +5689,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PIXIE_PLATE] =
     {
-        .name = ITEM_NAME("Placa Fada"),
+        .name = ITEM_NAME("Placa Fairy"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Tábua que sobe\n"
             "o poder de golpes\n"
-            "tipo Fada."),
+            "tipo Fairy."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .heldSlot = 0,
@@ -5712,13 +5712,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DOUSE_DRIVE] =
     {
-        .name = ITEM_NAME("Drive Água"),
+        .name = ITEM_NAME("Drive Water"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
             "Muda o Techno\n"
             "Blast de Genesect\n"
-            "para tipo Água."),
+            "para tipo Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .heldSlot = 0,
@@ -5738,7 +5738,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Muda o Techno\n"
             "Blast de Genesect\n"
-            "para tipo Elétrico."),
+            "para tipo Electric."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .heldSlot = 0,
@@ -5752,13 +5752,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BURN_DRIVE] =
     {
-        .name = ITEM_NAME("Drive Fogo"),
+        .name = ITEM_NAME("Drive Fire"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
             "Muda o Techno\n"
             "Blast de Genesect\n"
-            "para tipo Fogo."),
+            "para tipo Fire."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .heldSlot = 0,
@@ -5772,13 +5772,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHILL_DRIVE] =
     {
-        .name = ITEM_NAME("Drive Gelo"),
+        .name = ITEM_NAME("Drive Ice"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
             "Muda o Techno\n"
             "Blast de Genesect\n"
-            "para tipo Gelo."),
+            "para tipo Ice."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .heldSlot = 0,
@@ -5794,14 +5794,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Fogo"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Fogo"),
+        .name = ITEM_NAME("Memória Fire"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Fire"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Fogo. Troca o\n"
+            "tipo Fire. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5816,14 +5816,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Água"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Água"),
+        .name = ITEM_NAME("Memória Water"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Water"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Água. Troca o\n"
+            "tipo Water. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5838,14 +5838,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Elétrico"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Elétrico"),
+        .name = ITEM_NAME("Memória Electric"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Electric"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Elétrico. Troca o\n"
+            "tipo Electric. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5860,14 +5860,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Planta"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Planta"),
+        .name = ITEM_NAME("Memória Grass"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Grass"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Planta. Troca o\n"
+            "tipo Grass. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5882,14 +5882,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Gelo"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Gelo"),
+        .name = ITEM_NAME("Memória Ice"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Ice"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Gelo. Troca o\n"
+            "tipo Ice. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5926,14 +5926,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Venenoso"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Venenoso"),
+        .name = ITEM_NAME("Memória Poison"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Poison"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Venenoso. Troca o\n"
+            "tipo Poison. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5948,14 +5948,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Terra"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Terra"),
+        .name = ITEM_NAME("Memória Ground"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Ground"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Terra. Troca o\n"
+            "tipo Ground. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5970,14 +5970,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Voador"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Voador"),
+        .name = ITEM_NAME("Memória Flying"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Flying"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Voador. Troca o\n"
+            "tipo Flying. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -5992,14 +5992,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Psíquico"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Psíquico"),
+        .name = ITEM_NAME("Memória Psychic"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Psychic"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Psíquico. Troca o\n"
+            "tipo Psychic. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6014,14 +6014,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Inseto"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Inseto"),
+        .name = ITEM_NAME("Memória Bug"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Bug"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Inseto. Troca o\n"
+            "tipo Bug. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6058,14 +6058,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Fantasma"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Fantasma"),
+        .name = ITEM_NAME("Memória Ghost"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Ghost"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Fantasma. Troca o\n"
+            "tipo Ghost. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6080,14 +6080,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Dragão"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Dragão"),
+        .name = ITEM_NAME("Memória Dragon"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Dragon"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Dragão. Troca o\n"
+            "tipo Dragon. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6102,14 +6102,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Sombrio"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Sombrio"),
+        .name = ITEM_NAME("Memória Dark"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Dark"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Sombrio. Troca o\n"
+            "tipo Dark. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6124,14 +6124,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Aço"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Aço"),
+        .name = ITEM_NAME("Memória Steel"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Steel"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Aço. Troca o\n"
+            "tipo Steel. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -6146,14 +6146,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_MEMORY] =
     {
-        .name = ITEM_NAME("Memória Fada"),
-        .pluralName = ITEM_PLURAL_NAME("Memórias Fada"),
+        .name = ITEM_NAME("Memória Fairy"),
+        .pluralName = ITEM_PLURAL_NAME("Memórias Fairy"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
             "Disco com dados\n"
-            "tipo Fada. Troca o\n"
+            "tipo Fairy. Troca o\n"
             "tipo de Silvally."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
@@ -8070,14 +8070,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_GEM] =
     {
-        .name = ITEM_NAME("Gema Fogo"),
+        .name = ITEM_NAME("Gema Fire"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Fogo."),
+            "Fire."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8090,14 +8090,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_GEM] =
     {
-        .name = ITEM_NAME("Gema Água"),
+        .name = ITEM_NAME("Gema Water"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Água."),
+            "Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8110,14 +8110,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_GEM] =
     {
-        .name = ITEM_NAME("Gema Elétrico"),
+        .name = ITEM_NAME("Gema Electric"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Elétrico."),
+            "Electric."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8130,14 +8130,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_GEM] =
     {
-        .name = ITEM_NAME("Gema Planta"),
+        .name = ITEM_NAME("Gema Grass"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Planta."),
+            "Grass."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8150,14 +8150,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_GEM] =
     {
-        .name = ITEM_NAME("Gema Gelo"),
+        .name = ITEM_NAME("Gema Ice"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Gelo."),
+            "Ice."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8190,14 +8190,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_GEM] =
     {
-        .name = ITEM_NAME("Gema Venenoso"),
+        .name = ITEM_NAME("Gema Poison"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Venenoso."),
+            "Poison."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8210,14 +8210,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_GEM] =
     {
-        .name = ITEM_NAME("Gema Terra"),
+        .name = ITEM_NAME("Gema Ground"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Terra."),
+            "Ground."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8230,14 +8230,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_GEM] =
     {
-        .name = ITEM_NAME("Gema Voador"),
+        .name = ITEM_NAME("Gema Flying"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Voador."),
+            "Flying."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8250,14 +8250,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_GEM] =
     {
-        .name = ITEM_NAME("Gema Psíquico"),
+        .name = ITEM_NAME("Gema Psychic"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Psíquico."),
+            "Psychic."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8270,14 +8270,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_GEM] =
     {
-        .name = ITEM_NAME("Gema Inseto"),
+        .name = ITEM_NAME("Gema Bug"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Inseto."),
+            "Bug."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8310,14 +8310,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_GEM] =
     {
-        .name = ITEM_NAME("Gema Fantasma"),
+        .name = ITEM_NAME("Gema Ghost"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Fantasma."),
+            "Ghost."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8330,14 +8330,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_GEM] =
     {
-        .name = ITEM_NAME("Gema Dragão"),
+        .name = ITEM_NAME("Gema Dragon"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Dragão."),
+            "Dragon."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8350,14 +8350,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_GEM] =
     {
-        .name = ITEM_NAME("Gema Sombrio"),
+        .name = ITEM_NAME("Gema Dark"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Sombrio."),
+            "Dark."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8370,14 +8370,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_GEM] =
     {
-        .name = ITEM_NAME("Gema Aço"),
+        .name = ITEM_NAME("Gema Steel"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Aço."),
+            "Steel."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -8390,14 +8390,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_GEM] =
     {
-        .name = ITEM_NAME("Gema Fada"),
+        .name = ITEM_NAME("Gema Fairy"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
             "golpes do tipo\n"
-            "Fada."),
+            "Fairy."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .heldSlot = 0,
@@ -9241,7 +9241,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
         #if B_SOUL_DEW_BOOST >= GEN_7
             "Reforça golpes\n"
-            "Psíquico e Dragão\n"
+            "Psychic e Dragon\n"
             "dos Eons."),
         #else
             "Item que sobe Atq.\n"
@@ -9778,7 +9778,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Fogo."),
+            "tipo Fire."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9799,7 +9799,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Água."),
+            "tipo Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9820,7 +9820,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe\n"
             "golpes do tipo\n"
-            "Elétrico."),
+            "Electric."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9859,7 +9859,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Gelo."),
+            "tipo Ice."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9901,7 +9901,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Venenoso."),
+            "tipo Poison."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9923,7 +9923,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Terra."),
+            "tipo Ground."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9944,7 +9944,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Voador."),
+            "tipo Flying."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -9983,7 +9983,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Inseto."),
+            "tipo Bug."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -10022,7 +10022,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Fantasma."),
+            "tipo Ghost."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -10043,7 +10043,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Dragão."),
+            "tipo Dragon."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -10065,7 +10065,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Sombrio."),
+            "tipo Dark."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -10092,7 +10092,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Aço."),
+            "tipo Steel."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -10363,7 +10363,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_SEED] =
     {
-        .name = ITEM_NAME("Semente Elétrica"),
+        .name = ITEM_NAME("Semente Electric"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_ELECTRIC_TERRAIN,
@@ -10384,7 +10384,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_SEED] =
     {
-        .name = ITEM_NAME("Semente Psíquica"),
+        .name = ITEM_NAME("Semente Psychic"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_PSYCHIC_TERRAIN,
@@ -10462,7 +10462,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Sobe o Atq. Esp.\n"
             "se o dono levar\n"
-            "golpe de Água."),
+            "golpe de Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .heldSlot = 0,
@@ -10489,7 +10489,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Sobe o Ataque se\n"
             "o dono levar\n"
-            "golpe Elétrico."),
+            "golpe Electric."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .heldSlot = 0,
@@ -10516,7 +10516,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Sobe o Def. Esp.\n"
             "se o dono levar\n"
-            "golpe de Água."),
+            "golpe de Water."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .heldSlot = 0,
@@ -10542,7 +10542,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Sobe o Ataque se\n"
             "o dono levar\n"
-            "golpe de Gelo."),
+            "golpe de Ice."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .heldSlot = 0,
@@ -11206,7 +11206,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Baixa a Velocid.\n"
             "e deixa o dono\n"
-            "frágil à Terra."),
+            "frágil à Ground."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .heldSlot = 0,
@@ -11278,7 +11278,7 @@ const struct ItemInfo gItemsInfo[] =
         .bpCost = 25,
         .description = COMPOUND_STRING(
             "Cura Pokémon\n"
-            "Venenosos. Fere os\n"
+            "Poison. Fere os\n"
             "demais."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
@@ -12603,7 +12603,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_FIRE,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Fogo\n"
+            "golpe tipo Fire\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12623,7 +12623,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_WATER,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Água\n"
+            "golpe tipo Water\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12643,7 +12643,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_ELECTRIC,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Elétrico\n"
+            "golpe tipo Electric\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12663,7 +12663,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_GRASS,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Planta\n"
+            "golpe tipo Grass\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12683,7 +12683,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_ICE,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Gelo\n"
+            "golpe tipo Ice\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12723,7 +12723,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_POISON,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Venenoso\n"
+            "golpe tipo Poison\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12743,7 +12743,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_GROUND,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Terra\n"
+            "golpe tipo Ground\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12763,7 +12763,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_FLYING,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Voador\n"
+            "golpe tipo Flying\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12783,7 +12783,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_PSYCHIC,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Psíquico\n"
+            "golpe tipo Psychic\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12803,7 +12803,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_BUG,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Inseto\n"
+            "golpe tipo Bug\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12843,7 +12843,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_GHOST,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Fantasma\n"
+            "golpe tipo Ghost\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12863,7 +12863,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_DRAGON,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Dragão\n"
+            "golpe tipo Dragon\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12883,7 +12883,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_DARK,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Sombrio\n"
+            "golpe tipo Dark\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12903,7 +12903,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_STEEL,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Aço\n"
+            "golpe tipo Steel\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -12923,7 +12923,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = TYPE_FAIRY,
         .description = COMPOUND_STRING(
             "Enfraquece um\n"
-            "golpe tipo Fada\n"
+            "golpe tipo Fairy\n"
             "se for fraco."),
         .pocket = POCKET_BERRIES,
         .heldSlot = 0,
@@ -13324,13 +13324,13 @@ const struct ItemInfo gItemsInfo[] =
     #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
         .description = COMPOUND_STRING(
             "Sobe a Defesa de\n"
-            "{PKMN} de Gelo por\n"
+            "{PKMN} de Ice por\n"
             "5 turnos."),
     #else
         .description = COMPOUND_STRING(
             "Cria um granizo que\n"
             "fere todos menos\n"
-            "o tipo Gelo."),
+            "o tipo Ice."),
     #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -13390,7 +13390,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 2000,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
-            "golpes de Fogo por\n"
+            "golpes de Fire por\n"
             "5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -13505,7 +13505,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 2000,
         .description = COMPOUND_STRING(
             "Sobe o poder de\n"
-            "golpes de Água por\n"
+            "golpes de Water por\n"
             "5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -13521,7 +13521,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Restaura metade dos\n"
             "PS e tira o tipo\n"
-            "Voador."),
+            "Flying."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .heldSlot = 0,
@@ -16389,7 +16389,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Inseto"),
+        .name = ITEM_NAME("Tera Bug"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16403,7 +16403,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Sombrio"),
+        .name = ITEM_NAME("Tera Dark"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16417,7 +16417,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Dragão"),
+        .name = ITEM_NAME("Tera Dragon"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16431,7 +16431,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Elétrico"),
+        .name = ITEM_NAME("Tera Electric"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16445,7 +16445,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Fada"),
+        .name = ITEM_NAME("Tera Fairy"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16473,7 +16473,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Fogo"),
+        .name = ITEM_NAME("Tera Fire"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16487,7 +16487,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Voador"),
+        .name = ITEM_NAME("Tera Flying"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16501,7 +16501,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Fantasma"),
+        .name = ITEM_NAME("Tera Ghost"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16515,7 +16515,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Planta"),
+        .name = ITEM_NAME("Tera Grass"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16529,7 +16529,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Terra"),
+        .name = ITEM_NAME("Tera Ground"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16543,7 +16543,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Gelo"),
+        .name = ITEM_NAME("Tera Ice"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16571,7 +16571,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Venenoso"),
+        .name = ITEM_NAME("Tera Poison"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16585,7 +16585,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Psíquico"),
+        .name = ITEM_NAME("Tera Psychic"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16613,7 +16613,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Aço"),
+        .name = ITEM_NAME("Tera Steel"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16627,7 +16627,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_TERA_SHARD] =
     {
-        .name = ITEM_NAME("Tera Água"),
+        .name = ITEM_NAME("Tera Water"),
         .price = 0,
         .description = sTeraShardDesc,
         .pocket = POCKET_ITEMS,
@@ -16777,14 +16777,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_FEATHER] =
     {
-        .name = ITEM_NAME("Pena Fada"),
+        .name = ITEM_NAME("Pena Fairy"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
             "Item que sobe o\n"
             "poder de golpes\n"
-            "tipo Fada."),
+            "tipo Fairy."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .heldSlot = 0,
@@ -16880,7 +16880,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Deixa Ogerpon usar\n"
-            "o tipo Água\n"
+            "o tipo Water\n"
             "na batalha."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
@@ -16899,7 +16899,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
             "Deixa Ogerpon usar\n"
-            "o tipo Fogo\n"
+            "o tipo Fire\n"
             "na batalha."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
