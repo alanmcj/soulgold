@@ -24,13 +24,13 @@ Gate_Route31_VioletCity_EventScript_CooltrainerF::
 	end
 
 Gate_Route31_VioletCity_Text_Policeman:
-	.string "Hi there! Did you visit\n"
-	.string "Sprout Tower?$"
+	.string "Oi! Você visitou\n"
+	.string "a Sprout Tower?$"
 
 Gate_Route31_VioletCity_Text_CooltrainerF:
-	.string "I saw the cutest Pokémon out\n"
-	.string "there.\p"
-	.string "It looked a lot like Pikachu!$"
+	.string "Vi o Pokémon mais fofo por\n"
+	.string "aí.\p"
+	.string "Parecia muito com um Pikachu!$"
 
 Gate_Route31_VioletCity_RivalExpShare::
 	lock
@@ -80,20 +80,20 @@ Gate_Route31_VioletCity_RivalExpShare_Movement_1:
 	step_end
 
 Gate_Route31_VioletCity_RivalExpShare_Text_0:
-	.string "{PLAYER}! Wait up!$"
+	.string "{PLAYER}! Espere!$"
 
 Gate_Route31_VioletCity_RivalExpShare_Text_1:
-	.string "Professor Elm forgot to give you this.$"
+	.string "O Prof. Elm esqueceu de lhe dar isto.$"
 
 Gate_Route31_VioletCity_RivalExpShare_Text_2:
-	.string "It lets you train multiple Pokémon at\n"
-	.string "once, quite a handy piece of tech!$"
+	.string "Ele permite treinar vários Pokémon\n"
+	.string "de uma vez, uma tecnologia útil!$"
 
 Gate_Route31_VioletCity_RivalExpShare_Text_3:
-	.string "If you haven't already, you should make\n"
-	.string "use of those Poké Balls and catch lots\l"
-	.string "of new Pokémon.$"
+	.string "Se ainda não fez isso, use aquelas\n"
+	.string "Poké Balls e capture muitos\l"
+	.string "Pokémon novos.$"
 
 Gate_Route31_VioletCity_RivalExpShare_Text_4:
-	.string "Anyway, I need to head back home.\n"
-	.string "Hope to see you soon {PLAYER}!$"
+	.string "Enfim, preciso voltar para casa.\n"
+	.string "Espero ver você em breve, {PLAYER}!$"
