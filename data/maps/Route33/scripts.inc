@@ -22,30 +22,30 @@ Route33_EventScript_Lass::
 	end
 
 Route33_Text_HikerAnthony2Seen:
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "Passei pelo túnel,\n"
+	.string "mas ainda tenho bastante\l"
+	.string "energia sobrando.$"
 
 Route33_Text_HikerAnthony2Beaten:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "Uau! Você tem mais pique\n"
+	.string "que eu!$"
 
 Route33_Text_HikerAnthony2After:
-	.string "We Hikers are at our best\n"
-	.string "in the mountains.$"
+	.string "Nós, Trilheiros, somos melhores\n"
+	.string "nas montanhas.$"
 
 Route33_Text_HikerAnthonyDunsparce:
-	.string "Hey, did you get a Dunsparce?\p"
-	.string "I caught one too.\p"
-	.string "Take a look at it in the light.\n"
-	.string "It's got a funny face!$"
+	.string "Ei, você conseguiu um Dunsparce?\p"
+	.string "Eu peguei um também.\p"
+	.string "Olhe ele na luz. Tem\n"
+	.string "uma cara engraçada!$"
 
 Route33_Text_Lass:
-	.string "Pant, pant…\p"
-	.string "That cave was bigger than\n"
-	.string "I'd expected.\p"
-	.string "I got too tired exploring\n"
-	.string "for Marill, so I came outside.$"
+	.string "Ufa, ufa…\p"
+	.string "Aquela caverna era maior do que\n"
+	.string "eu esperava.\p"
+	.string "Fiquei cansada demais explorando\n"
+	.string "procurando Marill, então saí.$"
 
 Route33_HiddenGrotto::
 	msgbox Route33_HiddenGrotto_Text_0, MSGBOX_YESNO
@@ -70,10 +70,10 @@ fisherMan_Route33::
 
 
 Route33_HiddenGrotto_Text_0:
-	.string "There seems to be a path behind the\n"
-	.string "trees. Enter?$"
+	.string "Parece haver um caminho atrás das\n"
+	.string "árvores. Entrar?$"
 
 fisherMan_Route33_Text_0:
-	.string "I've heard rumours of a very rare\n"
-	.string "Pokémon swimming amongst the \l"
-	.string "Gastrodon to the south of here.$"
+	.string "Ouvi rumores de um Pokémon muito raro\n"
+	.string "nadando entre os\l"
+	.string "Gastrodon ao sul daqui.$"
