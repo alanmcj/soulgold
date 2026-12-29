@@ -51,20 +51,20 @@ Cherrygrove_Pokemart_Pokemart:
 	end
 
 Cherrygrove_Pokemart_Text_CooltrainerM:
-	.string "They're fresh out of Poké Balls!\p"
-	.string "When will they get more of them?$"
+	.string "Acabaram as Poké Balls!\p"
+	.string "Quando vão chegar mais?$"
 
 Cherrygrove_Pokemart_Text_CooltrainerM_PokeBallsInStock:
-	.string "Poké Balls are in stock!\n"
-	.string "Now I can catch Pokémon!$"
+	.string "As Poké Balls já estão em estoque!\n"
+	.string "Agora posso capturar Pokémon!$"
 
 Cherrygrove_Pokemart_Text_Youngster:
-	.string "When I was walking in the grass, a\n"
-	.string "bug Pokémon poisoned my Pokémon!\p"
-	.string "I just kept going, but then my\n"
-	.string "Pokémon fainted.\p"
-	.string "You should keep an Antidote\n"
-	.string "with you.$"
+	.string "Quando eu andava na grama, um\n"
+	.string "Pokémon inseto envenenou o meu!\p"
+	.string "Continuei andando, mas depois o\n"
+	.string "meu Pokémon desmaiou.\p"
+	.string "Você deveria carregar um Antidote\n"
+	.string "com você.$"
 
 Cherrygrove_Mart2::
 	lock
@@ -92,11 +92,11 @@ Cherrygrove2:
 	.2byte ITEM_NONE
 
 Cherrygrove_Mart2_Text_0:
-	.string "We're still setting up, come back\n"
-	.string "a bit later.$"
+	.string "Ainda estamos arrumando tudo, volte\n"
+	.string "um pouco mais tarde.$"
 
 Cherrygrove_Mart2_Text_1:
-	.string "Welcome!$"
+	.string "Bem-vindo!$"
 
 Cherrygrove_Mart2_Text_2:
-	.string "Come back soon.$"
+	.string "Volte logo.$"
