@@ -167,6 +167,15 @@ jobs:
           python3 dev_scripts/ptbr/bps.py check patches/pt-br-latest.bps \
             --base "$BASE_ROM" --out /tmp/roundtrip.gba
           cmp /tmp/roundtrip.gba "$NEW_ROM"
+          # Patch de 29 bytes = delta vazio: a "build PT-BR" saiu idêntica à
+          # base (build que não compilou, ROM velha em cache). Já foram
+          # publicados cinco desses; aqui viram falha explícita.
+          TAM=$(stat -c%s patches/pt-br-latest.bps)
+          echo "tamanho do patch da build: $TAM bytes"
+          if [ "$TAM" -lt 1024 ]; then
+            echo "patch da build tem só $TAM bytes — delta vazio, não publica"
+            exit 1
+          fi
           python3 dev_scripts/ptbr/bps.py info patches/pt-br-latest.bps >> "$GITHUB_STEP_SUMMARY"
 
           # Segundo patch: contra a Emerald de varejo versionada no zip da raiz,
@@ -180,7 +189,7 @@ jobs:
             rm -rf /tmp/retail && unzip -o -q -d /tmp/retail "$ZIP"
             RETAIL=$(find /tmp/retail -iname "*.gba" | head -1)
             echo "retail rom: $RETAIL ($(stat -c%s "$RETAIL") bytes)" >> /tmp/retail.log
-            tools/flips/flips --create "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
+            tools/flips/flips --create --bps "$RETAIL" "$NEW_ROM" /tmp/pt-br-retail.bps 2>> /tmp/retail.log
             python3 dev_scripts/ptbr/bps.py check /tmp/pt-br-retail.bps --base "$RETAIL" --out /tmp/retail-rt.gba >> /tmp/retail.log 2>&1
             cmp /tmp/retail-rt.gba "$NEW_ROM" && echo "patch retail validado OK" >> /tmp/retail.log
             echo "tamanho do patch: $(stat -c%s /tmp/pt-br-retail.bps) bytes" >> /tmp/retail.log
@@ -201,18 +210,52 @@ jobs:
           SHORT=$(git -C ptbr rev-parse --short HEAD)
           NEW_ROM=$(find ptbr -maxdepth 1 -name "*.gba" | head -1)
           if [ -z "$NEW_ROM" ]; then echo "sem ROM PT-BR (build falhou?)"; exit 1; fi
+
+          # Nomes com o SHA: histórico, um par por rodada. Nomes -latest:
+          # links fixos, é isso que a página da release deve mostrar primeiro.
           cp "$NEW_ROM" "/tmp/pt-br-$SHORT.gba"
           cp ptbr/patches/pt-br-latest.bps "/tmp/pt-br-build-$SHORT.bps"
-          python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps > /tmp/patch-info.txt
+          cp ptbr/patches/pt-br-latest.bps /tmp/pt-br-build-latest.bps
+          ASSETS=("/tmp/pt-br-build-$SHORT.bps" "/tmp/pt-br-build-latest.bps")
 
-          ASSETS=("/tmp/pt-br-build-$SHORT.bps")
+          # Notas: links estáveis na frente, detalhes técnicos (bps.py info) depois.
+          DOWNLOAD=https://github.com/$GITHUB_REPOSITORY/releases/download/pt-br-latest
+          {
+            echo "## Baixe aqui (nomes fixos, sempre a versão mais nova)"
+            echo
+            if [ -f /tmp/pt-br-retail.bps ]; then
+              echo "- **Para jogar** — aplique na Emerald de varejo (16 MB):"
+              echo "  [$DOWNLOAD/pt-br-retail-latest.bps]($DOWNLOAD/pt-br-retail-latest.bps)"
+              echo "- Patch contra a build em inglês deste repositório:"
+              echo "  [$DOWNLOAD/pt-br-build-latest.bps]($DOWNLOAD/pt-br-build-latest.bps)"
+            else
+              echo "- Patch contra a build em inglês deste repositório:"
+              echo "  [$DOWNLOAD/pt-br-build-latest.bps]($DOWNLOAD/pt-br-build-latest.bps)"
+            fi
+            if [ "$PUBLISH_ROM" = "true" ]; then
+              echo "- ROM já compilada (não precisa de patch):"
+              echo "  [$DOWNLOAD/pt-br-latest.gba]($DOWNLOAD/pt-br-latest.gba)"
+            fi
+            echo
+            echo "Commit: \`$SHORT\`. Os arquivos com SHA no nome são o histórico"
+            echo "(ficam as 3 rodadas mais recentes); \`checksums.txt\` traz os sha256."
+            echo
+            echo '```'
+            python3 ptbr/dev_scripts/ptbr/bps.py info ptbr/patches/pt-br-latest.bps
+            if [ -f /tmp/pt-br-retail.bps ]; then
+              python3 ptbr/dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps
+            fi
+            echo '```'
+          } > /tmp/patch-info.txt
+
           if [ -f /tmp/pt-br-retail.bps ]; then
             cp /tmp/pt-br-retail.bps "/tmp/pt-br-retail-$SHORT.bps"
-            ASSETS+=("/tmp/pt-br-retail-$SHORT.bps")
-            python3 ptbr/dev_scripts/ptbr/bps.py info /tmp/pt-br-retail.bps >> /tmp/patch-info.txt
+            cp /tmp/pt-br-retail.bps /tmp/pt-br-retail-latest.bps
+            ASSETS+=("/tmp/pt-br-retail-$SHORT.bps" /tmp/pt-br-retail-latest.bps)
           fi
           if [ "$PUBLISH_ROM" = "true" ]; then
-            ASSETS+=("/tmp/pt-br-$SHORT.gba")
+            cp "$NEW_ROM" /tmp/pt-br-latest.gba
+            ASSETS+=("/tmp/pt-br-$SHORT.gba" /tmp/pt-br-latest.gba)
             TITLE="PT-BR build ($SHORT)"
           else
             TITLE="PT-BR patch ($SHORT)"
@@ -231,7 +274,20 @@ jobs:
           fi
           gh release upload pt-br-latest "${ASSETS[@]}" --clobber
           echo "RELEASE=https://github.com/$GITHUB_REPOSITORY/releases/tag/pt-br-latest" >> "$GITHUB_ENV"
-          ls -l /tmp/pt-br-*"$SHORT"* /tmp/checksums.txt
+          ls -l /tmp/pt-br-*"$SHORT"* /tmp/pt-br-*-latest.* /tmp/checksums.txt
+
+      # A release acumulou 43 assets (alguns patches vazios de 29 bytes) e
+      # ficou impossível saber qual baixar. Mantém as 3 rodadas mais recentes
+      # de cada família; os -latest e o checksums.txt nunca são apagados.
+      - name: Prune old release assets
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          python3 ptbr/dev_scripts/ptbr/release_assets.py --tag pt-br-latest --keep 3 \
+            || echo "poda falhou (não bloqueia a publicação)"
 
       # Qualquer passo que falhar é denunciado no comentário do commit: os logs
       # do Actions não são alcançáveis a partir do sandbox de tradução.
