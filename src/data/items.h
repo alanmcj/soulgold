@@ -3551,7 +3551,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ODD_KEYSTONE] =
     {
-        .name = ITEM_NAME("Pedra-Chave Estranha"),
+        .name = ITEM_NAME("Pedra Estranha"),
         .price = 2100,
         .description = COMPOUND_STRING(
             "Às vezes saem\n"
