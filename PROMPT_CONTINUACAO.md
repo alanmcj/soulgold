@@ -143,3 +143,92 @@ done
 
 Mapas que **nunca** tiveram um commit "Traduzir" ainda estão em inglês —
 esses são os candidatos ao próximo lote.
+
+---
+
+## ATUALIZAÇÃO (Lote 11 — capítulo 8 + camada de batalha)
+
+### Concluído nesta rodada
+
+1. **Classes de treinador** (`src/battle_main.c`, tabela `gTrainerClasses`):
+   todas traduzidas. `{PKMN} Trainer` → `Treinador` (a ligadura `{PKMN}` pode
+   ser omitida); as lutas agora mostram "Treinador Crystal quer batalhar!".
+2. **Batalha — mensagens** (`src/battle_message.c`): traduzidos os prefixos
+   (`O selvagem `, `O adversário `, `Adversário`, `Aliado`), menu de batalha
+   (`Lutar/Bolsa/Pokémon/Fugir`), `O que X vai fazer?`, `PS`/`TIPO/`,
+   efetividade (`É supereficaz!`, `Não foi muito eficaz…`), crítico, clima,
+   status, atributos, evolução, EXP, captura, dinheiro e derrota.
+   Ainda faltam ~430 linhas dessa tabela (golpes raros, habilidades,
+   Frontier, link/troca, Safari).
+3. **Mensagens do seguidor** (`src/data/text/follower_messages.h`): 138/138
+   traduzidas (é o "Chespin is making a face like it's angry!").
+4. **Descrições de golpes** (`src/data/moves_info.h`): os primeiros 60 golpes
+   (até `MOVE_BLIZZARD`) traduzidos, incluindo `Tackle`. Faltam ~750.
+5. **Lote 11 — capítulo 8 da progressão**: `GoldenrodCity` e
+   `GoldenrodCity_Gym` traduzidos por completo (cidade + Ginásio da Whitney).
+
+### Ferramentas novas (usar sempre)
+
+- `tools/localizacao/l10n.py`:
+  - `apply <arquivo> <lote.json>` — aplica um lote `{inglês: português}` em
+    `.inc`, `.pory` ou em arquivos C (`_("...")` / `COMPOUND_STRING(...)`),
+    validando placeholders e caracteres de controle;
+  - `check <arquivo>...` — linhas > 38 caracteres, `º/ª`, placeholders;
+  - `inventario [--mapas] [--tudo]` — progresso por arquivo e por capítulo.
+- `tools/localizacao/traduzir_descricoes.py <arquivo.h> <lote.json>` —
+  reescreve blocos `.description = COMPOUND_STRING(...)` mantendo o estilo.
+- Lotes em `tools/localizacao/lotes/*.json` (documentam o que foi feito).
+
+### Regra nova e IMPORTANTE: `.pory` x `.inc`
+
+`scripts.inc` é **gerado** de `scripts.pory` (poryscript) sempre que o `.pory`
+fica mais novo. Por isso, em mapas que têm `scripts.pory`, traduza **os dois
+arquivos** (o `.pory` também guarda textos em `msgbox("...")`), e confirme:
+
+```
+./tools/poryscript/poryscript -i data/maps/<Mapa>/scripts.pory -o /tmp/x.inc \
+  -fc tools/poryscript/font_config.json -cc tools/poryscript/command_config.json -lm=false
+diff /tmp/x.inc data/maps/<Mapa>/scripts.inc   # deve sair vazio
+```
+
+Os lotes anteriores (1–10) só editaram o `.inc`; se o `.pory` for regerado,
+o texto volta para inglês. Ao retrabalhar um mapa antigo, sincronize o `.pory`.
+
+### Limites de texto em batalha
+
+A caixa de batalha mostra **2 linhas** por página (`\n` = nova linha,
+`\p` = nova página). Nunca use 3+ `\n` dentro de uma mesma página: o texto
+é cortado. Verifique com:
+
+```
+python3 - <<'EOF'
+import re, subprocess
+C_STR=re.compile(r'(_\(|COMPOUND_STRING\()"((?:[^"\\]|\\.)*)"')
+def strings(t): return [m.group(2) for m in C_STR.finditer(t)]
+old=subprocess.run(['git','show','HEAD:src/battle_message.c'],capture_output=True,text=True).stdout
+new=open('src/battle_message.c',encoding='utf-8').read()
+def pages(s): return [len(re.split(r'\\n', p)) for p in s.split('\\p')]
+bad=[(a,b) for a,b in zip(strings(old),strings(new)) if a!=b and (max(pages(b))>2 or len(pages(b))>len(pages(a)))]
+print('violações:', len(bad))
+EOF
+```
+
+### Próximos passos sugeridos (ordem de progressão)
+
+1. **capítulo 8 (continuação)**: `Route35`, `NationalPark`, `Route36`,
+   `GoldenrodCity_RadioTower_*`, `GoldenrodCity_DepartmentStore_*`,
+   `GoldenrodCity_BikeShop`, `GoldenrodCity_GameCorner`, casas.
+2. **capítulo 9**: `EcruteakCity`, `EcruteakCity_Gym`, `BurnedTower_*`,
+   `Route37`, `EcruteakCity_Theater`.
+3. **capítulo 10**: `OlivineCity`, `OlivineCity_Gym`, `OlivineCity_Lighthouse`,
+   `Route38`, `Route39`, `CianwoodCity`, `Route40`, `Route41`.
+4. **camada global**: terminar `src/battle_message.c` (tabela `STRINGID_*`),
+   `src/strings.c` (menus/PC/Pokédex), descrições de golpes restantes,
+   `src/data/items.h` (descrições de itens) e `src/data/abilities.h`.
+
+Para medir o progresso:
+
+```
+python3 tools/localizacao/l10n.py inventario --mapas
+python3 test_localizacao.py
+```
