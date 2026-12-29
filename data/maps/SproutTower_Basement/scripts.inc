@@ -17,5 +17,5 @@ BasementSage::
 
 
 BasementSage_Text_0:
-	.string "Guarding Marshadow has been one of our\n"
-	.string "secret tasks for a very long time.$"
+	.string "Proteger Marshadow tem sido uma das\n"
+	.string "nossas tarefas secretas há séculos.$"
