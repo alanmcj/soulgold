@@ -2027,7 +2027,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_ABILITY_PATCH] =
     {
         .name = ITEM_NAME("Adesivo Habilidade"),
-        .pluralName = ITEM_PLURAL_NAME("Adesivos de Habilidade"),
+        .pluralName = ITEM_PLURAL_NAME("Adesivos Habilidade"),
         .price = (I_PRICE >= GEN_9) ? 250000 : 20,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
@@ -11731,8 +11731,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PROTECTIVE_PADS] =
     {
-        .name = ITEM_NAME("Almofadas Protetoras"),
-        .pluralName = ITEM_PLURAL_NAME("Almofadas Protetoras"),
+        .name = ITEM_NAME("Almofadas Proteção"),
+        .pluralName = ITEM_PLURAL_NAME("Almofadas Proteção"),
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_PROTECTIVE_PADS,
         .description = COMPOUND_STRING(
@@ -15340,7 +15340,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKEMON_BOX_LINK] =
     {
-        .name = ITEM_NAME("Link da Caixa {PKMN}"),
+        .name = ITEM_NAME("Link Caixa {PKMN}"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Acesso ao Sistema\n"
