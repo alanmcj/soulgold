@@ -13404,8 +13404,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM12 Taunt"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Provoca o rival,
-que só pode usar\n"
+            "Provoca o rival,\n"
+            "que só pode usar\n"
             "golpes de ataque."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -15072,8 +15072,8 @@ que só pode usar\n"
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-            "Aparelho que funde
-e separa Necrozma\n"
+            "Aparelho que funde\n"
+            "e separa Necrozma\n"
             "com Solgaleo."),
         .pocket = POCKET_KEY_ITEMS,
         .heldSlot = 0,
@@ -15089,8 +15089,8 @@ e separa Necrozma\n"
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-            "Aparelho que funde
-e separa Necrozma\n"
+            "Aparelho que funde\n"
+            "e separa Necrozma\n"
             "com Lunala."),
         .pocket = POCKET_KEY_ITEMS,
         .heldSlot = 0,
