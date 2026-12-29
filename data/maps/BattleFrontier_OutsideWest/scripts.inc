@@ -598,9 +598,10 @@ BattleFrontier_OutsideWest_Text_Reparations2:
 
 BattleFrontier_OutsideWest_Text_Reparations3:
     .string "Aff… Outro dia de reparos.\n"
-    .string "O desabamento da caverna causou\n"
-    .string "uma bagunça. Só espero que os\n"
-    .string "suportes aguentem até terminarmos.$"
+    .string "O desabamento causou uma bagunça.\p"
+    .string "Só espero que os suportes\n"
+    .string "aguentem até terminarmos.$"
+
 
 BattleFrontier_OutsideWest_Text_Reparations4:
     .string "Estes Machoke e Machamp são\n"

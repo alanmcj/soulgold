@@ -92,16 +92,19 @@ BattleFrontier_OutsideWest_Text_Reparations6:
     .string "Olhe os passos!\n"
     .string "O chão ainda está instável aqui.\p"
     .string "Que bom que a equipe de Machoke\n"
-    .string "está nos ajudando a limpar os escombros.$"
+    .string "ajudando a limpar escombros.$"
+
 
 BattleFrontier_OutsideWest_Text_Reparations7:
     .string "As pontes de madeira são o único\n"
-    .string "caminho enquanto terminamos os reparos.$"
+    .string "caminho enquanto fazemos os reparos.$"
+
 
 BattleFrontier_OutsideWest_Text_Reparations8:
-    .string "A caverna ainda está instável, então\n"
-    .string "construímos pontes de madeira temporárias.\p"
+    .string "Caverna ainda instável. Erguemos\n"
+    .string "pontes de madeira temporárias.\p"
     .string "Elas são firmes… Acho que sim.$"
+
 
 BattleFrontier_OutsideEast_EventScript_Zigzagoon::
 	lock
