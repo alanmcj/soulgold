@@ -168,6 +168,9 @@ jobs:
           NEW_ROM=$(find . -maxdepth 1 -name "*.gba" | head -1)
           [ -n "$NEW_ROM" ] || { echo "ROM PT-BR não encontrada"; exit 1; }
           mkdir -p patches
+          # `patches/` já foi versionado por um dispatch com commit_patch=true e
+          # deixou um .bps de 29 bytes no repo; a publicação reenviava esse resto.
+          rm -f patches/pt-br-latest.bps
           echo "ptbr=$NEW_ROM"
 
           # ---------------------------------------------------------------
@@ -385,7 +388,10 @@ jobs:
         working-directory: ptbr
         run: |
           set -euo pipefail
-          test -f patches/pt-br-latest.bps
+          if [ ! -s patches/pt-br-latest.bps ]; then
+            echo "sem patch da build nesta rodada — nada a commitar"
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f patches/pt-br-latest.bps

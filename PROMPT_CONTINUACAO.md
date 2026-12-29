@@ -268,3 +268,10 @@ ambas corrigidas aqui:
   `bps.py check --base ... --out` + `cmp` contra a ROM compilada.
 
 Guia para compilar/gerar o patch no PC: `docs/GERAR_PATCH_PTBR.md`.
+
+**Follow-up (release limpa):** `patches/pt-br-latest.bps` e
+`patches/pt-br-retail.bps` estavam **versionados** (commitados por um dispatch com
+`commit_patch=true`); o de 29 bytes era reenviado em toda rodada como se fosse
+patch. Saíram do índice do git e a etapa que cria o patch agora roda
+`rm -f patches/pt-br-latest.bps` antes de decidir — o `-s` da publicação passou a
+significar "existe patch de verdade nesta rodada".
