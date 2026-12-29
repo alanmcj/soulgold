@@ -120,30 +120,30 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and Pokémon, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+	.string "Pessoas e Pokémon, são\\n"
+	.string "a mesma coisa…\\p"
+	.string "A natureza individual de cada um\\n"
+	.string "os torna hábeis em certas coisas,\\l"
+	.string "e não hábeis em outras.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a Pokémon\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the Pokémon's position\n"
-	.string "and consider what moves it would like.$"
+	.string "Em vez de tentar fazer um Pokémon\\n"
+	.string "fazer o que não gosta, deixe-o fazer\\l"
+	.string "o que gosta e em que é bom.\\p"
+	.string "Coloque-se no lugar do Pokémon\\n"
+	.string "e pense nos movimentos que ele gosta.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A Pokémon's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some Pokémon behave in a completely\n"
-	.string "different way when they are cornered.$"
+	.string "A natureza de um Pokémon é algo\\n"
+	.string "notável…\\p"
+	.string "Alguns Pokémon agem de modo\\n"
+	.string "diferente ao serem encurralados.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Are you beginning to understand how\n"
-	.string "a Pokémon's nature makes it behave?$"
+	.string "Está começando a entender como\\n"
+	.string "a natureza faz o Pokémon agir?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your Pokémon…$"
+	.string "Ah… Vejo um laço forte e sincero\\n"
+	.string "entre você e seus Pokémon…$"
 

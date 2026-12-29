@@ -288,165 +288,165 @@ BattleFrontier_BattlePike_EventScript_CloseCurtain::
 	return
 
 BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike:
-	.string "Where the luck of Trainers\n"
-	.string "is put to the test…\p"
-	.string "Welcome to the Battle Pike…\p"
-	.string "I am your guide to the Battle Pike…$"
+	.string "Onde a sorte dos TREINADORES\n"
+	.string "é testada…\p"
+	.string "Bem-vindo à Lança de Batalha…\p"
+	.string "Sou seu guia pela Lança de Batalha…$"
 
 BattleFrontier_BattlePikeLobby_Text_TakeChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Choice challenge?$"
+	.string "Gostaria de fazer o desafio\n"
+	.string "da Escolha de Batalha?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike:
-	.string "Here we conduct an event we call\n"
-	.string "the Battle Choice.\p"
-	.string "The Battle Choice rules are very\n"
-	.string "simple…\p"
-	.string "Choose one of three paths and make\n"
-	.string "your way to the goal room at the end\l"
-	.string "of the Battle Pike. It's that simple.\p"
-	.string "However, what happens on the chosen\n"
-	.string "path depends entirely on the luck\l"
-	.string "of the challenger…\p"
-	.string "If you reach the goal, you will be\n"
-	.string "rewarded with Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please have a word with\l"
-	.string "our staff in the big rooms on the way.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "Aqui realizamos um evento que\n"
+	.string "chamamos Escolha de Batalha.\p"
+	.string "As regras da Escolha de Batalha\n"
+	.string "são muito simples…\p"
+	.string "Escolha um dos três caminhos e\n"
+	.string "siga até a sala de objetivo\l"
+	.string "no fim da Lança. É simples.\p"
+	.string "Porém, o que acontece no caminho\n"
+	.string "escolhido depende totalmente da sorte\l"
+	.string "do desafiante…\p"
+	.string "Se alcançar o objetivo, será\n"
+	.string "premiado com Pontos de Batalha.\p"
+	.string "Se quiser interromper seu\n"
+	.string "desafio, fale com a nossa equipe\l"
+	.string "nas salas grandes do caminho.\p"
+	.string "Se não salvar antes de interromper,\n"
+	.string "serrá desqualificado.$"
 
 BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou:
-	.string "We look forward to seeing you\n"
-	.string "on another occasion…$"
+	.string "Aguardamos vê-lo\n"
+	.string "noutra ocasião…$"
 
 BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode:
-	.string "You have the choice of two courses,\n"
-	.string "Classic and Chaos.\l"
-	.string "Which will you challenge?$"
+	.string "Você tem a escolha de dois cursos,\n"
+	.string "Clássico e Caos.\l"
+	.string "Qual vai desafiar?$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "Pokémon for the Battle Choice event.\p"
-	.string "You must have three different Pokémon\n"
-	.string "eligible to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1}.$"
+	.string "Peço perdão, mas…\p"
+	.string "Você não tem três Pokémon aptos\n"
+	.string "para o evento da Escolha de Batalha.\p"
+	.string "Deve ter três Pokémon diferentes\n"
+	.string "aptos a entrar.\p"
+	.string "Também devem portar tipos\n"
+	.string "de itens diferentes.\p"
+	.string "Ovos{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd:
-	.string "Please come see me when\n"
-	.string "you are ready…$"
+	.string "Venha me procurar quando\n"
+	.string "estiver pronto…$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "Pokémon for the Battle Choice event.\p"
-	.string "You must have three different\n"
-	.string "Pokémon to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1}.$"
+	.string "Peço perdão, mas…\p"
+	.string "Você não tem três Pokémon aptos\n"
+	.string "para o evento da Escolha de Batalha.\p"
+	.string "Deve ter três Pokémon\n"
+	.string "diferentes para entrar.\p"
+	.string "Também devem portar tipos\n"
+	.string "de itens diferentes.\p"
+	.string "Ovos{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons:
-	.string "Please choose the three Pokémon\n"
-	.string "you wish to enter in the challenge…$"
+	.string "Escolha os três Pokémon\n"
+	.string "que quer entrar no desafio…$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge:
-	.string "Before starting your Battle Choice\n"
-	.string "challenge, I must save the game.\l"
-	.string "Is that acceptable?$"
+	.string "Antes de começar seu desafio\n"
+	.string "da Escolha de Batalha, devo\l"
+	.string "salvar o jogo. Aceitável?$"
 
 BattleFrontier_BattlePikeLobby_Text_StepThisWay:
-	.string "Please step this way…$"
+	.string "Por favor, passe por aqui…$"
 
 BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults:
-	.string "Your challenge has ended…\p"
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "Seu desafio terminou…\p"
+	.string "Vou registrar seus resultados.\n"
+	.string "Aguarde…$"
 
 BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance:
-	.string "You have completed the challenge…\p"
-	.string "I must say… You seem to possess luck\n"
-	.string "in abundance…$"
+	.string "Você concluiu o desafio…\p"
+	.string "Devo dizer… Parece que possui sorte\n"
+	.string "em abundância…$"
 
 BattleFrontier_BattlePikeLobby_Text_ShallRecordResults:
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "Vou registrar seus resultados.\n"
+	.string "Aguarde…$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2:
-	.string "To commemorate your completion of\n"
-	.string "the Battle Choice challenge, we award\l"
-	.string "you these Battle Point(s)…$"
+	.string "Para comemorar a conclusão\n"
+	.string "do desafio da Escolha de Batalha,\l"
+	.string "concedemos estes Ponto(s) de Batalha…$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit:
-	.string "You appear to have reached the limit\n"
-	.string "for Battle Points…\p"
-	.string "Please exchange some Battle Points\n"
-	.string "for prizes, then return…$"
+	.string "Parece que você atingiu o limite\n"
+	.string "de Pontos de Batalha…\p"
+	.string "Troque alguns Pontos de Batalha\n"
+	.string "por prêmios e volte…$"
 
 BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting:
-	.string "I beg your pardon, but…\p"
-	.string "You failed to save before you quit\n"
-	.string "your challenge the last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. I am sorry…$"
+	.string "Peço perdão, mas…\p"
+	.string "Não salvou antes de sair\n"
+	.string "do desafio da última vez.\p"
+	.string "Por isso, seu desafio até aqui\n"
+	.string "foi desqualificado. Lamento…$"
 
 BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen:
-	.string "Congratulations…\p"
-	.string "You have snatched victory from the\n"
-	.string "Pike Queen and cleared the event…$"
+	.string "Parabéns…\p"
+	.string "Você arrancou a vitória da\n"
+	.string "Rainha da Lança e concluiu o evento…$"
 
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints:
-	.string "In recognition of your amazing luck,\n"
-	.string "we award you these Battle Point(s)…$"
+	.string "Em reconhecimento à sua sorte,\n"
+	.string "concedemos estes Ponto(s) de Batalha…$"
 
 BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal:
-	.string "Arrgh! I blew my chance!\n"
-	.string "I was one room away from the goal!\p"
-	.string "In this place, you'd better watch out\n"
-	.string "for poison, freezing, and so on.$"
+	.string "Argh! Perdi minha chance!\n"
+	.string "Fiquei a uma sala do objetivo!\p"
+	.string "Nesta lugar, é melhor se cuidar\n"
+	.string "de veneno, congelamento e o mais.$"
 
 BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer:
-	.string "I've completed the challenge 10 times\n"
-	.string "now, but I've never had to battle\l"
-	.string "a Trainer once.$"
+	.string "Concluí o desafio 10 vezes\n"
+	.string "até agora, mas nunca tive que\l"
+	.string "batalhar com um TREINADOR.$"
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
-	.string "Listen! Listen!\p"
-	.string "Don't you think that the special\n"
-	.string "abilities of Pokémon will be useful\l"
-	.string "here?$"
+	.string "Ouça! Ouça!\p"
+	.string "Não acha que as habilidades\n"
+	.string "especiais dos Pokémon serão úteis\l"
+	.string "aqui?$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
-	.string "What is this weird place?\n"
-	.string "I can't figure it out at all!\p"
-	.string "I've taken the challenge a bunch\n"
-	.string "of times, but all I ever do is run into\l"
-	.string "Trainers whichever path I choose.$"
+	.string "Que lugar estranho é este?\n"
+	.string "Não consigo entender nada!\p"
+	.string "Fiz o desafio várias\n"
+	.string "vezes, mas só encontro TREINADORES\l"
+	.string "em qualquer caminho que eu escolha.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed:
-	.string "The Battle Choice's rules are listed.$"
+	.string "As regras da Escolha estão listadas.$"
 
 BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Qual tópico você quer ler?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules:
-	.string "The Bag and Pokégear may not be used\n"
-	.string "during a Battle Choice challenge.$"
+	.string "A Bolsa e o Pokégear não podem ser\n"
+	.string "usados durante o desafio.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules:
-	.string "During a Battle Choice challenge,\n"
-	.string "any Berry or Herb held by Pokémon\l"
-	.string "will be effective only once.$"
+	.string "Durante a Escolha de Batalha,\n"
+	.string "qualquer Berry ou Herb portada\l"
+	.string "por Pokémon será eficaz só uma vez.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules:
-	.string "During a Battle Choice challenge,\n"
-	.string "the sequence of Pokémon cannot be\l"
-	.string "changed.\p"
-	.string "The sequence must be set before\n"
-	.string "starting your challenge.$"
+	.string "Durante um desafio da Escolha\n"
+	.string "de Batalha, a ordem dos Pokémon\l"
+	.string "não pode ser alterada.\p"
+	.string "A ordem deve ser definida\n"
+	.string "antes de começar seu desafio.$"

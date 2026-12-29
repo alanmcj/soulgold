@@ -431,132 +431,132 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_RetireChallenge::
 	end
 
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "We will restore your Pokémon to\n"
-	.string "full health.$"
+	.string "Restauraremos seus Pokémon\n"
+	.string "à saúde máxima.$"
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent:
-	.string "You will be facing opponent no. {STR_VAR_1}.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará oponente no. {STR_VAR_1}.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "You will be facing opponent no. 2.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 2.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "You will be facing opponent no. 3.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 3.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent:
-	.string "You will be facing opponent no. 4.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 4.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent:
-	.string "You will be facing opponent no. 5.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 5.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent:
-	.string "You will be facing opponent no. 6.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 6.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent:
-	.string "You will be facing opponent no. 7.\n"
-	.string "Are you ready?$"
+	.string "Você enfrentará o oponente no. 7.\n"
+	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle:
-	.string "Record your battle on your\n"
-	.string "Frontier Pass?$"
+	.string "Registrar sua batalha no\n"
+	.string "Passaporte da Fronteira?$"
 
 BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass:
-	.string "{PLAYER}'s battle was recorded\n"
-	.string "on the Frontier Pass.$"
+	.string "A batalha de {PLAYER} foi registrada\n"
+	.string "no Passaporte da Fronteira.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+	.string "Gostaria de salvar e\n"
+	.string "sair do jogo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait:
-	.string "Saving your battle data.\n"
-	.string "Please wait.$"
+	.string "Salvando os dados da batalha.\n"
+	.string "Aguarde, por favor.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
-	.string "Would you like to take a break from\n"
-	.string "your Battle Room challenge?$"
+	.string "Gostaria de fazer uma pausa no\n"
+	.string "desafio da Sala de Batalha?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
-	.string "There was an error of some sort.\n"
-	.string "Your record could not be saved.$"
+	.string "Ocorreu um erro.\n"
+	.string "Não foi possível salvar seu registro.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
-	.string "Excuse me, but…\p"
-	.string "Our leader, the Salon Maiden, is on\n"
-	.string "her way here in hopes of battling you.\p"
-	.string "She should be arriving very shortly.$"
+	.string "Com licença, mas…\p"
+	.string "Nossa líder, a Dama do Salão, está\n"
+	.string "a caminho para batalhar com você.\p"
+	.string "Deve chegar muito em breve.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden:
-	.string "You will be facing the Salon Maiden.\n"
-	.string "Are you prepared?$"
+	.string "Você enfrentará a Dama do Salão.\n"
+	.string "Está preparado?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
-	.string "Greetings…\n"
-	.string "My name is Anabel.\p"
-	.string "I am the Salon Maiden, and I am in\n"
-	.string "charge of running the Battle Tower…\p"
-	.string "I have heard several rumors\n"
-	.string "about you…\p"
-	.string "In all honesty, what I have heard does\n"
-	.string "not seem attractive in any way…\p"
-	.string "The reason I've come to see you…\n"
-	.string "Well, there is but one reason…$"
+	.string "Saudações…\n"
+	.string "Meu nome é Anabel.\p"
+	.string "Sou a Dama do Salão e estou\n"
+	.string "a cargo da Torre de Batalha…\p"
+	.string "Ouvi vários rumores\n"
+	.string "sobre você…\p"
+	.string "Sinceramente, o que ouvi não\n"
+	.string "me parece atraente de modo algum…\p"
+	.string "O motivo de ter vindo vê-lo…\n"
+	.string "Bem, há apenas um motivo…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent:
-	.string "Let me see your talent in\n"
-	.string "its entirety…$"
+	.string "Deixe-me ver seu talento\n"
+	.string "por completo…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized:
-	.string "Anabel: Fufufu, nicely done…\p"
-	.string "Your Frontier Pass, please…\n"
-	.string "Your talent shall be recognized.$"
+	.string "Anabel: Fufufu, muito bem…\p"
+	.string "Seu Passaporte, por favor…\n"
+	.string "Seu talento será reconhecido.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
-	.string "The Ability Symbol was embossed on\n"
-	.string "the Frontier Pass!$"
+	.string "O Símbolo da Aptidão foi carimbado\n"
+	.string "no Passaporte da Fronteira!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
 	.string "… … … … … …\p"
-	.string "You have confidence in your Pokémon\n"
-	.string "battling talent, don't you?\p"
-	.string "I urge you to keep battling and\n"
-	.string "keep on winning.\p"
-	.string "I will be waiting for you.\n"
-	.string "Until the next time we meet…$"
+	.string "Você tem confiança no talento\n"
+	.string "de batalha de seus Pokémon, não tem?\p"
+	.string "Peço que continue a batalhar\n"
+	.string "e a vencer.\p"
+	.string "Estarei esperando por você.\n"
+	.string "Até o nosso próximo encontro…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
-	.string "Anabel: You really did come back to\n"
-	.string "see me…\p"
+	.string "Anabel: Você realmente voltou\n"
+	.string "para me ver…\p"
 	.string "… … … … … …\p"
-	.string "You've won straight matches to see me…\n"
-	.string "I won't have to hold back against you…\p"
-	.string "It's been too long now…\p"
-	.string "Too long since I've been able to battle\n"
-	.string "without thinking about anything…$"
+	.string "Venceu partidas seguidas para me ver…\n"
+	.string "Não precisarei me conter contra você…\p"
+	.string "Já faz muito tempo…\p"
+	.string "Muito tempo sem poder batalhar\n"
+	.string "sem pensar em nada…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe:
-	.string "Let's begin, shall we?$"
+	.string "Vamos começar, não é?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease:
-	.string "Anabel: Fufu, congratulations…\n"
-	.string "Your Frontier Pass, please…$"
+	.string "Anabel: Fufu, parabéns…\n"
+	.string "Seu Passaporte, por favor…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine:
-	.string "The Ability Symbol took on\n"
-	.string "a golden shine!$"
+	.string "O Símbolo da Aptidão adquiriu\n"
+	.string "um brilho dourado!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain:
-	.string "That was fun…\p"
-	.string "I have never had a Pokémon battle\n"
-	.string "so enjoyable before…\p"
-	.string "I wish I could battle with you again…$"
+	.string "Foi divertido…\p"
+	.string "Nunca tive uma batalha de Pokémon\n"
+	.string "tão agradável antes…\p"
+	.string "Gostaria de batalhar com você de novo…$"
 
 BattleFrontier_BattleTowerBattleRoom_EventScript_RecordBrainWin::
 	call BattleFrontier_EventScript_IncrementWinStreak
@@ -573,4 +573,4 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_ReadyForOpponent::
 
 
 BattleFrontier_BattleTowerBattleRoom_EventScript_ReadyForOpponent_Text_0:
-	.string "You will be facing opponent\nno. {STR_VAR_1}. Are you ready?$"
+	.string "Oponente no.\n{STR_VAR_1}. Está pronto?$"

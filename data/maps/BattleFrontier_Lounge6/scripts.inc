@@ -27,32 +27,32 @@ BattleFrontier_Lounge6_EventScript_TradeCompleted::
 	end
 
 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade:
-	.string "My Pokémon is a {STR_VAR_2}.\n"
-	.string "Do you know it?\l"
-	.string "It's quite cute and rather nice.\p"
-	.string "This little one, I could trade with\n"
-	.string "pride!\p"
-	.string "Would you like to trade me a {STR_VAR_1}\n"
-	.string "for my {STR_VAR_2}?$"
+	.string "Meu Pokémon é um {STR_VAR_2}.\n"
+	.string "Você conhece?\l"
+	.string "É bem fofo e bastante bom.\p"
+	.string "Este pequeno, eu poderia trocar com\n"
+	.string "orgulho!\p"
+	.string "Gostaria de trocar comigo um {STR_VAR_1}\n"
+	.string "pelo meu {STR_VAR_2}?$"
 
 BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt:
-	.string "Oh, it's adorable!\n"
-	.string "Thank you!\l"
-	.string "I promise I'll be good to it!\p"
-	.string "Oh! I hope you'll be good to\n"
-	.string "my {STR_VAR_2}, too!$"
+	.string "Ah, é adorável!\n"
+	.string "Obrigado!\l"
+	.string "Prometo que vou tratá-lo bem!\p"
+	.string "Ah! Espero que trate bem\n"
+	.string "o meu {STR_VAR_2}, também!$"
 
 BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon:
-	.string "Oh, I'm sorry!\n"
-	.string "I don't intend to trade for anything\l"
-	.string "but a {STR_VAR_1}.$"
+	.string "Ah, desculpe!\n"
+	.string "Não pretendo trocar por nada\l"
+	.string "exceto um {STR_VAR_1}.$"
 
 BattleFrontier_Lounge6_Text_WellThatsFineToo:
-	.string "Oh, you won't?\n"
-	.string "Well, that's fine, too.\l"
-	.string "Please come visit us again.$"
+	.string "Ah, não quer?\n"
+	.string "Bem, tudo bem, também.\l"
+	.string "Volte a nos visitar.$"
 
 BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined:
-	.string "Giggle!\n"
-	.string "A Skitty is so much cuter than I had\l"
-	.string "imagined. I'm delighted!$"
+	.string "Risinho!\n"
+	.string "Um Skitty é muito mais fofo do que\l"
+	.string "imaginei. Estou encantado!$"

@@ -15,8 +15,8 @@ BattleFrontier_Lounge9_Heal::
 	end
 
 BattleFrontier_Lounge9_Heal_TEXT:
-	.string "Hi! Welcome to the Fighting Dojo!\n"
-	.string "I will heal your Pokémon.$"
+	.string "Oi! Bem-vindo ao Dojo de Luta!\n"
+	.string "Vou curar seus Pokémon.$"
 
 BattleFrontier_Lounge9_Heal_TEXT2:
-	.string "We hope to see you again!$"
+	.string "Esperamos vê-lo de novo!$"

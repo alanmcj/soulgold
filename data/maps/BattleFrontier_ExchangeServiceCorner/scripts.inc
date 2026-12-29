@@ -408,211 +408,211 @@ BattleFrontier_ExchangeServiceCorner_EventScript_OldWTMan::
 	end
 
 BattleFrontier_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
-	.string "You already have this item.$"
+	.string "Você já tem este item.$"
 
 BattleFrontier_ExchangeServiceCorner_EventScript_OldWTMan_Text:
-	.string "Hi! If you are looking for the\n"
-	.string "Wondertrade, they're now located in\l"
-	.string "every Pokémon Center. Have fun!$"
+	.string "Olá! Se quer a Troca Mágica,\n"
+	.string "ela agora está em todos os Centros\l"
+	.string "Pokémon. Aproveite!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the Exchange Service\n"
-	.string "Corner.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "Olá, este é o Espaço de\n"
+	.string "Troca.\p"
+	.string "Trocamos os Pontos de Batalha\n"
+	.string "coletados por prêmios agradáveis.\p"
+	.string "Escolha um prêmio desta lista.$"
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Escolha um prêmio desta lista.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
-	.string "You've chosen the {STR_VAR_1}.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu {STR_VAR_1}.\n"
+	.string "Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmEonTicket:
-	.string "You've chosen the Eon Ticket.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Ticket Éon.\n"
+	.string "Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmMysticTicket:
-	.string "You've chosen the Mystic\n"
-	.string "Ticket. Is that correct?$"
+	.string "Você escolheu o Ticket\n"
+	.string "Místico. Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmAuroraTicket:
-	.string "You've chosen the Aurora\n"
-	.string "Ticket Is that correct?$"
+	.string "Você escolheu o Ticket Aurora.\n"
+	.string "Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmOldMap:
-	.string "You've chosen the Old Map.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Mapa Antigo.\n"
+	.string "Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrace:
-	.string "You've chosen the Macho\n"
-	.string "Brace. Is that correct?$"
+	.string "Você escolheu a Braçadeira\n"
+	.string "Macho. Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmUpgrade:
-	.string "You've chosen the Up Grade.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Up Grade.\n"
+	.string "Está correto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "Obrigado!\n"
+	.string "Enviaremos ao seu PC em casa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+	.string "Aqui está seu prêmio!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+	.string "Lhe custa dizer…\n"
+	.string "Você não tem Pontos de Batalha!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+	.string "Lhe custa dizer…\n"
+	.string "Seu PC parece estar cheio…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+	.string "Lhe custa dizer…\n"
+	.string "Você não tem espaço para guardá-lo…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+	.string "Muito obrigado.\p"
+	.string "Volte quando tiver acumulado\n"
+	.string "Pontos de Batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush Dolls!\l"
-	.string "Little plush Dolls!\l"
-	.string "I wish I had them all!$"
+	.string "Ah, são tão bonitos!\n"
+	.string "Queria tê-los!\l"
+	.string "Almofadas fofinhas!\l"
+	.string "Bonecos de pelúcia grandes!\l"
+	.string "Bonecos de pelúcia pequenos!\l"
+	.string "Queria tê-los todos!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+	.string "Deixe com a mamãe!\p"
+	.string "Se for o que quiser, vou passar\n"
+	.string "por tudo para conseguir, docinho!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my Pokémon will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+	.string "Se eu conseguir os itens daqui,\n"
+	.string "meus Pokémon ficarão mais duros.\p"
+	.string "Pode apostar que sim!\n"
+	.string "Sem dúvida!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, Smoochum?$"
+	.string "Hã?\n"
+	.string "O que está olhando?\p"
+	.string "Não gosto de você encarando meu\n"
+	.string "boneco de pelúcia assim.\p"
+	.string "Se quer, vá buscar um você!\n"
+	.string "Não é mesmo, Smoochum?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the Battle facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+	.string "Sabia?\p"
+	.string "Se ampliar seu recorde em qualquer\n"
+	.string "instalação da Batalha, ela começa\l"
+	.string "a lhe dar mais Pontos de Batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TreeckoDollDesc::
-	.string "A Treecko Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Treecko.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TorchicDollDesc::
-	.string "A Torchic Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Torchic.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MudkipDollDesc::
-	.string "A Mudkip Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Mudkip.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A Togepi Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Togepi.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A Meowth Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Meowth.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A Clefairy Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Clefairy.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A Ditto Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Ditto.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A Cyndaquil Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Cyndaquil.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A Chikorita Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Chikorita.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A Totodile Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Totodile.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco grande.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Raises the stat Attack of one\n"
+	.string "Aumenta o atributo Ataque de um\n"
 	.string "Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Raises the stat Sp. Atk of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Ataque Especial\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Raises the stat Defense of one\n"
+	.string "Aumenta o atributo Defesa de um\n"
 	.string "Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Raises the stat Sp. Def of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Defesa Especial\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Raises the stat Speed of one\n"
-	.string "Pokémon.$"
+	.string "Aumenta o atributo Velocidade\n"
+	.string "de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the Hp of one Pokémon.$"
+	.string "Aumenta a Hp de um Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "Hp in battle.$"
+	.string "Um item de porte que restaura\n"
+	.string "gradualmente a Hp em batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Um item de porte que restaura\n"
+	.string "qualquer atributo reduzido.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Um item de porte que ocasionalmente\n"
+	.string "permite o primeiro ataque.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps Pokémon out\n"
-	.string "of infatuation.$"
+	.string "Um item de porte que tira o Pokémon\n"
+	.string "do encantamento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Um item de porte que lança um olhar\n"
+	.string "para reduzir a precisão.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Aumenta o poder de um movimento,\n"
+	.string "mas permite só esse movimento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Um item de porte que pode causar\n"
+	.string "vacilo quando o inimigo é atingido.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Um item de porte que ocasionalmente\n"
+	.string "evita o desmaio.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Um item de porte que aumenta a\n"
+	.string "taxa de golpe crítico.$"
 
 EventScript_DoWonderTrade::
 	goto_if_set FLAG_GARBAGEFLAG, EventScript_DoWonderTradeStartNoLimit
@@ -747,71 +747,71 @@ EventScript_End::
 	end
 
 EventScript_DoWonderTrade_Text_Welcome:
-	.string "Welcome to the Wondertrade\n"
-	.string "Station of the Pokémon Center!\p"
-	.string "Please select the Pokémon that\n"
-	.string "is going to get Wondertraded.$"
+	.string "Bem-vindo à Estação de Troca\n"
+	.string "Mágica do Centro Pokémon!\p"
+	.string "Selecione o Pokémon que\n"
+	.string "será trocado magicamente.$"
 
 EventScript_NoMoreForToday_Text:
-	.string "Oh! Seems that you have\n"
-	.string "used all 3 Daily Trades.\p"
-	.string "Come back tomorrow!$"
+	.string "Ah! Parece que usou as 3\n"
+	.string "Trocas Diárias.\p"
+	.string "Volte amanhã!$"
 
 EventScript_FirstTimeWonder_Text:
-	.string "Hello trainer!\p"
-	.string "Oh, is this your first time\n"
-	.string "using the Wondertrade System?\p"
-	.string "Wondertrade is a technology developed\n"
-	.string "by Devon Corp. to trade anonymously.\p"
-	.string "You basically send a selected\n"
-	.string "Pokémon to someone, and they send\p"
-	.string "you another one in exchange.\n"
-	.string "Neither you nor the other trainer\p"
-	.string "know which Pokémon is going to\n"
-	.string "show up. And that is the fun of\p"
-	.string "Wondertrade! Oh, also, to not\n"
-	.string "overload the server, there is a\p"
-	.string "maximum of 3 Daily Wondertrades.\p"
-	.string "We hope you have a great\n"
-	.string "Wondertrade experience!$"
+	.string "Olá, treinador!\p"
+	.string "Ah, é sua primeira vez\n"
+	.string "usando o Sistema de Troca Mágica?\p"
+	.string "A Troca Mágica é uma tecnologia\n"
+	.string "da Devon Corp. para trocas anônimas.\p"
+	.string "Basicamente, você envia um\n"
+	.string "Pokémon selecionado a alguém,\p"
+	.string "e eles enviam outro em troca.\n"
+	.string "Nem você nem o outro treinador\p"
+	.string "sabem qual Pokémon vai aparecer.\n"
+	.string "E esse é a graça da Troca\p"
+	.string "Mágica! Ah, e, para não sobrecarregar\n"
+	.string "o servidor, há no máximo 3 Trocas\p"
+	.string "Mágicas diárias.\p"
+	.string "Esperamos que tenha uma ótima\n"
+	.string "experiência de Troca Mágica!$"
 
 EventScript_FirstTimeWonder_Text_Unlimited:
-	.string "Hello trainer!\p"
-	.string "Oh, is this your first time\n"
-	.string "using the Wondertrade System?\p"
-	.string "Wondertrade is a technology developed\n"
-	.string "by Devon Corp. to trade anonymously.\p"
-	.string "You basically send a selected\n"
-	.string "Pokémon to someone, and they send\p"
-	.string "you another one in exchange.\n"
-	.string "Neither you nor the other trainer\p"
-	.string "know which Pokémon is going to\n"
-	.string "show up. And that is the fun of\l"
-	.string "Wondertrade!\p"
-	.string "We hope you have a great\n"
-	.string "Wondertrade experience!$"
+	.string "Olá, treinador!\p"
+	.string "Ah, é sua primeira vez\n"
+	.string "usando o Sistema de Troca Mágica?\p"
+	.string "A Troca Mágica é uma tecnologia\n"
+	.string "da Devon Corp. para trocas anônimas.\p"
+	.string "Basicamente, você envia um\n"
+	.string "Pokémon selecionado a alguém,\p"
+	.string "e eles enviam outro em troca.\n"
+	.string "Nem você nem o outro treinador\p"
+	.string "sabem qual Pokémon vai aparecer.\n"
+	.string "E esse é a graça da Troca\l"
+	.string "Mágica!\p"
+	.string "Esperamos que tenha uma ótima\n"
+	.string "experiência de Troca Mágica!$"
 
 EventScript_DoWonderTrade_Text_Done:
-	.string "We hope you had a good\n"
-	.string "Wondertrade!$"
+	.string "Esperamos que tenha feito uma\n"
+	.string "boa Troca Mágica!$"
 
 EventScript_DoWonderTrade_Text_Challenges:
-	.string "Looks like you have challenges\n"
-	.string "activated. Please come back\l"
-	.string "again after the Pokémon League.$"
+	.string "Parece que você tem desafios\n"
+	.string "ativados. Volte depois\l"
+	.string "da Liga Pokémon.$"
 
 EventScript_DoWonderTrade_Text_FiveBadges:
-	.string "Sadly, the Wondertrade System is\n"
-	.string "not active yet. Please do come\l"
-	.string "back later.$"
+	.string "Infelizmente, o Sistema de Troca\n"
+	.string "Mágica ainda não está ativo. Volte\l"
+	.string "mais tarde.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a Smoochum print.$"
+	.string "Pôster grande com estampa de Smoochum.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A Smoochum cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma almofada de Smoochum.\n"
+	.string "Coloque-a num tapete ou numa mesa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A Smoochum Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Um Boneco Smoochum.\n"
+	.string "Coloque-o num tapete ou numa mesa.$"
