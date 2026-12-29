@@ -659,140 +659,140 @@ IlexForest_Movement_Kurt2:
 	step_end
 
 IlexForest_Text_ApprenticeIntro:
-	.string "Oh, man… My boss is going to be\n"
-	.string "steaming…\p"
-	.string "The Farfetch'D that Cuts trees\n"
-	.string "for charcoal took off on me.\p"
-	.string "I can't go looking for it here\n"
-	.string "in the Ilex Forest.\p"
-	.string "It's too big, dark and scary\n"
-	.string "for me…$"
+	.string "Ah, não… Meu chefe vai ficar\n"
+	.string "furioso…\p"
+	.string "O Farfetch'd que corta árvores\n"
+	.string "para o carvão fugiu de mim.\p"
+	.string "Não posso procurá-lo aqui\n"
+	.string "na Ilex Forest.\p"
+	.string "É grande, escuro e assustador\n"
+	.string "demais para mim…$"
 
 IlexForest_Text_ApprenticeAfter:
-	.string "Wow! Thanks a whole bunch!\p"
-	.string "My boss's Pokémon won't obey me\n"
-	.string "because I don't have a Badge.$"
+	.string "Uau! Muito obrigado!\p"
+	.string "O Pokémon do meu chefe não me\n"
+	.string "obedece porque não tenho Distintivo.$"
 
 IlexForest_Text_ItsTheMissingPokemon:
-	.string "It's the missing Pokémon!$"
+	.string "É o Pokémon desaparecido!$"
 
 IlexForest_Text_Kwaaaa:
 	.string "Farfetch'D: Kwaa!$"
 
 IlexForest_Text_CharcoalMasterIntro:
-	.string "Ah! My Farfetch'D!\p"
-	.string "You found it for us, kid?\p"
-	.string "Without it, we wouldn't be able\n"
-	.string "to Cut trees for charcoal.\p"
-	.string "Thanks, kid!\p"
-	.string "Now, how can I thank you…\p"
-	.string "I know! Here, take this.$"
+	.string "Ah! Meu Farfetch'd!\p"
+	.string "Você o encontrou para nós, garoto?\p"
+	.string "Sem ele, não poderíamos\n"
+	.string "cortar árvores para o carvão.\p"
+	.string "Obrigado, garoto!\p"
+	.string "Agora, como posso agradecer…\p"
+	.string "Já sei! Pegue isto.$"
 
 IlexForest_Text_CharcoalMasterOutro:
-	.string "That's the Cut HM.\n"
-	.string "Teach that to a Pokémon to clear\l"
-	.string "small trees.\p"
-	.string "Of course, you have to have the\n"
-	.string "Gym Badge from Azalea to use it.$"
+	.string "Esse é o HM Cut.\n"
+	.string "Ensine a um Pokémon para derrubar\l"
+	.string "árvores pequenas.\p"
+	.string "Claro, você precisa do\n"
+	.string "Distintivo de Azalea para usá-lo.$"
 
 IlexForest_Text_CharcoalMasterTalkAfter:
-	.string "Do you want to apprentice as a\n"
-	.string "charcoal maker with me?\p"
-	.string "You'll be first-rate in ten years!$"
+	.string "Quer ser aprendiz de fabricante\n"
+	.string "de carvão comigo?\p"
+	.string "Você será um dos melhores em dez anos!$"
 
 MoveTutor_Text_HeadbuttTeach:
-	.string "What am I doing?\p"
-	.string "I'm shaking trees using Headbutt.\p"
-	.string "Do you think your Pokémon will\n"
-	.string "want to Headbutt, too?\p"
-	.string "I can teach one the move Headbutt\n"
-	.string "if you'd like. It's fun!$"
+	.string "O que estou fazendo?\p"
+	.string "Estou sacudindo árvores com Headbutt.\p"
+	.string "Você acha que seus Pokémon vão\n"
+	.string "querer dar Headbutt também?\p"
+	.string "Posso ensinar o golpe Headbutt a um\n"
+	.string "se quiser. É divertido!$"
 	
 MoveTutor_Text_HeadbuttWhichMon:
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the Pokémon looked like me.$"
+	.string "Ehehe, claro! Seria ótimo se\n"
+	.string "o Pokémon parecesse comigo.$"
 
 MoveTutor_Text_HeadbuttDeclined:
-	.string "You don't need to be shy about it.\n"
-	.string "Let's butt heads!$"
+	.string "Não precisa ter vergonha disso.\n"
+	.string "Vamos bater cabeça!$"
 
 MoveTutor_Text_HeadbuttTaught:
-	.string "Rattle enemies with Headbutt.\n"
-	.string "Sometimes, they will flinch.$"
+	.string "Atordoe inimigos com Headbutt.\n"
+	.string "Às vezes, eles hesitam.$"
 
 IlexForest_Text_Lass:
-	.string "Did something happen to the\n"
-	.string "forest's guardian?$"
+	.string "Aconteceu algo com o\n"
+	.string "guardião da floresta?$"
 
 IlexForest_Text_Signpost:
-	.string "Ilex Forest is so overgrown with\n"
-	.string "trees that you can't see the sky.\p"
-	.string "Please watch out for items that may\n"
-	.string "have been dropped.$"
+	.string "A Ilex Forest é tão cheia de\n"
+	.string "árvores que não dá para ver o céu.\p"
+	.string "Cuidado com itens que possam ter\n"
+	.string "sido deixados para trás.$"
 
 IlexForest_Text_Shrine:
-	.string "Ilex Forest Shrine…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…$"
+	.string "Santuário da Ilex Forest…\p"
+	.string "Foi erguido em honra ao\n"
+	.string "protetor da floresta…$"
 
 IlexForest_Text_ShrineCelebiEvent:
-	.string "Ilex Forest Shrine…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…\p"
-	.string "Oh? What is this?\p"
-	.string "It's a hole.\n"
-	.string "It looks like the GS Ball would fit\l"
-	.string "inside it.\p"
-	.string "Want to put the GS Ball here?$"
+	.string "Santuário da Ilex Forest…\p"
+	.string "Foi erguido em honra ao\n"
+	.string "protetor da floresta…\p"
+	.string "Ah? O que é isto?\p"
+	.string "É um buraco.\n"
+	.string "Parece que a GS Ball caberia\l"
+	.string "dentro dele.\p"
+	.string "Quer colocar a GS Ball aqui?$"
 
 IlexForest_Text_InsertGSBall:
-	.string "{PLAYER} put in the GS Ball.$"
+	.string "{PLAYER} colocou a GS Ball.$"
 
 IlexForest_Text_KurtCaughtCelebi:
-	.string "Whew, wasn't that something!\p"
-	.string "{PLAYER}, that was fantastic. Thanks!\p"
-	.string "The legends about that Shrine were\n"
-	.string "real after all.\p"
-	.string "I feel inspired by what I just saw.\p"
-	.string "It motivates me to make better Balls!\p"
-	.string "I'm going!$"
+	.string "Uf, não foi incrível!\p"
+	.string "{PLAYER}, foi fantástico. Obrigado!\p"
+	.string "As lendas sobre aquele Santuário eram\n"
+	.string "verdadeiras, afinal.\p"
+	.string "Fiquei inspirado com o que vi.\p"
+	.string "Isso me motiva a fazer Balls melhores!\p"
+	.string "Estou indo!$"
 
 IlexForest_Text_BugCatcherWayneSeen:
-	.string "Don't sneak up on me like that!\p"
-	.string "You frightened a Pokémon away!$"
+	.string "Não se aproxime de mim assim!\p"
+	.string "Você espantou um Pokémon!$"
 
 IlexForest_Text_BugCatcherWayneBeaten:
-	.string "I hadn't seen that Pokémon before…$"
+	.string "Nunca tinha visto esse Pokémon…$"
 
 IlexForest_Text_BugCatcherWayneAfter:
-	.string "A Pokémon I've never seen before\n"
-	.string "fell out of the tree when I used\l"
+	.string "Um Pokémon que nunca vi antes\n"
+	.string "caiu da árvore quando usei\l"
 	.string "Headbutt.\p"
-	.string "I ought to use Headbutt in other\n"
-	.string "places too.$"
+	.string "Devia usar Headbutt em outros\n"
+	.string "lugares também.$"
 
 IlexForest_Text_Kimono_Girl1:
-	.string "Kimono Girl, Kimono Girl, lost and\n"
-	.string "all alone. Poor girl lost in the\l"
-	.string "dark Ilex Forest.$"
+	.string "Kimono Girl, Kimono Girl, perdida e\n"
+	.string "sozinha. Pobre garota perdida na\l"
+	.string "escura Ilex Forest.$"
 
 IlexForest_Text_Kimono_Girl2:
-	.string "You remember me from Violet City?\n"
-	.string "You must be imagining.\p"
-	.string "Anyway, will you show me how to\n"
-	.string "get out of this forest?$"
+	.string "Você se lembra de mim de Violet City?\n"
+	.string "Deve estar imaginando coisas.\p"
+	.string "Enfim, você me mostra como\n"
+	.string "sair desta floresta?$"
 
 IlexForest_Text_Kimono_Girl3:
-	.string "Me oh my... You are lost yourself,\n"
-	.string "aren't you?$"
+	.string "Ai, meu Deus... Você está perdido\n"
+	.string "também, não está?$"
 
 IlexForest_Text_Kimono_Girl4:
-	.string "Wow! Are you going to show me how\n"
-	.string "to get out?\p"
-	.string "You are such a smart Pokémon!$"
+	.string "Uau! Você vai me mostrar como\n"
+	.string "sair daqui?\p"
+	.string "Você é um Pokémon muito esperto!$"
 
 IlexForest_Text_Kimono_Girl5:
-	.string "See you.$"
+	.string "Até mais.$"
 
 showilexfollower:
 	set_visible
@@ -834,9 +834,9 @@ Ilex_HiddenGrotto_Text_0:
 	.string "trees. Enter?$"
 
 Ilex_LittleBoy_Text_0:
-	.string "Beckoning Bell renews\n"
-	.string "Hidden Grottos once.$"
+	.string "A Beckoning Bell renova\n"
+	.string "Gruta Escondida uma vez.$"
 
 Ilex_LittleBoy_Text_1:
-	.string "Hidden grotto didn't contain what you\n"
-	.string "wanted? Try using this.$"
+	.string "A gruta escondida não tinha o que\n"
+	.string "você queria? Tente usar isto.$"
