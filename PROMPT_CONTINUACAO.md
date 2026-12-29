@@ -232,3 +232,34 @@ Para medir o progresso:
 python3 tools/localizacao/l10n.py inventario --mapas
 python3 test_localizacao.py
 ```
+
+## ATUALIZAÇÃO (build + release)
+
+Estado: o build estava vermelho desde o merge do Lote 11 (PR #28). Duas causas,
+ambas corrigidas aqui:
+
+1. `src/battle_message.c` usava `{B_ATK_NAME}` e `{B_SCR_NAME}`, que **não
+   existem** no `charmap.txt` (`unknown constant`). Trocados por
+   `B_ATK_NAME_WITH_PREFIX`, `B_SCR_NAME_WITH_PREFIX2`, `B_DEF_NAME_WITH_PREFIX2`.
+2. `src/battle_main.c`: `struct TrainerClass { u8 name[13]; }` aceita no máximo
+   12 bytes + NUL. Nomes longos foram encurtados (Veterano, Ornitólogo, Dama
+   Aroma, Piquenique, Elite dos 4, Irmã/Irmão, Donzela, Grão-Mestre, Magnata,
+   Diretor, Rainha Pike, Rei Pirâmide, Geisha, Rocket).
+
+**Regras para não repetir o erro:**
+
+- Antes de commitar texto com `{...}`, confira o token no `charmap.txt`
+  (`grep "^B_ATK_NAME" charmap.txt`). Só existem `*_WITH_PREFIX`, `*_WITH_PREFIX2`
+  e `B_DEF_NAME`/`B_ATK_NAME_WITH_PREFIX_MON1` para nome de battler.
+- Nome de classe de treinador: ≤ 12 bytes (`PKMN` conta 2).
+- Validação sem toolchain ARM (é o que o sandbox tem): `cpp -iquote include …
+  arquivo.c > x.i`, `tools/preproc/preproc x.i charmap.txt > x.gen.c`,
+  `gcc -fsyntax-only x.gen.c`. Precisa gerar antes os headers derivados
+  (`jsonproc` para `region_map_sections.h`/`heal_locations.h`, `trainerproc`
+  para `src/data/trainers.h`).
+- Workflow `pt-br-bps` agora: recusa publicar patch < 1 KB (delta vazio),
+  publica nomes fixos `pt-br-build-latest.bps` / `pt-br-retail-latest.bps` /
+  `pt-br-latest.gba` e poda a release com `dev_scripts/ptbr/release_assets.py`
+  (mantém 3 por família).
+
+Guia para compilar/gerar o patch no PC: `docs/GERAR_PATCH_PTBR.md`.
