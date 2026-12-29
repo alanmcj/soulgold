@@ -29,7 +29,7 @@ SootopolisCity_House4_Text_AncientTreasuresWaitingInSea:
 
 SootopolisCity_House4_Text_StrollUnderwaterWithPokemon:
 	.string "Tesouros antigos…\p"
-	.string "Seria bom se existissem, mas,\\n"
+	.string "Seria bom se existissem, mas,\n"
 	.string "mesmo que não, seria tão bonito\l"
 	.string "dar um passeio submarino com meu\l"
 	.string "Pokémon.$"

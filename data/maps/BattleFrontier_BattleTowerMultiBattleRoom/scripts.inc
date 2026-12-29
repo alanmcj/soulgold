@@ -429,63 +429,63 @@ BattleFrontier_BattleTowerMultiBattleRoom_Movement_WalkInPlaceLeft:
 	step_end
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet:
-	.string "O conjunto 2 de oponentes é próximo.\\n"
+	.string "O conjunto 2 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet:
-	.string "O conjunto 3 de oponentes é próximo.\\n"
+	.string "O conjunto 3 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet:
-	.string "O conjunto 4 de oponentes é próximo.\\n"
+	.string "O conjunto 4 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet:
-	.string "O conjunto 5 de oponentes é próximo.\\n"
+	.string "O conjunto 5 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet:
-	.string "O conjunto 6 de oponentes é próximo.\\n"
+	.string "O conjunto 6 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet:
-	.string "O conjunto 7 de oponentes é próximo.\\n"
+	.string "O conjunto 7 de oponentes é próximo.\n"
 	.string "Está pronto?$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext:
-	.string "O conjunto 2 de oponentes é próximo.\\n"
+	.string "O conjunto 2 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_3rdOpponentSetNext:
-	.string "O conjunto 3 de oponentes é próximo.\\n"
+	.string "O conjunto 3 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_4thOpponentSetNext:
-	.string "O conjunto 4 de oponentes é próximo.\\n"
+	.string "O conjunto 4 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_5thOpponentSetNext:
-	.string "O conjunto 5 de oponentes é próximo.\\n"
+	.string "O conjunto 5 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_6thOpponentSetNext:
-	.string "O conjunto 6 de oponentes é próximo.\\n"
+	.string "O conjunto 6 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext:
-	.string "O conjunto 7 de oponentes é próximo.\\n"
+	.string "O conjunto 7 de oponentes é próximo.\n"
 	.string "Dê o seu melhor!$"
 
 gText_LinkStandby3::
 	.string "Esperando pelo parceiro…$"
 
 gText_YourPartnerHasRetired::
-	.string "Seu parceiro se retirou.\\p"
-	.string "Seu desafio da Sala de Batalha\\n"
+	.string "Seu parceiro se retirou.\p"
+	.string "Seu desafio da Sala de Batalha\n"
 	.string "serrá cancelado.$"

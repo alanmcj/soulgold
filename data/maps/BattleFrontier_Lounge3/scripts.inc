@@ -425,44 +425,44 @@ BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints::
 	.string "nos motivar a tentar mais na próxima!$"
 
 BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints::
-	.string "Ah, sim!\\n"
-	.string "Olá, campeão!\\p"
-	.string "Sabia que você conseguiria!\\n"
-	.string "Sabia que você faria!\\l"
-	.string "Somos ambos grandes vencedores!\\p"
-	.string "Devolvo seus Pontos de Batalha e,\\n"
+	.string "Ah, sim!\n"
+	.string "Olá, campeão!\p"
+	.string "Sabia que você conseguiria!\n"
+	.string "Sabia que você faria!\l"
+	.string "Somos ambos grandes vencedores!\p"
+	.string "Devolvo seus Pontos de Batalha e,\n"
 	.string "claro, um extra meu!$"
 
 BattleFrontier_Lounge3_Text_ObtainedBattlePoints::
-	.string "{PLAYER} obteve\\n"
+	.string "{PLAYER} obteve\n"
 	.string "{STR_VAR_1} Pontos de Batalha.$"
 
 BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
-	.string "Se topar outro desafio,\\n"
+	.string "Se topar outro desafio,\n"
 	.string "lembre-se de mim!$"
 
 BattleFrontier_Lounge3_Text_NotInterested::
-	.string "Não interessado?! Não deveria\\n"
+	.string "Não interessado?! Não deveria\n"
 	.string "ter tanto medo de tentar!$"
 
 BattleFrontier_Lounge3_Text_Oh::
 	.string "Oh…$"
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer::
-	.string "Apostei no TREINADOR errado de novo!\\p"
-	.string "Talvez devesse batalhar normalmente\\n"
+	.string "Apostei no TREINADOR errado de novo!\p"
+	.string "Talvez devesse batalhar normalmente\n"
 	.string "como todo mundo…$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled::
-	.string "Aquele TREINADOR…\\p"
-	.string "É bom, mas se agita também\\n"
+	.string "Aquele TREINADOR…\p"
+	.string "É bom, mas se agita também\n"
 	.string "facilmente para sobreviver ao Domo…$"
 
 BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
-	.string "Risos!\\n"
+	.string "Risos!\n"
 	.string "Reconheço um vencedor quando vejo!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Aqueles TREINADORES…\\n"
-	.string "O que eles estão fazendo?\\l"
+	.string "Aqueles TREINADORES…\n"
+	.string "O que eles estão fazendo?\l"
 	.string "Deveriam estar fazendo desafios.$"
