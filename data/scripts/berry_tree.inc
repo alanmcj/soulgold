@@ -283,20 +283,20 @@ BerryTree_Text_BerryGrowthStage2:
 
 BerryTree_Text_BerryGrowthStage3:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "A muda da {STR_VAR_1}\\nestá crescendo bem!$"
+	.string "A muda da {STR_VAR_1}\nestá crescendo bem!$"
 .else
-	.string "A planta de {STR_VAR_1}\\nestá crescendo.$"
+	.string "A planta de {STR_VAR_1}\nestá crescendo.$"
 .endif
 
 BerryTree_Text_BerryGrowthStageTrunk:
-	.string "O tronco da {STR_VAR_1}\\nestá crescendo!$"
+	.string "O tronco da {STR_VAR_1}\nestá crescendo!$"
 
 BerryTree_Text_BerryGrowthStageBudding:
-	.string "A árvore de {STR_VAR_1}\\nestá com botões!$"
+	.string "A árvore de {STR_VAR_1}\nestá com botões!$"
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "A árvore de {STR_VAR_1}\\nestá florida!$"
+	.string "A árvore de {STR_VAR_1}\nestá florida!$"
 .else
 	.string "As flores de {STR_VAR_1}\nestão"
 	.string "{STR_VAR_2}.$"
