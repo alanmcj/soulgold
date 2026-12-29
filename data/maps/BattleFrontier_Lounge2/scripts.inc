@@ -341,7 +341,7 @@ BattleFrontier_Lounge2_Text_DoubleBattleAdvice3::
 BattleFrontier_Lounge2_Text_MultiBattleAdvice::
 	.string "Todo tipo de TREINADOR se reúne no\n"
 	.string "Salão de Batalha.\p"
-	.string "Pense bem—você pode encontrar seus\n"
+	.string "Pense bem-você pode encontrar seus\n"
 	.string "amigos ou admiradores!\l"
 	.string "Deve olhar com atenção!$"
 

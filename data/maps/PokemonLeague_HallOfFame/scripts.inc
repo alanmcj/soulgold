@@ -192,7 +192,7 @@ PokemonLeague_HallOfFame_LanceText:
     .string "Seus Pokémon corajosos também\n"
     .string "são incorporados.\p"
     .string "Hoje, testemunhamos a subida de\n"
-    .string "um novo Campeão da Liga—um\p"
+    .string "um novo Campeão da Liga-um\p"
     .string "TREINADOR que sente compaixão e\n"
     .string "confiança por todos os Pokémon.\p"
     .string "Um TREINADOR que triunfou por\n"

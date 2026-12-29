@@ -121,11 +121,11 @@ LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles:
 	.string "de Concurso Pokémon.\p"
 	.string "Tenho que admitir, parece bem\n"
 	.string "divertido, mas…\p"
-	.string "Sou um purista—prefiro batalhas e\n"
+	.string "Sou um purista-prefiro batalhas e\n"
 	.string "TREINADORES duros.\p"
 	.string "Mas isso é só o meu caso.\p"
 	.string "{PLAYER}{KUN}, espero que aproveite\n"
-	.string "tudo—os Ginásios, os Concursos, a\l"
+	.string "tudo-os Ginásios, os Concursos, a\l"
 	.string "Battle Tent, tudo!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy:

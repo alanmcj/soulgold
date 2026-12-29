@@ -286,6 +286,6 @@ LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
 	.string "destino turístico favorito.\p"
 	.string "É ótimo para Lilycove…\n"
 	.string "Não, ótimo para a região de Hoenn!\p"
-	.string "Ouvi dizer—um TREINADOR solitário\n"
+	.string "Ouvi dizer-um TREINADOR solitário\n"
 	.string "obteve todos os quadros de cima.$"
 
