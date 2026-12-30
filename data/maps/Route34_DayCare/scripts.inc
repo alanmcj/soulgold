@@ -19,38 +19,37 @@ Route34_DayCare_Bookshelf4::
 	end
 
 Route34_DayCare_Text_Bookshelf1:
-	.string "A dictionary!\p"
-	.string "{PLAYER} opened the dictionary to\n"
-	.string "a random page.\p"
-	.string "'Babe'\n"
-	.string "A noun, meaning infant or baby.\p"
-	.string "{PLAYER} put away the dictionary.$"
+	.string "Um dicionário!\p"
+	.string "{PLAYER} abriu o dicionário em uma\n"
+	.string "página qualquer.\p"
+	.string "'Babe' Substantivo, que significa\n"
+	.string "bebê ou criancinha.\p"
+	.string "{PLAYER} guardou o dicionário.$"
 
 Route34_DayCare_Text_Bookshelf2:
-	.string "A book about Pokémon!\p"
-	.string "{PLAYER} flipped through\n"
-	.string "the book.\p"
-	.string "It must have the word\n"
-	.string "Pokémon written on every page.\p"
-	.string "{PLAYER} put away the book.$"
+	.string "Um livro sobre Pokémon!\p"
+	.string "{PLAYER} folheou o livro.\p"
+	.string "Deve ter a palavra Pokémon escrita\n"
+	.string "em todas as páginas.\p"
+	.string "{PLAYER} guardou o livro.$"
 
 Route34_DayCare_Text_Bookshelf3:
-	.string "A book of word associations!\p"
-	.string "{PLAYER} flipped through\n"
-	.string "the book.\p"
-	.string "Pichu -> Cute\l"
-	.string "Cleffa -> Cute\l"
-	.string "Igglybuff -> Song\l"
+	.string "Um livro de associações de palavras!\p"
+	.string "{PLAYER} folheou\n"
+	.string "o livro.\p"
+	.string "Pichu -> Fofo\l"
+	.string "Cleffa -> Fofo\l"
+	.string "Igglybuff -> Canto\l"
 	.string "Tyrogue -> Fighting\l"
 	.string "Smoochum -> Ice\l"
 	.string "Elekid -> Electric\l"
 	.string "Magby -> Fire\p"
-	.string "{PLAYER} put away the book.$"
+	.string "{PLAYER} guardou o livro.$"
 
 Route34_DayCare_Text_Bookshelf4:
-	.string "A book of Pokémon natures!\p"
-	.string "{PLAYER} flipped through\n"
-	.string "the book.\p"
+	.string "Um livro sobre as habilidades!\p"
+	.string "{PLAYER} folheou\n"
+	.string "o livro.\p"
 	.string "Pichu -> Static\l"
 	.string "Cleffa -> Cute Charm\l"
 	.string "Igglybuff -> Cute Charm\l"
@@ -58,7 +57,7 @@ Route34_DayCare_Text_Bookshelf4:
 	.string "Smoochum -> Oblivious\l"
 	.string "Elekid -> Static\l"
 	.string "Magby -> Flame Body\p"
-	.string "{PLAYER} put away the book.$"
+	.string "{PLAYER} guardou o livro.$"
 
 Route34_DayCare_EventScript_Clerk::
 	lock
@@ -158,43 +157,46 @@ Route34_DayCare_EventScript_ClerkAfter::
 	end
 
 Route34_DayCare_Text_ClerkBefore:
-	.string "I'm the Daycare couple's son.\p"
-	.string "An Odd Egg was found with a trainer's\n"
-	.string "Pokémon, but they didn't want it...\p"
-	.string "I'd offer it to you...\n"
-	.string "But how can I know you'll take good\l"
-	.string "care of it?$"
+	.string "Sou filho do casal da Creche.\p"
+	.string "Um Ovo Estranho foi encontrado com o\n"
+	.string "Pokémon de um treinador, mas eles\l"
+	.string "não quiseram ficar com ele…\p"
+	.string "Eu poderia dar para você… Mas como\n"
+	.string "posso saber que vai cuidar bem dele?$"
 
 Route34_DayCare_Text_ClerkNoRoom:
-	.string "It looks like you can't carry another\n"
-	.string "Pokémon anyway.$"
+	.string "Parece que você não consegue\n"
+	.string "carregar mais um Pokémon de qualquer\l"
+	.string "forma.$"
 
 Route34_DayCare_Text_ClerkQuestion:
-	.string "Answer this question for me.\n"
-	.string "How do you feel about this Odd Egg?$"
+	.string "Responda uma pergunta para mim. O\n"
+	.string "que você acha deste Ovo Estranho?$"
 
 Route34_DayCare_Text_Rejection:
-	.string "Hmm, I think this egg isn't for you.\p"
-	.string "It would be irresponsible of me to\n"
-	.string "give out a precious Egg like this\l"
-	.string "to someone who isn't as well-read\l"
-	.string "on the subject of Pokémon breeding!$"
+	.string "Hmm, acho que este ovo não é para\n"
+	.string "você.\p"
+	.string "Seria irresponsabilidade minha\n"
+	.string "entregar um Ovo tão precioso a\l"
+	.string "alguém que não entende tanto de\n"
+	.string "criação de Pokémon!$"
 
 Route34_DayCare_Text_ReceivedOddEgg:
-	.string "{PLAYER} Received the Odd Egg.$"
+	.string "{PLAYER} recebeu o Ovo Estranho.$"
 
 Route34_DayCare_Text_OddEggSentToPC:
-	.string "The Odd Egg was sent to your PC.$"
+	.string "O Ovo Estranho foi enviado para o\n"
+	.string "seu PC.$"
 
 Route34_DayCare_Text_TakeCare:
-	.string "I knew you were the right trainer\n"
-	.string "for the job. Take good care of it!$"
+	.string "Eu sabia que você era o treinador\n"
+	.string "certo para o trabalho. Cuide bem\l"
+	.string "dele!$"
 
 Route34_DayCare_Text_ClerkAfter:
-	.string "We see a lot of those eggs around\n"
-	.string "here.\p"
-	.string "Something was different about that\n"
-	.string "one, though.$"
+	.string "Vemos muitos desses ovos por aqui.\p"
+	.string "Alguma coisa era diferente naquele,\n"
+	.string "no entanto.$"
 
 Route34_DayCare_EventScript_Ditto::
 	lock
@@ -469,150 +471,148 @@ Route34_DayCare_EventScript_TwoMonsInDaycare::
 	end
 
 Route34_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "I'm the Day-Care Man.\p"
-	.string "I help take care of the precious\n"
-	.string "Pokémon of Trainers.\p"
-	.string "If you'd like me to raise your Pokémon,\n"
-	.string "have a word with my wife.$"
+	.string "Sou o homem da Creche.\p"
+	.string "Ajudo a cuidar dos preciosos Pokémon\n"
+	.string "dos treinadores.\p"
+	.string "Se quiser que eu crie seu Pokémon,\n"
+	.string "fale com minha esposa.$"
 
 Route34_Text_FoundEgg:
-	.string "Ah, it's you!\p"
-	.string "We were raising your Pokémon,\n"
-	.string "and my goodness, were we surprised!\p"
-	.string "Your Pokémon had an Egg!\p"
-	.string "We don't know how it got there,\n"
-	.string "but your Pokémon had it.$"
+	.string "Ah, é você!\p"
+	.string "Estávamos criando seu Pokémon, e,\n"
+	.string "nossa, que surpresa tivemos!\p"
+	.string "Seu Pokémon tinha um Ovo!\p"
+	.string "Não sabemos como ele apareceu, mas o\n"
+	.string "seu Pokémon é que tinha.$"
 
 Route34_Text_DoYouWantEgg:
-	.string "You do want it, yes?$"
+	.string "Você quer, não é?$"
 
 Route34_Text_YourMonIsDoingFine:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "Ah, é você! Que bom ver você. Seu\n"
+	.string "{STR_VAR_1} está bem.$"
 
 Route34_Text_IllKeepIt:
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "Bem, então eu vou ficar com ele.\n"
+	.string "Obrigado!$"
 
 Route34_Text_YouHaveNoRoomForIt:
-	.string "You have no room for it…\n"
-	.string "Come back when you've made room.$"
+	.string "Você não tem espaço para ele… Volte\n"
+	.string "quando tiver liberado espaço.$"
 
 Route34_Text_ReceivedEgg:
-	.string "{PLAYER} received the Egg from\n"
-	.string "the Day-Care Man.$"
+	.string "{PLAYER} recebeu o Ovo do homem da\n"
+	.string "Creche.$"
 
 Route34_Text_TakeGoodCareOfIt:
-	.string "Take good care of it.$"
+	.string "Cuide bem dele.$"
 
 Route34_Text_ShinyEgg:
-	.string "This Egg looks quite different\n"
-	.string "from the ones we usually see!$"
+	.string "Este Ovo parece bem diferente dos\n"
+	.string "que vemos normalmente!$"
 
 Route34_Text_FriendlyWithOtherTrainersMon:
-	.string "By the way, about your {STR_VAR_1},\n"
-	.string "it seemed to be friendly with\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
-	.string "I may even have seen it receiving\n"
-	.string "a piece of Mail.$"
+	.string "A propósito, sobre o seu\n"
+	.string "{STR_VAR_1}, parecia ser amigável\l"
+	.string "com o {STR_VAR_3} de {STR_VAR_2}.\p"
+	.string "Acho que até vi ele recebendo uma\n"
+	.string "Carta.$"
 
 @ Unused
 Route34_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your Pokémon,\n"
-	.string "have a word with my wife.$"
+	.string "Se quiser pegar seu Pokémon, fale\n"
+	.string "com minha esposa.$"
 
 Route34_Text_YourMonsAreDoingFine:
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "Ah, é você! Seu {STR_VAR_1} e\n"
+	.string "{STR_VAR_2} estão bem.$"
 
 Route34_Text_IWillKeepDoYouWantIt:
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "Eu realmente vou ficar com ele. Você\n"
+	.string "quer isso, não é?$"
 
 Route34_DayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "I'm the Day-Care Lady.\p"
-	.string "We can raise Pokémon for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "Sou a esposa do homem da Creche.\p"
+	.string "Podemos criar Pokémon para você.\p"
+	.string "Quer que criemos um?$"
 
 Route34_DayCare_Text_WhichMonShouldWeRaise:
-	.string "Which Pokémon should we raise for\n"
-	.string "you?$"
+	.string "Qual Pokémon devemos criar para\n"
+	.string "você?$"
 
 Route34_DayCare_Text_WellRaiseYourMon:
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "Certo, vamos criar seu {STR_VAR_1}\n"
+	.string "por um tempo.\p"
+	.string "Volte para pegá-lo depois.$"
 
 Route34_DayCare_Text_WeCanRaiseOneMore:
-	.string "We can raise two of your Pokémon.\n"
-	.string "Would you like us to raise one more?$"
+	.string "Podemos criar dois dos seus Pokémon.\n"
+	.string "Quer que criemos mais um?$"
 
 Route34_DayCare_Text_HusbandWasLookingForYou:
-	.string "My husband was looking for you.$"
+	.string "Meu marido estava procurando por\n"
+	.string "você.$"
 
 Route34_DayCare_Text_FineThenComeAgain:
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "Ah, tudo bem, então. Volte outra\n"
+	.string "hora.$"
 
 Route34_DayCare_Text_NotEnoughMoney:
-	.string "You don't have enough money…$"
+	.string "Você não tem dinheiro suficiente…$"
 
 Route34_DayCare_Text_TakeOtherOneBackToo:
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "Vai levar o outro também?$"
 
 Route34_DayCare_Text_ComeAgain:
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "Certo. Volte outra hora.$"
 
 Route34_DayCare_Text_GoodToSeeYou:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your Pokémon can only be doing good!$"
+	.string "Ah, é você! Que bom ver você. Seus\n"
+	.string "Pokémon só podem estar bem!$"
 
 Route34_DayCare_Text_YourMonHasGrownXLevels:
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "Pelo nível, seu {STR_VAR_1} cresceu\n"
+	.string "{STR_VAR_2} níveis.$"
 
 Route34_DayCare_Text_YourTeamIsFull:
-	.string "Your Pokémon team is full.\n"
-	.string "Make room, then come see me.$"
+	.string "Sua equipe de Pokémon está cheia.\n"
+	.string "Libere espaço e volte para me ver.$"
 
 @ Unused
 Route34_DayCare_Text_TakeBackWhichMon:
-	.string "Which Pokémon will you take back?$"
+	.string "Qual Pokémon você vai levar de\n"
+	.string "volta?$"
 
 Route34_DayCare_Text_ItWillCostX:
-	.string "If you want your {STR_VAR_1} back,\n"
-	.string "it will cost ¥{STR_VAR_2}.$"
+	.string "Se quiser seu {STR_VAR_1} de volta,\n"
+	.string "vai custar ¥{STR_VAR_2}.$"
 
 Route34_DayCare_Text_HeresYourMon:
-	.string "Perfect!\n"
-	.string "Here's your Pokémon.$"
+	.string "Perfeito! Aqui está seu Pokémon.$"
 
 Route34_DayCare_Text_TookBackMon:
-	.string "{PLAYER} took back {STR_VAR_1} from\n"
-	.string "the Day-Care Lady.$"
+	.string "{PLAYER} pegou o {STR_VAR_1} de\n"
+	.string "volta com a esposa do homem da\l"
+	.string "Creche.$"
 
 Route34_DayCare_Text_YouHaveJustOneMon:
-	.string "Oh? But you have just one\n"
-	.string "Pokémon.\p"
-	.string "Come back another time.$"
+	.string "Oh? Mas você tem só um Pokémon.\p"
+	.string "Volte outra hora.$"
 
 Route34_DayCare_Text_TakeYourMonBack:
-	.string "Will you take your Pokémon back?$"
+	.string "Vai levar seu Pokémon de volta?$"
 
 Route34_DayCare_Text_WhatWillYouBattleWith:
-	.string "If you leave me that Pokémon,\n"
-	.string "what will you battle with?\p"
-	.string "Come back another time.$"
+	.string "Se você me deixar esse Pokémon, com\n"
+	.string "o que vai batalhar?\p"
+	.string "Volte outra hora.$"
 
 Route34_DayCare_Text_YoullBeLeftWithJustOne:
-	.string "Huh?\n"
-	.string "Now, now.\p"
-	.string "If you leave that Pokémon with\n"
-	.string "me, you'll be left with just one.\p"
-	.string "You will be better off if you catch\n"
-	.string "some more, I dare say.$"
+	.string "Hã? Calma, calma.\p"
+	.string "Se deixar esse Pokémon comigo, vai\n"
+	.string "ficar com apenas um.\p"
+	.string "Acho que é melhor pegar mais alguns\n"
+	.string "antes, não acha?$"
 
 daycareDestinyKnotGift::
 	lock
@@ -638,16 +638,17 @@ Route34_EventScript_DaycareEggSentToPC::
 
 
 daycareDestinyKnotGift_Text_0:
-	.string "Destiny Knot will let Pokémon inherit\n"
-	.string "5 Innate values from their parents.$"
+	.string "O Nó do Destino permite que os\n"
+	.string "Pokémon herdem 5 valores inatos dos\l"
+	.string "pais.$"
 
 daycareDestinyKnotGift_Text_1:
-	.string "Hey! Have you tried putting your\n"
-	.string "Pokémon into daycare yet? Sometimes\l"
-	.string "the daycare couple might find an egg.\p"
-	.string "If you plan to breed a lot of eggs,\n"
-	.string "you might find this useful.$"
+	.string "Ei! Já tentou deixar seu Pokémon na\n"
+	.string "Creche? Às vezes o casal da Creche\l"
+	.string "pode encontrar um ovo.\p"
+	.string "Se você planeja criar muitos ovos,\n"
+	.string "isto pode ser útil.$"
 
 Route34_EventScript_DaycareEggSentToPC_Text_0:
-	.string "Your party was full, so the Egg was\n"
-	.string "sent to your PC.$"
+	.string "Sua equipe estava cheia, então o Ovo\n"
+	.string "foi enviado para o seu PC.$"
