@@ -298,89 +298,88 @@ GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
 	end
 
 RadioTower2FBuenaPasswordIsHelpText:
-	.string "Buena: Today's password?\n"
-	.string "Help, of course!$"
+	.string "Buena: Senha de hoje? Ajuda, claro!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaGreeting:
-	.string "Buena: Hi! This is the studio\n"
-	.string "for Buena's Password.\p"
-	.string "What can I do for you?$"
+	.string "Buena: Oi! Este é o estúdio do\n"
+	.string "Buena's Password.\p"
+	.string "O que posso fazer por você?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaMenuPassword:
-	.string "Password$"
+	.string "Senha$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaMenuPrizes:
-	.string "Prizes$"
+	.string "Prêmios$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaMenuCancel:
-	.string "Cancel$"
+	.string "Cancelar$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword:
-	.string "Buena: Thank you for listening\n"
-	.string "in every day!\p"
-	.string "Do you remember today's\n"
-	.string "password?$"
+	.string "Buena: Obrigada por ouvir todos os\n"
+	.string "dias!\p"
+	.string "Você lembra da senha de hoje?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaForgotPassword:
-	.string "Buena: Come back after you\n"
-	.string "listen to my show, OK?\p"
-	.string "Catch ya later!$"
+	.string "Buena: Volte depois de ouvir meu\n"
+	.string "programa, certo?\p"
+	.string "Até mais!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaJoinShow:
-	.string "Buena: Oh, wow! Thank you!\p"
-	.string "What was your name again?\n"
+	.string "Buena: Ah, que maravilha! Obrigada!\p"
+	.string "Qual era mesmo o seu nome?\n"
 	.string "...{PLAYER}!\p"
-	.string "Come on, {PLAYER}.\n"
-	.string "Join the show.$"
+	.string "Vamos lá, {PLAYER}. Participe do\n"
+	.string "programa.$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaEveryoneReady:
-	.string "Buena: Everyone ready?\p"
-	.string "I want to hear you shout out\n"
-	.string "today's password for {PLAYER}!$"
+	.string "Buena: Todo mundo pronto?\p"
+	.string "Quero ouvir vocês gritarem a senha\n"
+	.string "de hoje para {PLAYER}!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaCorrect:
-	.string "Buena: Yippee! That's right!\n"
-	.string "You did tune in!\p"
-	.string "I'm so happy! You earned one\n"
-	.string "point! Congratulations!\p"
-	.string "Tune in to my show again\n"
-	.string "tomorrow!$"
+	.string "Buena: Iúpi! Isso mesmo! Você\n"
+	.string "realmente sintonizou!\p"
+	.string "Estou tão feliz! Você ganhou um\n"
+	.string "ponto! Parabéns!\p"
+	.string "Sintonize meu programa de novo\n"
+	.string "amanhã!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaWrong:
-	.string "Buena: Aww... That's not it...\n"
-	.string "Did you forget the password?$"
+	.string "Buena: Ah... Não é essa... Esqueceu\n"
+	.string "a senha?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaOffAir:
-	.string "Buena: My password show airs\nevery night, 6 PM to midnight!\p"
-	.string "Use your Radio to hear the password,\n"
-	.string "then come see me here!$"
+	.string "Buena: Meu programa da senha vai ao\n"
+	.string "ar todas as noites, das 18h à\l"
+	.string "meia-noite!\p"
+	.string "Use seu Rádio para ouvir a senha, e\n"
+	.string "depois venha me ver aqui!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAlreadyPlayed:
-	.string "Sorry... You get just one\n"
-	.string "chance each day.\p"
-	.string "Come back tomorrow for\n"
-	.string "another try!$"
+	.string "Desculpe… Você tem só uma chance por\n"
+	.string "dia.\p"
+	.string "Volte amanhã para tentar de novo!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeIntro:
-	.string "Buena: You have {STR_VAR_1}P.\n"
-	.string "Which prize do you want?$"
+	.string "Buena: Você tem {STR_VAR_1}P. Qual\n"
+	.string "prêmio você quer?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaConfirmPrize:
-	.string "Buena: Trade {STR_VAR_2}P for\n"
+	.string "Buena: Trocar {STR_VAR_2}P por\n"
 	.string "{STR_VAR_1}?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeGiven:
-	.string "Buena: Here you go!\p"
-	.string "You have {STR_VAR_1}P left.\p"
-	.string "Want another prize?$"
+	.string "Buena: Aqui está!\p"
+	.string "Você tem {STR_VAR_1}P restantes.\p"
+	.string "Quer outro prêmio?$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaNotEnoughPoints:
-	.string "Buena: You need more points for\n"
-	.string "that prize.$"
+	.string "Buena: Você precisa de mais pontos\n"
+	.string "para esse prêmio.$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaBagFull:
-	.string "Buena: Your Bag is full.\p"
-	.string "Make some room and come back!$"
+	.string "Buena: Sua Bolsa está cheia.\p"
+	.string "Libere espaço e volte!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerCyndaquil:
 	.string "Cyndaquil$"
@@ -392,16 +391,16 @@ GoldenrodCity_RadioTower_2F_Text_BuenaAnswerChikorita:
 	.string "Chikorita$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerPotion:
-	.string "Potion$"
+	.string "Poção$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerAntidote:
-	.string "Antidote$"
+	.string "Antídoto$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerParlyzHeal:
-	.string "Parlyz Heal$"
+	.string "Cura Paralisia$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerPokeBall:
-	.string "Poke Ball$"
+	.string "Poké Ball$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerGreatBall:
 	.string "Great Ball$"
@@ -437,13 +436,13 @@ GoldenrodCity_RadioTower_2F_Text_BuenaAnswerAzaleaTown:
 	.string "Azalea Town$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerBugPokemon:
-	.string "Bug Pokemon$"
+	.string "Pokémon Inseto$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerBirdPokemon:
-	.string "Bird Pokemon$"
+	.string "Pokémon Voador$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerGrassPokemon:
-	.string "Grass Pokemon$"
+	.string "Pokémon Planta$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerTackle:
 	.string "Tackle$"
@@ -455,144 +454,146 @@ GoldenrodCity_RadioTower_2F_Text_BuenaAnswerMudSlap:
 	.string "Mud-Slap$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerXAttack:
-	.string "X Attack$"
+	.string "X Ataque$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerXDefend:
-	.string "X Defend$"
+	.string "X Defesa$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerXSpeed:
-	.string "X Speed$"
+	.string "X Velocidade$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerPokemonTalk:
 	.string "Pokemon Talk$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerPokemonMusic:
-	.string "Pokemon Music$"
+	.string "Música Pokémon$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAnswerBuenasPassword:
 	.string "Buena's Password$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeQuickBall:
-	.string "Quick Ball{CLEAR_TO 0x60}1P$"
+	.string "Rápida Ball{CLEAR_TO 0x60}1P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeFullRestore:
-	.string "Full Restore{CLEAR_TO 0x60}2P$"
+	.string "Restaura Tudo{CLEAR_TO 0x60}2P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeElixir:
 	.string "Elixir{CLEAR_TO 0x60}2P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeMaxElixir:
-	.string "Max Elixir{CLEAR_TO 0x60}3P$"
+	.string "Máx. Elixir{CLEAR_TO 0x60}3P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeNugget:
-	.string "Nugget{CLEAR_TO 0x60}3P$"
+	.string "Pepita{CLEAR_TO 0x60}3P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeExpCandyL:
-	.string "Exp Candy L{CLEAR_TO 0x60}4P$"
+	.string "Doce Exp. L{CLEAR_TO 0x60}4P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeEviolite:
-	.string "Eviolite{CLEAR_TO 0x60}5P$"
+	.string "Eviolita{CLEAR_TO 0x60}5P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizePPMax:
-	.string "PP Max{CLEAR_TO 0x60}6P$"
+	.string "PP Máx{CLEAR_TO 0x60}6P$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaPrizeAbilityPatch:
-	.string "Ability Patch{CLEAR_TO 0x60}7P$"
+	.string "Patch Habilid.{CLEAR_TO 0x60}7P$"
 
 GoldenrodCity_RadioTower_2F_Text_SuperNerd:
-	.string "You can listen to the radio\n"
-	.string "anywhere. Tune in!$"
+	.string "Você pode ouvir o rádio em qualquer\n"
+	.string "lugar. Sintonize!$"
 
 GoldenrodCity_RadioTower_2F_Text_Policeman:
-	.string "Restricted access beyond this\n"
-	.string "point.$"
+	.string "Acesso restrito além deste ponto.$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher:
-	.string "Lullabies on the radio may make\n"
-	.string "Pokémon sleep.$"
+	.string "Canções de ninar no rádio podem\n"
+	.string "fazer os Pokémon dormir.$"
 
 GoldenrodCity_RadioTower_2F_Text_TeacherRockets:
-	.string "Why would they want to take over\n"
-	.string "the Radio Tower?$"
+	.string "Por que eles iam querer tomar a\n"
+	.string "Torre de Rádio?$"
 
 GoldenrodCity_RadioTower_2F_Text_Jigglypuff:
 	.string "Jigglypuff: Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt1:
-	.string "Sorry. Authorized personnel only\n"
-	.string "beyond this point.\p"
-	.string "It wasn't that way before.\p"
-	.string "There's something wrong with the\n"
-	.string "Director…$"
+	.string "Desculpe. Apenas pessoal autorizado\n"
+	.string "além deste ponto.\p"
+	.string "Não era assim antes.\p"
+	.string "Tem algo errado com o Diretor…$"
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt2:
-	.string "Feel free to look around anywhere.\p"
-	.string "The Director is nice again, just\n"
-	.string "as he was before.$"
+	.string "Pode olhar à vontade em qualquer\n"
+	.string "lugar.\p"
+	.string "O Diretor está simpático de novo,\n"
+	.string "como era antes.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Seen:
-	.string "Three years ago, Team Rocket was\n"
-	.string "forced to disband.\p"
-	.string "But we're making a comeback here!$"
+	.string "Três anos atrás, a Team Rocket foi\n"
+	.string "forçada a se dissolver.\p"
+	.string "Mas estamos voltando por aqui!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Beaten:
-	.string "Gwah! Don't get cute!$"
+	.string "Gwah! Não venha com gracinhas!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4After:
-	.string "We won't let you ruin our plans\n"
-	.string "for our comeback!$"
+	.string "Não vamos deixar você arruinar\n"
+	.string "nossos planos para o nosso retorno!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5Seen:
-	.string "We're Team Rocket, the exploiters\n"
-	.string "of Pokémon!\p"
-	.string "We love being evil! Scared?$"
+	.string "Somos a Team Rocket, os exploradores\n"
+	.string "dos Pokémon!\p"
+	.string "Adoramos ser malvados! Com medo?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5Beaten:
-	.string "You think you're a hero?$"
+	.string "Você acha que é um herói?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM5After:
-	.string "We're not always evil. We just do\n"
-	.string "whatever we like.$"
+	.string "Nem sempre somos malvados. Só\n"
+	.string "fazemos o que queremos.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6Seen:
-	.string "Hey, hey! Keep out of our way!$"
+	.string "Ei, ei! Saia do nosso caminho!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6Beaten:
-	.string "Arggh. I give up.$"
+	.string "Arggh. Eu desisto.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6After:
-	.string "Our Executives are trying to take\n"
-	.string "this place over.\p"
-	.string "They have some big plan. I wonder\n"
-	.string "what that is?$"
+	.string "Nossos Executivos estão tentando\n"
+	.string "tomar este lugar.\p"
+	.string "Eles têm algum grande plano. Será\n"
+	.string "que é o quê?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2Seen:
 	.string "Hahaha!\p"
-	.string "How boring. It was far too easy\n"
-	.string "to take over this place!\p"
-	.string "Come on, keep me amused!$"
+	.string "Que chato. Foi fácil demais tomar\n"
+	.string "este lugar!\p"
+	.string "Vamos, me divirta!$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2Beaten:
-	.string "Wh-who are you?$"
+	.string "Q-quem é você?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2After:
-	.string "You beat me, and I won't forget\n"
-	.string "it!$"
+	.string "Você me venceu, e eu não vou\n"
+	.string "esquecer isso!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaShowPromo:
-	.string "Buena: My password show airs\nevery night, 6 PM to midnight!\p"
-	.string "Tune in with your Pokégear,\n"
-	.string "then come see me here!$"
+	.string "Buena: Meu programa da senha vai ao\n"
+	.string "ar todas as noites, das 18h à\l"
+	.string "meia-noite!\p"
+	.string "Sintonize com seu Pokégear, e depois\n"
+	.string "venha me ver aqui!$"
 
 GoldenrodCity_RadioTower_2F_Text_SalesSign:
-	.string "2F Sales$"
+	.string "2F Vendas$"
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign:
-	.string "Prof. Oak's Pokémon Talk\p"
-	.string "The Hottest Show on the Air!$"
+	.string "Pokémon Talk do Prof. Oak\p"
+	.string "O programa mais quente do ar!$"
 
 GoldenrodCity_RadioTower_2F_Text_PokemonRadioSign:
-	.string "Anywhere, Anytime Pokémon Radio$"
+	.string "Rádio Pokémon, em qualquer lugar e a\n"
+	.string "qualquer hora$"
 
 GoldenrodCity_RadioTower_2F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_RadioTower_2F_MapScripts_MAP_SCRIPT_ON_TRANSITION
@@ -661,41 +662,43 @@ GoldenrodCity_RadioTower_2F_EventScript_Oak_11:
 
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_0:
-	.string "Oak: Good to see you, {PLAYER}!\p"
-	.string "How is your Pokédex coming along?\n"
-	.string "Here, let me take a look.$"
+	.string "Oak: Que bom ver você, {PLAYER}!\p"
+	.string "Como está indo sua Pokédex? Deixe-me\n"
+	.string "dar uma olhada.$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_1:
-	.string "You've seen {STR_VAR_1} Pokémon,\n"
-	.string "and you've caught {STR_VAR_2} Pokémon.\p"
-	.string "Here is my Johto Pokédex rating:$"
+	.string "Você já viu {STR_VAR_1} Pokémon, e\n"
+	.string "capturou {STR_VAR_2} Pokémon.\p"
+	.string "Aqui está minha avaliação da Pokédex\n"
+	.string "de Johto:$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_2:
-	.string "Oak: Your completed Johto Pokédex\n"
-	.string "fills me with pride.\p"
-	.string "Take good care of that Egg!$"
+	.string "Oak: Sua Pokédex de Johto completa\n"
+	.string "me enche de orgulho.\p"
+	.string "Cuide bem daquele Ovo!$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_3:
-	.string "Oak: Ah! You've completed the\n"
-	.string "Johto Pokédex!\p"
-	.string "This is a magnificent feat!\p"
-	.string "I want you to have this very\n"
-	.string "special Pokémon Egg.$"
+	.string "Oak: Ah! Você completou a Pokédex de\n"
+	.string "Johto!\p"
+	.string "Esta é uma façanha magnífica!\p"
+	.string "Quero que fique com este Ovo Pokémon\n"
+	.string "muito especial.$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_4:
-	.string "Oak: Oh! There isn't any room in\n"
-	.string "your party or PC.\p"
-	.string "Come back after making some space,\n"
-	.string "and I'll give you the Egg.$"
+	.string "Oak: Oh! Não há espaço na sua equipe\n"
+	.string "nem no PC.\p"
+	.string "Volte depois de liberar espaço, e eu\n"
+	.string "lhe darei o Ovo.$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_5:
-	.string "{PLAYER} received a Special Egg\n"
-	.string "from Prof. Oak!$"
+	.string "{PLAYER} recebeu um Ovo Especial do\n"
+	.string "Prof. Oak!$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_6:
-	.string "Your party was full, so the Egg was\n"
-	.string "sent to your PC.$"
+	.string "Sua equipe estava cheia, então o Ovo\n"
+	.string "foi enviado para o seu PC.$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Oak_Text_7:
-	.string "Oak: I can't wait to see what you\n"
-	.string "discover. Take good care of it!$"
+	.string "Oak: Mal posso esperar para ver o\n"
+	.string "que você vai descobrir. Cuide bem\l"
+	.string "dele!$"

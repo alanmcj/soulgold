@@ -177,11 +177,11 @@ RocketHideout_B2F_Movement_MurkrowGate2:
 	step_end
 
 RocketHideout_B2F_Text_MurkrowUnlock:
-    .string "Murkrow screamed the password,\n"
-    .string "mimicking the voice of Petrel.\p"
-    .string "..................\n"
-    .string "The voice-recognition system\l"
-    .string "unlocked the door!$"
+    .string "Murkrow gritou a senha, imitando a\n"
+    .string "voz de Petrel.\p"
+    .string ".................. O sistema de\n"
+    .string "reconhecimento de voz destrancou a\l"
+    .string "porta!$"
 
 @============================================================================================================================================
 
@@ -264,40 +264,41 @@ RocketHideout_B2F_Movement_Lance:
 	step_end
 
 RocketHideout_B2F_Text_ArianaHoldIt:
-    .string "Ariana: Hold it right there!$"
+    .string "Ariana: Parem aí mesmo!$"
 
 RocketHideout_B2F_Text_ArianaChallenge:
-    .string "Ariana: We can't let a brat like you\n"
-    .string "do as you please forever.\p"
-    .string "It'll hurt Team Rocket's pride over\n"
-    .string "and over again. Making it lessen,\l"
-    .string "you see.\p"
-    .string "...So, it's time to finish you.\n"
-    .string "However strong you may be,\p"
-    .string "if the two of us fight at the same\n"
-    .string "time, you'll have no chance of\l"
-    .string "winning. Don't you agree?\p"
-    .string "Hee hee hee! Sorry, baby.\n"
-    .string "Now, get ready to be thrashed.$"
+    .string "Ariana: Não podemos deixar um\n"
+    .string "pirralho como você fazer o que quer\l"
+    .string "para sempre.\p"
+    .string "Isso fere o orgulho da Team Rocket\n"
+    .string "várias vezes. Precisamos diminuir\l"
+    .string "isso, sabe.\p"
+    .string "...Então, está na hora de acabar com\n"
+    .string "você. Por mais forte que seja,\p"
+    .string "se nós duas lutarmos ao mesmo tempo,\n"
+    .string "você não terá chance de vencer. Não\l"
+    .string "concorda?\p"
+    .string "Hee hee hee! Desculpe, querido.\n"
+    .string "Agora prepare-se para ser derrotado.$"
 
 RocketHideout_B2F_Text_LanceInterrupt:
-    .string "Lance: Hold it!\n"
-    .string "A two-on-one battle?\p"
-    .string "That is so unfair!\n"
-    .string "Typical of Team Rocket to be so\l"
-    .string "sneaky.\p"
-    .string "Allow me to join the battle!$"
+    .string "Lance: Esperem! Uma batalha de dois\n"
+    .string "contra um?\p"
+    .string "Isso é tão injusto! Típico da Team\n"
+    .string "Rocket, tão sorrateira.\p"
+    .string "Deixe que eu entre na batalha!$"
 
 RocketHideout_B2F_Text_ArianaOutraged:
-    .string "Ariana: What? You had an accomplice?\n"
-    .string "Where is your sense of dignity?\p"
-    .string "As interim boss in place of Giovanni,\n"
-    .string "I'll show you how wrong it is to meddle\l"
-    .string "with Team Rocket!$"
+    .string "Ariana: O quê? Você tinha um\n"
+    .string "cúmplice? Onde está seu senso de\l"
+    .string "dignidade?\p"
+    .string "Como chefe interina no lugar de\n"
+    .string "Giovanni, vou mostrar como é errado\l"
+    .string "se meter com a Team Rocket!$"
 
 RocketHideout_B2F_Text_LanceChooseMons:
-    .string "Lance: Quickly {PLAYER}, choose\n"
-	.string "your Pokémon!$"
+    .string "Lance: Rápido, {PLAYER}, escolha seu\n"
+    .string "Pokémon!$"
 
 RocketHideout_B2F_EventScript_ReadyForBattlePrompt::
 	createfieldmugshot MUGSHOT_LANCE
@@ -632,89 +633,86 @@ RocketHideout_B2F_Text_GruntLoss:
     .string "....................$"
 
 RocketHideout_B2F_Text_ArianaLoss:
-    .string "Tch, you really are strong.\n"
-    .string "It's too bad.\p"
-    .string "If you were to join Team Rocket,\n"
-    .string "you could become an Executive.$"
+    .string "Tch, você realmente é forte. Que\n"
+    .string "pena.\p"
+    .string "Se você se juntasse à Team Rocket,\n"
+    .string "poderia virar um Executivo.$"
 
 RocketHideout_Text_ArianaRetreat:
-    .string "Ariana: But that's fine.\n"
-    .string "The broadcast experiment was a\l"
-    .string "total success.\p"
-    .string "It doesn't matter what happens to\n"
-    .string "this hideout now.\p"
-    .string "We have much bigger plans.\n"
-    .string "You'll come to appreciate Team\l"
-    .string "Rocket's true power soon enough.\p"
-    .string "Enjoy yourself while you can...\n"
-    .string "Hee hee hee...$"
+    .string "Ariana: Mas tudo bem. O experimento\n"
+    .string "da transmissão foi um sucesso total.\p"
+    .string "Não importa o que aconteça com este\n"
+    .string "esconderijo agora.\p"
+    .string "Temos planos bem maiores. Logo você\n"
+    .string "vai dar valor ao verdadeiro poder da\l"
+    .string "Team Rocket.\p"
+    .string "Aproveite enquanto pode… Hee hee\n"
+    .string "hee...$"
 
 RocketHideout_Text_LanceStepBack:
-    .string "Sorry, {PLAYER}. I saw how well you\n"
-    .string "were doing, so I just hung back.\p"
-    .string "Now all there is left to do is to turn\n"
-    .string "off that odd radio signal.$"
+    .string "Desculpe, {PLAYER}. Vi como você\n"
+    .string "estava se saindo bem, então fiquei\l"
+    .string "para trás.\p"
+    .string "Agora só falta desligar aquele sinal\n"
+    .string "de rádio estranho.$"
 
 
 RocketHideout_B2F_Text_LanceElectrodeFaint:
-    .string "It's this machine that's causing\n"
-    .string "all the problems.\p"
-    .string "I don't see a switch on it…\p"
-    .string "We have no choice. We have to\n"
-    .string "make all the Electrode faint.\p"
-    .string "That should stop this machine\n"
-    .string "from transmitting that strange\l"
-    .string "signal.\p"
-    .string "It's no fault of the Pokémon, so\n"
-    .string "it makes me feel guilty.\p"
-    .string "{PLAYER}, let's split the job.$"
+    .string "É esta máquina que está causando\n"
+    .string "todos os problemas.\p"
+    .string "Não vejo um interruptor nela…\p"
+    .string "Não temos escolha. Precisamos deixar\n"
+    .string "todos os Electrode fora de combate.\p"
+    .string "Isso deve impedir esta máquina de\n"
+    .string "transmitir aquele sinal estranho.\p"
+    .string "Não é culpa dos Pokémon, então eu me\n"
+    .string "sinto culpado.\p"
+    .string "{PLAYER}, vamos dividir o trabalho.$"
 
 RocketHideout_B2F_Text_LanceSide:
-    .string "Lance: Leave this side to me.$"
+    .string "Lance: Deixe este lado comigo.$"
 
 RocketHideout_B2F_Text_LanceElectrodeDone:
-    .string "Lance: That odd signal has\n"
-    .string "finally stopped.\p"
-    .string "The Lake should be back to\n"
-    .string "normal.\p"
-    .string "You're the hero! Let me thank\n"
-    .string "you on behalf of all the\l"
-    .string "Pokémon.\p"
-    .string "Oh, yes. You should take this.\n"
-    .string "I found it here, but I don't\l"
-    .string "have any need for it.$"
+    .string "Lance: Aquele sinal estranho\n"
+    .string "finalmente parou.\p"
+    .string "O Lago deve voltar ao normal.\p"
+    .string "Você é um herói! Deixe-me agradecer\n"
+    .string "em nome de todos os Pokémon.\p"
+    .string "Ah, sim. Você deve ficar com isto.\n"
+    .string "Eu encontrei aqui, mas não tenho\l"
+    .string "nenhuma necessidade dele.$"
 
 RocketHideout_B2F_Text_LanceWhirlpool:
-    .string "That's Whirlpool. Teach it to a\n"
-    .string "Pokémon to get across wild water.\p"
-    .string "But keep this in mind.\p"
-    .string "You can use that out of battle\n"
-    .string "only with the Badge from\l"
-    .string "Mahogany Gym.$"
+    .string "Este é o Whirlpool. Ensine a um\n"
+    .string "Pokémon para atravessar águas\l"
+    .string "selvagens.\p"
+    .string "Mas tenha isto em mente.\p"
+    .string "Você só pode usá-lo fora de batalha\n"
+    .string "com o distintivo do Ginásio\l"
+    .string "Mahogany.$"
 
 RocketHideout_B2F_Text_LanceMonMaster:
     .string "{PLAYER}…\p"
-    .string "The journey to becoming the\n"
-    .string "Pokémon Master is long and\l"
-    .string "difficult.\p"
-    .string "Knowing that, will you keep\n"
-    .string "going?\p"
+    .string "A jornada para se tornar Mestre\n"
+    .string "Pokémon é longa e difícil.\p"
+    .string "Sabendo disso, você vai continuar?\p"
     .string "…\p"
-    .string "I see. No, you're right.\p"
-    .string "If you would give up that easily,\n"
-    .string "you would have never chased that\l"
-    .string "dream in the first place.\p"
-    .string "I look forward to seeing you\n"
-    .string "again!$"
+    .string "Entendo. Não, você tem razão.\p"
+    .string "Se você desistisse tão fácil, nunca\n"
+    .string "teria perseguido esse sonho para\l"
+    .string "início de conversa.\p"
+    .string "Mal posso esperar para ver você de\n"
+    .string "novo!$"
 
 RocketHideout_B2F_Text_B2FTransmitter:
-    .string "It's the radio transmitter that's\n"
-    .string "sending the sinister signal.\p"
-    .string "It's working at full capacity.$"
+    .string "É o transmissor de rádio que está\n"
+    .string "enviando o sinal sinistro.\p"
+    .string "Está funcionando em capacidade\n"
+    .string "total.$"
 
 RocketHideout_B2F_Text_B2FDeactivateTransmitter:
-    .string "The radio transmitter has finally\n"
-    .string "stopped its evil broadcast.$"
+    .string "O transmissor de rádio finalmente\n"
+    .string "parou sua transmissão maligna.$"
 
 
 @===========================================================================================================================================
@@ -796,28 +794,27 @@ RocketHideout_B2F_Movement_DragoniteGoDeeper:
 	step_end
 
 RocketHideout_B2F_Text_LanceHeals1:
-    .string "Lance: Are you all right?\p"
-    .string "Your Pokémon are hurt and tired.\p"
-    .string "Here, give them some of my\n"
-    .string "medicine.$"
+    .string "Lance: Você está bem?\p"
+    .string "Seus Pokémon estão feridos e\n"
+    .string "cansados.\p"
+    .string "Aqui, dê a eles um pouco do meu\n"
+    .string "remédio.$"
 
 RocketHideout_B2F_Text_LanceHeals2:
-    .string "Lance: {PLAYER}, let's give it\n"
-    .string "our best for Pokémon.$"
+    .string "Lance: {PLAYER}, vamos dar o nosso\n"
+    .string "melhor pelos Pokémon.$"
 
 RocketHideout_B2F_Text_GruntM17Seen:
-    .string "The door won't open?\p"
-    .string "Well, duh. It has to have a\n"
-    .string "password that only Team Rocket\l"
-    .string "knows.$"
+    .string "A porta não abre?\p"
+    .string "Ora, claro. Ela tem uma senha que só\n"
+    .string "a Team Rocket conhece.$"
 
 RocketHideout_B2F_Text_GruntM17Beaten:
-    .string "What? I lost?$"
+    .string "O quê? Eu perdi?$"
 
 RocketHideout_B2F_Text_GruntM17After:
-    .string "Heh, I'm just a Grunt.\p"
-    .string "I don't know the password.\n"
-    .string "Too bad for you.$"
+    .string "Heh, eu sou só um Grunt.\p"
+    .string "Não sei a senha. Azar o seu.$"
 
 RocketHideout_B2F_EventScript_Grunt14::
 	trainerbattle_single TRAINER_GRUNT_14 RocketHideout_B2F_Text_GruntM17Seen, RocketHideout_B2F_Text_GruntM17Beaten
@@ -825,19 +822,19 @@ RocketHideout_B2F_EventScript_Grunt14::
 	end
 
 RocketHideout_B2F_Text_GruntM18Seen:
-    .string "Oh, a kid? I don't really like\n"
-    .string "this, but eliminate you I must.$"
+    .string "Oh, uma criança? Não gosto muito\n"
+    .string "disto, mas tenho que eliminar você.$"
 
 RocketHideout_B2F_Text_GruntM18Beaten:
-    .string "I knew I'd lose…$"
+    .string "Eu sabia que ia perder…$"
 
 RocketHideout_B2F_Text_GruntM18After:
-    .string "I got wiped out on the last\n"
-    .string "mission by a kid too.\p"
-    .string "When we were abducting Pokémon,\n"
-    .string "this kid with long red hair and\l"
-    .string "mean-looking eyes just\l"
-    .string "creamed me…$"
+    .string "Eu também fui derrotado na última\n"
+    .string "missão por uma criança.\p"
+    .string "Quando estávamos sequestrando\n"
+    .string "Pokémon, essa criança de cabelo\l"
+    .string "vermelho comprido e olhar\n"
+    .string "intimidador simplesmente me arrasou…$"
 
 RocketHideout_B2F_EventScript_Grunt15::
 	trainerbattle_single TRAINER_GRUNT_15 RocketHideout_B2F_Text_GruntM18Seen, RocketHideout_B2F_Text_GruntM18Beaten
@@ -845,16 +842,16 @@ RocketHideout_B2F_EventScript_Grunt15::
 	end
 
 RocketHideout_B2F_Text_GruntM19Seen:
-    .string "You rotten little pest!$"
+    .string "Seu pirralho insuportável!$"
 
 RocketHideout_B2F_Text_GruntM19Beaten:
     .string "Grrrr…$"
 
 RocketHideout_B2F_Text_GruntM19After:
-    .string "Heh, only the boss knows the\n"
-    .string "password for that door.\p"
-    .string "Where's the boss? Who knows?\n"
-    .string "Go look for yourself.$"
+    .string "Heh, só o chefe sabe a senha daquela\n"
+    .string "porta.\p"
+    .string "Onde está o chefe? Quem sabe? Vá\n"
+    .string "procurar você mesmo.$"
 
 RocketHideout_B2F_EventScript_Grunt16::
 	trainerbattle_single TRAINER_GRUNT_16 RocketHideout_B2F_Text_GruntM19Seen, RocketHideout_B2F_Text_GruntM19Beaten
