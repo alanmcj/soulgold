@@ -1,0 +1,166 @@
+# Tradução PT-BR de data/maps/BattleCafe/scripts.inc (Café de Batalha).
+# Nomes de golpes, tipos e Pokémon ficam em inglês; nomes de treinadores mantidos.
+P='BattleCafe_'
+T={}
+def add(k,v): T[P+k]=v
+
+add('GiveDiancie_Text_0', r"Bem, olhe só. Você já venceu\n todos os meus clientes fixos\l pelo menos uma vez.\p Justo sair daqui com um\n companheiro de mesa raro:\l Diancie!$")
+add('GiveDiancie_Text_1', r"Ela vai esperar aqui mesmo. Faça\n os preparativos necessários e\l volte quando estiver pronto\l para recebê-la.$")
+add('GiveDiancie_Text_2', r"Diancie está esperando por você.\p Está pronto para recebê-la?$")
+add('GiveDiancie_Text_3', r"Sem pressa. Diancie vai estar\n aqui sempre que você quiser.$")
+add('GiveDiancie_Text_4', r"Diancie é um belo acréscimo ao\n cardápio. Cuide bem dela!$")
+
+add('OwnerMenu_Text_0', r"Bem-vindo ao meu Café de Batalha!\p Aprendi minhas receitas e minha\n habilidade em batalhas lá em Galar.\p Hoje reúno treinadores para\n boa comida e boas batalhas,\l bem aqui em Johto.\p Tem até um prêmio especial se\n você vencer todos os clientes fixos.\p Mas aviso que todos eles\n são muito durões!\p Bem, chega de falar de mim...$")
+add('OwnerMenu_Text_1', r"Depois de ver você vencer o Super\n Desafio, posso oferecer um novo\l formato:\p Desafio Infinito!$")
+add('OwnerMenu_Text_2', r"Depois de ver você conquistar a\n Super Corrida, posso oferecer\l um último formato:\p Corrida Infinita!$")
+add('OwnerMenu_Text_3', r"Bem-vindo! O que vai ser hoje?$")
+add('OptionsMenu_Text_0', r"O que você gostaria de consultar?$")
+
+add('ExplainRules_Text_0', r"Três visitantes do Café vão\n responder a cada desafio, um após\l o outro.\p No Desafio Diário, eles trazem\n equipes confiáveis de quatro.\p Eu cuido dos seus Pokémon depois\n de cada batalha.\p Vença as três para ganhar\n 3 Pontos de Café.$")
+add('ExplainRules_Text_1', r"A Corrida Rápida atrai batalhadores\n experientes com equipes de quatro.\p Vale tudo, e eu não posso curar\n seus Pokémon entre as partidas.\p Vença as três para ganhar 5 pontos.$")
+add('ExplainRules_Text_2', r"Super Desafio e Super Corrida colocam\n você contra equipes completas de seis\l Pokémon.\p Qualquer um pode aparecer, então\n prepare-se para enfrentar\l literalmente qualquer coisa.\p As mesmas regras de cura valem\n aqui entre as rodadas.$")
+add('ExplainRules_Text_3', r"Não há pausas depois que o\n atendimento começa.\p Uma derrota encerra a sequência,\n mas você pode tentar de novo\l até vencer.\p Cada desafio pode ser vencido\n uma vez por dia.$")
+add('ExplainRules_Text_4', r"Os dois formatos Infinitos usam equipes\n completas de seis e continuam até\l você perder ou desistir.\p O Desafio Infinito cura seu grupo\n após cada vitória e dá 1 ponto.$")
+add('ExplainRules_Text_5', r"A Corrida Infinita restaura seu grupo\n após cada terceira vitória e dá\l 2 pontos por vitória.\p Sua melhor sequência em cada\n formato fica salva em Recordes.$")
+
+add('AskDailyChallenge_Text_0', r"Você já concluiu o Desafio Diário\n de hoje.\p Volte amanhã,\n ou tente outro desafio!$")
+add('AskDailyChallenge_Text_1', r"Três visitantes do Café estão prontos\n com equipes de quatro.\p Vou cuidar do seu grupo\n depois da primeira e da segunda\l rodadas.\p Começar o desafio de hoje?$")
+add('AskRushMode_Text_0', r"Você já venceu a Corrida Rápida\n hoje.\p Volte amanhã ou faça\n outro desafio!$")
+add('AskRushMode_Text_1', r"Três visitantes experientes estão\n esperando com equipes de quatro.\p Não posso cuidar do seu grupo\n entre essas batalhas.\p Começar a corrida de hoje?$")
+add('AskSuperChallenge_Text_0', r"Você já concluiu o Super Desafio\n de hoje.\p Volte amanhã,\n ou tente outro desafio!$")
+add('AskSuperChallenge_Text_1', r"Todo Pokémon ganha um lugar no Super\n Desafio. Traga um grupo completo\l de seis antes de entrar.$")
+add('AskSuperChallenge_Text_2', r"Três visitantes vão enfrentar seu grupo\n completo com seis Pokémon próprios.\p Vou cuidar da sua equipe entre\n as batalhas.\p Começar o Super Desafio?$")
+add('AskSuperRush_Text_0', r"Você já venceu a Super Corrida\n hoje.\p Volte amanhã para outra\n prova de equipe completa!$")
+add('AskSuperRush_Text_1', r"Todo Pokémon ganha um lugar na Super\n Corrida.\p Traga um grupo completo\n de seis antes de entrar.$")
+add('AskSuperRush_Text_2', r"Três visitantes vão trazer cada um uma\n equipe completa de seis.\p Assim que a corrida começar, não\n posso curar seus Pokémon entre\l as batalhas.\p Começar a Super Corrida?$")
+add('EndlessMenu_Text_0', r"Qual formato Infinito você vai tentar?$")
+add('ExplainEndlessRules_Text_0', r"O Desafio Infinito restaura seu grupo\n após cada vitória.\p Cada vitória dá imediatamente\n 1 Ponto de Café.\p Conclua o Super Desafio para\n desbloqueá-lo.$")
+add('ExplainEndlessRules_Text_1', r"A Corrida Infinita restaura seu grupo\n após cada terceira vitória.\p Cada vitória dá imediatamente\n 2 Pontos de Café.\p Conclua a Super Corrida para\n desbloqueá-la.$")
+add('ExplainEndlessRules_Text_2', r"Os dois formatos usam batalhas\n completas de 6 contra 6. Você pode\l desistir após qualquer vitória, e\l sua melhor sequência fica salva.$")
+add('AskEndlessChallenge_Text_0', r"Conclua o Super Desafio para\n desbloquear o Desafio Infinito.$")
+add('AskEndlessChallenge_Text_1', r"Cada oponente Infinito traz\n seis Pokémon.\p Traga um grupo completo de seis\n antes de ocupar seu lugar.$")
+add('AskEndlessChallenge_Text_2', r"Equipes completas de seis vão continuar\n chegando até você perder ou desistir.\p Vou restaurar seu grupo após cada\n vitória, e cada uma rende\l 1 Ponto de Café.\p Começar o Desafio Infinito?$")
+add('AskEndlessRush_Text_0', r"Conclua a Super Corrida para\n desbloquear a Corrida Infinita.$")
+add('AskEndlessRush_Text_1', r"Equipes completas de seis vão continuar\n chegando até você perder ou desistir.\p Vou restaurar seu grupo após cada\n terceira vitória. Cada vitória rende\l 2 Pontos de Café.\p Começar a Corrida Infinita?$")
+add('ChallengeNextRound_Text_0', r"Vitória! Sequência: {STR_VAR_1}.\n Você recebeu {STR_VAR_2} Pontos de Café,\l e seu grupo foi restaurado.\p Continuar a corrida?$")
+add('ChallengeNextRound_Text_1', r"Vitória! Sequência: {STR_VAR_1}.\n Você recebeu {STR_VAR_2} Pontos de Café.\p Três batalhas concluídas! Seu grupo\n foi restaurado. Continuar a corrida?$")
+add('ChallengeNextRound_Text_2', r"Vitória! Sequência: {STR_VAR_1}.\n Você recebeu {STR_VAR_2} Pontos de Café.\p Seu grupo não foi restaurado.\n Continuar a corrida?$")
+add('ChallengeNextRound_Text_3', r"Seu grupo foi restaurado.\n O próximo desafiante está chegando!$")
+add('ChallengeNextRound_Text_4', r"Seu grupo foi restaurado.\n A próxima equipe completa está chegando!$")
+add('ChallengeNextRound_Text_5', r"Sem cura na Super Corrida!\n A próxima equipe completa está chegando!$")
+add('ChallengeNextRound_Text_6', r"Sem cura na Corrida Rápida!\n O próximo desafiante está chegando!$")
+add('EndlessRetired_Text_0', r"Corrida encerrada com {STR_VAR_1} vitórias.\p Seu grupo está totalmente restaurado,\n seu recorde está salvo e cada\l ponto é todo seu.$")
+add('ChallengeLost_Text_0', r"Sua corrida Infinita termina em\n {STR_VAR_1} vitórias. Restaurei\l totalmente seu grupo.\p Todo Ponto de Café que você ganhou\n é seu. Tente ir ainda mais\l longe na próxima vez!$")
+add('ChallengeLost_Text_1', r"Percurso difícil, né? Restaurei\n totalmente seu grupo.\p Descanse, reveja sua\n estratégia e tente de novo\l sempre que quiser!$")
+add('ChallengeWon_Text_0', r"Desafio Diário concluído!\p Isso dá {STR_VAR_1} Pontos de Café\n para você.$")
+add('ChallengeWon_Text_1', r"Corrida Rápida concluída! Foi preciso\n muita garra.\p Aqui estão {STR_VAR_1} Pontos de Café.$")
+add('ChallengeWon_Text_2', r"Super Desafio concluído!\n Equipe completa, esforço completo!\p Isso dá {STR_VAR_1} Pontos de Café.$")
+add('ChallengeWon_Text_3', r"Incrível! Você venceu a\n Super Corrida!\p Mal consigo acreditar!\p Aqui está sua recompensa de\n {STR_VAR_1} Pontos de Café.$")
+add('RewardMenu_Text_0', r"Você tem {STR_VAR_1} Pontos de Café.\n Quer trocar por alguma coisa?$")
+add('RewardMenu_Text_1', r"Kit Ataque - 4$")
+add('RewardMenu_Text_2', r"Kit Defesa - 4$")
+add('RewardMenu_Text_3', r"Kit Veloc. - 2$")
+add('RewardMenu_Text_4', r"Genoma Brilh. - 4$")
+add('RewardMenu_Text_5', r"2 Tampas Ouro - 5$")
+add('RewardMenu_Text_6', r"¥250.000 - 5$")
+add('RewardMenu_Text_7', r"Articuno G. - 5$")
+
+for nome in ['Articuno de Galar','Zapdos de Galar','Moltres de Galar','Tornadus','Thundurus','Landorus','Enamorus','Tapu Koko','Tapu Lele','Tapu Bulu','Tapu Fini','Miraidon','Koraidon']:
+    pass
+add('ChooseArticuno_Text_0', r"Já confiei o Articuno de Galar\n a você.$")
+add('ChooseZapdos_Text_0', r"Já confiei o Zapdos de Galar\n a você.$")
+add('ChooseMoltres_Text_0', r"Já confiei o Moltres de Galar\n a você.$")
+add('ChooseTornadus_Text_0', r"Já confiei o Tornadus\n a você.$")
+add('ChooseThundurus_Text_0', r"Já confiei o Thundurus\n a você.$")
+add('ChooseLandorus_Text_0', r"Já confiei o Landorus\n a você.$")
+add('ChooseEnamorus_Text_0', r"Já confiei o Enamorus\n a você.$")
+add('ChooseTapuKoko_Text_0', r"Já confiei o Tapu Koko\n a você.$")
+add('ChooseTapuLele_Text_0', r"Já confiei o Tapu Lele\n a você.$")
+add('ChooseTapuBulu_Text_0', r"Já confiei o Tapu Bulu\n a você.$")
+add('ChooseTapuFini_Text_0', r"Já confiei o Tapu Fini\n a você.$")
+add('ChooseMiraidon_Text_0', r"Já confiei o Miraidon\n a você.$")
+add('ChooseKoraidon_Text_0', r"Já confiei o Koraidon\n a você.$")
+add('ConfirmRewardMon_Text_0', r"Trocar 5 Pontos de Café por\n {STR_VAR_1}?$")
+add('ConfirmRewardMon_Text_1', r"Isso pode ser útil para você.$")
+add('ConfirmRewardMon_Text_2', r"Uma troca justa. Tenho certeza de que\n vai caber direitinho na sua equipe.$")
+add('ConfirmParadoxLegend_Text_0', r"Trocar 25 Pontos de Café por\n {STR_VAR_1}?$")
+add('ConfirmParadoxLegend_Text_1', r"Um exemplar raro de Paldea. Cuide bem\n dele!$")
+add('ChooseShinyGenome_Text_0', r"Trocar 4 Pontos de Café por um\n Genoma Brilhante?$")
+add('ChooseShinyGenome_Text_1', r"Um achado raro. Use em qualquer Pokémon\n que você quiser para deixá-lo\l brilhante.$")
+add('ChooseGoldBottleCaps_Text_0', r"Trocar 5 Pontos de Café por duas\n Tampas Douradas?$")
+add('ChooseGoldBottleCaps_Text_1', r"Duas Tampas Douradas, polidas e\n prontas. Aqui está!$")
+add('ChooseMoney_Text_0', r"Trocar 5 Pontos de Café por\n ¥250.000?$")
+add('ChooseMoney_Text_1', r"Use bem, e talvez gaste um pouco\n com a sobremesa!$")
+add('ChooseVitaminSetAtk_Text_0', r"Trocar 4 Pontos de Café por dois\n de cada: Proteína EX e Cálcio EX?$")
+add('ChooseVitaminSetAtk_Text_1', r"Duas Proteínas EX e dois Cálcios EX,\n poder e sabedoria!$")
+add('ChooseVitaminSetDef_Text_0', r"Trocar 4 Pontos de Café por dois\n de cada: Ferro EX e Zinco EX?$")
+add('ChooseVitaminSetDef_Text_1', r"Dois Ferros EX e dois Zincos EX,\n hora de ficar forte!$")
+add('ChooseVitaminSetSpe_Text_0', r"Trocar 2 Pontos de Café por\n dois Carbos EX?$")
+add('ChooseVitaminSetSpe_Text_1', r"Dois Carbos EX, prontos para acelerar!$")
+add('NotEnoughPoints_Text_0', r"Esse prêmio custa 5 Pontos de Café.\n Conclua um dos meus desafios e\l tente de novo!$")
+add('NotEnoughLegendPoints_Text_0', r"Esse prêmio custa 25 Pontos de Café.\n Conclua mais desafios meus e\l tente de novo!$")
+add('NotEnoughFourPoints_Text_0', r"O Genoma Brilhante custa 4 Pontos de Café.\n Conclua um dos meus desafios e\l tente de novo!$")
+add('NotEnoughVitaminSetPoints_Text_0', r"Você não tem Pontos de Café suficientes\n para esse kit de vitaminas.\p Conclua um dos meus\n desafios e tente de novo!$")
+add('NotEnoughBagSpace_Text_0', r"Sua Bolsa está cheia demais para esse\n prêmio. Libere espaço e volte\l quando estiver pronto!$")
+add('Goodbye_Text_0', r"Volte com fome de mais batalhas!$")
+add('TrainerAthena_Text_0', r"Você se divertiu? Vamos tentar de novo\n amanhã!$")
+add('TrainerAthena_Text_1', r"Vamos ver se você sobrevive a este\n bloqueio!$")
+add('TrainerAthena_Text_3', r"Você se divertiu?$")
+add('TrainerDoves_Text_0', r"Doves: Vamos lutar de novo amanhã, quando\n meu Genesect puder entrar\l no campo de batalha.$")
+add('TrainerDoves_Text_1', r"Doves: Deixe-me mostrar o poder\n do Genesect!$")
+add('TrainerDoves_Text_2', r"Banido de novo do Overused...$")
+add('TrainerDoves_Text_3', r"Doves: Vamos lutar de novo amanhã, quando\n meu Genesect puder entrar\l no campo de batalha.$")
+add('TrainerElton_Text_0', r"Elton: Revanche amanhã! Esteja lá!$")
+add('TrainerElton_Text_1', r"Elton: Vamos ter uma batalha com nossos\n Pokémon favoritos!$")
+add('TrainerElton_Text_2', r"Você lidou com todos os meus truques!$")
+add('TrainerElton_Text_3', r"Elton: Até o Gengar ficou impressionado,\n e ele raramente leva uma derrota a sério.$")
+add('TrainerNem_Text_2', r"Vou ficar de olho.$")
+add('TrainerNem_Text_3', r"Nem: Podemos lutar de novo amanhã.$")
+add('TrainerBai_Text_0', r"Bai: Foi uma boa partida!\n Vamos lutar de novo amanhã!$")
+add('TrainerBai_Text_1', r"Bai: Vamos ver o que você traz\n para a mesa!$")
+add('TrainerBai_Text_2', r"Acho que estou perdido desta vez...$")
+add('TrainerBai_Text_3', r"Bai: Boa partida! Vamos tentar de\n novo amanhã!$")
+add('TrainerDrac_Text_0', r"Drac: Você é mesmo durão! Vamos lutar\n de novo amanhã!$")
+add('TrainerDrac_Text_1', r"Drac: Quer uma batalha dupla?$")
+add('TrainerSimpli_Text_0', r"Amanhã certamente será melhor.$")
+add('TrainerSimpli_Text_1', r"Aposte na chuva!$")
+add('TrainerSimpli_Text_3', r"Talvez amanhã vá melhor.$")
+add('TrainerTylarie_Text_0', r"Steelix já se acomodou para o\n almoço. Estaremos prontos amanhã!$")
+add('TrainerTylarie_Text_1', r"Tylarie: Deixe-me mostrar como minha\n equipe é resistente!$")
+add('TrainerTylarie_Text_3', r"Tylarie: Nada mal. Podemos tentar de novo\n outro dia.$")
+add('FreshWaterFountain_Text_0', r"É uma pequena fonte de água.$")
+add('FreshWaterFountain_Text_1', r"Você decide pegar um pouco de água\n fresca da fonte.$")
+
+add('OptionsMenu_Text_5', r"Voltar$")
+add('BeginChallenge_Text_0', r"Sem último percurso. Sem último oponente.\n Início do serviço Infinito agora!$")
+add('BeginChallenge_Text_1', r"O serviço começa agora!$")
+add('TrainerNem_Text_0', r"Nem: Volte amanhã.$")
+add('TrainerNem_Text_1', r"Nem: Pense rápido!$")
+
+# --- Reflow automático: cada parágrafo (separado por \p) é reagrupado em linhas
+# de até 36 caracteres visíveis; as quebras alternam \n e \l (2 linhas por caixa).
+import re as _re
+def _reflow(text, width=36):
+    end = text.endswith('$')
+    body = text[:-1] if end else text
+    paras = body.split('\\p')
+    out = []
+    for i, para in enumerate(paras):
+        words = _re.sub(r'\\[nl]', ' ', para).split()
+        lines, cur = [], ''
+        for w in words:
+            cand = (cur + ' ' + w) if cur else w
+            if len(cand) <= width or not cur:
+                cur = cand
+            else:
+                lines.append(cur); cur = w
+        if cur: lines.append(cur)
+        pieces = []
+        for j, ln in enumerate(lines):
+            pieces.append(ln)
+            if j < len(lines) - 1:
+                pieces.append('\\n' if j % 2 == 0 else '\\l')
+        out.append(''.join(pieces))
+    res = '\\p'.join(out)
+    return res + ('$' if end else '')
+T = {k: _reflow(v) for k, v in T.items()}

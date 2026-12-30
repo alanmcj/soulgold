@@ -1643,55 +1643,57 @@ BattleCafe_FreshWaterFountain_1:
 
 
 BattleCafe_GiveDiancie_Text_0:
-	.string "Well, look at that. You've beaten\n"
-	.string "every one of my regulars at least\l"
-	.string "once.\p"
-	.string "Seems only right you leave with a\n"
-	.string "rare dining companion, Diancie!$"
+	.string "Bem, olhe só. Você já venceu todos\n"
+	.string "os meus clientes fixos pelo menos\l"
+	.string "uma vez.\p"
+	.string "Justo sair daqui com um companheiro\n"
+	.string "de mesa raro: Diancie!$"
 
 BattleCafe_GiveDiancie_Text_1:
-	.string "It'll be waiting right here. Make\n"
-	.string "whatever preparations you need, then\l"
-	.string "come talk to me when you're ready to\l"
-	.string "welcome it aboard.$"
+	.string "Ela vai esperar aqui mesmo. Faça os\n"
+	.string "preparativos necessários e volte\l"
+	.string "quando estiver pronto para\n"
+	.string "recebê-la.$"
 
 BattleCafe_GiveDiancie_Text_2:
-	.string "Diancie is waiting for you.\p"
-	.string "Are you ready to receive it?$"
+	.string "Diancie está esperando por você.\p"
+	.string "Está pronto para recebê-la?$"
 
 BattleCafe_GiveDiancie_Text_3:
-	.string "No rush. Diancie will be right\n"
-	.string "here whenever you're ready.$"
+	.string "Sem pressa. Diancie vai estar aqui\n"
+	.string "sempre que você quiser.$"
 
 BattleCafe_GiveDiancie_Text_4:
-	.string "Diancie's a fine addition to the menu.\n"
-	.string "Take good care of it!$"
+	.string "Diancie é um belo acréscimo ao\n"
+	.string "cardápio. Cuide bem dela!$"
 
 BattleCafe_OwnerMenu_Text_0:
-	.string "Welcome to my Battle Café!\p"
-	.string "I picked up my recipes and my battling\n"
-	.string "chops back home in Galar.\p"
-	.string "These days I bring Trainers together\n"
-	.string "for good food and good battles, right\l"
-	.string "here in Johto.\p"
-	.string "There's even a special prize if you\n"
-	.string "manage to beat all the regulars here.\p"
-	.string "However I must warn you that all the\n"
-	.string "regulars here are really tough!\p"
-	.string "Anyway, enough about me...$"
+	.string "Bem-vindo ao meu Café de Batalha!\p"
+	.string "Aprendi minhas receitas e minha\n"
+	.string "habilidade em batalhas lá em Galar.\p"
+	.string "Hoje reúno treinadores para boa\n"
+	.string "comida e boas batalhas, bem aqui em\l"
+	.string "Johto.\p"
+	.string "Tem até um prêmio especial se você\n"
+	.string "vencer todos os clientes fixos.\p"
+	.string "Mas aviso que todos eles são muito\n"
+	.string "durões!\p"
+	.string "Bem, chega de falar de mim...$"
 
 BattleCafe_OwnerMenu_Text_1:
-	.string "After seeing you clear Super Challenge,\n"
-	.string "I can offer you a new format:\p"
-	.string "Endless Challenge!$"
+	.string "Depois de ver você vencer o Super\n"
+	.string "Desafio, posso oferecer um novo\l"
+	.string "formato:\p"
+	.string "Desafio Infinito!$"
 
 BattleCafe_OwnerMenu_Text_2:
-	.string "After seeing you conquer Super Rush,\n"
-	.string "I can offer you one final format:\p"
-	.string "Endless Rush!$"
+	.string "Depois de ver você conquistar a\n"
+	.string "Super Corrida, posso oferecer um\l"
+	.string "último formato:\p"
+	.string "Corrida Infinita!$"
 
 BattleCafe_OwnerMenu_Text_3:
-	.string "Welcome! What'll it be today?$"
+	.string "Bem-vindo! O que vai ser hoje?$"
 
 BattleCafe_OwnerMenu_Text_4:
 	.string "Daily Challenge$"
@@ -1718,7 +1720,7 @@ BattleCafe_OwnerMenu_Text_11:
 	.string "Leave$"
 
 BattleCafe_OptionsMenu_Text_0:
-	.string "What would you like to check?$"
+	.string "O que você gostaria de consultar?$"
 
 BattleCafe_OptionsMenu_Text_1:
 	.string "Battle BGM$"
@@ -1733,117 +1735,125 @@ BattleCafe_OptionsMenu_Text_4:
 	.string "Café Rules$"
 
 BattleCafe_OptionsMenu_Text_5:
-	.string "Back$"
+	.string "Voltar$"
 
 BattleCafe_ExplainRules_Text_0:
-	.string "Three Café visitors will answer each\n"
-	.string "challenge, one after another.\p"
-	.string "In the Daily Challenge, they bring\n"
-	.string "dependable teams of four.\p"
-	.string "I'll tend to your Pokémon after each\n"
-	.string "battle.\p"
-	.string "Win all three for 3 Café Points.$"
+	.string "Três visitantes do Café vão\n"
+	.string "responder a cada desafio, um após o\l"
+	.string "outro.\p"
+	.string "No Desafio Diário, eles trazem\n"
+	.string "equipes confiáveis de quatro.\p"
+	.string "Eu cuido dos seus Pokémon depois de\n"
+	.string "cada batalha.\p"
+	.string "Vença as três para ganhar 3 Pontos\n"
+	.string "de Café.$"
 
 BattleCafe_ExplainRules_Text_1:
-	.string "Rush Mode draws seasoned battlers with\n"
-	.string "teams of four.\p"
-	.string "Anything goes, and I can't heal\n"
-	.string "your Pokémon between the matches.\p"
-	.string "Win all three for 5 points.$"
+	.string "A Corrida Rápida atrai batalhadores\n"
+	.string "experientes com equipes de quatro.\p"
+	.string "Vale tudo, e eu não posso curar seus\n"
+	.string "Pokémon entre as partidas.\p"
+	.string "Vença as três para ganhar 5 pontos.$"
 
 BattleCafe_ExplainRules_Text_2:
-	.string "Super Challenge and Super Rush pit\n"
-	.string "you against full teams of six Pokémon.\p"
-	.string "Anyone might show up so prepare to\n"
-	.string "face literally anything.\p"
-	.string "Same rules apply here for healing\n"
-	.string "between the rounds.$"
+	.string "Super Desafio e Super Corrida\n"
+	.string "colocam você contra equipes\l"
+	.string "completas de seis Pokémon.\p"
+	.string "Qualquer um pode aparecer, então\n"
+	.string "prepare-se para enfrentar\l"
+	.string "literalmente qualquer coisa.\p"
+	.string "As mesmas regras de cura valem aqui\n"
+	.string "entre as rodadas.$"
 
 BattleCafe_ExplainRules_Text_3:
-	.string "There are no breaks once service\n"
-	.string "begins.\p"
-	.string "A loss ends the run, though\n"
-	.string "you may retry until you win.\p"
-	.string "Each challenge can be won once per day.$"
+	.string "Não há pausas depois que o\n"
+	.string "atendimento começa.\p"
+	.string "Uma derrota encerra a sequência, mas\n"
+	.string "você pode tentar de novo até vencer.\p"
+	.string "Cada desafio pode ser vencido uma\n"
+	.string "vez por dia.$"
 
 BattleCafe_ExplainRules_Text_4:
-	.string "Both Endless formats use full teams\n"
-	.string "of six and continue until you lose\l"
-	.string "or choose to retire.\p"
-	.string "Endless Challenge heals your party\n"
-	.string "after every win and awards 1 point.$"
+	.string "Os dois formatos Infinitos usam\n"
+	.string "equipes completas de seis e\l"
+	.string "continuam até você perder ou\n"
+	.string "desistir.\p"
+	.string "O Desafio Infinito cura seu grupo\n"
+	.string "após cada vitória e dá 1 ponto.$"
 
 BattleCafe_ExplainRules_Text_5:
-	.string "Endless Rush restores your party\n"
-	.string "after every third victory and awards\l"
-	.string "2 points per win.\p"
-	.string "Your best streak in each format is\n"
-	.string "saved under High Scores.$"
+	.string "A Corrida Infinita restaura seu\n"
+	.string "grupo após cada terceira vitória e\l"
+	.string "dá 2 pontos por vitória.\p"
+	.string "Sua melhor sequência em cada formato\n"
+	.string "fica salva em Recordes.$"
 
 BattleCafe_AskDailyChallenge_Text_0:
-	.string "You've already cleared today's\n"
-	.string "Daily Challenge.\p"
-	.string "Come back tomorrow,\n"
-	.string "or try another challenge!$"
+	.string "Você já concluiu o Desafio Diário de\n"
+	.string "hoje.\p"
+	.string "Volte amanhã, ou tente outro\n"
+	.string "desafio!$"
 
 BattleCafe_AskDailyChallenge_Text_1:
-	.string "Three Café visitors are ready with\n"
-	.string "teams of four.\p"
-	.string "I'll tend to your party\n"
-	.string "after rounds one and two.\p"
-	.string "Begin today's challenge?$"
+	.string "Três visitantes do Café estão\n"
+	.string "prontos com equipes de quatro.\p"
+	.string "Vou cuidar do seu grupo depois da\n"
+	.string "primeira e da segunda rodadas.\p"
+	.string "Começar o desafio de hoje?$"
 
 BattleCafe_AskRushMode_Text_0:
-	.string "You've already conquered Rush Mode\n"
-	.string "today.\p"
-	.string "Come back tomorrow, or take\n"
-	.string "another challenge!$"
+	.string "Você já venceu a Corrida Rápida\n"
+	.string "hoje.\p"
+	.string "Volte amanhã ou faça outro desafio!$"
 
 BattleCafe_AskRushMode_Text_1:
-	.string "Three seasoned visitors are waiting\n"
-	.string "with teams of four.\p"
-	.string "I can't tend to your party between \n"
-	.string "these battles.\p"
-	.string "Begin today's rush?$"
+	.string "Três visitantes experientes estão\n"
+	.string "esperando com equipes de quatro.\p"
+	.string "Não posso cuidar do seu grupo entre\n"
+	.string "essas batalhas.\p"
+	.string "Começar a corrida de hoje?$"
 
 BattleCafe_AskSuperChallenge_Text_0:
-	.string "You've already cleared today's\n"
-	.string "Super Challenge.\p"
-	.string "Come back tomorrow,\n"
-	.string "or attempt another challenge!$"
+	.string "Você já concluiu o Super Desafio de\n"
+	.string "hoje.\p"
+	.string "Volte amanhã, ou tente outro\n"
+	.string "desafio!$"
 
 BattleCafe_AskSuperChallenge_Text_1:
-	.string "Every Pokémon gets a seat in Super\n"
-	.string "Challenge. Bring a full party of six\l"
-	.string "before entering.$"
+	.string "Todo Pokémon ganha um lugar no Super\n"
+	.string "Desafio. Traga um grupo completo de\l"
+	.string "seis antes de entrar.$"
 
 BattleCafe_AskSuperChallenge_Text_2:
-	.string "Three visitors will each meet your full\n"
-	.string "party with six Pokémon of their own.\p"
-	.string "I'll tend to your team between battles.\p"
-	.string "Begin the Super Challenge?$"
+	.string "Três visitantes vão enfrentar seu\n"
+	.string "grupo completo com seis Pokémon\l"
+	.string "próprios.\p"
+	.string "Vou cuidar da sua equipe entre as\n"
+	.string "batalhas.\p"
+	.string "Começar o Super Desafio?$"
 
 BattleCafe_AskSuperRush_Text_0:
-	.string "You've already conquered Super Rush\n"
-	.string "today.\p"
-	.string "Come back tomorrow for\n"
-	.string "another full-team trial!$"
+	.string "Você já venceu a Super Corrida hoje.\p"
+	.string "Volte amanhã para outra prova de\n"
+	.string "equipe completa!$"
 
 BattleCafe_AskSuperRush_Text_1:
-	.string "Every Pokémon gets a seat in Super\n"
-	.string "Rush.\p"
-	.string "Bring a full party of six\n"
-	.string "before entering.$"
+	.string "Todo Pokémon ganha um lugar na Super\n"
+	.string "Corrida.\p"
+	.string "Traga um grupo completo de seis\n"
+	.string "antes de entrar.$"
 
 BattleCafe_AskSuperRush_Text_2:
-	.string "Three visitors will each bring a full\n"
-	.string "team of six.\p"
-	.string "Once the rush begins, I can't heal\n"
-	.string "your Pokémon between the battles.\p"
-	.string "Begin the Super Rush?$"
+	.string "Três visitantes vão trazer cada um\n"
+	.string "uma equipe completa de seis.\p"
+	.string "Assim que a corrida começar, não\n"
+	.string "posso curar seus Pokémon entre as\l"
+	.string "batalhas.\p"
+	.string "Começar a Super Corrida?$"
 
 BattleCafe_EndlessMenu_Text_0:
-	.string "Which Endless format will you try?$"
+	.string "Qual formato Infinito você vai\n"
+	.string "tentar?$"
 
 BattleCafe_EndlessMenu_Text_1:
 	.string "Endless Challenge$"
@@ -1855,159 +1865,171 @@ BattleCafe_EndlessMenu_Text_3:
 	.string "Endless Rules$"
 
 BattleCafe_ExplainEndlessRules_Text_0:
-	.string "Endless Challenge restores your party\n"
-	.string "after every victory. \p"
-	.string "Each win immediately awards 1 \n"
-	.string "Café Point.\p"
-	.string "Clear Super Challenge to unlock it.$"
+	.string "O Desafio Infinito restaura seu\n"
+	.string "grupo após cada vitória.\p"
+	.string "Cada vitória dá imediatamente 1\n"
+	.string "Ponto de Café.\p"
+	.string "Conclua o Super Desafio para\n"
+	.string "desbloqueá-lo.$"
 
 BattleCafe_ExplainEndlessRules_Text_1:
-	.string "Endless Rush restores your party after\n"
-	.string "every third victory. \p"
-	.string "Each win immediately awards 2 \n"
-	.string "Café Points.\p"
-	.string "Clear Super Rush to unlock it.$"
+	.string "A Corrida Infinita restaura seu\n"
+	.string "grupo após cada terceira vitória.\p"
+	.string "Cada vitória dá imediatamente 2\n"
+	.string "Pontos de Café.\p"
+	.string "Conclua a Super Corrida para\n"
+	.string "desbloqueá-la.$"
 
 BattleCafe_ExplainEndlessRules_Text_2:
-	.string "Both formats use full 6-vs-6 battles.\n"
-	.string "You may retire after any victory,\l"
-	.string "and your best streak is saved.$"
+	.string "Os dois formatos usam batalhas\n"
+	.string "completas de 6 contra 6. Você pode\l"
+	.string "desistir após qualquer vitória, e\n"
+	.string "sua melhor sequência fica salva.$"
 
 BattleCafe_AskEndlessChallenge_Text_0:
-	.string "Clear Super Challenge to unlock\n"
-	.string "Endless Challenge.$"
+	.string "Conclua o Super Desafio para\n"
+	.string "desbloquear o Desafio Infinito.$"
 
 BattleCafe_AskEndlessChallenge_Text_1:
-	.string "Every Endless opponent brings\n"
-	.string "six Pokémon.\p"
-	.string "Bring a full party of six before\n"
-	.string "taking your seat.$"
+	.string "Cada oponente Infinito traz seis\n"
+	.string "Pokémon.\p"
+	.string "Traga um grupo completo de seis\n"
+	.string "antes de ocupar seu lugar.$"
 
 BattleCafe_AskEndlessChallenge_Text_2:
-	.string "Full teams of six will keep coming\n"
-	.string "until you lose or retire.\p"
-	.string "I'll restore your party after every win,\n"
-	.string "and each victory earns 1 Café Point.\p"
-	.string "Begin Endless Challenge?$"
+	.string "Equipes completas de seis vão\n"
+	.string "continuar chegando até você perder\l"
+	.string "ou desistir.\p"
+	.string "Vou restaurar seu grupo após cada\n"
+	.string "vitória, e cada uma rende 1 Ponto de\l"
+	.string "Café.\p"
+	.string "Começar o Desafio Infinito?$"
 
 BattleCafe_AskEndlessRush_Text_0:
-	.string "Clear Super Rush to unlock\n"
-	.string "Endless Rush.$"
+	.string "Conclua a Super Corrida para\n"
+	.string "desbloquear a Corrida Infinita.$"
 
 BattleCafe_AskEndlessRush_Text_1:
-	.string "Full teams of six will keep coming\n"
-	.string "until you lose or retire.\p"
-	.string "I'll restore your party after every third\n"
-	.string "victory. Each win earns 2 Café Points.\p"
-	.string "Begin Endless Rush?$"
+	.string "Equipes completas de seis vão\n"
+	.string "continuar chegando até você perder\l"
+	.string "ou desistir.\p"
+	.string "Vou restaurar seu grupo após cada\n"
+	.string "terceira vitória. Cada vitória rende\l"
+	.string "2 Pontos de Café.\p"
+	.string "Começar a Corrida Infinita?$"
 
 BattleCafe_BeginChallenge_Text_0:
-	.string "No final course. No final opponent.\n"
-	.string "Endless service begins now!$"
+	.string "Sem último percurso. Sem último\n"
+	.string "oponente. Início do serviço Infinito\l"
+	.string "agora!$"
 
 BattleCafe_BeginChallenge_Text_1:
-	.string "Three courses. Three opponents.\n"
-	.string "Service begins now!$"
+	.string "O serviço começa agora!$"
 
 BattleCafe_ChallengeNextRound_Text_0:
-	.string "Victory! Streak: {STR_VAR_1}.\n"
-	.string "You received {STR_VAR_2} Café Points,\l"
-	.string "and your party was restored.\p"
-	.string "Continue the run?$"
+	.string "Vitória! Sequência: {STR_VAR_1}.\n"
+	.string "Você recebeu {STR_VAR_2} Pontos de\l"
+	.string "Café, e seu grupo foi restaurado.\p"
+	.string "Continuar a corrida?$"
 
 BattleCafe_ChallengeNextRound_Text_1:
-	.string "Victory! Streak: {STR_VAR_1}.\n"
-	.string "You received {STR_VAR_2} Café Points.\p"
-	.string "Three battles cleared! Your party\n"
-	.string "was restored. Continue the run?$"
+	.string "Vitória! Sequência: {STR_VAR_1}.\n"
+	.string "Você recebeu {STR_VAR_2} Pontos de\l"
+	.string "Café.\p"
+	.string "Três batalhas concluídas! Seu grupo\n"
+	.string "foi restaurado. Continuar a corrida?$"
 
 BattleCafe_ChallengeNextRound_Text_2:
-	.string "Victory! Streak: {STR_VAR_1}.\n"
-	.string "You received {STR_VAR_2} Café Points.\p"
-	.string "Your party has not been restored.\n"
-	.string "Continue the run?$"
+	.string "Vitória! Sequência: {STR_VAR_1}.\n"
+	.string "Você recebeu {STR_VAR_2} Pontos de\l"
+	.string "Café.\p"
+	.string "Seu grupo não foi restaurado.\n"
+	.string "Continuar a corrida?$"
 
 BattleCafe_ChallengeNextRound_Text_3:
-	.string "Your party was restored.\n"
-	.string "The next challenger is arriving!$"
+	.string "Seu grupo foi restaurado. O próximo\n"
+	.string "desafiante está chegando!$"
 
 BattleCafe_ChallengeNextRound_Text_4:
-	.string "Your party was restored.\n"
-	.string "The next full team is arriving!$"
+	.string "Seu grupo foi restaurado. A próxima\n"
+	.string "equipe completa está chegando!$"
 
 BattleCafe_ChallengeNextRound_Text_5:
-	.string "No healing in Super Rush!\n"
-	.string "The next full team is arriving!$"
+	.string "Sem cura na Super Corrida! A próxima\n"
+	.string "equipe completa está chegando!$"
 
 BattleCafe_ChallengeNextRound_Text_6:
-	.string "No healing in Rush Mode!\n"
-	.string "The next challenger is arriving!$"
+	.string "Sem cura na Corrida Rápida! O\n"
+	.string "próximo desafiante está chegando!$"
 
 BattleCafe_EndlessRetired_Text_0:
-	.string "Run retired at {STR_VAR_1} wins.\p"
-	.string "Your party is fully restored, your record\n"
-	.string "is safe, and every point is yours to keep.$"
+	.string "Corrida encerrada com {STR_VAR_1}\n"
+	.string "vitórias.\p"
+	.string "Seu grupo está totalmente\n"
+	.string "restaurado, seu recorde está salvo e\l"
+	.string "cada ponto é todo seu.$"
 
 BattleCafe_ChallengeLost_Text_0:
-	.string "Your Endless run ends at {STR_VAR_1}\n"
-	.string "wins. I've fully\l"
-	.string "restored your party.\p"
-	.string "Every Café Point you earned is yours\n"
-	.string "to keep. Try to push even farther\l"
-	.string "next time!$"
+	.string "Sua corrida Infinita termina em\n"
+	.string "{STR_VAR_1} vitórias. Restaurei\l"
+	.string "totalmente seu grupo.\p"
+	.string "Todo Ponto de Café que você ganhou é\n"
+	.string "seu. Tente ir ainda mais longe na\l"
+	.string "próxima vez!$"
 
 BattleCafe_ChallengeLost_Text_1:
-	.string "Tough course, huh? I've fully restored\n"
-	.string "your party.\p"
-	.string "Catch your breath, rework\n"
-	.string "your strategy, and come at it again\l"
-	.string "whenever you like!$"
+	.string "Percurso difícil, né? Restaurei\n"
+	.string "totalmente seu grupo.\p"
+	.string "Descanse, reveja sua estratégia e\n"
+	.string "tente de novo sempre que quiser!$"
 
 BattleCafe_ChallengeWon_Text_0:
-	.string "Daily Challenge complete!\p"
-	.string "That's {STR_VAR_1} Café Points for you.$"
+	.string "Desafio Diário concluído!\p"
+	.string "Isso dá {STR_VAR_1} Pontos de Café\n"
+	.string "para você.$"
 
 BattleCafe_ChallengeWon_Text_1:
-	.string "Rush Mode complete! That took\n"
-	.string "some real grit.\p"
-	.string "Here's {STR_VAR_1} Café Points.$"
+	.string "Corrida Rápida concluída! Foi\n"
+	.string "preciso muita garra.\p"
+	.string "Aqui estão {STR_VAR_1} Pontos de\n"
+	.string "Café.$"
 
 BattleCafe_ChallengeWon_Text_2:
-	.string "Super Challenge complete!\n"
-	.string "Full team, full effort!\p"
-	.string "That's {STR_VAR_1} Café Points.$"
+	.string "Super Desafio concluído! Equipe\n"
+	.string "completa, esforço completo!\p"
+	.string "Isso dá {STR_VAR_1} Pontos de Café.$"
 
 BattleCafe_ChallengeWon_Text_3:
-	.string "Incredible! You have beaten\n"
-	.string "the Super Rush mode!\p"
-	.string "I can hardly believe it!\p"
-	.string "Here's your reward of\n"
-	.string "{STR_VAR_1} Café Points.$"
+	.string "Incrível! Você venceu a Super\n"
+	.string "Corrida!\p"
+	.string "Mal consigo acreditar!\p"
+	.string "Aqui está sua recompensa de\n"
+	.string "{STR_VAR_1} Pontos de Café.$"
 
 BattleCafe_RewardMenu_Text_0:
-	.string "You have {STR_VAR_1} Café Points.\n"
-	.string "Anything you want to exchange for?$"
+	.string "Você tem {STR_VAR_1} Pontos de Café.\n"
+	.string "Quer trocar por alguma coisa?$"
 
 BattleCafe_RewardMenu_Text_1:
-	.string "Vitamin Set Atk - 4$"
+	.string "Kit Ataque - 4$"
 
 BattleCafe_RewardMenu_Text_2:
-	.string "Vitamin Set Def - 4$"
+	.string "Kit Defesa - 4$"
 
 BattleCafe_RewardMenu_Text_3:
-	.string "Vitamin Set Spe - 2$"
+	.string "Kit Veloc. - 2$"
 
 BattleCafe_RewardMenu_Text_4:
-	.string "Shiny Genome - 4$"
+	.string "Genoma Brilh. - 4$"
 
 BattleCafe_RewardMenu_Text_5:
-	.string "2 Gold Caps - 5$"
+	.string "2 Tampas Ouro - 5$"
 
 BattleCafe_RewardMenu_Text_6:
-	.string "¥250,000 - 5$"
+	.string "¥250.000 - 5$"
 
 BattleCafe_RewardMenu_Text_7:
-	.string "G. Articuno - 5$"
+	.string "Articuno G. - 5$"
 
 BattleCafe_RewardMenu_Text_8:
 	.string "G. Zapdos - 5$"
@@ -2046,268 +2068,262 @@ BattleCafe_RewardMenu_Text_19:
 	.string "Koraidon - 25$"
 
 BattleCafe_ChooseArticuno_Text_0:
-	.string "I've already entrusted Galarian\n"
-	.string "Articuno to you.$"
+	.string "Já confiei o Articuno de Galar a\n"
+	.string "você.$"
 
 BattleCafe_ChooseZapdos_Text_0:
-	.string "I've already entrusted Galarian\n"
-	.string "Zapdos to you.$"
+	.string "Já confiei o Zapdos de Galar a você.$"
 
 BattleCafe_ChooseMoltres_Text_0:
-	.string "I've already entrusted Galarian\n"
-	.string "Moltres to you.$"
+	.string "Já confiei o Moltres de Galar a\n"
+	.string "você.$"
 
 BattleCafe_ChooseTornadus_Text_0:
-	.string "I've already entrusted Tornadus\n"
-	.string "to you.$"
+	.string "Já confiei o Tornadus a você.$"
 
 BattleCafe_ChooseThundurus_Text_0:
-	.string "I've already entrusted Thundurus\n"
-	.string "to you.$"
+	.string "Já confiei o Thundurus a você.$"
 
 BattleCafe_ChooseLandorus_Text_0:
-	.string "I've already entrusted Landorus\n"
-	.string "to you.$"
+	.string "Já confiei o Landorus a você.$"
 
 BattleCafe_ChooseEnamorus_Text_0:
-	.string "I've already entrusted Enamorus\n"
-	.string "to you.$"
+	.string "Já confiei o Enamorus a você.$"
 
 BattleCafe_ChooseTapuKoko_Text_0:
-	.string "I've already entrusted Tapu Koko\n"
-	.string "to you.$"
+	.string "Já confiei o Tapu Koko a você.$"
 
 BattleCafe_ChooseTapuLele_Text_0:
-	.string "I've already entrusted Tapu Lele\n"
-	.string "to you.$"
+	.string "Já confiei o Tapu Lele a você.$"
 
 BattleCafe_ChooseTapuBulu_Text_0:
-	.string "I've already entrusted Tapu Bulu\n"
-	.string "to you.$"
+	.string "Já confiei o Tapu Bulu a você.$"
 
 BattleCafe_ChooseTapuFini_Text_0:
-	.string "I've already entrusted Tapu Fini\n"
-	.string "to you.$"
+	.string "Já confiei o Tapu Fini a você.$"
 
 BattleCafe_ConfirmRewardMon_Text_0:
-	.string "Exchange 5 Café Points for\n"
+	.string "Trocar 5 Pontos de Café por\n"
 	.string "{STR_VAR_1}?$"
 
 BattleCafe_ConfirmRewardMon_Text_1:
-	.string "You might find this useful.$"
+	.string "Isso pode ser útil para você.$"
 
 BattleCafe_ConfirmRewardMon_Text_2:
-	.string "A fair trade. I'm sure it'll fit right\n"
-	.string "into your team.$"
+	.string "Uma troca justa. Tenho certeza de\n"
+	.string "que vai caber direitinho na sua\l"
+	.string "equipe.$"
 
 BattleCafe_ChooseMiraidon_Text_0:
-	.string "I've already entrusted Miraidon\n"
-	.string "to you.$"
+	.string "Já confiei o Miraidon a você.$"
 
 BattleCafe_ChooseKoraidon_Text_0:
-	.string "I've already entrusted Koraidon\n"
-	.string "to you.$"
+	.string "Já confiei o Koraidon a você.$"
 
 BattleCafe_ConfirmParadoxLegend_Text_0:
-	.string "Exchange 25 Café Points for\n"
+	.string "Trocar 25 Pontos de Café por\n"
 	.string "{STR_VAR_1}?$"
 
 BattleCafe_ConfirmParadoxLegend_Text_1:
-	.string "A rare specimen from Paldea. Take good\n"
-	.string "care of it!$"
+	.string "Um exemplar raro de Paldea. Cuide\n"
+	.string "bem dele!$"
 
 BattleCafe_ChooseShinyGenome_Text_0:
-	.string "Exchange 4 Café Points for a\n"
-	.string "Shiny Genome?$"
+	.string "Trocar 4 Pontos de Café por um\n"
+	.string "Genoma Brilhante?$"
 
 BattleCafe_ChooseShinyGenome_Text_1:
-	.string "A rare find. Use it on whichever\n"
-	.string "Pokémon you want to bring out the\l"
-	.string "shine.$"
+	.string "Um achado raro. Use em qualquer\n"
+	.string "Pokémon que você quiser para\l"
+	.string "deixá-lo brilhante.$"
 
 BattleCafe_ChooseGoldBottleCaps_Text_0:
-	.string "Exchange 5 Café Points for two\n"
-	.string "Gold Bottle Caps?$"
+	.string "Trocar 5 Pontos de Café por duas\n"
+	.string "Tampas Douradas?$"
 
 BattleCafe_ChooseGoldBottleCaps_Text_1:
-	.string "Two Gold Bottle Caps, polished up and\n"
-	.string "ready. Here you go!$"
+	.string "Duas Tampas Douradas, polidas e\n"
+	.string "prontas. Aqui está!$"
 
 BattleCafe_ChooseMoney_Text_0:
-	.string "Exchange 5 Café Points for\n"
-	.string "¥250,000?$"
+	.string "Trocar 5 Pontos de Café por\n"
+	.string "¥250.000?$"
 
 BattleCafe_ChooseMoney_Text_1:
-	.string "Use it well, and perhaps spend a little\n"
-	.string "on dessert!$"
+	.string "Use bem, e talvez gaste um pouco com\n"
+	.string "a sobremesa!$"
 
 BattleCafe_ChooseVitaminSetAtk_Text_0:
-	.string "Exchange 4 Café Points for two each of\n"
-	.string "Protein EX and Calcium EX?$"
+	.string "Trocar 4 Pontos de Café por dois de\n"
+	.string "cada: Proteína EX e Cálcio EX?$"
 
 BattleCafe_ChooseVitaminSetAtk_Text_1:
-	.string "Two Protein EX and two Calcium EX,\n"
-	.string "power and wisdom!$"
+	.string "Duas Proteínas EX e dois Cálcios EX,\n"
+	.string "poder e sabedoria!$"
 
 BattleCafe_ChooseVitaminSetDef_Text_0:
-	.string "Exchange 4 Café Points for two each of\n"
-	.string "Iron EX and Zinc EX?$"
+	.string "Trocar 4 Pontos de Café por dois de\n"
+	.string "cada: Ferro EX e Zinco EX?$"
 
 BattleCafe_ChooseVitaminSetDef_Text_1:
-	.string "Two Iron EX and two Zinc EX,\n"
-	.string "time to bulk up!$"
+	.string "Dois Ferros EX e dois Zincos EX,\n"
+	.string "hora de ficar forte!$"
 
 BattleCafe_ChooseVitaminSetSpe_Text_0:
-	.string "Exchange 2 Café Points for\n"
-	.string "two Carbos EX?$"
+	.string "Trocar 2 Pontos de Café por dois\n"
+	.string "Carbos EX?$"
 
 BattleCafe_ChooseVitaminSetSpe_Text_1:
-	.string "Two Carbos EX, ready to speed up!$"
+	.string "Dois Carbos EX, prontos para\n"
+	.string "acelerar!$"
 
 BattleCafe_NotEnoughPoints_Text_0:
-	.string "That prize costs 5 Café Points.\n"
-	.string "Complete one of my challenges and try\l"
-	.string "again!$"
+	.string "Esse prêmio custa 5 Pontos de Café.\n"
+	.string "Conclua um dos meus desafios e tente\l"
+	.string "de novo!$"
 
 BattleCafe_NotEnoughLegendPoints_Text_0:
-	.string "That prize costs 25 Café Points.\n"
-	.string "Complete more of my challenges and\l"
-	.string "try again!$"
+	.string "Esse prêmio custa 25 Pontos de Café.\n"
+	.string "Conclua mais desafios meus e tente\l"
+	.string "de novo!$"
 
 BattleCafe_NotEnoughFourPoints_Text_0:
-	.string "The Shiny Genome costs 4 Café Points.\n"
-	.string "Complete one of my challenges and try\l"
-	.string "again!$"
+	.string "O Genoma Brilhante custa 4 Pontos de\n"
+	.string "Café. Conclua um dos meus desafios e\l"
+	.string "tente de novo!$"
 
 BattleCafe_NotEnoughVitaminSetPoints_Text_0:
-	.string "You don't have enough Café Points for\n"
-	.string "that vitamin set. \p"
-	.string "Complete one of my\n"
-	.string "challenges and try again!$"
+	.string "Você não tem Pontos de Café\n"
+	.string "suficientes para esse kit de\l"
+	.string "vitaminas.\p"
+	.string "Conclua um dos meus desafios e tente\n"
+	.string "de novo!$"
 
 BattleCafe_NotEnoughBagSpace_Text_0:
-	.string "Your Bag is too full for that prize.\n"
-	.string "Make some room and come back whenever\l"
-	.string "you're ready!$"
+	.string "Sua Bolsa está cheia demais para\n"
+	.string "esse prêmio. Libere espaço e volte\l"
+	.string "quando estiver pronto!$"
 
 BattleCafe_Goodbye_Text_0:
-	.string "Come back hungry for another battle!$"
+	.string "Volte com fome de mais batalhas!$"
 
 BattleCafe_TrainerAthena_Text_0:
-	.string "Did you have fun? Let's try this\n"
-	.string "again tomorrow!$"
+	.string "Você se divertiu? Vamos tentar de\n"
+	.string "novo amanhã!$"
 
 BattleCafe_TrainerAthena_Text_1:
-	.string "Let's see if you can survive this\n"
-	.string "stall!$"
+	.string "Vamos ver se você sobrevive a este\n"
+	.string "bloqueio!$"
 
 BattleCafe_TrainerAthena_Text_2:
 	.string "Huh?$"
 
 BattleCafe_TrainerAthena_Text_3:
-	.string "Did you have fun?$"
+	.string "Você se divertiu?$"
 
 BattleCafe_TrainerDoves_Text_0:
-	.string "Doves: Let's fight again tomorrow when \n"
-	.string "my Genesect is allowed on the \l"
-	.string "battlefield.$"
+	.string "Doves: Vamos lutar de novo amanhã,\n"
+	.string "quando meu Genesect puder entrar no\l"
+	.string "campo de batalha.$"
 
 BattleCafe_TrainerDoves_Text_1:
-	.string "Doves: Let me show you the power of \n"
+	.string "Doves: Deixe-me mostrar o poder do\n"
 	.string "Genesect!$"
 
 BattleCafe_TrainerDoves_Text_2:
-	.string "Banned again from Overused...$"
+	.string "Banido de novo do Overused...$"
 
 BattleCafe_TrainerDoves_Text_3:
-	.string "Doves: Let's fight again tomorrow when\n"
-	.string "my Genesect is allowed on the \l"
-	.string "battlefield.$"
+	.string "Doves: Vamos lutar de novo amanhã,\n"
+	.string "quando meu Genesect puder entrar no\l"
+	.string "campo de batalha.$"
 
 BattleCafe_TrainerElton_Text_0:
-	.string "Elton: Rematch tomorrow! Be there!$"
+	.string "Elton: Revanche amanhã! Esteja lá!$"
 
 BattleCafe_TrainerElton_Text_1:
-	.string "Elton: Let's have a battle with our\n"
-	.string "favourite Pokémon!$"
+	.string "Elton: Vamos ter uma batalha com\n"
+	.string "nossos Pokémon favoritos!$"
 
 BattleCafe_TrainerElton_Text_2:
-	.string "You handled every trick I had!$"
+	.string "Você lidou com todos os meus\n"
+	.string "truques!$"
 
 BattleCafe_TrainerElton_Text_3:
-	.string "Elton: Even Gengar's impressed, and it\n"
-	.string "rarely takes a loss seriously.$"
+	.string "Elton: Até o Gengar ficou\n"
+	.string "impressionado, e ele raramente leva\l"
+	.string "uma derrota a sério.$"
 
 BattleCafe_TrainerNem_Text_0:
-	.string "Nem: Come back tomorrow.$"
+	.string "Nem: Volte amanhã.$"
 
 BattleCafe_TrainerNem_Text_1:
-	.string "Nem: Think fast!$"
+	.string "Nem: Pense rápido!$"
 
 BattleCafe_TrainerNem_Text_2:
-	.string "I'll be watching.$"
+	.string "Vou ficar de olho.$"
 
 BattleCafe_TrainerNem_Text_3:
-	.string "Nem: We can fight again tomorrow.$"
+	.string "Nem: Podemos lutar de novo amanhã.$"
 
 BattleCafe_TrainerBai_Text_0:
-	.string "Bai: That was a good match!\n"
-	.string "Let's fight again tomorrow!$"
+	.string "Bai: Foi uma boa partida! Vamos\n"
+	.string "lutar de novo amanhã!$"
 
 BattleCafe_TrainerBai_Text_1:
-	.string "Bai: Let's see what you bring to \n"
-	.string "the table!$"
+	.string "Bai: Vamos ver o que você traz para\n"
+	.string "a mesa!$"
 
 BattleCafe_TrainerBai_Text_2:
-	.string "Guess I'm cooked this time...$"
+	.string "Acho que estou perdido desta vez...$"
 
 BattleCafe_TrainerBai_Text_3:
-	.string "Bai: Good match! Let's try this again \n"
-	.string "tomorrow!$"
+	.string "Bai: Boa partida! Vamos tentar de\n"
+	.string "novo amanhã!$"
 
 BattleCafe_TrainerDrac_Text_0:
-	.string "Drac: You're really tough! Let's fight\n"
-	.string "again tomorrow!$"
+	.string "Drac: Você é mesmo durão! Vamos\n"
+	.string "lutar de novo amanhã!$"
 
 BattleCafe_TrainerDrac_Text_1:
-	.string "Drac: Care for a double battle?$"
+	.string "Drac: Quer uma batalha dupla?$"
 
 BattleCafe_TrainerDrac_Text_2:
 	.string "Soothed.$"
 
 BattleCafe_TrainerSimpli_Text_0:
-	.string "Tomorrow will surely be better.$"
+	.string "Amanhã certamente será melhor.$"
 
 BattleCafe_TrainerSimpli_Text_1:
-	.string "Gamble with the rain!$"
+	.string "Aposte na chuva!$"
 
 BattleCafe_TrainerSimpli_Text_2:
 	.string "Weathered...$"
 
 BattleCafe_TrainerSimpli_Text_3:
-	.string "Maybe tomorrow will go better.$"
+	.string "Talvez amanhã vá melhor.$"
 
 BattleCafe_TrainerTylarie_Text_0:
-	.string "Steelix has settled down for\n"
-	.string "lunch. We'll be ready tomorrow!$"
+	.string "Steelix já se acomodou para o\n"
+	.string "almoço. Estaremos prontos amanhã!$"
 
 BattleCafe_TrainerTylarie_Text_1:
-	.string "Tylarie: Let me show you how sturdy my\n"
-	.string "team is!$"
+	.string "Tylarie: Deixe-me mostrar como minha\n"
+	.string "equipe é resistente!$"
 
 BattleCafe_TrainerTylarie_Text_2:
 	.string "Ouch.$"
 
 BattleCafe_TrainerTylarie_Text_3:
-	.string "Tylarie: Not bad. We can go at it again\n"
-	.string "another day.$"
+	.string "Tylarie: Nada mal. Podemos tentar de\n"
+	.string "novo outro dia.$"
 
 BattleCafe_FreshWaterFountain_Text_0:
-	.string "It's a small fountain of water.$"
+	.string "É uma pequena fonte de água.$"
 
 BattleCafe_FreshWaterFountain_Text_1:
-	.string "You decide to grab some fresh water\n"
-	.string "from the fountain.$"
+	.string "Você decide pegar um pouco de água\n"
+	.string "fresca da fonte.$"
 
 BattleCafe_FreshWaterFountain_Text_2:
 	.string "Stay hydrated.$"
