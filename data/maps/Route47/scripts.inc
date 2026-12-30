@@ -9,17 +9,18 @@ Route47_EventScript_Hiker::
 	end
 
 Route47_Text_HikerSeen::
-	.string "Longing for others is...\n"
-	.string "what it is. \p"
-	.string "But battles are battles,\n"
-	.string "so let's go!$"
+	.string "Sentir falta dos outros é... o que\n"
+	.string "é.\p"
+	.string "Mas batalhas são batalhas, então\n"
+	.string "vamos lá!$"
 
 Route47_Text_HikerBeaten::
 	.string "Wahaha!$"
 
 Route47_Text_HikerAfter::
-	.string "After a battle you should always leave\n"
-	.string "with a parting laugh!$"
+	.string "Depois de uma batalha, você deve\n"
+	.string "sempre sair com uma risada de\l"
+	.string "despedida!$"
 
 Route47_EventScript_Camper::
 	trainerbattle_single TRAINER_GRANT, Route47_Text_CamperSeen, Route47_Text_CamperBeaten
@@ -27,16 +28,16 @@ Route47_EventScript_Camper::
 	end
 
 Route47_Text_CamperSeen::
-	.string "I'm not good with large crowds, so\n"
-	.string "I'm camping out here with my\l"
+	.string "Não sou bom com multidões, então\n"
+	.string "estou acampando aqui com meus\l"
 	.string "Pokémon!$"
 
 Route47_Text_CamperBeaten::
-	.string "I should be headed deeper into the\n"
-	.string "mountain I guess...$"
+	.string "Acho que devo seguir mais fundo na\n"
+	.string "montanha…$"
 
 Route47_Text_CamperAfter::
-	.string "See ya!$"
+	.string "Até mais!$"
 
 Route47_EventScript_Thom::
 	trainerbattle_double TRAINER_THOM_AND_KAE, Route47_Text_Couple1Seen, Route47_Text_Couple1Beaten, Route104_Text_GinaNotEnoughMons
@@ -51,23 +52,23 @@ Route47_EventScript_Kae::
 	end
 
 Route47_Text_Couple1Seen::
-	.string "Thom: One plus one is two. But the\n"
-	.string "two of us together is much\l"
-	.string "stronger!\p"
-	.string "Kae: The two of us aren't just some\n"
-	.string "boring pair!$"
+	.string "Thom: Um mais um é dois. Mas nós\n"
+	.string "dois juntos somos muito mais fortes!\p"
+	.string "Kae: Nós dois não somos um casal\n"
+	.string "qualquer e entediante!$"
 
 Route47_Text_Couple1Beaten::
-	.string "Thom: That wasn't what I expected.\l"
-	.string "Kae: You're unusual too!$"
+	.string "Thom: Não era o que eu esperava.\n"
+	.string "Kae: Você também é incomum!$"
 
 Route47_Text_Couple1After1::
-	.string "Thom: It seems your power is\n"
-	.string "impossible to predict!$"
+	.string "Thom: Parece que o seu poder é\n"
+	.string "impossível de prever!$"
 
 Route47_Text_Couple1After2::
-	.string "Kae: I figured you were an ordinary\n"
-	.string "lone trainer. Boy was I wrong!$"
+	.string "Kae: Achei que você fosse um\n"
+	.string "treinador comum e sozinho. Como eu\l"
+	.string "estava errada!$"
 
 Route47_EventScript_Duff::
 	trainerbattle_double TRAINER_DUFF_AND_EDA, Route47_Text_Couple2Seen, Route47_Text_Couple2Beaten, Route104_Text_GinaNotEnoughMons
@@ -81,23 +82,23 @@ Route47_EventScript_Eda::
 	end
 
 Route47_Text_Couple2Seen::
-	.string "Duff: Watching over my girlfriend\n"
-	.string "makes my heart soar!\p"
-	.string "Eda: My heart's feelings for my\n"
-	.string "boyfriend are as wide and deep\l"
-	.string "the ocean!$"
+	.string "Duff: Cuidar da minha namorada faz\n"
+	.string "meu coração voar!\p"
+	.string "Eda: Os sentimentos do meu coração\n"
+	.string "pelo meu namorado são tão largos e\l"
+	.string "profundos quanto o oceano!$"
 
 Route47_Text_Couple2Beaten::
-	.string "Duff: I was no match for you...\l"
-	.string "Eda: You are really something...$"
+	.string "Duff: Eu não estava à sua altura...\n"
+	.string "Eda: Você é mesmo algo especial...$"
 
 Route47_Text_Couple2After1::
-	.string "Duff: Thank you for the awe-\n"
-	.string "inspiring battle! Bye!$"
+	.string "Duff: Obrigado pela batalha\n"
+	.string "impressionante! Tchau!$"
 
 Route47_Text_Couple2After2::
-	.string "Eda: You should really find a\n"
-	.string "wonderful partner, too!$"
+	.string "Eda: Você também deveria encontrar\n"
+	.string "um parceiro maravilhoso!$"
 
 Route47_EventScript_Sage::
 	lock
@@ -108,25 +109,23 @@ Route47_EventScript_Sage::
 	end
 
 EmbeddedTower_Text_OldManIntro:
-	.string "Well, hello!\p"
-	.string "It's said that past this hole used to\n"
-	.string "be a huge tower reaching far into\l"
-	.string "the sky.\p"
-	.string "They say that it was a rather strange\n"
-	.string "tower with half of it embedded\l"
-	.string "in the cliff.\p"
-	.string "It was not just a tall tower reaching\n"
-	.string "up to the sky, but also reaching deep\l"
-	.string "down underground!\p"
-	.string "It is rumored that it even reached\n"
-	.string "the bottom of the ocean!\p"
-	.string "In short, the ruins used to connect\n"
-	.string "the sky, the land, and the sea to\l"
-	.string "each other...\p"
-	.string "Most of the tower is now crumbled,\n"
-	.string "and the only things that remain are\l"
-	.string "the entrance and its interior, where\l"
-	.string "you'll see strange patterns.$"
+	.string "Ora, olá!\p"
+	.string "Dizem que, além deste buraco, havia\n"
+	.string "uma enorme torre que alcançava o\l"
+	.string "céu.\p"
+	.string "Dizem que era uma torre bem\n"
+	.string "estranha, com metade dela embutida\l"
+	.string "no penhasco.\p"
+	.string "Ela não era só uma torre alta que\n"
+	.string "alcançava o céu, mas também descia\l"
+	.string "fundo debaixo da terra!\p"
+	.string "Corre o boato de que ela chegava até\n"
+	.string "o fundo do oceano!\p"
+	.string "Resumindo, as ruínas uniam o céu, a\n"
+	.string "terra e o mar uns aos outros...\p"
+	.string "A maior parte da torre já desabou, e\n"
+	.string "só restam a entrada e o interior,\l"
+	.string "onde você verá padrões estranhos.$"
 
 Route47_EventScript_Chinchou::
 	lock
@@ -231,57 +230,58 @@ Route47OrbExpert_12:
 
 
 Route47_HiddenGrotto_Text_0:
-	.string "There seems to be a path behind the\n"
-	.string "trees. Enter?$"
+	.string "Parece haver um caminho atrás das\n"
+	.string "árvores. Entrar?$"
 
 Route47_ChuckRematch_Text_0:
-	.string "Hmm, the current isn't strong\n"
-	.string "enough here...$"
+	.string "Hmm, a correnteza não é forte o\n"
+	.string "bastante aqui...$"
 
 Route47_ChuckRematch_Text_1:
-	.string "{PLAYER}! I was searching for a\n"
-	.string "stream of water with strong enough\l"
-	.string "currents to train my battling skills!\l"
-	.string "Wahahaha!$"
+	.string "{PLAYER}! Eu estava procurando um\n"
+	.string "riacho com correntezas fortes o\l"
+	.string "bastante para treinar minhas\n"
+	.string "habilidades de batalha! Wahahaha!$"
 
 Route47_ChuckRematch_Text_2:
-	.string "What? That has nothing to do with\n"
-	.string "battles? Bah! Well I know a way\l"
-	.string "we both can agree on! A fight, here\l"
-	.string "and now!$"
+	.string "O quê? Isso não tem nada a ver com\n"
+	.string "batalhas? Bah! Bem, conheço um jeito\l"
+	.string "em que nós dois podemos concordar!\n"
+	.string "Uma luta, aqui e agora!$"
 
 Route47_ChuckRematch_Text_3:
-	.string "That's the way!$"
+	.string "Assim se faz!$"
 
 Route47_ChuckRematch_Text_4:
-	.string "Perfect form, peak physical condition,\n"
-	.string "the ideal Pokémon battle!\p"
-	.string "I should start a dojo just for the\n"
-	.string "strongest trainers! Great idea,\l"
-	.string "{PLAYER}! I'll invite you once\l"
-	.string "it's finished! See you there!$"
+	.string "Forma perfeita, condição física no\n"
+	.string "auge, a batalha Pokémon ideal!\p"
+	.string "Devo abrir um dojô só para os\n"
+	.string "treinadores mais fortes! Ótima\l"
+	.string "ideia, {PLAYER}! Vou convidar você\n"
+	.string "quando estiver pronto! Te vejo lá!$"
 
 Route47OrbExpert_Text_0:
-	.string "There are many ways to pull potential\n"
-	.string "out of these orbs, I hope you can\l"
-	.string "find them all.$"
+	.string "Há muitas maneiras de extrair o\n"
+	.string "potencial dessas esferas. Espero que\l"
+	.string "você consiga encontrar todas.$"
 
 Route47OrbExpert_Text_1:
-	.string "Orbs! They hold power beyond measure!\p"
-	.string "But do you know how to utilize them\n"
-	.string "correctly?\p"
-	.string "Prove you are worthy of this\n"
-	.string "wisdom by defeating all trainers\l"
-	.string "on this route and then we'll talk.$"
+	.string "Esferas! Elas guardam um poder\n"
+	.string "incalculável!\p"
+	.string "Mas você sabe como usá-las\n"
+	.string "corretamente?\p"
+	.string "Prove que é digno deste conhecimento\n"
+	.string "vencendo todos os treinadores desta\l"
+	.string "rota, e então conversaremos.$"
 
 Route47OrbExpert_Text_2:
-	.string "You are indeed worthy of this orb\n"
-	.string "knowledge! Allow me to demonstrate it\l"
-	.string "to you!$"
+	.string "Você é mesmo digno deste\n"
+	.string "conhecimento sobre esferas! Deixe-me\l"
+	.string "demonstrar isso para você!$"
 
 Route47OrbExpert_Text_3:
-	.string "Splendid moves.$"
+	.string "Movimentos esplêndidos.$"
 
 Route47OrbExpert_Text_4:
-	.string "You are more worthy of these orbs\n"
-	.string "now. I will pass them to you.$"
+	.string "Agora você é mais digno dessas\n"
+	.string "esferas. Vou passá-las para você.$"

@@ -32,12 +32,13 @@ Route25_EventScript_MistyRematch::
     end
 
 Route25_Text_Misty:
-    .string "Misty: I love the sunset here!\n"
-	.string "It gives me the courage to go on,\l"
-	.string "you know?\p"
-	.string "Right!\p"
-	.string "If you're ready for a real splash,\n"
-	.string "meet me at the Fighting Dojo!$"
+    .string "Misty: Adoro o pôr do sol aqui! Ele\n"
+    .string "me dá coragem para seguir em frente,\l"
+    .string "sabe?\p"
+    .string "Isso mesmo!\p"
+    .string "Se estiver pronto para um verdadeiro\n"
+    .string "mergulho, me encontre no Fighting\l"
+    .string "Dojo!$"
 
 Route25_EventScript_Dudley::
 	trainerbattle_single TRAINER_DUDLEY Route25_Text_SchoolboyDudleySeen, Route25_Text_SchoolboyDudleyBeaten
@@ -184,31 +185,28 @@ Route25_EventScript_SuicuneMerge::
 	end
 	
 Route25_Text_Eusine1:
-	.string "Eusine: Puff, puff...\n"
-	.string "I am... no match for you.\p"
-	.string "...As I predicted.\n"
-	.string "..........................\l"
-	.string "... Go ahead.\p"
-	.string "Since I met you in the Burned Tower\n"
-	.string "at Ecruteak City, I've sort of\l"
-	.string "known that Suicune would choose\l"
-	.string "you.$"
+	.string "Eusine: Puf, puf... Eu não sou...\n"
+	.string "páreo para você.\p"
+	.string "...Como eu previ.\n"
+	.string ".......................... ... Vá em\l"
+	.string "frente.\p"
+	.string "Desde que conheci você na Burned\n"
+	.string "Tower em Ecruteak, eu meio que sabia\l"
+	.string "que a Suicune escolheria você.$"
 
 Route25_Text_Eusine2:
-	.string "Take a look at it!\p"
-	.string "Suicune is waiting for you!\n"
-	.string "It has been waiting for a battle\l"
-	.string "with a worthy trainer to whom it\l"
-	.string "can entrust itself.$"
+	.string "Olhe só!\p"
+	.string "A Suicune está esperando por você!\n"
+	.string "Ela espera uma batalha com um\l"
+	.string "treinador digno, a quem possa\n"
+	.string "confiar a si mesma.$"
 
 Route25_Text_Eusine3:
-	.string "{PLAYER}...\n"
-	.string "You two are truly amazing...\p"
-	.string "I have never seen a battle this\n"
-	.string "intense!\l"
-	.string "I have no regrets...\p"
-	.string "Farewell, Suicune!\n"
-	.string "Farewell... {PLAYER}!$"
+	.string "{PLAYER}... Vocês dois são realmente\n"
+	.string "incríveis...\p"
+	.string "Nunca vi uma batalha tão intensa!\n"
+	.string "Não me arrependo de nada...\p"
+	.string "Adeus, Suicune! Adeus... {PLAYER}!$"
 
 Route25_EventScript_Eusine::
 	msgbox Route25_Text_Eusine2, MSGBOX_NPC
@@ -372,126 +370,118 @@ Route25_Movement_MistyWalkToPlayerLeft:
 	step_end
 
 Route25_Text_MistyDate:
-	.string "Misty: Aww! Why did you have to\n"
-	.string "show up and bug us now?\p"
-	.string "Do you know what they call\n"
-	.string "people like you?\p"
-	.string "Pests! You heard me right,\n"
-	.string "pest!\p"
+	.string "Misty: Ah! Por que você teve que\n"
+	.string "aparecer e nos atrapalhar agora?\p"
+	.string "Sabe como chamam pessoas como você?\p"
+	.string "Pestes! Ouviu bem, peste!\p"
 	.string "…\p"
-	.string "…Oh? Those Badges you have…\n"
-	.string "Are they Johto Gym Badges?\p"
-	.string "If you have eight, you must be\n"
-	.string "good.\p"
-	.string "Ok, then. Come to Cerulean Gym.\p"
-	.string "I'll be happy to take you on.\p"
-	.string "I'm Misty, the Gym Leader in\n"
-	.string "Cerulean.$"
+	.string "…Oh? Esses distintivos que você tem…\n"
+	.string "São distintivos de Ginásio de Johto?\p"
+	.string "Se você tem oito, deve ser bom.\p"
+	.string "Tá bom, então. Venha ao Ginásio de\n"
+	.string "Cerulean.\p"
+	.string "Vou ficar feliz em enfrentar você.\p"
+	.string "Eu sou a Misty, a Líder de Ginásio\n"
+	.string "de Cerulean.$"
 
 Route25_Text_SchoolboyDudleySeen:
-	.string "Beat the six of us trainers to\n"
-	.string "win a fabulous prize!\p"
-	.string "Think you've got what it takes?$"
+	.string "Vença os seis treinadores para\n"
+	.string "ganhar um prêmio fabuloso!\p"
+	.string "Acha que tem o que é preciso?$"
 
 Route25_Text_SchoolboyDudleyBeaten:
-	.string "Whoo! Good stuff.$"
+	.string "Uhuu! Muito bom.$"
 
 Route25_Text_SchoolboyDudleyAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_LassEllenSeen:
-	.string "I'm second.\n"
-	.string "Now it's serious!$"
+	.string "Sou a segunda. Agora é sério!$"
 
 Route25_Text_LassEllenBeaten:
-	.string "How could I lose?$"
+	.string "Como eu pude perder?$"
 
 Route25_Text_LassEllenAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_SchoolboyJoeSeen:
-	.string "Here's No. 3!\n"
-	.string "I won't be easy.$"
+	.string "Aqui vem o Número 3! Não vou ser\n"
+	.string "fácil.$"
 
 Route25_Text_SchoolboyJoeBeaten:
-	.string "Ow! Stomped flat!$"
+	.string "Ai! Fui esmagado!$"
 
 Route25_Text_SchoolboyJoeAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_LassLauraSeen:
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+	.string "Sou o Número 4! Já está cansado?$"
 
 Route25_Text_LassLauraBeaten:
-	.string "I lost too…$"
+	.string "Eu também perdi…$"
 
 Route25_Text_LassLauraAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_CamperLloydSeen:
-	.string "Ok! I'm No. 5.\n"
-	.string "I'll stomp you!$"
+	.string "Certo! Sou o Número 5. Vou esmagar\n"
+	.string "você!$"
 
 Route25_Text_CamperLloydBeaten:
-	.string "Whoa! Too much.$"
+	.string "Uau! Demais.$"
 
 Route25_Text_CamperLloydAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_LassShannonSeen:
-	.string "I'm the last in line, but I tell\n"
-	.string "you, I'm tough!$"
+	.string "Estou no fim da fila, mas digo a\n"
+	.string "você que sou forte!$"
 
 Route25_Text_LassShannonBeaten:
-	.string "You're kidding.$"
+	.string "Você está brincando.$"
 
 Route25_Text_LassShannonAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Eu fiz o meu melhor. Não me\n"
+	.string "arrependo de nada.$"
 
 Route25_Text_SupernerdPatSeen:
 	.string "Mufufufu…\p"
-	.string "I have nothing to do with the\n"
-	.string "six-pack trainers.\p"
-	.string "I waited here to beat you when\n"
-	.string "you were tired out by all the\l"
-	.string "battles.$"
+	.string "Não tenho nada a ver com os\n"
+	.string "treinadores do pacote de seis.\p"
+	.string "Esperei aqui para vencer você quando\n"
+	.string "estivesse exausto de tanto batalhar.$"
 
 Route25_Text_SupernerdPatBeaten:
-	.string "Aren't you tired at all?$"
+	.string "Você não está nem um pouco cansado?$"
 
 Route25_Text_SupernerdPatAfter:
-	.string "I'm sorry… I won't cheat\n"
-	.string "anymore…$"
+	.string "Sinto muito… Não vou mais trapacear…$"
 
 Route25_Text_CooltrainerKevinNugget:
-	.string "You took on one more battle than\n"
-	.string "you expected, but you won\l"
-	.string "anyway.\p"
-	.string "As promised, you win a prize.$"
+	.string "Você enfrentou mais uma batalha do\n"
+	.string "que esperava, mas venceu mesmo\l"
+	.string "assim.\p"
+	.string "Como prometido, você ganha um\n"
+	.string "prêmio.$"
 
 Route25_Text_CooltrainerKevinSeen:
-	.string "But after seeing how you battle,\n"
-	.string "I want to see how I'll fare.\p"
-	.string "How about it? Let me take you\n"
-	.string "on.$"
+	.string "Mas depois de ver como você batalha,\n"
+	.string "quero ver como eu me saio.\p"
+	.string "Que tal? Deixe-me enfrentar você.$"
 
 Route25_Text_CooltrainerKevinBeaten:
-	.string "I've never had a battle this\n"
-	.string "good!$"
+	.string "Nunca tive uma batalha tão boa!$"
 
 Route25_Text_CooltrainerKevinAfter:
-	.string "That was a great battle!\p"
-	.string "You and your Pokémon are truly\n"
-	.string "outstanding!$"
+	.string "Foi uma ótima batalha!\p"
+	.string "Você e seus Pokémon são realmente\n"
+	.string "excepcionais!$"
 
 Route25_Text_BillsHouseSign:
-	.string "Sea Cottage\n"
-	.string "Bill's House$"
+	.string "Casa à Beira-Mar Casa do Bill$"
 
