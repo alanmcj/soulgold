@@ -825,220 +825,228 @@ BattleTower_Outside_EventScript_ChooseNewMove::
 
 BattleTower_Outside_Text_LeftTutorIntro:
 	.string "Buhahaha!\p"
-	.string "You couldn't tell it from looking now,\n"
-	.string "but I used to be one tough Trainer.\p"
-	.string "I had a reputation as the toughest\n"
-	.string "Beauty around, I tell you!\p"
+	.string "Você não diria olhando agora,\n"
+	.string "mas eu já fui uma treinadora\l"
+	.string "muito boa.\p"
+	.string "Tinha fama de ser a Beleza mais\n"
+	.string "durona da região, pode acreditar!\p"
 	.string "… … … … … …\p"
-	.string "What is it now?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that blowhard woman over\n"
-	.string "there. I'm actually talented!\p"
-	.string "Let me prove it to you.\n"
-	.string "I can teach your Pokémon special and\l"
-	.string "yet cute moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "O que foi?\n"
+	.string "Não acredita em mim.\p"
+	.string "Não sou como aquela mulher\n"
+	.string "exibida ali. Eu sou talentosa!\p"
+	.string "Deixe eu provar.\n"
+	.string "Posso ensinar golpes especiais e\l"
+	.string "ainda assim fofos ao seu Pokémon.\p"
+	.string "Mas minhas aulas não são de graça.\n"
+	.string "Que tal pagar pelos golpes com\l"
+	.string "um tiquinho de Pontos de Batalha?$"
 
 BattleTower_Outside_Text_LeftTutorWelcomeBack:
 	.string "Buhahaha!\p"
-	.string "Are you back to learn special and\n"
-	.string "yet cute Pokémon moves?$"
+	.string "Voltou para aprender golpes\n"
+	.string "especiais e ainda fofos de Pokémon?$"
 
 BattleTower_Outside_Text_TeachWhichMove:
-	.string "Fine, fine, look here!\n"
-	.string "Which move should I teach?$"
+	.string "Tá bom, tá bom, olha aqui!\n"
+	.string "Qual golpe eu devo ensinar?$"
 
 BattleTower_Outside_Text_MoveWillBeXBattlePoints:
-	.string "The move {STR_VAR_1}, is it?\n"
-	.string "That will be {STR_VAR_2} Battle Points, okay?$"
+	.string "O golpe {STR_VAR_1}, né?\n"
+	.string "Serão {STR_VAR_2} Pontos de Batalha.\l"
+	.string "Certo?$"
 
 BattleTower_Outside_Text_TeachMoveToWhichMon:
-	.string "Fine, fine, now pick the Pokémon\n"
-	.string "I should teach the move to.$"
+	.string "Tá bom, tá bom, agora escolha o\n"
+	.string "Pokémon que vai aprender o golpe.$"
 
 BattleTower_Outside_Text_HaventGotEnoughPoints:
-	.string "What the…\n"
-	.string "You haven't got enough Battle Points!$"
+	.string "Como assim…\n"
+	.string "Você não tem Pontos\l"
+	.string "de Batalha suficientes!$"
 
 BattleTower_Outside_Text_IllTakeBattlePoints:
-	.string "Do you see how skilled I am now?\n"
-	.string "I'll take your Battle Points, thanks!$"
+	.string "Viu como sou habilidosa?\n"
+	.string "Vou pegar seus Pontos\l"
+	.string "de Batalha, valeu!$"
 
 BattleTower_Outside_Text_YouDontWantTo:
-	.string "What's that?\n"
-	.string "You don't want to…\p"
-	.string "If you want to see how skilled I am,\n"
-	.string "you come see me anytime!$"
+	.string "O que foi?\n"
+	.string "Você não quer…\p"
+	.string "Se quiser ver como sou habilidosa,\n"
+	.string "é só vir me ver quando quiser!$"
 
 BattleTower_Outside_Text_RightTutorIntro:
 	.string "Ihihihi!\p"
-	.string "I know it's hard to see now, but I used\n"
-	.string "to be one fantastic Trainer.\p"
-	.string "I had a reputation as the most\n"
-	.string "invincible Swimmer around, I tell you!\p"
+	.string "Eu sei que é difícil de ver agora,\n"
+	.string "mas eu já fui uma treinadora\l"
+	.string "fantástica.\p"
+	.string "Tinha fama de ser a Nadadora mais\n"
+	.string "invencível da região,\l"
+	.string "pode acreditar!\p"
 	.string "… … … … … …\p"
-	.string "What's wrong?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that buffoonish woman over\n"
-	.string "there. I'm actually experienced!\p"
-	.string "I can prove it to you.\n"
-	.string "I can teach your Pokémon hard and\l"
-	.string "yet pretty moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "O que foi?\n"
+	.string "Não acredita em mim.\p"
+	.string "Não sou como aquela mulher\n"
+	.string "desastrada ali. Eu tenho\l"
+	.string "experiência!\p"
+	.string "Posso provar.\n"
+	.string "Posso ensinar golpes fortes e\l"
+	.string "ainda assim bonitos ao seu Pokémon.\p"
+	.string "Mas minhas aulas não são de graça.\n"
+	.string "Que tal pagar pelos golpes com\l"
+	.string "um tiquinho de Pontos de Batalha?$"
 
 BattleTower_Outside_Text_RightTutorWelcomeBack:
 	.string "Ihihihi!\p"
-	.string "Have you come to learn hard and\n"
-	.string "yet pretty Pokémon moves?$"
+	.string "Veio aprender golpes fortes\n"
+	.string "e ainda bonitos para Pokémon?$"
 
 BattleTower_Outside_Text_ThinkLadiesDontGetAlong:
-	.string "Those ladies, the way they bad-mouth\n"
-	.string "each other, you probably think that\l"
-	.string "they don't get along.\p"
-	.string "But if that were true, they wouldn't\n"
-	.string "stay out here together, would they?$"
+	.string "Aquelas moças, do jeito que falam\n"
+	.string "mal uma da outra, você deve achar\l"
+	.string "que elas não se dão bem.\p"
+	.string "Mas, se fosse assim, elas não\n"
+	.string "ficariam aqui juntas, né?$"
 
 BattleTower_Outside_Text_LadiesWereStrongAndBeautiful:
-	.string "When I was just a wee Youngster,\n"
-	.string "those ladies were strong and beautiful.\p"
-	.string "They were idols among us Trainers.\p"
-	.string "Even now, age hasn't dulled their\n"
-	.string "abilities.\p"
-	.string "In fact, their Pokémon moves have\n"
-	.string "grown even more polished.\p"
-	.string "But… For some reason, I can't help\n"
-	.string "but feel this…\p"
-	.string "Time is so cruel…$"
+	.string "Quando eu ainda era uma pirralha,\n"
+	.string "aquelas moças eram fortes e lindas.\p"
+	.string "Eram ídolos entre nós, treinadores.\p"
+	.string "Mesmo agora, a idade não\n"
+	.string "apagou as habilidades delas.\p"
+	.string "Na verdade, os golpes dos Pokémon\n"
+	.string "delas ficaram ainda mais refinados.\p"
+	.string "Mas… Por algum motivo, não consigo\n"
+	.string "deixar de sentir isso…\p"
+	.string "O tempo é tão cruel…$"
 
 BattleTower_Outside_Text_SoftboiledDesc::
-	.string "Recovers up to\n"
-	.string "half the user's\n"
-	.string "maximum Hp.$"
+	.string "Recupera até\n"
+	.string "metade do HP\n"
+	.string "máximo do usuário.$"
 
 BattleTower_Outside_Text_SeismicTossDesc::
-	.string "Inflicts damage\n"
-	.string "identical to the\n"
-	.string "user's level.$"
+	.string "Causa dano igual\n"
+	.string "ao nível do\n"
+	.string "usuário.$"
 
 BattleTower_Outside_Text_DreamEaterDesc::
-	.string "Recovers half the\n"
-	.string "damage inflicted\n"
-	.string "on a sleeping foe.$"
+	.string "Recupera metade do\n"
+	.string "dano causado a um\n"
+	.string "oponente dormindo.$"
 
 BattleTower_Outside_Text_MegaPunchDesc::
-	.string "A strong punch\n"
-	.string "thrown with\n"
-	.string "incredible power.$"
+	.string "Um soco forte\n"
+	.string "dado com\n"
+	.string "força incrível.$"
 
 BattleTower_Outside_Text_MegaKickDesc::
-	.string "An extremely\n"
-	.string "powerful kick with\n"
-	.string "intense force.$"
+	.string "Um chute extremamente\n"
+	.string "poderoso, com\n"
+	.string "força intensa.$"
 
 BattleTower_Outside_Text_BodySlamDesc::
-	.string "A full-body slam\n"
-	.string "that may cause\n"
-	.string "paralysis.$"
+	.string "Um golpe com o corpo\n"
+	.string "inteiro que pode\n"
+	.string "causar paralisia.$"
 
 BattleTower_Outside_Text_RockSlideDesc::
-	.string "Large boulders\n"
-	.string "are hurled. May\n"
-	.string "cause flinching.$"
+	.string "Grandes pedregulhos\n"
+	.string "são arremessados.\n"
+	.string "Pode causar hesitação.$"
 
 BattleTower_Outside_Text_CounterDesc::
-	.string "Retaliates any\n"
-	.string "physical hit with\n"
-	.string "double the power.$"
+	.string "Revida qualquer golpe\n"
+	.string "físico com o dobro\n"
+	.string "da força.$"
 
 BattleTower_Outside_Text_ThunderWaveDesc::
-	.string "A weak jolt of\n"
-	.string "electricity that\n"
-	.string "paralyzes the foe.$"
+	.string "Um choque fraco de\n"
+	.string "eletricidade que\n"
+	.string "paralisa o oponente.$"
 
 BattleTower_Outside_Text_SwordsDanceDesc::
-	.string "A fighting dance\n"
-	.string "that sharply\n"
-	.string "raises Attack.$"
+	.string "Uma dança de luta que\n"
+	.string "sobe bastante\n"
+	.string "o Ataque.$"
 
 BattleTower_Outside_Text_DefenseCurlDesc::
-	.string "Curls up to con-\n"
-	.string "ceal weak spots\n"
-	.string "and raise Defense.$"
+	.string "Encolhe-se para esconder\n"
+	.string "pontos fracos e\n"
+	.string "aumentar a Defesa.$"
 
 BattleTower_Outside_Text_SnoreDesc::
-	.string "A loud attack\n"
-	.string "that can be used\n"
-	.string "only while asleep.$"
+	.string "Um ataque barulhento\n"
+	.string "que só pode ser usado\n"
+	.string "dormindo.$"
 
 BattleTower_Outside_Text_MudSlapDesc::
-	.string "Hurls mud in the\n"
-	.string "foe's face to re-\n"
-	.string "duce its accuracy.$"
+	.string "Joga lama no rosto\n"
+	.string "do oponente para\n"
+	.string "reduzir a precisão.$"
 
 BattleTower_Outside_Text_SwiftDesc::
-	.string "Sprays star-\n"
-	.string "shaped rays\n"
-	.string "that never miss.$"
+	.string "Lança raios em forma\n"
+	.string "de estrela que\n"
+	.string "nunca erram.$"
 
 BattleTower_Outside_Text_IcyWindDesc::
-	.string "A chilling attack\n"
-	.string "that lowers the\n"
-	.string "foe's Speed.$"
+	.string "Um ataque gelado que\n"
+	.string "reduz a Velocidade\n"
+	.string "do oponente.$"
 
 BattleTower_Outside_Text_EndureDesc::
-	.string "Endures any at-\n"
-	.string "tack for 1 turn,\n"
-	.string "leaving 1HP.$"
+	.string "Aguenta qualquer ataque\n"
+	.string "por 1 turno,\n"
+	.string "ficando com 1 HP.$"
 
 BattleTower_Outside_Text_PsychUpDesc::
-	.string "Copies the foe's\n"
-	.string "effect(s) and\n"
-	.string "gives to the user.$"
+	.string "Copia os efeitos do\n"
+	.string "oponente e os passa\n"
+	.string "para o usuário.$"
 
 BattleTower_Outside_Text_IcePunchDesc::
-	.string "An icy punch\n"
-	.string "that may\n"
-	.string "freeze the foe.$"
+	.string "Um soco gelado que\n"
+	.string "pode congelar\n"
+	.string "o oponente.$"
 
 BattleTower_Outside_Text_ThunderPunchDesc::
-	.string "An electrified\n"
-	.string "punch that may\n"
-	.string "paralyze the foe.$"
+	.string "Um soco eletrificado\n"
+	.string "que pode paralisar\n"
+	.string "o oponente.$"
 
 BattleTower_Outside_Text_FirePunchDesc::
-	.string "A fiery punch\n"
-	.string "that may burn\n"
-	.string "the foe.$"
+	.string "Um soco flamejante\n"
+	.string "que pode queimar\n"
+	.string "o oponente.$"
 
 BattleTower_Outside_Text_ElementalTutorIntro::
 	.string "Zzzzzz…\p"
-	.string "What, how, what?\p"
-	.string "Oh, sorry, I was snoozing a bit.\p"
-	.string "I'm the Elemental Tutor.\p"
-	.string "I have the power to teach the most\n"
-	.string "powerful moves to Grass, Fire and\l"
-	.string "Water Type Pokémon.\p"
-	.string "Did you come to learn such a strong\n"
-	.string "power?$"
+	.string "O quê, como, o quê?\p"
+	.string "Ah, desculpe, eu estava\n"
+	.string "cochilando um pouco.\p"
+	.string "Sou a Tutora Elemental.\p"
+	.string "Tenho o poder de ensinar os golpes\n"
+	.string "mais poderosos a Pokémon do tipo\l"
+	.string "Grass, Fire e Water.\p"
+	.string "Você veio aprender um poder\n"
+	.string "tão forte assim?$"
 
 BattleTower_Outside_Text_ElementalTutorWelcomeBack:
 	.string "Zzzzzz…\p"
-	.string "What, how, what, who?\p"
-	.string "Oh, did you come to learn the\n"
-	.string "power of my strongest moves?$"
+	.string "O quê, como, o quê, quem?\p"
+	.string "Ah, veio aprender o poder dos\n"
+	.string "meus golpes mais fortes?$"
 
 BattleTower_Outside_Text_TeachWhichMoveElemental::
-	.string "Which move do you think is suitable\n"
-	.string "for your Pokémon?$"
+	.string "Qual golpe você acha que combina\n"
+	.string "com o seu Pokémon?$"
 
 BattleTower_Outside_Text_StrongElementalMoveDesc::
-	.string "Powerful, but\n"
-	.string "leaves the user\n"
-	.string "immobile one turn.$"
+	.string "Poderoso, mas deixa o\n"
+	.string "usuário imóvel por\n"
+	.string "um turno.$"
 
 BattleTower_Outside_ExchangeServiceCorner_EventScript_ClerkWelcome::
 	msgbox BattleTower_Outside_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize, MSGBOX_DEFAULT
@@ -1484,302 +1492,311 @@ BattleTower_Outside_ExchangeServiceCorner_EventScript_OldWTMan::
 	end
 
 BattleTower_Outside_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
-	.string "You already have this item.$"
+	.string "Você já tem este item.$"
 
 BattleTower_Outside_ExchangeServiceCorner_EventScript_OldWTMan_Text:
-	.string "Hi! If you are looking for the\n"
-	.string "Wondertrade, they're now located in\l"
-	.string "every Pokémon Center. Have fun!$"
+	.string "Oi! Se procura a Wondertrade,\n"
+	.string "agora ela fica em todos os\l"
+	.string "Centros Pokémon. Divirta-se!$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the Exchange Service\n"
-	.string "Corner.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "Olá, este é o Balcão de Trocas.\p"
+	.string "Trocamos os Pontos de Batalha que\n"
+	.string "você juntou por prêmios lindos.\p"
+	.string "Escolha um prêmio desta lista.$"
 
 @ Unused
 BattleTower_Outside_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Escolha um prêmio desta lista.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmKissPoster:
-	.string "You've chosen the Kiss Poster.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Pôster Kiss.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmKissCushion:
-	.string "You've chosen the Kiss Cushion.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Almofada Kiss.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
-	.string "You've chosen the Smoochum Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Smoochum.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
-	.string "You've chosen the Togepi Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Togepi.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
-	.string "You've chosen the Meowth Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Meowth.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
-	.string "You've chosen the Clefairy Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Clefairy.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmDittoDoll:
-	.string "You've chosen the Ditto Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Ditto.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmCyndaquilDoll:
-	.string "You've chosen the Cyndaquil Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Cyndaquil.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
-	.string "You've chosen the Chikorita Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Chikorita.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
-	.string "You've chosen the Totodile Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Totodile.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
-	.string "You've chosen the Lapras Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Lapras.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
-	.string "You've chosen the Snorlax Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Snorlax.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
-	.string "You've chosen the Venusaur Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Venusaur.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
-	.string "You've chosen the Charizard Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Charizard.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
-	.string "You've chosen the Blastoise Doll.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Boneca Blastoise.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmProtein:
-	.string "You've chosen the Protein.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Proteína.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmCalcium:
-	.string "You've chosen the Calcium.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Cálcio.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmIron:
-	.string "You've chosen the Iron.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Ferro.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmZinc:
-	.string "You've chosen the Zinc.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Zinco.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmCarbos:
-	.string "You've chosen the Carbos.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Carbos.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmHpUp:
-	.string "You've chosen the Hp Up.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o HP Up.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmBrightpowder:
-	.string "You've chosen the Brightpowder.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu o Pó Brilhante.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmWhiteHerb:
-	.string "You've chosen the White Herb.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Erva Branca.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmQuickClaw:
-	.string "You've chosen the Quick Claw.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Garra Rápida.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmMentalHerb:
-	.string "You've chosen the Mental Herb.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Erva Mental.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmChoiceBand:
-	.string "You've chosen the Choice Band.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Faixa Escolha.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmKingsRock:
-	.string "You've chosen the King's Rock.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Pedra do Rei.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmFocusBand:
-	.string "You've chosen the Focus Band.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Faixa Foco.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmScopeLens:
-	.string "You've chosen the Scope Lens.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu a Lente Mira.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ConfirmLeftovers:
-	.string "You've chosen the Leftovers.\n"
-	.string "Is that correct?$"
+	.string "Você escolheu os Restos.\n"
+	.string "Está correto?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "Obrigado!\n"
+	.string "Vamos enviar para o seu PC em casa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+	.string "Aqui está seu prêmio!$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+	.string "Sinto muito…\n"
+	.string "Você não tem Pontos\l"
+	.string "de Batalha suficientes…$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+	.string "Sinto muito…\n"
+	.string "Parece que seu PC está cheio…$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+	.string "Sinto muito…\n"
+	.string "Você não tem espaço\l"
+	.string "para carregá-lo…$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+	.string "Muito obrigado.\p"
+	.string "Volte quando tiver juntado\n"
+	.string "mais Pontos de Batalha.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush Dolls!\l"
-	.string "Little plush Dolls!\l"
-	.string "I wish I had them all!$"
+	.string "Ah, são tão lindos!\n"
+	.string "Queria ter todos!\l"
+	.string "Almofadas fofinhas!\l"
+	.string "Bonecas de pelúcia grandes!\l"
+	.string "Bonecas de pelúcia pequenas!\l"
+	.string "Queria ter todas!$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+	.string "Deixa com a mamãe!\p"
+	.string "Se for algo que você quer, eu passo\n"
+	.string "por tudo para conseguir, querido!$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my Pokémon will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+	.string "Se eu pegar os itens daqui,\n"
+	.string "meus Pokémon vão ficar mais fortes.\p"
+	.string "Pode apostar que vão!\n"
+	.string "Não tem dúvida!$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, Smoochum?$"
+	.string "Hã?\n"
+	.string "O que está olhando?\p"
+	.string "Não gosto que fiquem encarando\n"
+	.string "minha boneca de pelúcia\l"
+	.string "desse jeito.\p"
+	.string "Se quer uma, vá pegar a sua!\n"
+	.string "Não é, Smoochum?$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the Battle facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+	.string "Você sabia?\p"
+	.string "Se você bater seu recorde em\n"
+	.string "qualquer das instalações de Batalha,\l"
+	.string "elas começam a dar mais e mais\l"
+	.string "Pontos de Batalha.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a Smoochum print.$"
+	.string "Um pôster grande com\n"
+	.string "uma estampa de Smoochum.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A Smoochum cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma almofada de Smoochum.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A Smoochum Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Smoochum.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A Togepi Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Togepi.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A Meowth Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Meowth.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A Clefairy Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Clefairy.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A Ditto Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Ditto.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A Cyndaquil Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Cyndaquil.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A Chikorita Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Chikorita.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A Totodile Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma Boneca Totodile.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Uma boneca grande.\n"
+	.string "Coloque num tapete ou mesa.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Um bilhete estranho que leva\n"
+	.string "a uma ilha abandonada.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Um bilhete estranho que leva\n"
+	.string "a uma ilha abandonada.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_IronDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Um bilhete estranho que leva\n"
+	.string "a uma ilha abandonada.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ZincDesc::
-	.string "An… old map? Maybe\n"
-	.string "it will get you somewhere.$"
+	.string "Um… mapa antigo? Talvez\n"
+	.string "leve você a algum lugar.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "x10 EV gain, but halves speed.$"
+	.string "Aumenta o EV de Velocidade\n"
+	.string "em 10, mas reduz a\n"
+	.string "Velocidade pela metade.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "A peculiar box made\n"
-	.string "by Silph Co.$"  
+	.string "Uma caixa peculiar feita\n"
+	.string "pela Silph Co.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "Hp in battle.$"
+	.string "Item segurado que restaura\n"
+	.string "o HP gradualmente\n"
+	.string "na batalha.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Item segurado que restaura\n"
+	.string "qualquer atributo\n"
+	.string "reduzido.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Item segurado que às vezes\n"
+	.string "permite agir primeiro.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps Pokémon out\n"
-	.string "of infatuation.$"
+	.string "Item segurado que tira o\n"
+	.string "Pokémon da paixão.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Item segurado que reduz a\n"
+	.string "precisão do oponente.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Aumenta o poder de um golpe,\n"
+	.string "mas só permite esse golpe.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Item segurado que pode causar\n"
+	.string "hesitação quando o oponente\l"
+	.string "é atingido.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Item segurado que às vezes\n"
+	.string "impede o nocaute.$"
 
 BattleTower_Outside_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Item segurado que aumenta a\n"
+	.string "chance de acerto crítico.$"
 
 
 SaffronCity_FightingDojoVIP_Text_Machamp:
@@ -1800,217 +1817,219 @@ SaffronCity_FightingDojoVIP_Text_Statue:
 	.string "Fighting Dojo Vip Lounge$"
 
 SaffronCity_FightingDojoVIP_Text_Falkner_Rematch:
-	.string "Congratulations on defeating\n"
-	.string "the Elite 4!\p"
-	.string "I've been training my\n"
-	.string "Flying-type Pokémon even harder.\p"
-	.string "Think you can take on the power\n"
-	.string "of the skies again?$"
+	.string "Parabéns por vencer a\n"
+	.string "Elite 4!\p"
+	.string "Venho treinando meus Pokémon\n"
+	.string "do tipo Flying ainda mais.\p"
+	.string "Acha que consegue enfrentar o\n"
+	.string "poder dos céus de novo?$"
 
 SaffronCity_FightingDojoVIP_Text_Falkner_RematchDefeat:
-	.string "Wow… You beat me again.\p"
-	.string "I'm going to train harder to\n"
-	.string "become the greatest bird master!$"
+	.string "Uau… Você me venceu de novo.\p"
+	.string "Vou treinar mais para me\n"
+	.string "tornar o maior mestre de pássaros!$"
 
 SaffronCity_FightingDojoVIP_Text_Bugsy_Rematch:
-	.string "Wow, you're the Johto Champion\n"
-	.string "now!\p"
-	.string "Your skills are truly impressive!\p"
-	.string "I've been busy with my research.\p"
-	.string "I'm ready to show you my new\n"
-	.string "findings.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Uau, você é o Campeão de Johto\n"
+	.string "agora!\p"
+	.string "Suas habilidades são\n"
+	.string "realmente impressionantes!\p"
+	.string "Estive ocupado com as pesquisas.\p"
+	.string "Estou pronto para mostrar minhas\n"
+	.string "novas descobertas.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Bugsy_RematchDefeat:
-	.string "Wow, you must be an expert\n"
-	.string "trainer.\p"
-	.string "My research must not be\n"
-	.string "complete…$"
+	.string "Uau, você deve ser um treinador\n"
+	.string "especialista.\p"
+	.string "Minhas pesquisas ainda não\n"
+	.string "estão completas…$"
 
 SaffronCity_FightingDojoVIP_Text_Whitney_Rematch:
-	.string "Hi! It's you!\p"
-	.string "Wow, Johto Champion now?\p"
-	.string "You really are amazing!\p"
-	.string "I want to see how strong you are.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Oi! É você!\p"
+	.string "Uau, Campeã de Johto agora?\p"
+	.string "Você é realmente incrível!\p"
+	.string "Quero ver o quanto você é forte.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Whitney_RematchDefeat:
 	.string "Waaaaah!\p"
 	.string "Waaaaah!\p"
-	.string "…Snivel, hic… …You meanie!$"
+	.string "…Snif, hic… …Seu chato!$"
 
 SaffronCity_FightingDojoVIP_Text_Morty_Rematch:
-	.string "Ah, the Johto Champion! Good of\n"
-	.string "you to come.\p"
-	.string "You've shown your strength and\n"
-	.string "skill, but have you improved\l"
-	.string "since our last battle?\p"
-	.string "I've been training with my\n"
-	.string "Ghost-type Pokémon.\p"
-	.string "Let's see if you can overcome\n"
-	.string "the shadows once again.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Ah, o Campeão de Johto! Que bom\n"
+	.string "que veio.\p"
+	.string "Você mostrou sua força e\n"
+	.string "habilidade, mas melhorou\l"
+	.string "desde a nossa última batalha?\p"
+	.string "Venho treinando com meus Pokémon\n"
+	.string "do tipo Ghost.\p"
+	.string "Vamos ver se você consegue\n"
+	.string "vencer as sombras de novo.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Morty_RematchDefeat:
-	.string "I'm not good enough yet…\p"
-	.string "You have witnessed much more\n"
-	.string "than I.\p"
-	.string "I envy you for that…$"
+	.string "Ainda não sou bom o bastante…\p"
+	.string "Você viu muito mais do que eu.\p"
+	.string "Tenho inveja disso…$"
 
 SaffronCity_FightingDojoVIP_Text_Chuck_Rematch:
-	.string "Wahahah! Johto Champion!\p"
-	.string "You've come back for more!\p"
-	.string "I see your skills have improved!\p"
-	.string "Ready to see who's stronger?$"
+	.string "Wahahah! Campeão de Johto!\p"
+	.string "Voltou para mais!\p"
+	.string "Suas habilidades melhoraram!\p"
+	.string "Pronto para ver quem é mais forte?$"
 
 SaffronCity_FightingDojoVIP_Text_Chuck_RematchDefeat:
-	.string "Wha? Huh? I lost? Again?$"
+	.string "Hã? Eu perdi? De novo?$"
 
 SaffronCity_FightingDojoVIP_Text_Jasmine_Rematch:
-	.string "…Congratulations, Johto\n"
-	.string "Champion.\p"
-	.string "You have become so strong…\p"
-	.string "I wonder if I have improved.\p"
-	.string "Would you like to test that?\p"
-	.string "Want to have a rematch with me?$"
+	.string "…Parabéns, Campeã\n"
+	.string "de Johto.\p"
+	.string "Você ficou tão forte…\p"
+	.string "Fico imaginando se melhorei.\p"
+	.string "Quer testar isso?\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Jasmine_RematchDefeat:
-	.string "…You are a better trainer than\n"
-	.string "me,\p"
-	.string "in both skill and kindness.$"
+	.string "…Você é um treinador melhor\n"
+	.string "do que eu,\p"
+	.string "tanto em habilidade quanto em\n"
+	.string "gentileza.$"
 
 SaffronCity_FightingDojoVIP_Text_Pryce_Rematch:
-	.string "Ah, Johto Champion!\p"
-	.string "Your skills are indeed\n"
-	.string "remarkable.\p"
-	.string "I am impressed.\p"
-	.string "But even now, there is much to\n"
-	.string "learn from each other.\p"
-	.string "I, Pryce--the winter trainer--\p"
-	.string "still have a few tricks left.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Ah, Campeão de Johto!\p"
+	.string "Suas habilidades são\n"
+	.string "realmente notáveis.\p"
+	.string "Estou impressionado.\p"
+	.string "Mas ainda há muito que\n"
+	.string "possamos aprender um com o outro.\p"
+	.string "Eu, Pryce, o treinador do inverno,\p"
+	.string "ainda guardo alguns truques.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Pryce_RematchDefeat:
-	.string "Ah, yet again I'm impressed by\n"
-	.string "your prowess.\p"
-	.string "With your strong will, I know\n"
-	.string "you will overcome all life's\l"
-	.string "obstacles.$"
+	.string "Ah, mais uma vez estou impressionado\n"
+	.string "com a sua habilidade.\p"
+	.string "Com a sua vontade forte, sei que\n"
+	.string "você superará todos os obstáculos\l"
+	.string "da vida.$"
 
 SaffronCity_FightingDojoVIP_Text_Clair_Rematch:
-	.string "You did it, huh?\p"
-	.string "You are now the Johto Champ.\p"
-	.string "You've proven your strength but\n"
-	.string "can you handle me again?\p"
-	.string "As a Dragon Master, I won't hold\n"
-	.string "back.\p"
-	.string "Not this time.\p"
-	.string "Want to have a rematch with me?$"
+	.string "E aí, conseguiu?\p"
+	.string "Agora você é o Campeão de Johto.\p"
+	.string "Você provou sua força, mas\n"
+	.string "será que aguenta a mim de novo?\p"
+	.string "Como Mestra dos Dragões,\n"
+	.string "não vou me segurar.\p"
+	.string "Dessa vez não.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Clair_RematchDefeat:
-	.string "I lost?\p"
-	.string "Again?\p"
-	.string "I don't believe it. There must\n"
-	.string "be some mistake…$"
+	.string "Eu perdi?\p"
+	.string "De novo?\p"
+	.string "Não acredito. Deve haver\n"
+	.string "algum engano…$"
 
 SaffronCity_FightingDojoVIP_Text_Brock_Rematch:
-	.string "Brock: Hey there, {PLAYER}!\p"
-	.string "I heard you are now the Kanto\n"
-	.string "Champion.\p"
-	.string "That's incredible!\p"
-	.string "You must be even stronger now.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Brock: Oi, {PLAYER}!\p"
+	.string "Soube que agora você é o\n"
+	.string "Campeão de Kanto.\p"
+	.string "Que incrível!\p"
+	.string "Você deve estar ainda mais forte.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Brock_RematchDefeat:
-	.string "Brock: Your Pokémon once again\n"
-	.string "overcame my rock-hard defense…$"
+	.string "Brock: Seus Pokémon mais uma vez\n"
+	.string "superaram minha defesa de pedra…$"
 
 SaffronCity_FightingDojoVIP_Text_Misty_Rematch:
-	.string "Misty: Wow, you're the Kanto\n"
-	.string "Champion now!\p"
-	.string "That's amazing! You've come a\n"
-	.string "long way, {PLAYER}.\p"
-	.string "But I'm not backing down.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Misty: Uau, você é o Campeão de\n"
+	.string "Kanto agora!\p"
+	.string "Que incrível! Você percorreu\n"
+	.string "um longo caminho, {PLAYER}.\p"
+	.string "Mas eu não vou desistir.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Misty_RematchDefeat:
-	.string "Misty: You really are good…$"
+	.string "Misty: Você é mesmo muito bom…$"
 
 SaffronCity_FightingDojoVIP_Text_Surge_Rematch:
-	.string "Surge: So, you're now Kanto\n"
-	.string "Champion!\p"
-	.string "Impressive work, kid! But don't\n"
-	.string "think I'm done!\p"
-	.string "How about we have a go again?$"
+	.string "Surge: Então você agora é o\n"
+	.string "Campeão de Kanto!\p"
+	.string "Trabalho impressionante, garoto!\n"
+	.string "Mas não pense que acabei!\p"
+	.string "Que tal mais uma rodada?$"
 
 SaffronCity_FightingDojoVIP_Text_Surge_RematchDefeat:
-	.string "Surge: Arrrgh! You're still just\n"
-	.string "as strong!$"
+	.string "Surge: Arrrgh! Você continua\n"
+	.string "tão forte quanto antes!$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_Rematch:
-	.string "Erika: Oh, hello.\p"
-	.string "What a surprise, Champion!\p"
-	.string "It's so lovely to see you again.\p"
-	.string "Your journey must have been so\n"
-	.string "exciting.\p"
-	.string "Even champions enjoy a challenge.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Erika: Ah, olá.\p"
+	.string "Que surpresa, Campeão!\p"
+	.string "É tão bom ver você de novo.\p"
+	.string "Sua jornada deve ter sido\n"
+	.string "muito empolgante.\p"
+	.string "Até campeões gostam de desafios.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat:
-	.string "Erika: Losing still leaves a\n"
-	.string "bitter aftertaste…\p"
-	.string "But knowing that there are strong\n"
-	.string "trainers spurs me to do better…$"
+	.string "Erika: Perder ainda deixa um\n"
+	.string "gosto amargo…\p"
+	.string "Mas saber que existem treinadores\n"
+	.string "fortes me motiva a melhorar…$"
 
 SaffronCity_FightingDojoVIP_Text_Sabrina_Rematch:
-	.string "Sabrina: Ah, the Champion.\p"
-	.string "I sensed your return.\p"
-	.string "Your power has grown immensely.\p"
-	.string "Even now, I feel your aura.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Sabrina: Ah, a Campeã.\p"
+	.string "Senti seu retorno.\p"
+	.string "Seu poder cresceu imensamente.\p"
+	.string "Mesmo agora, sinto a sua aura.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Sabrina_RematchDefeat:
-	.string "Sabrina: Your love for your\n"
-	.string "Pokémon again overwhelmed my\l"
-	.string "psychic power…$"
+	.string "Sabrina: Seu amor pelos seus\n"
+	.string "Pokémon, mais uma vez, superou\l"
+	.string "meu poder psíquico…$"
 
 SaffronCity_FightingDojoVIP_Text_Janine_Rematch:
 	.string "Fufufufu…\p"
-	.string "Wow, you did it!\p"
-	.string "You're the Champion now!\p"
-	.string "I'm so proud of you! But don't\n"
-	.string "think I'll go easy on you.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Uau, você conseguiu!\p"
+	.string "Você é a Campeã agora!\p"
+	.string "Estou muito orgulhosa de você!\n"
+	.string "Mas não pense que vou pegar leve.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Janine_RematchDefeat:
-	.string "Janine: You're still just as\n"
-	.string "tough!\p"
-	.string "You definitely won…$"
+	.string "Janine: Você continua\n"
+	.string "tão difícil de vencer!\p"
+	.string "Você definitivamente ganhou…$"
 
 SaffronCity_FightingDojoVIP_Text_Blaine_Rematch:
-	.string "Blaine: Whoa!\p"
-	.string "I see you've become the Kanto\n"
-	.string "Champion!\p"
-	.string "That's blazing!\p"
-	.string "Your skills are top-notch.\p"
-	.string "I'm always up for a battle.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Blaine: Uau!\p"
+	.string "Vejo que você virou o\n"
+	.string "Campeão de Kanto!\p"
+	.string "Que fogo!\p"
+	.string "Suas habilidades são\n"
+	.string "de primeira.\p"
+	.string "Eu sempre topo uma batalha.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Blaine_RematchDefeat:
-	.string "Blaine: Your skills are truly\n"
-	.string "fiery!\p"
-	.string "You've burned right through my\n"
-	.string "defenses.$"
+	.string "Blaine: Suas habilidades são\n"
+	.string "realmente ardentes!\p"
+	.string "Você queimou direto\n"
+	.string "pelas minhas defesas.$"
 
 SaffronCity_FightingDojoVIP_Text_Blue_Rematch:
-	.string "Blue: Well, well. Champion!\p"
-	.string "Looks like you've come a long way.\p"
-	.string "I used to have that title too,\n"
-	.string "you know. But I won't go easy.\p"
-	.string "Let's see if you can keep it up.\p"
-	.string "Want to have a rematch with me?$"
+	.string "Blue: Bem, bem. Campeão!\p"
+	.string "Você percorreu um longo caminho.\p"
+	.string "Eu também já tive esse título,\n"
+	.string "sabia? Mas não vou pegar leve.\p"
+	.string "Vamos ver se você consegue manter.\p"
+	.string "Quer uma revanche comigo?$"
 
 SaffronCity_FightingDojoVIP_Text_Blue_RematchDefeat:
-	.string "Blue: What?\p"
-	.string "How the heck did I lose again?$"
+	.string "Blue: Hã?\p"
+	.string "Como diabos eu perdi de novo?$"
 
