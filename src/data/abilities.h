@@ -1111,71 +1111,70 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_NORMALIZE] =
     {
         .name = _("Normalize"),
-        .description = COMPOUND_STRING("Moves become Normal-type."),
-        .longDescription = COMPOUND_STRING("All of the Pokémon's\n"
-                                           "moves become Normal-type\n"
-                                           "and deal 20% more damage."),
+        .description = COMPOUND_STRING("Golpes viram Normal."),
+        .longDescription = COMPOUND_STRING("Todos os golpes do\n"
+                                           "Pokémon viram Normal\n"
+                                           "e causam 20% mais dano."),
         .aiRating = -1,
     },
 
     [ABILITY_SNIPER] =
     {
         .name = _("Sniper"),
-        .description = COMPOUND_STRING("Boosts critical hits."),
-        .longDescription = COMPOUND_STRING("Critical hits deal 2.25x\n"
-                                           "damage instead of the\n"
-                                           "usual 1.5x."),
+        .description = COMPOUND_STRING("Sobe acertos críticos."),
+        .longDescription = COMPOUND_STRING("Acertos críticos causam\n"
+                                           "2,25x de dano em vez do\n"
+                                           "usual 1,5x."),
         .aiRating = 3,
     },
 
     [ABILITY_MAGIC_GUARD] =
     {
         .name = _("Magic Guard"),
-        .description = COMPOUND_STRING("Only damaged by attacks."),
-        .longDescription = COMPOUND_STRING("The Pokémon only takes\n"
-                                           "damage from direct\n"
-                                           "attacks. Indirect damage\n"
-                                           "does not affect it."),
+        .description = COMPOUND_STRING("Só sofre dano de ataques."),
+        .longDescription = COMPOUND_STRING("O Pokémon só sofre dano\n"
+                                           "de ataques diretos. Dano\n"
+                                           "indireto não o afeta."),
         .aiRating = 9,
     },
 
     [ABILITY_NO_GUARD] =
     {
         .name = _("No Guard"),
-        .description = COMPOUND_STRING("Ensures that all moves hit."),
-        .longDescription = COMPOUND_STRING("All moves used by or\n"
-                                           "against this Pokemon\n"
-                                           "never miss."),
+        .description = COMPOUND_STRING("Golpes sempre acertam."),
+        .longDescription = COMPOUND_STRING("Todos os golpes usados\n"
+                                           "por ou contra este\n"
+                                           "Pokémon nunca erram."),
         .aiRating = 8,
     },
 
     [ABILITY_STALL] =
     {
         .name = _("Stall"),
-        .description = COMPOUND_STRING("Always moves last."),
-        .longDescription = COMPOUND_STRING("The Pokémon moves last\n"
-                                           "within its priority\n"
-                                           "bracket every turn."),
+        .description = COMPOUND_STRING("Sempre age por último."),
+        .longDescription = COMPOUND_STRING("O Pokémon age por último\n"
+                                           "dentro de sua faixa de\n"
+                                           "prioridade a cada turno."),
         .aiRating = -1,
     },
 
     [ABILITY_TECHNICIAN] =
     {
         .name = _("Technician"),
-        .description = COMPOUND_STRING("Boosts weaker moves."),
-        .longDescription = COMPOUND_STRING("Boosts the power of\n"
-                                           "moves with 60 base\n"
-                                           "power or less by 50%."),
+        .description = COMPOUND_STRING("Potencializa golpes fracos."),
+        .longDescription = COMPOUND_STRING("Aumenta o poder dos\n"
+                                           "golpes com 60 de poder\n"
+                                           "base ou menos em 50%."),
         .aiRating = 8,
     },
 
     [ABILITY_LEAF_GUARD] =
     {
         .name = _("Leaf Guard"),
-        .description = COMPOUND_STRING("Blocks status in sunshine."),
-        .longDescription = COMPOUND_STRING("Prevents major status\n"
-                                           "conditions while harsh\n"
-                                           "sunlight is active."),
+        .description = COMPOUND_STRING("Bloqueia status no sol."),
+        .longDescription = COMPOUND_STRING("Impede problemas de\n"
+                                           "status enquanto o sol\n"
+                                           "forte estiver ativo."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -1183,72 +1182,73 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_KLUTZ] =
     {
         .name = _("Klutz"),
-        .description = COMPOUND_STRING("Can't use hold items."),
-        .longDescription = COMPOUND_STRING("The Pokémon cannot use\n"
-                                           "the effects of its\n"
-                                           "held item."),
+        .description = COMPOUND_STRING("Não usa itens segurados."),
+        .longDescription = COMPOUND_STRING("O Pokémon não pode usar\n"
+                                           "os efeitos do seu item\n"
+                                           "segurado."),
         .aiRating = -1,
     },
 
     [ABILITY_MOLD_BREAKER] =
     {
         .name = _("Mold Breaker"),
-        .description = COMPOUND_STRING("Moves hit through abilities."),
-        .longDescription = COMPOUND_STRING("Moves ignore Abilities\n"
-                                           "that would hinder or\n"
-                                           "prevent their effects."),
+        .description = COMPOUND_STRING("Golpes ignoram Habilidades."),
+        .longDescription = COMPOUND_STRING("Golpes ignoram\n"
+                                           "Habilidades que possam\n"
+                                           "impedir ou atrapalhar\n"
+                                           "seus efeitos."),
         .aiRating = 7,
     },
 
     [ABILITY_SUPER_LUCK] =
     {
         .name = _("Super Luck"),
-        .description = COMPOUND_STRING("Critical hits land often."),
-        .longDescription = COMPOUND_STRING("Raises this Pokemon's\n"
-                                           "critical-hit ratio by\n"
-                                           "1 stage."),
+        .description = COMPOUND_STRING("Crítico sai com frequência."),
+        .longDescription = COMPOUND_STRING("Aumenta a taxa de acerto\n"
+                                           "crítico do Pokémon em\n"
+                                           "1 nível."),
         .aiRating = 3,
     },
 
     [ABILITY_AFTERMATH] =
     {
         .name = _("Aftermath"),
-        .description = COMPOUND_STRING("Fainting damages the foe."),
-        .longDescription = COMPOUND_STRING("If knocked out by a\n"
-                                           "contact move, damages the\n"
-                                           "attacker for 1/4 of its\n"
-                                           "max HP."),
+        .description = COMPOUND_STRING("Nocaute fere o oponente."),
+        .longDescription = COMPOUND_STRING("Se for nocauteado por\n"
+                                           "golpe de contato, fere\n"
+                                           "o atacante em 1/4 do\n"
+                                           "HP máximo."),
         .aiRating = 5,
     },
 
     [ABILITY_ANTICIPATION] =
     {
         .name = _("Anticipation"),
-        .description = COMPOUND_STRING("Senses dangerous moves."),
-        .longDescription = COMPOUND_STRING("On entry, shudders if a\n"
-                                           "foe has a supereffective\n"
-                                           "move."),
+        .description = COMPOUND_STRING("Sente golpes perigosos."),
+        .longDescription = COMPOUND_STRING("Ao entrar, treme se um\n"
+                                           "oponente tiver golpe\n"
+                                           "super efetivo."),
         .aiRating = 2,
     },
 
     [ABILITY_FOREWARN] =
     {
         .name = _("Forewarn"),
-        .description = COMPOUND_STRING("Determines a foe's move."),
-        .longDescription = COMPOUND_STRING("On entry, reveals the\n"
-                                           "move with the highest\n"
-                                           "power among the foe's\n"
-                                           "Pokémon."),
+        .description = COMPOUND_STRING("Revela golpe do oponente."),
+        .longDescription = COMPOUND_STRING("Ao entrar, revela o\n"
+                                           "golpe de maior poder\n"
+                                           "entre os Pokémon do\n"
+                                           "oponente."),
         .aiRating = 2,
     },
 
     [ABILITY_UNAWARE] =
     {
         .name = _("Unaware"),
-        .description = COMPOUND_STRING("Ignores stat changes."),
-        .longDescription = COMPOUND_STRING("Ignores the foe's stat\n"
-                                           "stage changes when\n"
-                                           "dealing or taking damage."),
+        .description = COMPOUND_STRING("Ignora mudanças de nível."),
+        .longDescription = COMPOUND_STRING("Ignora as mudanças de\n"
+                                           "nível do oponente ao\n"
+                                           "causar ou receber dano."),
         .aiRating = 6,
         .breakable = TRUE,
     },
@@ -1256,19 +1256,19 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TINTED_LENS] =
     {
         .name = _("Tinted Lens"),
-        .description = COMPOUND_STRING("Ups “not very effective”."),
-        .longDescription = COMPOUND_STRING("Doubles the damage of\n"
-                                           "not very effective moves\n"
-                                           "used by this Pokemon."),
+        .description = COMPOUND_STRING("Aumenta “pouco efetivo”."),
+        .longDescription = COMPOUND_STRING("Dobra o dano de golpes\n"
+                                           "pouco efetivos usados\n"
+                                           "por este Pokémon."),
         .aiRating = 7,
     },
 
     [ABILITY_FILTER] =
     {
         .name = _("Filter"),
-        .description = COMPOUND_STRING("Weakens “supereffective”."),
-        .longDescription = COMPOUND_STRING("Reduces damage from\n"
-                                           "super effective moves to\n"
+        .description = COMPOUND_STRING("Enfraquece “super efetivo”."),
+        .longDescription = COMPOUND_STRING("Reduz o dano de golpes\n"
+                                           "super efetivos para\n"
                                            "75%."),
         .aiRating = 6,
         .breakable = TRUE,
@@ -1277,20 +1277,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SLOW_START] =
     {
         .name = _("Slow Start"),
-        .description = COMPOUND_STRING("Takes a while to get going."),
-        .longDescription = COMPOUND_STRING("For 5 turns after entry,\n"
-                                           "Attack and Speed are\n"
-                                           "halved."),
+        .description = COMPOUND_STRING("Demora para engrenar."),
+        .longDescription = COMPOUND_STRING("Por 5 turnos após\n"
+                                           "entrar, Ataque e\n"
+                                           "Velocidade caem pela\n"
+                                           "metade."),
         .aiRating = -2,
     },
 
     [ABILITY_SCRAPPY] =
     {
         .name = _("Scrappy"),
-        .description = COMPOUND_STRING("Hits Ghost-type Pokémon."),
-        .longDescription = COMPOUND_STRING("Normal- and Fighting-\n"
-                                           "type moves can hit Ghost-\n"
-                                           "type Pokemon. Immune to\n"
+        .description = COMPOUND_STRING("Atinge Pokémon Ghost."),
+        .longDescription = COMPOUND_STRING("Golpes Normal e Fighting\n"
+                                           "podem atingir Pokémon\n"
+                                           "Ghost. Imune a\n"
                                            "Intimidate."),
         .aiRating = 6,
     },
@@ -1298,11 +1299,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STORM_DRAIN] =
     {
         .name = _("Storm Drain"),
-        .description = COMPOUND_STRING("Draws in Water moves."),
-        .longDescription = COMPOUND_STRING("Draws in all Water-type\n"
-                                           "moves, taking no damage\n"
-                                           "and raising its Sp. Atk\n"
-                                           "by 1 stage instead."),
+        .description = COMPOUND_STRING("Atrai golpes de Water."),
+        .longDescription = COMPOUND_STRING("Atrai todos os golpes\n"
+                                           "do tipo Water, sem\n"
+                                           "sofrer dano e sobe o\n"
+                                           "Ataque Esp. em 1 nível\n"
+                                           "no lugar."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -1310,20 +1312,20 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ICE_BODY] =
     {
         .name = _("Ice Body"),
-        .description = COMPOUND_STRING("HP recovery in Hail or Snow."),
-        .longDescription = COMPOUND_STRING("Restores 1/16 max HP at\n"
-                                           "each turn's end during\n"
-                                           "hail or snow, and blocks\n"
-                                           "hail damage."),
+        .description = COMPOUND_STRING("Recupera HP em Hail/Snow."),
+        .longDescription = COMPOUND_STRING("Recupera 1/16 do HP\n"
+                                           "máximo ao fim de cada\n"
+                                           "turno com Hail ou Snow,\n"
+                                           "e bloqueia dano de Hail."),
         .aiRating = 3,
     },
 
     [ABILITY_SOLID_ROCK] =
     {
         .name = _("Solid Rock"),
-        .description = COMPOUND_STRING("Weakens “supereffective”."),
-        .longDescription = COMPOUND_STRING("Reduces damage from\n"
-                                           "super effective moves to\n"
+        .description = COMPOUND_STRING("Enfraquece “super efetivo”."),
+        .longDescription = COMPOUND_STRING("Reduz o dano de golpes\n"
+                                           "super efetivos para\n"
                                            "75%."),
         .aiRating = 6,
         .breakable = TRUE,
@@ -1333,17 +1335,15 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     {
         .name = _("Snow Warning"),
     #if B_SNOW_WARNING >= GEN_9
-        .description = COMPOUND_STRING("Summons snow in battle."),
-        .longDescription = COMPOUND_STRING("Summons a snowstorm for\n"
-                                           "5 turns when the Pokémon\n"
-                                           "enters a battle."),
+        .description = COMPOUND_STRING("Invoca Snow na batalha."),
+        .longDescription = COMPOUND_STRING("Invoca uma nevasca por\n"
+                                           "5 turnos quando o\n"
+                                           "Pokémon entra na\n"
+                                           "batalha."),
     #else
-        .description = COMPOUND_STRING("Summons hail in battle."),
-        .longDescription = COMPOUND_STRING("Summons hail in battle.\n"
-                                           "                        \n"
-                                           "                        \n"
-                                           "                        \n"
-                                           "               "),
+        .description = COMPOUND_STRING("Invoca Hail na batalha."),
+        .longDescription = COMPOUND_STRING("Invoca Hail na\n"
+                                           "batalha."),
     #endif
         .aiRating = 8,
     },
@@ -1351,29 +1351,30 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HONEY_GATHER] =
     {
         .name = _("Honey Gather"),
-        .description = COMPOUND_STRING("May gather Honey."),
-        .longDescription = COMPOUND_STRING("May gather a Honey item\n"
-                                           "after battle if not\n"
-                                           "holding an item."),
+        .description = COMPOUND_STRING("Pode coletar Mel."),
+        .longDescription = COMPOUND_STRING("Pode coletar um item de\n"
+                                           "Mel após a batalha, se\n"
+                                           "não estiver segurando\n"
+                                           "um item."),
         .aiRating = 0,
     },
 
     [ABILITY_FRISK] =
     {
         .name = _("Frisk"),
-        .description = COMPOUND_STRING("Checks a foe's item."),
-        .longDescription = COMPOUND_STRING("On entry, reveals the\n"
-                                           "held items of opposing\n"
-                                           "Pokémon."),
+        .description = COMPOUND_STRING("Vê o item do oponente."),
+        .longDescription = COMPOUND_STRING("Ao entrar, revela os\n"
+                                           "itens segurados dos\n"
+                                           "Pokémon adversários."),
         .aiRating = 3,
     },
 
     [ABILITY_RECKLESS] =
     {
         .name = _("Reckless"),
-        .description = COMPOUND_STRING("Boosts moves with recoil."),
-        .longDescription = COMPOUND_STRING("Boosts recoil and crash\n"
-                                           "moves by 20%."),
+        .description = COMPOUND_STRING("Sobe golpes com recuo."),
+        .longDescription = COMPOUND_STRING("Aumenta em 20% golpes\n"
+                                           "de recuo e de queda."),
         .aiRating = 6,
     },
 

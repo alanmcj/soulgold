@@ -10369,7 +10369,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = HOLD_EFFECT_PARAM_ELECTRIC_TERRAIN,
         .description = COMPOUND_STRING(
             "Sobe a Defesa em\n"
-            "Campo Elétrico,\n"
+            "Electric Terrain,\n"
             "mas só uma vez."),
         .bpCost = 20,
         .pocket = POCKET_BATTLE_ITEMS,
@@ -10390,7 +10390,7 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = HOLD_EFFECT_PARAM_PSYCHIC_TERRAIN,
         .description = COMPOUND_STRING(
             "Sobe o Def. Esp.\n"
-            "em Campo Psíquico,\n"
+            "em Psychic Terrain,\n"
             "só uma vez."),
         .bpCost = 20,
         .pocket = POCKET_BATTLE_ITEMS,
@@ -10405,13 +10405,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MISTY_SEED] =
     {
-        .name = ITEM_NAME("Semente Névoa"),
+        .name = ITEM_NAME("Semente Misty"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_MISTY_TERRAIN,
         .description = COMPOUND_STRING(
             "Sobe o Def. Esp.\n"
-            "em Campo Névoa,\n"
+            "em Misty Terrain,\n"
             "só uma vez."),
         .bpCost = 20,
         .pocket = POCKET_BATTLE_ITEMS,
@@ -10426,13 +10426,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASSY_SEED] =
     {
-        .name = ITEM_NAME("Semente de Grama"),
+        .name = ITEM_NAME("Semente Grassy"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_GRASSY_TERRAIN,
         .description = COMPOUND_STRING(
             "Sobe a Defesa em\n"
-            "Campo de Grama,\n"
+            "Grassy Terrain,\n"
             "só uma vez."),
         .bpCost = 20,
         .pocket = POCKET_BATTLE_ITEMS,
