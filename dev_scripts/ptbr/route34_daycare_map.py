@@ -1,0 +1,58 @@
+# Tradução PT-BR de data/maps/Route34_DayCare/scripts.inc (Creche da Rota 34).
+# Tipos e habilidades mantidos em inglês (Electric, Fire, Ice, Fighting, Static, Guts...)
+# até o lote de habilidades. Listas de livro não são reflowadas (RAW).
+from reflow import reflow_map
+D='Route34_DayCare_Text_'
+R='Route34_Text_'
+T={}
+RAW={}
+T[D+'Bookshelf1']=r"Um dicionário!\p {PLAYER} abriu o dicionário em\n uma página qualquer.\p 'Babe'\n Substantivo, que significa bebê\l ou criancinha.\p {PLAYER} guardou o dicionário.$"
+T[D+'Bookshelf2']=r"Um livro sobre Pokémon!\p {PLAYER} folheou\n o livro.\p Deve ter a palavra Pokémon\n escrita em todas as páginas.\p {PLAYER} guardou o livro.$"
+RAW[D+'Bookshelf3']=r"Um livro de associações de palavras!\p {PLAYER} folheou\n o livro.\p Pichu -> Fofo\l Cleffa -> Fofo\l Igglybuff -> Canto\l Tyrogue -> Fighting\l Smoochum -> Ice\l Elekid -> Electric\l Magby -> Fire\p {PLAYER} guardou o livro.$"
+RAW[D+'Bookshelf4']=r"Um livro sobre as habilidades!\p {PLAYER} folheou\n o livro.\p Pichu -> Static\l Cleffa -> Cute Charm\l Igglybuff -> Cute Charm\l Tyrogue -> Guts\l Smoochum -> Oblivious\l Elekid -> Static\l Magby -> Flame Body\p {PLAYER} guardou o livro.$"
+T[D+'ClerkBefore']=r"Sou filho do casal da Creche.\p Um Ovo Estranho foi encontrado com o\n Pokémon de um treinador, mas eles não\l quiseram ficar com ele…\p Eu poderia dar para você…\n Mas como posso saber que vai cuidar\l bem dele?$"
+T[D+'ClerkNoRoom']=r"Parece que você não consegue carregar\n mais um Pokémon de qualquer forma.$"
+T[D+'ClerkQuestion']=r"Responda uma pergunta para mim.\n O que você acha deste Ovo Estranho?$"
+T[D+'Rejection']=r"Hmm, acho que este ovo não é para você.\p Seria irresponsabilidade minha\n entregar um Ovo tão precioso a\l alguém que não entende tanto\l de criação de Pokémon!$"
+T[D+'ReceivedOddEgg']=r"{PLAYER} recebeu o Ovo Estranho.$"
+T[D+'OddEggSentToPC']=r"O Ovo Estranho foi enviado para o\n seu PC.$"
+T[D+'TakeCare']=r"Eu sabia que você era o treinador certo\n para o trabalho. Cuide bem dele!$"
+T[D+'ClerkAfter']=r"Vemos muitos desses ovos por aqui.\p Alguma coisa era diferente\n naquele, no entanto.$"
+T[R+'SeeWifeIfYoudLikeMeToRaiseMon']=r"Sou o homem da Creche.\p Ajudo a cuidar dos preciosos\n Pokémon dos treinadores.\p Se quiser que eu crie seu Pokémon,\n fale com minha esposa.$"
+T[R+'FoundEgg']=r"Ah, é você!\p Estávamos criando seu Pokémon,\n e, nossa, que surpresa tivemos!\p Seu Pokémon tinha um Ovo!\p Não sabemos como ele apareceu,\n mas o seu Pokémon é que tinha.$"
+T[R+'DoYouWantEgg']=r"Você quer, não é?$"
+T[R+'YourMonIsDoingFine']=r"Ah, é você! Que bom ver você.\n Seu {STR_VAR_1} está bem.$"
+T[R+'IllKeepIt']=r"Bem, então eu vou ficar com ele.\n Obrigado!$"
+T[R+'YouHaveNoRoomForIt']=r"Você não tem espaço para ele…\n Volte quando tiver liberado espaço.$"
+T[R+'ReceivedEgg']=r"{PLAYER} recebeu o Ovo do\n homem da Creche.$"
+T[R+'TakeGoodCareOfIt']=r"Cuide bem dele.$"
+T[R+'ShinyEgg']=r"Este Ovo parece bem diferente\n dos que vemos normalmente!$"
+T[R+'FriendlyWithOtherTrainersMon']=r"A propósito, sobre o seu {STR_VAR_1},\n parecia ser amigável com o\l {STR_VAR_3} de {STR_VAR_2}.\p Acho que até vi ele recebendo\n uma Carta.$"
+T[R+'SeeWifeIfYouWantToPickUpMon']=r"Se quiser pegar seu Pokémon,\n fale com minha esposa.$"
+T[R+'YourMonsAreDoingFine']=r"Ah, é você! Seu {STR_VAR_1} e\n {STR_VAR_2} estão bem.$"
+T[R+'IWillKeepDoYouWantIt']=r"Eu realmente vou ficar com ele.\n Você quer isso, não é?$"
+T[D+'WouldYouLikeUsToRaiseAMon']=r"Sou a esposa do homem da Creche.\p Podemos criar Pokémon para você.\p Quer que criemos um?$"
+T[D+'WhichMonShouldWeRaise']=r"Qual Pokémon devemos criar para\n você?$"
+T[D+'WellRaiseYourMon']=r"Certo, vamos criar seu {STR_VAR_1}\n por um tempo.\p Volte para pegá-lo depois.$"
+T[D+'WeCanRaiseOneMore']=r"Podemos criar dois dos seus Pokémon.\n Quer que criemos mais um?$"
+T[D+'HusbandWasLookingForYou']=r"Meu marido estava procurando por você.$"
+T[D+'FineThenComeAgain']=r"Ah, tudo bem, então.\n Volte outra hora.$"
+T[D+'NotEnoughMoney']=r"Você não tem dinheiro suficiente…$"
+T[D+'TakeOtherOneBackToo']=r"Vai levar o outro também?$"
+T[D+'ComeAgain']=r"Certo.\n Volte outra hora.$"
+T[D+'GoodToSeeYou']=r"Ah, é você! Que bom ver você.\n Seus Pokémon só podem estar bem!$"
+T[D+'YourMonHasGrownXLevels']=r"Pelo nível, seu {STR_VAR_1} cresceu\n {STR_VAR_2} níveis.$"
+T[D+'YourTeamIsFull']=r"Sua equipe de Pokémon está cheia.\n Libere espaço e volte para me ver.$"
+T[D+'TakeBackWhichMon']=r"Qual Pokémon você vai levar de volta?$"
+T[D+'ItWillCostX']=r"Se quiser seu {STR_VAR_1} de volta,\n vai custar ¥{STR_VAR_2}.$"
+T[D+'HeresYourMon']=r"Perfeito!\n Aqui está seu Pokémon.$"
+T[D+'TookBackMon']=r"{PLAYER} pegou o {STR_VAR_1} de volta\n com a esposa do homem da Creche.$"
+T[D+'YouHaveJustOneMon']=r"Oh? Mas você tem só um\n Pokémon.\p Volte outra hora.$"
+T[D+'TakeYourMonBack']=r"Vai levar seu Pokémon de volta?$"
+T[D+'WhatWillYouBattleWith']=r"Se você me deixar esse Pokémon,\n com o que vai batalhar?\p Volte outra hora.$"
+T[D+'YoullBeLeftWithJustOne']=r"Hã?\n Calma, calma.\p Se deixar esse Pokémon comigo,\n vai ficar com apenas um.\p Acho que é melhor pegar mais\n alguns antes, não acha?$"
+T['daycareDestinyKnotGift_Text_0']=r"O Nó do Destino permite que os Pokémon herdem\n 5 valores inatos dos pais.$"
+T['daycareDestinyKnotGift_Text_1']=r"Ei! Já tentou deixar seu Pokémon\n na Creche? Às vezes o casal da Creche\l pode encontrar um ovo.\p Se você planeja criar muitos ovos,\n isto pode ser útil.$"
+T['Route34_EventScript_DaycareEggSentToPC_Text_0']=r"Sua equipe estava cheia, então o Ovo foi\n enviado para o seu PC.$"
+T=reflow_map(T)
+T.update(RAW)
